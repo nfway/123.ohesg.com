@@ -1,0 +1,935 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  ALL_SITES,
+  DIRECTORY_CATEGORIES,
+  REGION_LABELS,
+  TOTAL_CATEGORIES,
+  TOTAL_SITES,
+} from '../data/directory';
+import { institutions } from '../lib/institutions';
+import { u } from '../lib/site';
+
+const defaultPinnedIds = ALL_SITES.filter((s) => s.pinnedDefault).map((s) => s.id);
+const serializableSites = ALL_SITES.map((s) => ({
+  id: s.id,
+  name: s.name,
+  url: s.url,
+  region: s.region,
+}));
+---
+
+<BaseLayout activeTab="directory" canonicalPath="/">
+  <div class="shell page-wrap">
+    <section class="toolbar" aria-label="检索与筛选">
+      <div class="toolbar-top">
+        <div class="intro">
+          <h1>ESG 中文网址导航</h1>
+          <p>
+            收录 {TOTAL_CATEGORIES} 类 {TOTAL_SITES} 个高频官方入口，联动 {institutions.length} 家国际机构百科。按
+            <kbd>/</kbd> 快速检索。
+          </p>
+        </div>
+        <div class="search-box">
+          <svg
+            class="search-icon"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="dir-search"
+            type="search"
+            placeholder="搜索机构、评级、法规或场景（如 港交所 / CBAM / EcoVadis / 因子）"
+            autocomplete="off"
+            aria-label="搜索 ESG 网址"
+          />
+          <button id="dir-clear" type="button" class="clear-btn" hidden aria-label="清空搜索">
+            清除
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="region-pills" role="group" aria-label="按地区或来源筛选">
+          <button type="button" class="pill is-active" data-region="all">
+            全部 <span class="count">{TOTAL_SITES}</span>
+          </button>
+          <button type="button" class="pill" data-region="cn">
+            中国本土 <span class="count">{ALL_SITES.filter((s) => s.region === 'cn').length}</span>
+          </button>
+          <button type="button" class="pill" data-region="global">
+            国际官网 <span class="count">{ALL_SITES.filter((s) => s.region === 'global').length}</span>
+          </button>
+          <button type="button" class="pill" data-region="ohesg">
+            ohESG 生态 <span class="count">{ALL_SITES.filter((s) => s.region === 'ohesg').length}</span>
+          </button>
+        </div>
+        <span id="result-meta" class="result-meta">显示 {TOTAL_SITES} 个入口</span>
+      </div>
+    </section>
+
+    <section class="quick-strip" id="quick-strip" aria-label="我的常用">
+      <div class="quick-head">
+        <h2>我的常用</h2>
+        <span class="quick-hint">点击任意卡片右上角星标可置顶或取消（保存在当前浏览器）</span>
+      </div>
+      <div class="quick-list" id="quick-list">
+        {ALL_SITES.filter((s) => s.pinnedDefault).map((site) => (
+          <a
+            class="quick-chip"
+            href={site.url}
+            target={site.region === 'ohesg' ? '_self' : '_blank'}
+            rel={site.region === 'ohesg' ? undefined : 'noopener noreferrer'}
+            data-site-id={site.id}
+          >
+            {site.name}
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <div class="dir-layout">
+      <aside class="cat-rail" aria-label="分类锚点">
+        <nav class="cat-nav">
+          {DIRECTORY_CATEGORIES.map((cat) => (
+            <a href={`#${cat.id}`} class="cat-link" data-cat-anchor={cat.id}>
+              <span>{cat.name}</span>
+              <span class="cat-num">{cat.sites.length}</span>
+            </a>
+          ))}
+          <a href={u('/institutions/')} class="cat-link cat-link-enc">
+            <span>国际机构百科</span>
+            <span class="cat-num">{institutions.length}</span>
+          </a>
+        </nav>
+      </aside>
+
+      <div class="cat-content" id="cat-content">
+        {DIRECTORY_CATEGORIES.map((cat) => (
+          <section class="cat-section" id={cat.id} data-cat-section={cat.id}>
+            <div class="cat-head">
+              <h2>{cat.name}</h2>
+              <p>{cat.desc}</p>
+            </div>
+            <div class="site-grid">
+              {cat.sites.map((site) => {
+                const searchIndex = [
+                  site.name,
+                  site.shortDesc,
+                  site.tags.join(' '),
+                  site.synonyms,
+                  cat.name,
+                ]
+                  .join(' ')
+                  .toLowerCase();
+                const isExternal = site.region !== 'ohesg';
+                return (
+                  <article
+                    class="site-card"
+                    data-site-card={site.id}
+                    data-region={site.region}
+                    data-search={searchIndex}
+                  >
+                    <div class="card-top">
+                      <a
+                        class="site-title"
+                        href={site.url}
+                        target={isExternal ? '_blank' : undefined}
+                        rel={isExternal ? 'noopener noreferrer' : undefined}
+                        data-open-site={site.id}
+                      >
+                        <span>{site.name}</span>
+                      </a>
+                      <div class="card-actions">
+                        <span class={`region-tag region-${site.region}`}>
+                          {REGION_LABELS[site.region]}
+                        </span>
+                        <button
+                          type="button"
+                          class={`pin-btn${site.pinnedDefault ? ' is-pinned' : ''}`}
+                          data-pin-btn={site.id}
+                          aria-label={`置顶 ${site.name} 到我的常用`}
+                          aria-pressed={site.pinnedDefault ? 'true' : 'false'}
+                          title="加入/移出我的常用"
+                        >
+                          <svg
+                            width="14"
+                            height="14"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            aria-hidden="true"
+                          >
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+
+                    <p class="site-desc">{site.shortDesc}</p>
+
+                    {(site.ohesgLink || site.institutionSlug) && (
+                      <div class="card-meta">
+                        {site.ohesgLink && (
+                          <a class="meta-link meta-guide" href={site.ohesgLink.url}>
+                            ohESG · {site.ohesgLink.label}
+                          </a>
+                        )}
+                        {site.institutionSlug && (
+                          <a
+                            class="meta-link meta-wiki"
+                            href={u(`/institutions/${site.institutionSlug}/`)}
+                          >
+                            机构百科
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">未找到匹配的官方入口</p>
+          <p class="empty-desc">
+            试试更短的关键词（如 <code>CBAM</code>、<code>评级</code>、<code>因子</code>），或前往
+            <a href={u('/institutions/')}>103 家国际机构百科</a> 继续检索。
+          </p>
+          <button type="button" id="empty-reset" class="reset-btn">
+            重置筛选条件
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .page-wrap {
+    padding-top: 20px;
+    padding-bottom: 16px;
+  }
+
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .toolbar-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .intro h1 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .intro p {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 13px;
+  }
+
+  .intro kbd {
+    display: inline-block;
+    padding: 0 5px;
+    font-size: 11px;
+    line-height: 1.5;
+    border: 1px solid var(--line-strong);
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .search-box {
+    position: relative;
+    flex: 1 1 360px;
+    max-width: 520px;
+  }
+
+  .search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--ink-faint);
+    pointer-events: none;
+  }
+
+  .search-box input {
+    width: 100%;
+    height: 40px;
+    padding: 0 56px 0 36px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13.5px;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .search-box input:focus {
+    background: var(--surface);
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+  }
+
+  .clear-btn {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--ink-muted);
+    font-size: 12px;
+    padding: 4px 6px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .clear-btn:hover {
+    background: var(--line);
+    color: var(--ink);
+  }
+
+  .filter-row {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .region-pills {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink-muted);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .pill:hover {
+    border-color: var(--line-strong);
+    color: var(--ink);
+  }
+
+  .pill.is-active {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
+  }
+
+  .pill .count {
+    font-size: 11px;
+    opacity: 0.78;
+  }
+
+  .result-meta {
+    font-size: 12px;
+    color: var(--ink-faint);
+  }
+
+  .quick-strip {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+  }
+
+  .quick-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+
+  .quick-head h2 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--brand);
+  }
+
+  .quick-hint {
+    font-size: 12px;
+    color: var(--ink-faint);
+  }
+
+  .quick-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .quick-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 12.5px;
+    font-weight: 500;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .quick-chip:hover {
+    border-color: var(--brand);
+    background: var(--brand-soft);
+    color: var(--brand);
+  }
+
+  .quick-empty {
+    font-size: 12.5px;
+    color: var(--ink-faint);
+  }
+
+  .dir-layout {
+    margin-top: 18px;
+    display: grid;
+    grid-template-columns: 204px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+
+  .cat-rail {
+    position: sticky;
+    top: 72px;
+  }
+
+  .cat-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 8px;
+  }
+
+  .cat-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    color: var(--ink-muted);
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .cat-link:hover {
+    background: var(--surface-soft);
+    color: var(--ink);
+  }
+
+  .cat-link-enc {
+    margin-top: 4px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .cat-num {
+    font-size: 11px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cat-section {
+    scroll-margin-top: 72px;
+    margin-bottom: 24px;
+  }
+
+  .cat-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+
+  .cat-head h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .cat-head p {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+  }
+
+  .site-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .site-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 12px 13px;
+    box-shadow: var(--shadow-card);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .site-card:hover {
+    border-color: var(--line-strong);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .site-title {
+    font-size: 14px;
+    font-weight: 650;
+    color: var(--ink);
+    line-height: 1.35;
+  }
+  .site-title:hover {
+    color: var(--brand);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .card-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .region-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .region-cn {
+    background: var(--brand-soft);
+    color: var(--brand);
+  }
+
+  .region-global {
+    background: var(--surface-soft);
+    color: var(--ink-muted);
+  }
+
+  .region-ohesg {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .pin-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .pin-btn:hover {
+    background: var(--surface-soft);
+    color: var(--amber);
+  }
+
+  .pin-btn.is-pinned {
+    color: var(--amber);
+  }
+  .pin-btn.is-pinned svg {
+    fill: currentColor;
+  }
+
+  .site-desc {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--ink-muted);
+  }
+
+  .card-meta {
+    margin-top: auto;
+    padding-top: 6px;
+    border-top: 1px dashed var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .meta-link {
+    font-size: 11.5px;
+    font-weight: 500;
+    padding: 1px 6px;
+    border-radius: 4px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .meta-guide {
+    background: #f0fdf4;
+    color: var(--brand);
+  }
+  .meta-guide:hover {
+    background: var(--brand-soft);
+  }
+
+  .meta-wiki {
+    background: var(--bg);
+    color: var(--ink-muted);
+  }
+  .meta-wiki:hover {
+    background: var(--line);
+    color: var(--ink);
+  }
+
+  .empty-state {
+    background: var(--surface);
+    border: 1px dashed var(--line-strong);
+    border-radius: var(--radius-md);
+    padding: 36px 20px;
+    text-align: center;
+  }
+
+  .empty-title {
+    margin: 0 0 6px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .empty-desc {
+    margin: 0 0 14px;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  .empty-desc a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .reset-btn {
+    padding: 7px 14px;
+    border: 1px solid var(--brand);
+    border-radius: var(--radius-sm);
+    background: var(--brand);
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+
+  @media (max-width: 1024px) {
+    .site-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 820px) {
+    .dir-layout {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .cat-rail {
+      position: static;
+    }
+    .cat-nav {
+      flex-direction: row;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 6px;
+    }
+    .cat-nav::-webkit-scrollbar {
+      display: none;
+    }
+    .cat-link {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cat-link-enc {
+      margin-top: 0;
+      padding-top: 7px;
+      border-top: none;
+      border-left: 1px solid var(--line);
+      padding-left: 12px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .site-grid {
+      grid-template-columns: 1fr;
+    }
+    .search-box {
+      max-width: none;
+    }
+    .quick-hint {
+      display: none;
+    }
+  }
+</style>
+
+<script is:inline define:vars={{ serializableSites, defaultPinnedIds }}>
+  (function () {
+    var PIN_KEY = 'ohesg123_pins';
+    var RECENT_KEY = 'ohesg123_recent';
+    var siteMap = {};
+    serializableSites.forEach(function (s) {
+      siteMap[s.id] = s;
+    });
+
+    function readJson(key, fallback) {
+      try {
+        var raw = localStorage.getItem(key);
+        if (!raw) return fallback;
+        var parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function writeJson(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    var pinnedIds = readJson(PIN_KEY, defaultPinnedIds.slice());
+    var recentIds = readJson(RECENT_KEY, []);
+
+    var quickList = document.getElementById('quick-list');
+    var searchInput = document.getElementById('dir-search');
+    var clearBtn = document.getElementById('dir-clear');
+    var resetBtn = document.getElementById('empty-reset');
+    var resultMeta = document.getElementById('result-meta');
+    var emptyState = document.getElementById('empty-state');
+    var pills = Array.prototype.slice.call(document.querySelectorAll('.pill[data-region]'));
+    var sections = Array.prototype.slice.call(document.querySelectorAll('[data-cat-section]'));
+    var cards = Array.prototype.slice.call(document.querySelectorAll('[data-site-card]'));
+    var pinButtons = Array.prototype.slice.call(document.querySelectorAll('[data-pin-btn]'));
+
+    var currentRegion = 'all';
+
+    function renderQuickStrip() {
+      if (!quickList) return;
+      var combined = [];
+      pinnedIds.concat(recentIds).forEach(function (id) {
+        if (siteMap[id] && combined.indexOf(id) === -1) combined.push(id);
+      });
+      combined = combined.slice(0, 12);
+
+      quickList.innerHTML = '';
+      if (combined.length === 0) {
+        var span = document.createElement('span');
+        span.className = 'quick-empty';
+        span.textContent = '暂无常用入口，点击任意卡片右上角星标即可加入。';
+        quickList.appendChild(span);
+      } else {
+        combined.forEach(function (id) {
+          var s = siteMap[id];
+          var a = document.createElement('a');
+          a.className = 'quick-chip';
+          a.href = s.url;
+          if (s.region !== 'ohesg') {
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+          }
+          a.setAttribute('data-site-id', s.id);
+          a.textContent = s.name;
+          quickList.appendChild(a);
+        });
+      }
+
+      pinButtons.forEach(function (btn) {
+        var id = btn.getAttribute('data-pin-btn');
+        var active = pinnedIds.indexOf(id) !== -1;
+        btn.classList.toggle('is-pinned', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    function applyFilter() {
+      var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      if (clearBtn) clearBtn.hidden = !q;
+
+      var visibleTotal = 0;
+      sections.forEach(function (sec) {
+        var secCards = sec.querySelectorAll('[data-site-card]');
+        var secVisible = 0;
+        Array.prototype.forEach.call(secCards, function (card) {
+          var r = card.getAttribute('data-region');
+          var haystack = card.getAttribute('data-search') || '';
+          var matchRegion = currentRegion === 'all' || r === currentRegion;
+          var matchQuery = !q || haystack.indexOf(q) !== -1;
+          var show = matchRegion && matchQuery;
+          card.hidden = !show;
+          if (show) secVisible += 1;
+        });
+        sec.hidden = secVisible === 0;
+        var anchor = document.querySelector('[data-cat-anchor="' + sec.id + '"]');
+        if (anchor) anchor.hidden = secVisible === 0;
+        visibleTotal += secVisible;
+      });
+
+      if (emptyState) emptyState.hidden = visibleTotal > 0;
+      if (resultMeta) {
+        resultMeta.textContent = '显示 ' + visibleTotal + ' 个入口';
+      }
+    }
+
+    pinButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var id = btn.getAttribute('data-pin-btn');
+        if (!id) return;
+        var idx = pinnedIds.indexOf(id);
+        if (idx === -1) {
+          pinnedIds.unshift(id);
+        } else {
+          pinnedIds.splice(idx, 1);
+        }
+        writeJson(PIN_KEY, pinnedIds);
+        renderQuickStrip();
+      });
+    });
+
+    cards.forEach(function (card) {
+      var link = card.querySelector('[data-open-site]');
+      if (!link) return;
+      link.addEventListener('click', function () {
+        var id = link.getAttribute('data-open-site');
+        if (!id) return;
+        recentIds = [id].concat(
+          recentIds.filter(function (x) {
+            return x !== id;
+          })
+        ).slice(0, 8);
+        writeJson(RECENT_KEY, recentIds);
+        renderQuickStrip();
+      });
+    });
+
+    pills.forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        currentRegion = pill.getAttribute('data-region') || 'all';
+        pills.forEach(function (p) {
+          p.classList.toggle('is-active', p === pill);
+        });
+        applyFilter();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilter);
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function () {
+        if (searchInput) {
+          searchInput.value = '';
+          searchInput.focus();
+        }
+        applyFilter();
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        if (searchInput) searchInput.value = '';
+        currentRegion = 'all';
+        pills.forEach(function (p) {
+          p.classList.toggle('is-active', p.getAttribute('data-region') === 'all');
+        });
+        applyFilter();
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (
+        e.key === '/' &&
+        document.activeElement !== searchInput &&
+        !/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement && document.activeElement.tagName) || '')
+      ) {
+        e.preventDefault();
+        if (searchInput) searchInput.focus();
+      } else if (e.key === 'Escape' && document.activeElement === searchInput) {
+        searchInput.value = '';
+        searchInput.blur();
+        applyFilter();
+      }
+    });
+
+    renderQuickStrip();
+    applyFilter();
+  })();
+</script>

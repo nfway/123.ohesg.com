@@ -1,0 +1,41 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# 对外统一为单文件 https://ohesg.com/123/sitemap.xml
+[[redirects]]
+  from = "/sitemap-index.xml"
+  to = "https://ohesg.com/123/sitemap.xml"
+  status = 301
+  force = true
+
+# Astro base='/123' 构建产物文件在 dist 根。
+# 直接访问源站带 /123 前缀的地址时，用 200 内部重写到根文件，避免 301 自跳循环。
+[[redirects]]
+  from = "/123"
+  to = "/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/123/"
+  to = "/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/123/*"
+  to = "/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

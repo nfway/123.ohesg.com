@@ -1,0 +1,294 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  getInstitutionsByCategory,
+  institutionCategories,
+  institutions,
+} from '../../lib/institutions';
+import { u } from '../../lib/site';
+
+const title = '国际 ESG 机构百科（103 家）· ohESG 123';
+const description =
+  '按标准制定方、政府监管方、评级与数据、第三方鉴证、联盟与倡议 5 大角色整理 103 家国际 ESG 关键机构档案与官网直达。';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath="/institutions/"
+  activeTab="institutions"
+>
+  <div class="shell wiki-wrap">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <a href={u('/')}>网址导航</a>
+      <span aria-hidden="true">/</span>
+      <span>机构百科</span>
+    </nav>
+
+    <section class="wiki-head">
+      <div>
+        <h1>国际 ESG 机构百科</h1>
+        <p>
+          迁移自原 <code>/tool/nav/</code>，共收录 {institutions.length} 家国际机构，按 5 大生态角色分组，支持即时检索。
+        </p>
+      </div>
+      <input
+        id="inst-search"
+        type="search"
+        placeholder="筛选机构名称或中文全称（如 ISSB / MSCI / 森林）"
+        aria-label="筛选国际 ESG 机构"
+      />
+    </section>
+
+    <div class="role-tabs">
+      {institutionCategories.map((cat) => (
+        <a href={`#role-${cat.id}`} class="role-tab">
+          {cat.name}
+          <span>{getInstitutionsByCategory(cat.id).length}</span>
+        </a>
+      ))}
+    </div>
+
+    {institutionCategories.map((cat) => {
+      const list = getInstitutionsByCategory(cat.id);
+      return (
+        <section class="role-section" id={`role-${cat.id}`} data-role-section>
+          <div class="role-head">
+            <h2>{cat.name}</h2>
+            <p>{cat.info}</p>
+          </div>
+          <div class="inst-grid">
+            {list.map((inst) => {
+              const hay = [inst.name, inst.longName, inst.longNameZh, inst.aboutZh]
+                .filter(Boolean)
+                .join(' ')
+                .toLowerCase();
+              return (
+                <a
+                  class="inst-card"
+                  href={u(`/institutions/${inst.slug}/`)}
+                  data-inst-card
+                  data-search={hay}
+                >
+                  <div class="inst-top">
+                    <span class="inst-name">{inst.name}</span>
+                    {inst.established && <span class="inst-year">{inst.established}</span>}
+                  </div>
+                  {(inst.longNameZh || inst.longName) && (
+                    <div class="inst-sub">{inst.longNameZh || inst.longName}</div>
+                  )}
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      );
+    })}
+
+    <p id="inst-empty" class="inst-empty" hidden>
+      未找到匹配机构，请尝试其他中英文简称。
+    </p>
+  </div>
+</BaseLayout>
+
+<style>
+  .wiki-wrap {
+    padding-top: 18px;
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    margin-bottom: 12px;
+  }
+  .breadcrumb a:hover {
+    color: var(--brand);
+    text-decoration: underline;
+  }
+
+  .wiki-head {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .wiki-head h1 {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .wiki-head p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  .wiki-head input {
+    flex: 1 1 300px;
+    max-width: 420px;
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--ink);
+  }
+
+  .role-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 14px 0 20px;
+  }
+
+  .role-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    font-size: 12.5px;
+    color: var(--ink-muted);
+  }
+  .role-tab:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+  }
+  .role-tab span {
+    font-size: 11px;
+    color: var(--ink-faint);
+  }
+
+  .role-section {
+    scroll-margin-top: 72px;
+    margin-bottom: 26px;
+  }
+
+  .role-head {
+    margin-bottom: 10px;
+  }
+  .role-head h2 {
+    margin: 0 0 4px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .role-head p {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+  }
+
+  .inst-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .inst-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 11px 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .inst-card:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-hover);
+  }
+
+  .inst-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .inst-name {
+    font-size: 13.5px;
+    font-weight: 650;
+    color: var(--ink);
+  }
+
+  .inst-year {
+    font-size: 11px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .inst-sub {
+    font-size: 12px;
+    color: var(--ink-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .inst-empty {
+    text-align: center;
+    padding: 28px;
+    color: var(--ink-muted);
+    background: var(--surface);
+    border: 1px dashed var(--line-strong);
+    border-radius: var(--radius-md);
+  }
+
+  @media (max-width: 1024px) {
+    .inst-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 720px) {
+    .inst-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 480px) {
+    .inst-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var input = document.getElementById('inst-search');
+    var sections = Array.prototype.slice.call(document.querySelectorAll('[data-role-section]'));
+    var empty = document.getElementById('inst-empty');
+    if (!input) return;
+
+    input.addEventListener('input', function () {
+      var q = input.value.trim().toLowerCase();
+      var total = 0;
+      sections.forEach(function (sec) {
+        var cards = sec.querySelectorAll('[data-inst-card]');
+        var count = 0;
+        Array.prototype.forEach.call(cards, function (c) {
+          var hay = c.getAttribute('data-search') || '';
+          var show = !q || hay.indexOf(q) !== -1;
+          c.hidden = !show;
+          if (show) count += 1;
+        });
+        sec.hidden = count === 0;
+        total += count;
+      });
+      if (empty) empty.hidden = total > 0;
+    });
+  })();
+</script>

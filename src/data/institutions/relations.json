@@ -1,0 +1,79 @@
+{
+  "groups": [
+    {
+      "id": "ifrs-consolidation",
+      "title": "IFRS-ISSB 体系吸纳",
+      "subtitle": "2021-2024",
+      "kind": "merger",
+      "summary": "ISSB 设立后短短 3 年内，4 个独立标准制定机构（IIRC、CDSB、SASB→VRF）整体并入 IFRS Foundation；CDP 协作接入；TCFD 监管任务移交。多年并立的可持续披露标准集团完成「全球基线」统一。",
+      "nodes": [
+        { "id": "iirc",  "label": "IIRC",  "kind": "absorbed", "year": "2021", "via": "VRF" },
+        { "id": "sasb",  "label": "SASB",  "kind": "absorbed", "year": "2022", "via": "VRF" },
+        { "id": "cdsb",  "label": "CDSB",  "kind": "absorbed", "year": "2022" },
+        { "id": "vrf",   "label": "VRF",   "kind": "absorbed", "year": "2022", "note": "IIRC + SASB 合并体" },
+        { "id": "tcfd",  "label": "TCFD",  "kind": "transferred", "year": "2024", "note": "FSB → ISSB 监管移交" },
+        { "id": "cdp",   "label": "CDP",   "kind": "aligned", "year": "2022", "note": "协作接入 IFRS S2" },
+        { "id": "issb",  "label": "IFRS-ISSB", "kind": "hub", "year": "2021", "note": "吸纳方" }
+      ]
+    },
+    {
+      "id": "dual-system",
+      "title": "双体系并立 + 互操作",
+      "subtitle": "2024-",
+      "kind": "parallel",
+      "summary": "全球基线（IFRS-ISSB）与欧盟强制（EFRAG-ESRS）形成双轨。2024 年 5 月 IFRS-EFRAG 联合发布《互操作指南》，使企业能用一份报告同时满足两套要求。",
+      "nodes": [
+        { "id": "issb",   "label": "IFRS-ISSB", "kind": "system", "year": "2021", "scope": "全球基线 · 自愿采纳" },
+        { "id": "esrs",   "label": "EFRAG-ESRS", "kind": "system", "year": "2023", "scope": "欧盟 · 强制" }
+      ],
+      "linkType": "interoperability"
+    },
+    {
+      "id": "bond-ecosystem",
+      "title": "ICMA 原则 ↔ CBI 认证 互补",
+      "subtitle": "2007-2025",
+      "kind": "complement",
+      "summary": "ICMA 提供自愿性原则集（5 个），CBI 提供带活动级阈值的认证体系。多数发行人同时声明「对齐 ICMA GBP + CBI Certified」，互补而非替代。",
+      "nodes": [
+        { "id": "icma",      "label": "ICMA",      "kind": "principles-maker", "year": "1969" },
+        { "id": "gbp",       "label": "GBP",       "kind": "principle", "parent": "icma", "year": "2014" },
+        { "id": "sbp",       "label": "SBP",       "kind": "principle", "parent": "icma", "year": "2017" },
+        { "id": "sbg",       "label": "SBG",       "kind": "principle", "parent": "icma", "year": "2018" },
+        { "id": "slbp",      "label": "SLBP",      "kind": "principle", "parent": "icma", "year": "2020" },
+        { "id": "ctb",       "label": "CTB",       "kind": "principle", "parent": "icma", "year": "2025" },
+        { "id": "cbi",       "label": "CBI",       "kind": "certifier", "year": "2010" },
+        { "id": "cbs",       "label": "CBS v4.3",  "kind": "standard", "parent": "cbi", "year": "2025" },
+        { "id": "cbi-res",   "label": "Resilience", "kind": "standard", "parent": "cbi", "year": "2025" }
+      ],
+      "linkType": "complement"
+    },
+    {
+      "id": "net-zero-umbrella",
+      "title": "净零金融联盟伞型",
+      "subtitle": "2021-",
+      "kind": "umbrella",
+      "summary": "GFANZ 作为伞型组织，下设 6 个金融业子联盟（银行/资管/资产所有人/保险/财顾/服务方）。PCAF 提供共用的碳核算方法学。2023 年保险联盟 NZIA 因法律风险大规模退出，预示自愿联盟的脆弱性。",
+      "nodes": [
+        { "id": "gfanz",    "label": "GFANZ",    "kind": "umbrella", "year": "2021" },
+        { "id": "nzba",     "label": "NZBA",     "kind": "sub", "parent": "gfanz", "year": "2021", "scope": "银行" },
+        { "id": "nzaoa",    "label": "NZAOA",    "kind": "sub", "parent": "gfanz", "year": "2019", "scope": "资产所有人" },
+        { "id": "nzam",     "label": "NZAM",     "kind": "sub", "parent": "gfanz", "year": "2020", "scope": "资管" },
+        { "id": "nzia",     "label": "NZIA",     "kind": "sub-weak", "parent": "gfanz", "year": "2021", "scope": "保险 · 2023 名存实亡" },
+        { "id": "paii",     "label": "PAII",     "kind": "sub", "parent": "gfanz", "year": "2021", "scope": "财务顾问" },
+        { "id": "pcaf",     "label": "PCAF",     "kind": "method", "year": "2015", "scope": "碳核算方法学" }
+      ]
+    },
+    {
+      "id": "new-tracks",
+      "title": "自然 + 转型 双新轨",
+      "subtitle": "2021-",
+      "kind": "new-tracks",
+      "summary": "ESG 披露主线之外，自然（TNFD）与转型（TPT）形成 2 个新独立轨道。两者都沿用 TCFD 4 支柱模板，构成「TCFD-on-ramp」系列。",
+      "nodes": [
+        { "id": "tnfd",      "label": "TNFD",     "kind": "new-track", "year": "2021", "scope": "自然资本披露 · 沿用 TCFD 模板" },
+        { "id": "tpt",       "label": "TPT",      "kind": "new-track", "year": "2022", "scope": "转型计划披露 · 沿用 TCFD 模板" },
+        { "id": "sbti-flag", "label": "SBTi FLAG", "kind": "new-track", "year": "2022", "scope": "农林行业减排目标" }
+      ]
+    }
+  ]
+}

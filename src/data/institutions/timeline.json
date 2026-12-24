@@ -1,0 +1,155 @@
+[
+  {
+    "year": "1997",
+    "month": "",
+    "tag": "creation",
+    "actor": "GRI",
+    "event": "Global Reporting Initiative 成立",
+    "summary": "由 CERES 与 UNEP 推动，提出第一套国际化的多利益相关方可持续报告框架。",
+    "linkChannel": "/gri/"
+  },
+  {
+    "year": "1999",
+    "month": "",
+    "tag": "creation",
+    "actor": "UN Global Compact",
+    "event": "UNGC 启动",
+    "summary": "联合国全球契约 — 全球首个企业可持续承诺平台，10 项原则覆盖人权 / 劳工 / 环境 / 反腐败。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2000",
+    "month": "",
+    "tag": "creation",
+    "actor": "CDP",
+    "event": "CDP（前身 Carbon Disclosure Project）成立",
+    "summary": "全球最大的环境信披平台，2002 年首次代表机构投资者发函要求企业披露气候数据。",
+    "linkChannel": "/cdp/"
+  },
+  {
+    "year": "2010",
+    "month": "",
+    "tag": "creation",
+    "actor": "IIRC",
+    "event": "国际整合报告理事会 (IIRC) 成立",
+    "summary": "推动 \"整合报告\" 概念 — 把财务与非财务信息整合在一份报告中。后于 2021 并入 IFRS 基金会。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2011",
+    "month": "",
+    "tag": "creation",
+    "actor": "SASB",
+    "event": "可持续会计准则委员会 (SASB) 成立",
+    "summary": "首次提出按行业的可持续披露指标（11 sector × 68 industry）。2022 年并入 IFRS-ISSB，成为其行业准则基础。",
+    "linkChannel": "/issb/industries/"
+  },
+  {
+    "year": "2015",
+    "month": "12",
+    "tag": "policy",
+    "actor": "巴黎协定 + TCFD",
+    "event": "巴黎协定签署 · TCFD 成立",
+    "summary": "COP21 达成 1.5°C 共识；G20 金融稳定理事会 (FSB) 设立气候相关财务披露工作组 (TCFD)。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2017",
+    "month": "06",
+    "tag": "release",
+    "actor": "TCFD",
+    "event": "TCFD 最终报告发布",
+    "summary": "4 支柱 11 项推荐披露：治理 / 战略 / 风险管理 / 指标与目标 — 后被 ISSB S2 完全吸收。",
+    "linkChannel": "/issb/pillars/governance.html"
+  },
+  {
+    "year": "2021",
+    "month": "11",
+    "tag": "creation",
+    "actor": "ISSB",
+    "event": "ISSB 在 COP26 上设立",
+    "summary": "IFRS 基金会宣布设立国际可持续准则理事会 (ISSB)，吸收 CDSB 与 IIRC，目标制定全球可持续披露基线。",
+    "linkChannel": "/issb/"
+  },
+  {
+    "year": "2022",
+    "month": "08",
+    "tag": "merge",
+    "actor": "IFRS Foundation",
+    "event": "SASB 与 VRF 并入 IFRS",
+    "summary": "Value Reporting Foundation (VRF, 由 IIRC + SASB 合并而来) 整体并入 IFRS 基金会 — \"标准合并潮\" 关键节点。",
+    "linkChannel": "/issb/"
+  },
+  {
+    "year": "2022",
+    "month": "11",
+    "tag": "release",
+    "actor": "EU",
+    "event": "欧盟 CSRD 立法生效 · ESRS 起草",
+    "summary": "企业可持续报告指令 (CSRD) 替代 NFRD，覆盖范围扩至 5 万家欧盟企业；EFRAG 起草 ESRS 准则集。",
+    "linkChannel": "/esrs/"
+  },
+  {
+    "year": "2023",
+    "month": "06",
+    "tag": "release",
+    "actor": "ISSB",
+    "event": "IFRS S1 + S2 准则发布",
+    "summary": "ISSB 发布通用披露准则 S1 与气候披露准则 S2，2024-01-01 起生效。全球 30+ 司法区已采纳或参考。",
+    "linkChannel": "/issb/standards/"
+  },
+  {
+    "year": "2023",
+    "month": "09",
+    "tag": "release",
+    "actor": "TNFD",
+    "event": "TNFD 自然相关披露建议发布",
+    "summary": "自然相关财务披露工作组发布 v1.0 — 沿用 TCFD 4 支柱模板，覆盖自然资本、生物多样性、生态系统服务。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2024",
+    "month": "01",
+    "tag": "policy",
+    "actor": "ISSB ← FSB",
+    "event": "TCFD 监管报告任务移交 ISSB",
+    "summary": "金融稳定理事会 (FSB) 把 TCFD 的进度监督责任移交 ISSB — TCFD 完成历史使命。",
+    "linkChannel": "/issb/interop/issb-vs-tcfd.html"
+  },
+  {
+    "year": "2024",
+    "month": "07",
+    "tag": "release",
+    "actor": "EU",
+    "event": "欧盟 EU GBS 立法生效",
+    "summary": "欧洲绿色债券标准 (European Green Bond Standard) 正式立法，要求 ≥85% 资金对齐 EU Taxonomy。",
+    "linkChannel": "/icma/compare-frameworks.html"
+  },
+  {
+    "year": "2025",
+    "month": "08",
+    "tag": "release",
+    "actor": "CBI",
+    "event": "Climate Bonds Standard v4.3 + Resilience 模块",
+    "summary": "CBI 同步发布 CBS v4.3 + Resilience Criteria — 从单一气候认证扩展为 \"气候 + 韧性 + 转型\" 三栈体系。",
+    "linkChannel": "/climate-bonds/standard/"
+  },
+  {
+    "year": "2025",
+    "month": "11",
+    "tag": "release",
+    "actor": "ICMA",
+    "event": "ICMA Climate Transition Bond Guidelines 发布",
+    "summary": "ICMA 首次为转型债券提供独立指引（区别于 CTFH 主体层手册），服务高排放行业转型项目融资。",
+    "linkChannel": "/icma/principles/ctb-ctfh.html"
+  },
+  {
+    "year": "2026",
+    "month": "01",
+    "tag": "policy",
+    "actor": "全球",
+    "event": "多司法区可持续披露生效",
+    "summary": "香港 HKEX、新加坡 SGX、马来西亚 NSRF、巴西 CVM、澳大利亚 AASB S2、加拿大 CSDS 等司法区 ISSB 采纳全面生效。",
+    "linkChannel": "/issb/adoption.html"
+  }
+]

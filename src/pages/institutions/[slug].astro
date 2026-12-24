@@ -1,0 +1,321 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  formatInstitutionCnLink,
+  getInstitutionCategory,
+  institutions,
+  type Institution,
+} from '../../lib/institutions';
+import { u } from '../../lib/site';
+
+export function getStaticPaths() {
+  return institutions.map((institution) => ({
+    params: { slug: institution.slug },
+    props: { institution },
+  }));
+}
+
+interface Props {
+  institution: Institution;
+}
+
+const { institution } = Astro.props;
+const category = getInstitutionCategory(institution.categoryId);
+const cnToolUrl = formatInstitutionCnLink(institution.cnLink);
+const scopeLabels = [
+  institution.e ? 'E 环境' : null,
+  institution.s ? 'S 社会' : null,
+  institution.g ? 'G 治理' : null,
+].filter(Boolean) as string[];
+
+const pageTitle = `${institution.name}${institution.longNameZh ? `（${institution.longNameZh}）` : ''} · ESG 机构百科`;
+const pageDesc =
+  institution.aboutZh ||
+  `${institution.name} 机构档案：角色分类、成立时间、官网入口与适用对象。`;
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={`/institutions/${institution.slug}/`}
+  activeTab="institutions"
+>
+  <div class="shell detail-wrap">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <a href={u('/')}>网址导航</a>
+      <span aria-hidden="true">/</span>
+      <a href={u('/institutions/')}>机构百科</a>
+      <span aria-hidden="true">/</span>
+      <span>{institution.name}</span>
+    </nav>
+
+    <article class="detail-card">
+      <header class="detail-head">
+        <div>
+          {category && <span class="role-badge">{category.name}</span>}
+          <h1>{institution.name}</h1>
+          {(institution.longNameZh || institution.longName) && (
+            <p class="long-name">
+              {institution.longNameZh && <span>{institution.longNameZh}</span>}
+              {institution.longNameZh && institution.longName && institution.longName !== institution.name && (
+                <span> / </span>
+              )}
+              {institution.longName && institution.longName !== institution.name && (
+                <span>{institution.longName}</span>
+              )}
+            </p>
+          )}
+        </div>
+
+        <div class="detail-cta">
+          {institution.website && (
+            <a
+              class="btn-primary"
+              href={institution.website}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              访问官网
+            </a>
+          )}
+          {cnToolUrl && (
+            <a class="btn-secondary" href={cnToolUrl}>
+              ohESG 配套工具
+            </a>
+          )}
+        </div>
+      </header>
+
+      {institution.aboutZh && <p class="about">{institution.aboutZh}</p>}
+
+      <dl class="facts">
+        {institution.established && (
+          <div>
+            <dt>成立时间</dt>
+            <dd>{institution.established}</dd>
+          </div>
+        )}
+        {category && (
+          <div>
+            <dt>生态角色</dt>
+            <dd>{category.name}</dd>
+          </div>
+        )}
+        {institution.targetReporter && (
+          <div>
+            <dt>主要服务对象</dt>
+            <dd>{institution.targetReporter}</dd>
+          </div>
+        )}
+        {institution.targetAudience && (
+          <div>
+            <dt>核心受众</dt>
+            <dd>{institution.targetAudience}</dd>
+          </div>
+        )}
+        {scopeLabels.length > 0 && (
+          <div>
+            <dt>覆盖维度</dt>
+            <dd>{scopeLabels.join(' / ')}</dd>
+          </div>
+        )}
+        {institution.industries && institution.industries.length > 0 && (
+          <div>
+            <dt>适用行业</dt>
+            <dd>{institution.industries.join('、')}</dd>
+          </div>
+        )}
+        {institution.status && (
+          <div>
+            <dt>当前状态</dt>
+            <dd>
+              {institution.status === 'merged' && institution.mergedInto
+                ? `已并入 ${institution.mergedInto}${institution.mergedYear ? `（${institution.mergedYear}）` : ''}`
+                : institution.status === 'active'
+                  ? '存续运营中'
+                  : institution.status}
+            </dd>
+          </div>
+        )}
+        {institution.website && (
+          <div class="full-row">
+            <dt>官方网址</dt>
+            <dd>
+              <a href={institution.website} target="_blank" rel="noopener noreferrer">
+                {institution.website}
+              </a>
+            </dd>
+          </div>
+        )}
+      </dl>
+
+      <div class="back-row">
+        <a href={u('/institutions/')}>返回机构百科列表</a>
+        <a href={u('/')}>返回 ESG 中文网址导航</a>
+      </div>
+    </article>
+  </div>
+</BaseLayout>
+
+<style>
+  .detail-wrap {
+    padding-top: 18px;
+    max-width: 920px;
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .breadcrumb a:hover {
+    color: var(--brand);
+    text-decoration: underline;
+  }
+
+  .detail-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    box-shadow: var(--shadow-card);
+  }
+
+  .detail-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .role-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .long-name {
+    margin: 6px 0 0;
+    color: var(--ink-muted);
+    font-size: 14px;
+  }
+
+  .detail-cta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .btn-primary {
+    background: var(--brand);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background: #166534;
+  }
+
+  .btn-secondary {
+    background: var(--surface-soft);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+  }
+  .btn-secondary:hover {
+    background: var(--line);
+  }
+
+  .about {
+    margin: 18px 0 20px;
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+
+  .facts {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .facts > div {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+  }
+
+  .facts .full-row {
+    grid-column: 1 / -1;
+  }
+
+  dt {
+    font-size: 11.5px;
+    color: var(--ink-faint);
+    margin-bottom: 3px;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink);
+    word-break: break-word;
+  }
+
+  dd a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .back-row {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--accent);
+  }
+  .back-row a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 600px) {
+    .detail-card {
+      padding: 16px;
+    }
+    .facts {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,74 @@
+# 123.ohesg.com — ohESG 123（ESG 中文网址导航）
+
+规范主地址：**`https://ohesg.com/123/`**（主站透明反代到独立部署的纯静态站点）。后续若启用短域名 `123.ohesg.com`，仅做 **301 跳转**到 `https://ohesg.com/123/`，不做 SEO 权重迁移。
+
+## 技术栈选型与理由
+
+- **Astro 7 纯静态 SSG（`base: '/123'`）**：与 `blog.ohesg.com` 完全一致，零运行时服务端成本、秒级构建（100+ 页面几秒完成）、首屏纯 HTML 极利于百度/Google 抓取。
+- **TypeScript + JSON 数据层**：网址词条集中在 `src/data/directory.ts`，103 家国际机构百科直接复用原 `tool.ohesg.com/nav/data/` 的 JSON 文件，维护门槛低、改 PR 直观。
+- **零框架轻量原生 JS**：即搜即得（`/` 快捷键聚焦）、地区筛选、星标置顶与最近访问（纯 `localStorage`，无需登录后端）。
+- **双平台兼容部署**：已内置 `vercel.json` 与 `netlify.toml`，部署到任一平台即可配合主站 `ESG/netlify.toml` 反代上线。
+
+## 目录结构
+
+- `src/lib/site.ts`：站点标题、域名、`/123` 路径前缀、GA4 与自建 Umami 配置
+- `src/data/directory.ts`：中文 ESG 网址导航分类与词条（唯一数据源）
+- `src/data/institutions/`：从 `tool.ohesg.com/nav/data/` 迁移的 103 家国际机构 JSON（`institutions.json`、`categories.json`、`relations.json`、`timeline.json`）
+- `src/layouts/BaseLayout.astro`：统一页头、页脚、样式变量与生产环境统计脚本
+- `src/pages/index.astro`：高密度中文网址导航首页（搜索 + 筛选 + 我的常用 + 分类网格）
+- `src/pages/institutions/index.astro`：103 家国际 ESG 机构百科列表页
+- `src/pages/institutions/[slug].astro`：103 个国际机构独立详情页
+- `src/pages/sitemap.xml.ts` / `src/pages/llms.txt.ts`：单文件 sitemap 与 GEO/LLM 摘要
+- `scripts/check-links.mjs`：外链可用性巡检脚本（Node 20+ 原生 `fetch`）
+
+## 常用命令
+
+```bash
+npm install
+npm run dev          # 本地开发预览
+npm run build        # 生产构建到 dist/
+npm run preview      # 预览构建产物
+npm run check:links  # 巡检 directory.ts 中的外链可用性
+```
+
+## 上线接入步骤（待独立部署后执行）
+
+1. 将本仓库推至 GitHub，并连接 **Vercel** 或 **Netlify** 自动构建（Build: `npm run build`, Output: `dist`）。
+2. 在主站 `ESG/netlify.toml` 的代理段（位于 `/*` 兜底规则之前）新增以下规则，将 `<DEPLOY_ORIGIN>` 替换为实际部署域名：
+
+```toml
+# ---- /tool/nav/ 历史路径 301 迁移到 /123/ ----
+[[redirects]]
+  from = "/tool/nav"
+  to = "https://ohesg.com/123/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tool/nav/*"
+  to = "https://ohesg.com/123/:splat"
+  status = 301
+  force = true
+
+# ---- 123 sitemap 地址统一 ----
+[[redirects]]
+  from = "/123/sitemap-index.xml"
+  to = "https://ohesg.com/123/sitemap.xml"
+  status = 301
+  force = true
+
+# ---- 123 (Astro, Vercel/Netlify) ----
+[[redirects]]
+  from = "/123"
+  to = "https://<DEPLOY_ORIGIN>/"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/123/*"
+  to = "https://<DEPLOY_ORIGIN>/:splat"
+  status = 200
+  force = true
+```
+
+3. （可选）以后若对外启用 `123.ohesg.com`，仅在该子域名部署一条全量 301 指向 `https://ohesg.com/123/`。

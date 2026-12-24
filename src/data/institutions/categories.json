@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "slug": "standard-makers",
+    "name": "标准制定方",
+    "nameEn": "The Standard-Makers",
+    "info": "自愿性标准、原则、方法学的非营利制定方 — 无强制力，靠生态认可。包括披露准则、原则集、行业指南、核算方法学等的源头机构。",
+    "color": "#1e3a8a",
+    "accent": "#1e3a8a",
+    "containerColor": "#dbe7ff",
+    "onContainerColor": "#001947",
+    "icon": "compass"
+  },
+  {
+    "id": "2",
+    "slug": "regulators",
+    "name": "政府监管方",
+    "nameEn": "The Regulators",
+    "info": "政府或超国家立法主体 — 出有强制力的规则。几乎全是 2020 年后的产物，是 ESG 从自愿走向强制的标志。",
+    "color": "#b91c1c",
+    "accent": "#b91c1c",
+    "containerColor": "#ffdad6",
+    "onContainerColor": "#410002",
+    "icon": "gavel"
+  },
+  {
+    "id": "3",
+    "slug": "raters",
+    "name": "评级与数据",
+    "nameEn": "The Raters & Data",
+    "info": "对企业 ESG 表现做评级、评分、数据采集、指数化的市场服务商 — 含 CDP 这种披露平台 + 评级双重身份机构。",
+    "color": "#047857",
+    "accent": "#047857",
+    "containerColor": "#a7f3d0",
+    "onContainerColor": "#022c22",
+    "icon": "bar-chart"
+  },
+  {
+    "id": "4",
+    "slug": "assurers",
+    "name": "第三方鉴证",
+    "nameEn": "The Assurers",
+    "info": "提供第三方鉴证、SPO 第二意见、验证服务的独立机构 — 单点交易、按发行或按报告期付费。",
+    "color": "#b45309",
+    "accent": "#b45309",
+    "containerColor": "#ffddb5",
+    "onContainerColor": "#2c1700",
+    "icon": "shield-check"
+  },
+  {
+    "id": "5",
+    "slug": "conveners",
+    "name": "联盟与倡议",
+    "nameEn": "The Conveners & Coalitions",
+    "info": "跨利益相关方联盟、倡议、网络 — 无标准产出，影响生态走向。含投资者联盟、银行联盟、企业承诺平台等。",
+    "color": "#0369a1",
+    "accent": "#0369a1",
+    "containerColor": "#cee5ff",
+    "onContainerColor": "#001d36",
+    "icon": "users"
+  }
+]
