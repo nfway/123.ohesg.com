@@ -199,5 +199,67 @@ const isProd = import.meta.env.PROD;
     </footer>
 
     <div class="hover-tip" id="hover-tip" role="tooltip" hidden></div>
+
+    <script is:inline>
+      (function () {
+        'use strict';
+        var tipEl = document.getElementById('hover-tip');
+        if (!tipEl) return;
+        var tipActiveTarget = null;
+
+        function appendTipLine(cls, text) {
+          if (!text) return;
+          var span = document.createElement('span');
+          span.className = cls;
+          span.textContent = text;
+          tipEl.appendChild(span);
+        }
+
+        function showTip(target) {
+          if (!target) return;
+          var tTitle = target.getAttribute('data-tip-title') || '';
+          var tSub = target.getAttribute('data-tip-sub') || '';
+          var tBody = target.getAttribute('data-tip-body') || '';
+          if (!tTitle && !tBody) return;
+          tipActiveTarget = target;
+          tipEl.textContent = '';
+          appendTipLine('hover-tip-title', tTitle);
+          appendTipLine('hover-tip-sub', tSub);
+          appendTipLine('hover-tip-body', tBody);
+          tipEl.hidden = false;
+          var r = target.getBoundingClientRect();
+          var tr = tipEl.getBoundingClientRect();
+          var left = Math.max(12, Math.min(r.left, window.innerWidth - tr.width - 12));
+          var top =
+            r.bottom + 8 + tr.height <= window.innerHeight - 12
+              ? r.bottom + 8
+              : Math.max(12, r.top - tr.height - 8);
+          tipEl.style.left = Math.round(left) + 'px';
+          tipEl.style.top = Math.round(top) + 'px';
+        }
+
+        function hideTip() {
+          tipEl.hidden = true;
+          tipActiveTarget = null;
+        }
+
+        document.addEventListener('pointerover', function (e) {
+          if (e.pointerType === 'touch') return;
+          var t = e.target && e.target.closest ? e.target.closest('[data-tip-title]') : null;
+          if (t && t !== tipActiveTarget) showTip(t);
+        });
+        document.addEventListener('pointerout', function (e) {
+          if (!tipActiveTarget) return;
+          var to = e.relatedTarget;
+          if (!to || !tipActiveTarget.contains(to)) hideTip();
+        });
+        document.addEventListener('focusin', function (e) {
+          var t = e.target && e.target.closest ? e.target.closest('[data-tip-title]') : null;
+          if (t) showTip(t);
+        });
+        document.addEventListener('focusout', hideTip);
+        window.addEventListener('scroll', hideTip, { passive: true });
+      })();
+    </script>
   </body>
 </html>

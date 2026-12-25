@@ -9,7 +9,6 @@ import {
   getInstitutionStatusInfo,
   getInstitutionsByCategory,
   getRelationKindLabel,
-  institutionCategories,
   institutions,
   resolveRelationNodeSlug,
   type Institution,
@@ -152,31 +151,6 @@ if (cnToolUrl) {
     extLabel: 'ohESG 实操专题 ↗',
   });
 }
-
-const cmdPayload = JSON.stringify({
-  basePath: BASE_PATH,
-  currentSlug: institution.slug,
-  categories: institutionCategories.map((c) => ({
-    id: c.id,
-    name: c.name,
-    accent: c.accent,
-  })),
-  institutions: institutions.map((i) => ({
-    slug: i.slug,
-    name: i.name,
-    longName: i.longName || '',
-    longNameZh: i.longNameZh || '',
-    categoryId: i.categoryId,
-    status: i.status || 'active',
-    mergedInto: i.mergedInto || '',
-    mergedYear: i.mergedYear || '',
-    industries: i.industries || [],
-    aboutZh: i.aboutZh || '',
-  })),
-})
-  .replace(/</g, '\\u003c')
-  .replace(/>/g, '\\u003e')
-  .replace(/&/g, '\\u0026');
 ---
 
 <BaseLayout
@@ -567,7 +541,13 @@ const cmdPayload = JSON.stringify({
     </div>
   </main>
 
-  <div class="cmd-backdrop" id="cmd-backdrop" hidden>
+  <div
+    class="cmd-backdrop"
+    id="cmd-backdrop"
+    data-base-path={BASE_PATH}
+    data-current-slug={institution.slug}
+    hidden
+  >
     <div class="cmd-modal" id="cmd-dialog" role="dialog" aria-modal="true" aria-labelledby="cmd-dialog-title">
       <h2 id="cmd-dialog-title" class="sr-only">快速搜索并切换国际 ESG 机构</h2>
       <div class="cmd-modal-head">
@@ -595,7 +575,6 @@ const cmdPayload = JSON.stringify({
     </div>
   </div>
 
-  <script is:inline id="inst-cmd-data" type="application/json" set:html={cmdPayload}></script>
   <script is:inline>
     (function () {
       'use strict';
@@ -615,14 +594,37 @@ const cmdPayload = JSON.stringify({
         try { activeNav.scrollIntoView({ inline: 'nearest', block: 'nearest' }); } catch (e) {}
       }
 
-      var dataEl = document.getElementById('inst-cmd-data');
-      if (!dataEl) return;
-      var DATA = JSON.parse(dataEl.textContent || '{}');
-      var BASE = DATA.basePath || '/123';
-      var insts = DATA.institutions || [];
-      var cats = DATA.categories || [];
+      var backdrop = document.getElementById('cmd-backdrop');
+      if (!backdrop) return;
+      var BASE = backdrop.getAttribute('data-base-path') || '/123';
+      var CURRENT_SLUG = backdrop.getAttribute('data-current-slug') || '';
+      var insts = [];
+      var cats = [];
       var catMap = {};
-      cats.forEach(function (c) { catMap[c.id] = c; });
+      var dataLoaded = false;
+      var loadPromise = null;
+
+      function ensureCmdData() {
+        if (dataLoaded) return Promise.resolve();
+        if (loadPromise) return loadPromise;
+        loadPromise = fetch(BASE + '/search-index.json')
+          .then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          })
+          .then(function (payload) {
+            insts = payload.institutions || [];
+            cats = payload.categories || [];
+            catMap = {};
+            cats.forEach(function (c) { catMap[c.id] = c; });
+            dataLoaded = true;
+          })
+          .catch(function (err) {
+            loadPromise = null;
+            throw err;
+          });
+        return loadPromise;
+      }
 
       function esc(str) {
         return String(str == null ? '' : str)
@@ -668,7 +670,6 @@ const cmdPayload = JSON.stringify({
         return 0;
       }
 
-      var backdrop = document.getElementById('cmd-backdrop');
       var dialogEl = document.getElementById('cmd-dialog');
       var openBtn = document.getElementById('open-cmd');
       var closeBtn = document.getElementById('cmd-close');
@@ -728,7 +729,7 @@ const cmdPayload = JSON.stringify({
         list.forEach(function (item, idx) {
           var c = catMap[item.categoryId] || { name: '国际机构', accent: '#115e3b' };
           var st = statusInfo(item);
-          var isCur = item.slug === DATA.currentSlug;
+          var isCur = item.slug === CURRENT_SLUG;
           var isHi = idx === cmdState.activeIdx;
           html.push('<li role="option" aria-selected="' + (isHi ? 'true' : 'false') + '">' +
             '<button type="button" class="cmd-option' + (isHi ? ' is-highlighted' : '') + '" data-cmd-slug="' + esc(item.slug) + '">' +
@@ -750,9 +751,27 @@ const cmdPayload = JSON.stringify({
       function openCmd() {
         backdrop.hidden = false;
         cmdState.activeIdx = 0;
+        cmdInput.focus();
+        if (!dataLoaded) {
+          cmdCountEl.textContent = '正在加载机构索引…';
+          cmdResultsEl.innerHTML = '<li class="cmd-empty" role="status"><p class="cmd-empty-title">正在加载机构索引…</p></li>';
+          ensureCmdData()
+            .then(function () {
+              if (!backdrop.hidden) {
+                renderCmdCats();
+                renderCmdResults();
+              }
+            })
+            .catch(function () {
+              if (!backdrop.hidden) {
+                cmdCountEl.textContent = '加载失败';
+                cmdResultsEl.innerHTML = '<li class="cmd-empty" role="status"><p class="cmd-empty-title">机构索引加载失败，请刷新重试。</p></li>';
+              }
+            });
+          return;
+        }
         renderCmdCats();
         renderCmdResults();
-        cmdInput.focus();
       }
       function closeCmd() {
         backdrop.hidden = true;
@@ -836,48 +855,6 @@ const cmdPayload = JSON.stringify({
           openCmd();
         }
       });
-
-      var tipEl = document.getElementById('hover-tip');
-      var tipActiveTarget = null;
-      function showTip(target) {
-        if (!tipEl || !target) return;
-        var tTitle = target.getAttribute('data-tip-title') || '';
-        var tSub = target.getAttribute('data-tip-sub') || '';
-        var tBody = target.getAttribute('data-tip-body') || '';
-        if (!tTitle && !tBody) return;
-        tipActiveTarget = target;
-        tipEl.innerHTML = (tTitle ? '<span class="hover-tip-title">' + esc(tTitle) + '</span>' : '') +
-          (tSub ? '<span class="hover-tip-sub">' + esc(tSub) + '</span>' : '') +
-          (tBody ? '<span class="hover-tip-body">' + esc(tBody) + '</span>' : '');
-        tipEl.hidden = false;
-        var r = target.getBoundingClientRect();
-        var tr = tipEl.getBoundingClientRect();
-        var left = Math.max(12, Math.min(r.left, window.innerWidth - tr.width - 12));
-        var top = (r.bottom + 8 + tr.height <= window.innerHeight - 12) ? (r.bottom + 8) : Math.max(12, r.top - tr.height - 8);
-        tipEl.style.left = Math.round(left) + 'px';
-        tipEl.style.top = Math.round(top) + 'px';
-      }
-      function hideTip() {
-        if (!tipEl) return;
-        tipEl.hidden = true;
-        tipActiveTarget = null;
-      }
-      document.addEventListener('pointerover', function (e) {
-        if (e.pointerType === 'touch') return;
-        var t = e.target.closest('[data-tip-title]');
-        if (t && t !== tipActiveTarget) showTip(t);
-      });
-      document.addEventListener('pointerout', function (e) {
-        if (!tipActiveTarget) return;
-        var to = e.relatedTarget;
-        if (!to || !tipActiveTarget.contains(to)) hideTip();
-      });
-      document.addEventListener('focusin', function (e) {
-        var t = e.target.closest('[data-tip-title]');
-        if (t) showTip(t);
-      });
-      document.addEventListener('focusout', hideTip);
-      window.addEventListener('scroll', hideTip, { passive: true });
     })();
   </script>
 </BaseLayout>

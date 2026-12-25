@@ -109,6 +109,11 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
             .join(' ')
             .toLowerCase();
 
+          const tipTitle = inst.name + (inst.established ? `（${inst.established}）` : '');
+          const tipSub = inst.longName || cat.name;
+          const tipBody = inst.aboutZh || '';
+          const nativeTip = [tipTitle, tipSub, tipBody].filter(Boolean).join(' — ');
+
           return (
             <a
               class="inst-card"
@@ -116,6 +121,10 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
               data-icat={inst.categoryId}
               data-status={status.isChanged ? 'consolidated' : 'active'}
               data-search={hay}
+              title={nativeTip}
+              data-tip-title={tipTitle}
+              data-tip-sub={tipSub}
+              data-tip-body={tipBody}
             >
               <div class="inst-card-head">
                 <span class="cat-pill" style={`background:${cat.containerColor};color:${cat.onContainerColor}`}>

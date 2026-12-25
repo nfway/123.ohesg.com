@@ -69,6 +69,7 @@
     fileInput: $('fileInput'),
     btnImport: $('btnImport'),
     btnExport: $('btnExport'),
+    btnRestoreBackup: $('btnRestoreBackup'),
     btnDemo: $('btnDemo'),
     btnClear: $('btnClear'),
     btnCopyWechat: $('btnCopyWechat'),
@@ -389,18 +390,52 @@
     toast('已导出 Markdown 文件');
   }
 
+  function syncBackupButton() {
+    if (!els.btnRestoreBackup) return;
+    let hasBackup = false;
+    try {
+      const raw = window.localStorage.getItem(DRAFT_BACKUP_KEY);
+      hasBackup = raw !== null && raw.trim().length > 0;
+    } catch {}
+    els.btnRestoreBackup.hidden = !hasBackup;
+  }
+
+  function decodeBufferAuto(buffer) {
+    const bytes = new Uint8Array(buffer);
+    if (bytes.length >= 2 && bytes[0] === 0xff && bytes[1] === 0xfe) {
+      return new TextDecoder('utf-16le').decode(bytes);
+    }
+    if (bytes.length >= 2 && bytes[0] === 0xfe && bytes[1] === 0xff) {
+      return new TextDecoder('utf-16be').decode(bytes);
+    }
+    if (bytes.length >= 3 && bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf) {
+      return new TextDecoder('utf-8').decode(bytes.subarray(3));
+    }
+    try {
+      return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
+    } catch {}
+    try {
+      return new TextDecoder('gb18030').decode(bytes);
+    } catch {}
+    return new TextDecoder('utf-8').decode(bytes);
+  }
+
   function handleImport() {
     const file = els.fileInput.files[0];
     if (!file) return;
     const reader = new FileReader();
     reader.onload = () => {
-      els.mdInput.value = String(reader.result || '');
-      render();
-      saveDraftSoon();
-      toast(`已导入：${file.name}`);
+      try {
+        els.mdInput.value = decodeBufferAuto(reader.result);
+        render();
+        saveDraftSoon();
+        toast(`已导入：${file.name}`);
+      } catch {
+        toast('文件解码失败，请确认文件编码');
+      }
     };
-    reader.onerror = () => toast('文件读取失败，请确认编码为 UTF-8');
-    reader.readAsText(file, 'utf-8');
+    reader.onerror = () => toast('文件读取失败，请重试');
+    reader.readAsArrayBuffer(file);
     els.fileInput.value = '';
   }
 
@@ -467,6 +502,27 @@
     els.btnImport.addEventListener('click', () => els.fileInput.click());
     els.fileInput.addEventListener('change', handleImport);
     els.btnExport.addEventListener('click', exportMd);
+
+    if (els.btnRestoreBackup) {
+      els.btnRestoreBackup.addEventListener('click', () => {
+        let backup = null;
+        try {
+          backup = window.localStorage.getItem(DRAFT_BACKUP_KEY);
+          window.localStorage.removeItem(DRAFT_BACKUP_KEY);
+        } catch {}
+        if (!backup) {
+          syncBackupButton();
+          toast('没有可恢复的备份草稿');
+          return;
+        }
+        els.mdInput.value = backup;
+        try { window.localStorage.setItem(DRAFT_KEY, backup); } catch {}
+        els.draftStatus.textContent = '已恢复原草稿';
+        syncBackupButton();
+        render();
+        toast('已恢复备份草稿');
+      });
+    }
 
     els.btnDemo.addEventListener('click', () => {
       els.mdInput.value = SAMPLE_MD;
@@ -536,6 +592,7 @@
       window.localStorage.setItem(DRAFT_KEY, payload.text);
     } catch {}
     els.draftStatus.textContent = '已接收一键排版文本';
+    syncBackupButton();
     render();
     toast(backedUp ? '已接收来自「中文一键排版」的文本（原草稿已备份至本机）' : '已接收来自「中文一键排版」的文本');
     return true;
@@ -558,6 +615,7 @@
     }
     render();
     consumeTypesetHandoff(hasUserDraft);
+    syncBackupButton();
 
     const activeNav = document.querySelector('.topnav a.is-active');
     if (activeNav && typeof activeNav.scrollIntoView === 'function') {

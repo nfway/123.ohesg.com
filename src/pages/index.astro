@@ -1,32 +1,87 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { DIRECTORY_CATEGORIES, TOTAL_SITES } from '../data/directory';
+import { DIRECTORY_CATEGORIES, TOTAL_SITES, type DirectorySite } from '../data/directory';
 import {
-  RELATION_NODE_SLUG_MAP,
+  getInstitutionCategory,
+  getInstitutionStatusInfo,
+  getRelationKindLabel,
   institutionCategories,
   institutions,
   relationGroups,
+  resolveRelationNodeSlug,
+  type RelationNode,
 } from '../lib/institutions';
-import { BASE_PATH, SITE_DESCRIPTION, SITE_TITLE } from '../lib/site';
+import { BASE_PATH, SITE_DESCRIPTION, SITE_TITLE, u } from '../lib/site';
 
-const clientData = {
-  basePath: BASE_PATH,
-  directory: {
-    categories: DIRECTORY_CATEGORIES,
-  },
-  institutions,
-  categories: institutionCategories,
-  relations: {
-    groups: relationGroups,
-  },
-  nodeSlugMap: RELATION_NODE_SLUG_MAP,
+const regionLabels: Record<string, string> = {
+  cn: '中国本土',
+  global: '国际',
+  ohesg: '站内',
 };
 
+function isExternalUrl(url: string): boolean {
+  return /^https?:\/\//i.test(url || '');
+}
+
+function extractHost(url: string): string {
+  try {
+    const parsed = new URL(url, 'https://ohesg.com');
+    return parsed.hostname.replace(/^www\./, '');
+  } catch {
+    return (url || '').replace(/^https?:\/\//, '').split('/')[0];
+  }
+}
+
+function shortSiteName(s: DirectorySite): string {
+  return s.shortName || s.name;
+}
+
+function siteMonogram(s: DirectorySite): string {
+  const name = shortSiteName(s).trim();
+  const ascii = name.match(/[A-Za-z0-9]{2,4}/);
+  if (ascii) return ascii[0].slice(0, 3).toUpperCase();
+  return name.slice(0, 2);
+}
+
+function buildNativeTip(title: string, sub: string, body: string): string {
+  return [title, sub, body].filter(Boolean).join(' — ');
+}
+
+const defaultPinSites: DirectorySite[] = DIRECTORY_CATEGORIES.flatMap((cat) =>
+  cat.sites.filter((s) => s.pinnedDefault)
+);
+const defaultPinIds = new Set(defaultPinSites.map((s) => s.id));
+
+const instBySlug = new Map(institutions.map((i) => [i.slug, i]));
+const initialGroup = relationGroups[0] || null;
+const initialInstitutions = institutions.slice(0, 12);
 const totalItems = TOTAL_SITES + institutions.length;
-const serialized = JSON.stringify(clientData)
-  .replace(/</g, '\\u003c')
-  .replace(/>/g, '\\u003e')
-  .replace(/&/g, '\\u0026');
+
+function nodeDisplay(node: RelationNode, isHub: boolean) {
+  const slug = resolveRelationNodeSlug(node);
+  const fullInst = slug ? instBySlug.get(slug) : undefined;
+  const tag = isHub
+    ? '核心吸纳方'
+    : node.year
+      ? `${node.year} · ${getRelationKindLabel(node.kind)}`
+      : getRelationKindLabel(node.kind);
+  const sub = node.note || node.scope || (node.via ? `经由 ${node.via}` : '');
+  const tipTitle = fullInst
+    ? `${fullInst.name}${fullInst.longName ? ` · ${fullInst.longName}` : ''}`
+    : node.label;
+  const tipBody = fullInst?.aboutZh || sub;
+  return {
+    slug,
+    label: node.label,
+    tag,
+    sub,
+    isHub,
+    tipTitle,
+    tipSub: tag,
+    tipBody,
+    nativeTip: buildNativeTip(tipTitle, tag, tipBody),
+  };
+}
 ---
 
 <BaseLayout
@@ -36,7 +91,7 @@ const serialized = JSON.stringify(clientData)
   activeNav="directory"
   showHomeCmd={true}
 >
-  <main id="main-content">
+  <main id="main-content" data-base-path={BASE_PATH}>
     <section class="hero" aria-labelledby="hero-title">
       <div class="container">
         <div class="hero-top">
@@ -149,7 +204,28 @@ const serialized = JSON.stringify(clientData)
               </h2>
               <button type="button" class="tray-action" id="reset-pins">恢复默认</button>
             </div>
-            <div class="chip-list" id="pin-list"></div>
+            <div class="chip-list" id="pin-list">
+              {defaultPinSites.map((s) => {
+                const ext = isExternalUrl(s.url);
+                const host = ext ? extractHost(s.url) : '站内工具';
+                return (
+                  <a
+                    class="tray-chip pin-chip"
+                    href={s.url}
+                    target={ext ? '_blank' : undefined}
+                    rel={ext ? 'noopener noreferrer' : undefined}
+                    data-track-site={s.id}
+                    title={buildNativeTip(s.name, host, s.shortDesc)}
+                    data-tip-title={s.name}
+                    data-tip-sub={host}
+                    data-tip-body={s.shortDesc}
+                  >
+                    <span>{shortSiteName(s)}</span>
+                    <span class="tray-chip-tag">{host}</span>
+                  </a>
+                );
+              })}
+            </div>
           </div>
           <div class="tray">
             <div class="tray-head">
@@ -162,7 +238,9 @@ const serialized = JSON.stringify(clientData)
               </h2>
               <button type="button" class="tray-action" id="clear-recent">清空记录</button>
             </div>
-            <div class="chip-list" id="recent-list"></div>
+            <div class="chip-list" id="recent-list">
+              <p class="tray-empty">点击任意入口后，这里会自动记录最近访问。</p>
+            </div>
           </div>
         </div>
       </div>
@@ -171,11 +249,99 @@ const serialized = JSON.stringify(clientData)
     <div class="container main-shell" id="directory">
       <aside class="cat-rail" aria-label="目录分类导航">
         <p class="cat-rail-title">快速定位</p>
-        <ul class="cat-rail-list" id="cat-rail-list"></ul>
+        <ul class="cat-rail-list" id="cat-rail-list">
+          {DIRECTORY_CATEGORIES.map((cat) => (
+            <li>
+              <a class="cat-rail-link" href={`#cat-${cat.id}`}>
+                <span>{cat.name}</span>
+                <span class="cat-rail-count">{cat.sites.length}</span>
+              </a>
+            </li>
+          ))}
+          <li class="cat-rail-divider" role="separator"></li>
+          <li>
+            <a class="cat-rail-link" href="#relations-atlas">
+              <span>生态关系图谱</span>
+              <span class="cat-rail-count">{relationGroups.length}</span>
+            </a>
+          </li>
+          <li>
+            <a class="cat-rail-link" href="#institutions">
+              <span>国际机构百科</span>
+              <span class="cat-rail-count">{institutions.length}</span>
+            </a>
+          </li>
+        </ul>
       </aside>
 
       <div class="content-col">
-        <div id="directory-sections"></div>
+        <div id="directory-sections">
+          {DIRECTORY_CATEGORIES.map((cat) => (
+            <section class="dir-section" id={`cat-${cat.id}`} aria-labelledby={`heading-${cat.id}`}>
+              <div class="dir-section-head">
+                <h2 class="dir-section-title" id={`heading-${cat.id}`}>
+                  {cat.name}
+                  <span class="dir-section-count">{cat.sites.length}</span>
+                </h2>
+                <p class="dir-section-desc">{cat.desc}</p>
+              </div>
+              <div class="site-grid">
+                {cat.sites.map((s) => {
+                  const ext = isExternalUrl(s.url);
+                  const regLabel = regionLabels[s.region] || s.region;
+                  const host = ext ? extractHost(s.url) : s.url;
+                  const pinned = defaultPinIds.has(s.id);
+                  const tipSub = `${host} · ${regLabel}`;
+                  return (
+                    <article class="site-card">
+                      <div class="site-card-top">
+                        <a
+                          class="site-card-link site-title-link"
+                          href={s.url}
+                          target={ext ? '_blank' : undefined}
+                          rel={ext ? 'noopener noreferrer' : undefined}
+                          data-track-site={s.id}
+                          title={buildNativeTip(s.name, tipSub, s.shortDesc)}
+                          data-tip-title={s.name}
+                          data-tip-sub={tipSub}
+                          data-tip-body={s.shortDesc}
+                        >
+                          <b class={`site-monogram site-monogram--${s.region}`} aria-hidden="true">
+                            {siteMonogram(s)}
+                          </b>
+                          <div class="site-title-block">
+                            <span class="site-name">{shortSiteName(s)}</span>
+                            <small class="site-host">{ext ? host : '站内直达'}</small>
+                          </div>
+                        </a>
+                        <button
+                          type="button"
+                          class={`pin-btn star-btn${pinned ? ' is-pinned' : ''}`}
+                          data-pin-id={s.id}
+                          aria-pressed={pinned ? 'true' : 'false'}
+                          aria-label={`${pinned ? '取消置顶 ' : '置顶 '}${s.name}`}
+                        >
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill={pinned ? 'currentColor' : 'none'} stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                          </svg>
+                        </button>
+                      </div>
+                      <p class="site-desc">{s.shortDesc}</p>
+                      <div class="site-foot">
+                        <div class="tag-row">
+                          {(s.tags || []).map((t) => (
+                            <span class="tag-pill">{t}</span>
+                          ))}
+                        </div>
+                        <span class={`region-badge region-badge--${s.region}`}>{regLabel}</span>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
 
         <div id="directory-empty" class="empty-box" hidden>
           <p>当前筛选条件下未找到匹配的官方入口。</p>
@@ -189,8 +355,141 @@ const serialized = JSON.stringify(clientData)
               <p>一图看懂国际主流披露准则的吸纳整合、双轨互操作与绿色金融互补格局，点击节点直达档案。</p>
             </div>
           </div>
-          <div class="atlas-tabs" id="atlas-tabs" role="tablist" aria-label="选择生态关系图谱"></div>
-          <div id="atlas-panel" role="tabpanel"></div>
+          <div class="atlas-tabs" id="atlas-tabs" role="tablist" aria-label="选择生态关系图谱">
+            {relationGroups.map((g, idx) => (
+              <button
+                type="button"
+                role="tab"
+                class={`atlas-tab${idx === 0 ? ' is-active' : ''}`}
+                aria-selected={idx === 0 ? 'true' : 'false'}
+                data-atlas={g.id}
+              >
+                <span>{g.title}</span>
+                {g.subtitle && <span class="atlas-tab-year">{g.subtitle}</span>}
+              </button>
+            ))}
+          </div>
+          <div id="atlas-panel" role="tabpanel">
+            {initialGroup && (() => {
+              const nodes = initialGroup.nodes || [];
+              if (initialGroup.kind === 'merger') {
+                const hub = nodes.find((n) => n.kind === 'hub');
+                const sources = nodes.filter((n) => n.kind !== 'hub');
+                return (
+                  <>
+                    <p class="atlas-summary">{initialGroup.summary || ''}</p>
+                    <div class="rel-diagram rel-diagram--merger">
+                      <div class="rel-column">
+                        {sources.map((n) => {
+                          const d = nodeDisplay(n, false);
+                          return d.slug ? (
+                            <a
+                              class="rel-node-card"
+                              href={u(`/institutions/${d.slug}/`)}
+                              title={d.nativeTip}
+                              data-tip-title={d.tipTitle}
+                              data-tip-sub={d.tipSub}
+                              data-tip-body={d.tipBody}
+                            >
+                              <span class="rel-node-main">
+                                <span class="rel-node-title">{d.label}</span>
+                                {d.sub && <span class="rel-node-sub">{d.sub}</span>}
+                              </span>
+                              <span class="rel-node-tag">{d.tag}</span>
+                            </a>
+                          ) : (
+                            <div
+                              class="rel-node-card"
+                              title={d.nativeTip}
+                              data-tip-title={d.tipTitle}
+                              data-tip-sub={d.tipSub}
+                              data-tip-body={d.tipBody}
+                            >
+                              <span class="rel-node-main">
+                                <span class="rel-node-title">{d.label}</span>
+                                {d.sub && <span class="rel-node-sub">{d.sub}</span>}
+                              </span>
+                              <span class="rel-node-tag">{d.tag}</span>
+                            </div>
+                          );
+                        })}
+                      </div>
+                      <div class="rel-bridge" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <path d="M5 12h14"></path>
+                          <path d="m13 6 6 6-6 6"></path>
+                        </svg>
+                        <span>整合汇入</span>
+                      </div>
+                      <div class="rel-column">
+                        {hub && (() => {
+                          const d = nodeDisplay(hub, true);
+                          return d.slug ? (
+                            <a
+                              class="rel-node-card is-hub"
+                              href={u(`/institutions/${d.slug}/`)}
+                              title={d.nativeTip}
+                              data-tip-title={d.tipTitle}
+                              data-tip-sub={d.tipSub}
+                              data-tip-body={d.tipBody}
+                            >
+                              <span class="rel-node-main">
+                                <span class="rel-node-title">{d.label}</span>
+                                {d.sub && <span class="rel-node-sub">{d.sub}</span>}
+                              </span>
+                              <span class="rel-node-tag">{d.tag}</span>
+                            </a>
+                          ) : (
+                            <div class="rel-node-card is-hub">
+                              <span class="rel-node-main">
+                                <span class="rel-node-title">{d.label}</span>
+                                {d.sub && <span class="rel-node-sub">{d.sub}</span>}
+                              </span>
+                              <span class="rel-node-tag">{d.tag}</span>
+                            </div>
+                          );
+                        })()}
+                      </div>
+                    </div>
+                  </>
+                );
+              }
+              return (
+                <>
+                  <p class="atlas-summary">{initialGroup.summary || ''}</p>
+                  <div class="rel-diagram rel-diagram--grid">
+                    {nodes.map((n) => {
+                      const d = nodeDisplay(n, n.kind === 'hub' || n.kind === 'umbrella');
+                      return d.slug ? (
+                        <a
+                          class={`rel-node-card${d.isHub ? ' is-hub' : ''}`}
+                          href={u(`/institutions/${d.slug}/`)}
+                          title={d.nativeTip}
+                          data-tip-title={d.tipTitle}
+                          data-tip-sub={d.tipSub}
+                          data-tip-body={d.tipBody}
+                        >
+                          <span class="rel-node-main">
+                            <span class="rel-node-title">{d.label}</span>
+                            {d.sub && <span class="rel-node-sub">{d.sub}</span>}
+                          </span>
+                          <span class="rel-node-tag">{d.tag}</span>
+                        </a>
+                      ) : (
+                        <div class={`rel-node-card${d.isHub ? ' is-hub' : ''}`}>
+                          <span class="rel-node-main">
+                            <span class="rel-node-title">{d.label}</span>
+                            {d.sub && <span class="rel-node-sub">{d.sub}</span>}
+                          </span>
+                          <span class="rel-node-tag">{d.tag}</span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </>
+              );
+            })()}
+          </div>
         </section>
 
         <section class="inst-section" id="institutions" aria-labelledby="inst-section-title">
@@ -203,7 +502,18 @@ const serialized = JSON.stringify(clientData)
           </div>
 
           <div class="inst-controls">
-            <div class="pill-row" id="inst-cat-pills" role="group" aria-label="按机构分类筛选"></div>
+            <div class="pill-row" id="inst-cat-pills" role="group" aria-label="按机构分类筛选">
+              <span class="pill-row-label">机构角色：</span>
+              <button type="button" class="filter-pill is-active" data-icat="all" aria-pressed="true">
+                全部角色（{institutions.length}）
+              </button>
+              {institutionCategories.map((c) => (
+                <button type="button" class="filter-pill" data-icat={c.id} aria-pressed="false">
+                  <span class="pill-dot" style={`background:${c.accent}`} aria-hidden="true"></span>
+                  {c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）
+                </button>
+              ))}
+            </div>
             <div class="pill-row" id="inst-status-pills" role="group" aria-label="按存续状态筛选">
               <span class="pill-row-label">存续状态：</span>
               <button type="button" class="filter-pill is-active" data-status="all" aria-pressed="true">
@@ -217,17 +527,61 @@ const serialized = JSON.stringify(clientData)
               </button>
             </div>
             <div class="inst-toolbar-meta">
-              <span id="inst-visible-count" aria-live="polite"></span>
+              <span id="inst-visible-count" aria-live="polite">
+                当前显示 {initialInstitutions.length} / 共匹配 {institutions.length} 家机构
+              </span>
               <span>点击任意机构卡片进入详情档案</span>
             </div>
           </div>
 
-          <div class="inst-grid" id="inst-grid"></div>
+          <div class="inst-grid" id="inst-grid">
+            {initialInstitutions.map((inst) => {
+              const cat = getInstitutionCategory(inst.categoryId) || {
+                name: '国际机构',
+                accent: '#115e3b',
+                containerColor: '#e2f2e9',
+                onContainerColor: '#093a23',
+              };
+              const status = getInstitutionStatusInfo(inst);
+              const tipTitle = inst.name + (inst.established ? `（${inst.established}）` : '');
+              const tipSub = inst.longName || cat.name;
+              const tipBody = inst.aboutZh || '';
+              return (
+                <a
+                  class="inst-card"
+                  href={u(`/institutions/${inst.slug}/`)}
+                  data-track-inst={inst.slug}
+                  title={buildNativeTip(tipTitle, tipSub, tipBody)}
+                  data-tip-title={tipTitle}
+                  data-tip-sub={tipSub}
+                  data-tip-body={tipBody}
+                >
+                  <div class="inst-card-head">
+                    <span class="cat-pill" style={`background:${cat.containerColor};color:${cat.onContainerColor}`}>
+                      {cat.name}
+                    </span>
+                    <span class={`status-badge ${status.cls}`}>{status.label}</span>
+                  </div>
+                  <h3 class="inst-card-name">{inst.name}</h3>
+                  <p class="inst-card-about">{inst.aboutZh || ''}</p>
+                  <div class="inst-card-foot">
+                    <span class="esg-mini" aria-label="ESG 覆盖维度">
+                      <span class={`esg-letter${inst.e ? ' is-on' : ''}`}>E</span>
+                      <span class={`esg-letter${inst.s ? ' is-on' : ''}`}>S</span>
+                      <span class={`esg-letter${inst.g ? ' is-on' : ''}`}>G</span>
+                      {inst.established && <span style="margin-left:4px">· {inst.established}</span>}
+                    </span>
+                    <span class="inst-card-cta">查看档案 →</span>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
           <div id="inst-empty" class="empty-box" hidden>
             <p>未找到匹配的国际机构。请调整关键词，或切换机构分类与存续状态筛选。</p>
           </div>
-          <div class="show-more-wrap" id="inst-more-wrap" hidden>
-            <button type="button" class="btn" id="inst-show-more">展开全部机构</button>
+          <div class="show-more-wrap" id="inst-more-wrap" hidden={institutions.length <= 12}>
+            <button type="button" class="btn" id="inst-show-more">展开全部 {institutions.length} 家机构</button>
           </div>
         </section>
       </div>
@@ -266,46 +620,28 @@ const serialized = JSON.stringify(clientData)
     </div>
   </div>
 
-  <script is:inline id="ohesg123-data" type="application/json" set:html={serialized}></script>
   <script is:inline>
     (function () {
       'use strict';
-      var rawEl = document.getElementById('ohesg123-data');
-      if (!rawEl) return;
-      var DATA = JSON.parse(rawEl.textContent || '{}');
-      var BASE = DATA.basePath || '/123';
-      var dir = DATA.directory;
-      var insts = DATA.institutions || [];
-      var instCats = DATA.categories || [];
-      var relGroups = (DATA.relations && DATA.relations.groups) ? DATA.relations.groups : [];
-      var nodeSlugMap = DATA.nodeSlugMap || {};
+      var mainEl = document.getElementById('main-content');
+      var BASE = (mainEl && mainEl.getAttribute('data-base-path')) || '/123';
       var regionLabels = { cn: '中国本土', global: '国际', ohesg: '站内' };
-
-      var instCatMap = {};
-      instCats.forEach(function (c) { instCatMap[c.id] = c; });
-
-      var siteMap = {};
-      var allSites = [];
-      dir.categories.forEach(function (cat) {
-        cat.sites.forEach(function (s) {
-          siteMap[s.id] = s;
-          allSites.push({ site: s, cat: cat });
-        });
-      });
-
-      var instBySlug = {};
-      var instByKey = {};
-      insts.forEach(function (item) {
-        instBySlug[item.slug] = item;
-        instByKey[item.name.toLowerCase()] = item;
-        instByKey[item.slug.toLowerCase()] = item;
-        var prefix = item.slug.split('-')[0].toLowerCase();
-        if (!instByKey[prefix]) instByKey[prefix] = item;
-      });
-
       var PIN_KEY = 'ohesg123_pins_v1';
       var RECENT_KEY = 'ohesg123_recent_v1';
-      var defaultPins = allSites.filter(function (x) { return x.site.pinnedDefault; }).map(function (x) { return x.site.id; });
+
+      var dir = { categories: [] };
+      var insts = [];
+      var instCats = [];
+      var relGroups = [];
+      var nodeSlugMap = {};
+      var instCatMap = {};
+      var siteMap = {};
+      var allSites = [];
+      var instBySlug = {};
+      var instByKey = {};
+      var defaultPins = [];
+      var indexLoaded = false;
+      var indexPromise = null;
 
       function loadJson(key, fallback) {
         try {
@@ -321,16 +657,23 @@ const serialized = JSON.stringify(clientData)
         try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
       }
 
+      var savedPinsRaw = null;
+      try { savedPinsRaw = localStorage.getItem(PIN_KEY); } catch (e) {}
       var state = {
         query: '',
         region: 'all',
         instCat: 'all',
         instStatus: 'all',
         instExpanded: false,
-        activeAtlas: relGroups.length ? relGroups[0].id : '',
-        pins: loadJson(PIN_KEY, defaultPins.slice()),
+        activeAtlas: '',
+        pins: loadJson(PIN_KEY, []),
+        hasCustomPins: savedPinsRaw !== null,
         recent: loadJson(RECENT_KEY, []),
       };
+
+      function isExternalUrl(url) {
+        return /^https?:\/\//i.test(url || '');
+      }
 
       function instHref(slug) {
         return BASE + '/institutions/' + encodeURIComponent(slug) + '/';
@@ -359,7 +702,7 @@ const serialized = JSON.stringify(clientData)
           var u = new URL(url, 'https://ohesg.com');
           return u.hostname.replace(/^www\./, '');
         } catch (e) {
-          return url.replace(/^https?:\/\//, '').split('/')[0];
+          return (url || '').replace(/^https?:\/\//, '').split('/')[0];
         }
       }
 
@@ -377,6 +720,55 @@ const serialized = JSON.stringify(clientData)
         var ascii = name.match(/[A-Za-z0-9]{2,4}/);
         if (ascii) return ascii[0].slice(0, 3).toUpperCase();
         return name.slice(0, 2);
+      }
+
+      function ensureIndex() {
+        if (indexLoaded) return Promise.resolve();
+        if (indexPromise) return indexPromise;
+        indexPromise = fetch(BASE + '/search-index.json')
+          .then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          })
+          .then(function (data) {
+            dir = data.directory || { categories: [] };
+            insts = data.institutions || [];
+            instCats = data.categories || [];
+            relGroups = (data.relations && data.relations.groups) ? data.relations.groups : [];
+            nodeSlugMap = data.nodeSlugMap || {};
+            state.activeAtlas = state.activeAtlas || (relGroups.length ? relGroups[0].id : '');
+
+            instCatMap = {};
+            instCats.forEach(function (c) { instCatMap[c.id] = c; });
+
+            siteMap = {};
+            allSites = [];
+            dir.categories.forEach(function (cat) {
+              cat.sites.forEach(function (s) {
+                siteMap[s.id] = s;
+                allSites.push({ site: s, cat: cat });
+              });
+            });
+
+            instBySlug = {};
+            instByKey = {};
+            insts.forEach(function (item) {
+              instBySlug[item.slug] = item;
+              instByKey[item.name.toLowerCase()] = item;
+              instByKey[item.slug.toLowerCase()] = item;
+              var prefix = item.slug.split('-')[0].toLowerCase();
+              if (!instByKey[prefix]) instByKey[prefix] = item;
+            });
+
+            defaultPins = allSites.filter(function (x) { return x.site.pinnedDefault; }).map(function (x) { return x.site.id; });
+            if (!state.hasCustomPins) state.pins = defaultPins.slice();
+            indexLoaded = true;
+          })
+          .catch(function (err) {
+            indexPromise = null;
+            throw err;
+          });
+        return indexPromise;
       }
 
       function scoreSite(s, q) {
@@ -447,10 +839,11 @@ const serialized = JSON.stringify(clientData)
           return;
         }
         el.innerHTML = validPins.map(function (s) {
-          var sLabel = shortSiteName(s);
-          return '<a class="tray-chip pin-chip" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" data-track-site="' + esc(s.id) + '"' + tipAttrs(s.name, extractHost(s.url), s.shortDesc) + '>' +
-            '<span>' + esc(sLabel) + '</span>' +
-            '<span class="tray-chip-tag">' + esc(extractHost(s.url)) + '</span>' +
+          var ext = isExternalUrl(s.url);
+          var host = ext ? extractHost(s.url) : '站内工具';
+          return '<a class="tray-chip pin-chip" href="' + esc(s.url) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' data-track-site="' + esc(s.id) + '"' + tipAttrs(s.name, host, s.shortDesc) + '>' +
+            '<span>' + esc(shortSiteName(s)) + '</span>' +
+            '<span class="tray-chip-tag">' + esc(host) + '</span>' +
           '</a>';
         }).join('');
       }
@@ -462,10 +855,12 @@ const serialized = JSON.stringify(clientData)
           return;
         }
         el.innerHTML = state.recent.map(function (r) {
-          var isExt = r.type === 'site';
-          return '<a class="tray-chip pin-chip" href="' + esc(r.href) + '"' + (isExt ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' +
+          var isSite = r.type === 'site';
+          var ext = isSite && isExternalUrl(r.href);
+          var tag = isSite ? (ext ? '入口' : '工具') : '档案';
+          return '<a class="tray-chip pin-chip" href="' + esc(r.href) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' +
             '<span>' + esc(r.name) + '</span>' +
-            '<span class="tray-chip-tag">' + (isExt ? '入口' : '档案') + '</span>' +
+            '<span class="tray-chip-tag">' + tag + '</span>' +
           '</a>';
         }).join('');
       }
@@ -510,18 +905,20 @@ const serialized = JSON.stringify(clientData)
             '<div class="site-grid">' +
             scored.map(function (entry) {
               var s = entry.site;
+              var ext = isExternalUrl(s.url);
               var pinned = state.pins.indexOf(s.id) !== -1;
               var regLabel = regionLabels[s.region] || s.region;
-              var host = extractHost(s.url);
+              var host = ext ? extractHost(s.url) : s.url;
+              var hostLabel = ext ? highlight(host, q) : '站内直达';
               var sLabel = shortSiteName(s);
               var tagsHtml = (s.tags || []).map(function (t) { return '<span class="tag-pill">' + highlight(t, q) + '</span>'; }).join('');
               return '<article class="site-card">' +
                 '<div class="site-card-top">' +
-                  '<a class="site-card-link site-title-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer" data-track-site="' + esc(s.id) + '"' + tipAttrs(s.name, host + ' · ' + regLabel, s.shortDesc) + '>' +
+                  '<a class="site-card-link site-title-link" href="' + esc(s.url) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' data-track-site="' + esc(s.id) + '"' + tipAttrs(s.name, host + ' · ' + regLabel, s.shortDesc) + '>' +
                     '<b class="site-monogram site-monogram--' + esc(s.region) + '" aria-hidden="true">' + esc(siteMonogram(s)) + '</b>' +
                     '<div class="site-title-block">' +
                       '<span class="site-name">' + highlight(sLabel, q) + '</span>' +
-                      '<small class="site-host">' + highlight(host, q) + '</small>' +
+                      '<small class="site-host">' + hostLabel + '</small>' +
                     '</div>' +
                   '</a>' +
                   '<button type="button" class="pin-btn star-btn' + (pinned ? ' is-pinned' : '') + '" data-pin-id="' + esc(s.id) + '" aria-pressed="' + (pinned ? 'true' : 'false') + '" aria-label="' + (pinned ? '取消置顶 ' : '置顶 ') + esc(s.name) + '">' +
@@ -635,20 +1032,6 @@ const serialized = JSON.stringify(clientData)
         panelEl.innerHTML = '<p class="atlas-summary">' + esc(grp.summary || '') + '</p>' + diagramHtml;
       }
 
-      function renderInstCatPills() {
-        var el = document.getElementById('inst-cat-pills');
-        var html = '<span class="pill-row-label">机构角色：</span>' +
-          '<button type="button" class="filter-pill' + (state.instCat === 'all' ? ' is-active' : '') + '" data-icat="all" aria-pressed="' + (state.instCat === 'all' ? 'true' : 'false') + '">全部角色（' + insts.length + '）</button>';
-        instCats.forEach(function (c) {
-          var cnt = insts.filter(function (i) { return i.categoryId === c.id; }).length;
-          var active = state.instCat === c.id;
-          html += '<button type="button" class="filter-pill' + (active ? ' is-active' : '') + '" data-icat="' + esc(c.id) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
-            '<span class="pill-dot" style="background:' + esc(active ? '#ffffff' : c.accent) + '" aria-hidden="true"></span>' +
-            esc(c.name) + '（' + cnt + '）</button>';
-        });
-        el.innerHTML = html;
-      }
-
       function renderInstitutions() {
         var gridEl = document.getElementById('inst-grid');
         var emptyEl = document.getElementById('inst-empty');
@@ -736,14 +1119,16 @@ const serialized = JSON.stringify(clientData)
       var searchInput = document.getElementById('global-search');
       searchInput.addEventListener('input', function () {
         state.query = searchInput.value;
-        renderAll();
+        ensureIndex().then(renderAll).catch(function () {});
       });
 
       document.getElementById('search-clear').addEventListener('click', function () {
         state.query = '';
         searchInput.value = '';
-        renderAll();
-        searchInput.focus();
+        ensureIndex().then(function () {
+          renderAll();
+          searchInput.focus();
+        }).catch(function () {});
       });
 
       document.getElementById('region-filter').addEventListener('click', function (e) {
@@ -755,7 +1140,7 @@ const serialized = JSON.stringify(clientData)
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
-        renderAll();
+        ensureIndex().then(renderAll).catch(function () {});
       });
 
       document.querySelector('.quick-chips').addEventListener('click', function (e) {
@@ -763,7 +1148,7 @@ const serialized = JSON.stringify(clientData)
         if (!btn) return;
         state.query = btn.getAttribute('data-q');
         searchInput.value = state.query;
-        renderAll();
+        ensureIndex().then(renderAll).catch(function () {});
       });
 
       document.getElementById('reset-all-filters').addEventListener('click', function () {
@@ -775,14 +1160,17 @@ const serialized = JSON.stringify(clientData)
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
-        renderAll();
+        ensureIndex().then(renderAll).catch(function () {});
       });
 
       document.getElementById('reset-pins').addEventListener('click', function () {
-        state.pins = defaultPins.slice();
-        saveJson(PIN_KEY, state.pins);
-        renderPins();
-        renderDirectory();
+        ensureIndex().then(function () {
+          state.pins = defaultPins.slice();
+          state.hasCustomPins = false;
+          saveJson(PIN_KEY, state.pins);
+          renderPins();
+          renderDirectory();
+        }).catch(function () {});
       });
 
       document.getElementById('clear-recent').addEventListener('click', function () {
@@ -795,33 +1183,45 @@ const serialized = JSON.stringify(clientData)
         var pinBtn = e.target.closest('[data-pin-id]');
         if (pinBtn) {
           var id = pinBtn.getAttribute('data-pin-id');
-          var idx = state.pins.indexOf(id);
-          if (idx !== -1) state.pins.splice(idx, 1);
-          else state.pins.unshift(id);
-          saveJson(PIN_KEY, state.pins);
-          renderPins();
-          renderDirectory();
+          ensureIndex().then(function () {
+            var idx = state.pins.indexOf(id);
+            if (idx !== -1) state.pins.splice(idx, 1);
+            else state.pins.unshift(id);
+            state.hasCustomPins = true;
+            saveJson(PIN_KEY, state.pins);
+            renderPins();
+            renderDirectory();
+          }).catch(function () {});
           return;
         }
         var link = e.target.closest('[data-track-site]');
         if (link) {
-          var s = siteMap[link.getAttribute('data-track-site')];
-          if (s) recordRecent({ id: 'site:' + s.id, type: 'site', name: shortSiteName(s), href: s.url });
+          var sid = link.getAttribute('data-track-site');
+          var s = siteMap[sid];
+          if (s) {
+            recordRecent({ id: 'site:' + s.id, type: 'site', name: shortSiteName(s), href: s.url });
+          } else {
+            var nameEl = link.querySelector('.site-name');
+            recordRecent({ id: 'site:' + sid, type: 'site', name: nameEl ? nameEl.textContent.trim() : sid, href: link.getAttribute('href') || '' });
+          }
         }
       });
 
       document.getElementById('pin-list').addEventListener('click', function (e) {
         var link = e.target.closest('[data-track-site]');
         if (!link) return;
-        var s = siteMap[link.getAttribute('data-track-site')];
-        if (s) recordRecent({ id: 'site:' + s.id, type: 'site', name: shortSiteName(s), href: s.url });
+        var sid = link.getAttribute('data-track-site');
+        var s = siteMap[sid];
+        if (s) {
+          recordRecent({ id: 'site:' + s.id, type: 'site', name: shortSiteName(s), href: s.url });
+        }
       });
 
       document.getElementById('atlas-tabs').addEventListener('click', function (e) {
         var btn = e.target.closest('[data-atlas]');
         if (!btn) return;
         state.activeAtlas = btn.getAttribute('data-atlas');
-        renderAtlas();
+        ensureIndex().then(renderAtlas).catch(function () {});
       });
 
       document.getElementById('inst-cat-pills').addEventListener('click', function (e) {
@@ -839,7 +1239,7 @@ const serialized = JSON.stringify(clientData)
             dot.style.background = active ? '#ffffff' : (c ? c.accent : '#115e3b');
           }
         });
-        renderInstitutions();
+        ensureIndex().then(renderInstitutions).catch(function () {});
       });
 
       document.getElementById('inst-status-pills').addEventListener('click', function (e) {
@@ -852,63 +1252,23 @@ const serialized = JSON.stringify(clientData)
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
-        renderInstitutions();
+        ensureIndex().then(renderInstitutions).catch(function () {});
       });
 
       document.getElementById('inst-show-more').addEventListener('click', function () {
         state.instExpanded = true;
-        renderInstitutions();
+        ensureIndex().then(renderInstitutions).catch(function () {});
       });
 
       document.getElementById('inst-grid').addEventListener('click', function (e) {
         var link = e.target.closest('[data-track-inst]');
         if (!link) return;
-        var item = instBySlug[link.getAttribute('data-track-inst')];
-        if (item) recordRecent({ id: 'inst:' + item.slug, type: 'inst', name: item.name, href: instHref(item.slug) });
+        var slug = link.getAttribute('data-track-inst');
+        var item = instBySlug[slug];
+        if (item) {
+          recordRecent({ id: 'inst:' + item.slug, type: 'inst', name: item.name, href: instHref(item.slug) });
+        }
       });
-
-      /* ---------------- Floating Hover Tooltip Controller (Fixed: top-level) ---------------- */
-      var tipEl = document.getElementById('hover-tip');
-      var tipActiveTarget = null;
-      function showTip(target) {
-        if (!tipEl || !target) return;
-        var tTitle = target.getAttribute('data-tip-title') || '';
-        var tSub = target.getAttribute('data-tip-sub') || '';
-        var tBody = target.getAttribute('data-tip-body') || '';
-        if (!tTitle && !tBody) return;
-        tipActiveTarget = target;
-        tipEl.innerHTML = (tTitle ? '<span class="hover-tip-title">' + esc(tTitle) + '</span>' : '') +
-          (tSub ? '<span class="hover-tip-sub">' + esc(tSub) + '</span>' : '') +
-          (tBody ? '<span class="hover-tip-body">' + esc(tBody) + '</span>' : '');
-        tipEl.hidden = false;
-        var r = target.getBoundingClientRect();
-        var tr = tipEl.getBoundingClientRect();
-        var left = Math.max(12, Math.min(r.left, window.innerWidth - tr.width - 12));
-        var top = (r.bottom + 8 + tr.height <= window.innerHeight - 12) ? (r.bottom + 8) : Math.max(12, r.top - tr.height - 8);
-        tipEl.style.left = Math.round(left) + 'px';
-        tipEl.style.top = Math.round(top) + 'px';
-      }
-      function hideTip() {
-        if (!tipEl) return;
-        tipEl.hidden = true;
-        tipActiveTarget = null;
-      }
-      document.addEventListener('pointerover', function (e) {
-        if (e.pointerType === 'touch') return;
-        var t = e.target.closest('[data-tip-title]');
-        if (t && t !== tipActiveTarget) showTip(t);
-      });
-      document.addEventListener('pointerout', function (e) {
-        if (!tipActiveTarget) return;
-        var to = e.relatedTarget;
-        if (!to || !tipActiveTarget.contains(to)) hideTip();
-      });
-      document.addEventListener('focusin', function (e) {
-        var t = e.target.closest('[data-tip-title]');
-        if (t) showTip(t);
-      });
-      document.addEventListener('focusout', hideTip);
-      window.addEventListener('scroll', hideTip, { passive: true });
 
       /* ---------------- Global Command Palette (Sites + Institutions) ---------------- */
       var backdrop = document.getElementById('cmd-backdrop');
@@ -937,7 +1297,7 @@ const serialized = JSON.stringify(clientData)
                 badge: x.cat.name,
                 color: '#115e3b',
                 href: x.site.url,
-                ext: true,
+                ext: isExternalUrl(x.site.url),
                 trackId: x.site.id,
               });
             }
@@ -993,8 +1353,21 @@ const serialized = JSON.stringify(clientData)
       function openCmd() {
         backdrop.hidden = false;
         cmdState.activeIdx = 0;
-        renderCmdResults();
         cmdInput.focus();
+        if (!indexLoaded) {
+          cmdCountEl.textContent = '正在加载检索索引…';
+          cmdResultsEl.innerHTML = '<li class="cmd-empty" role="status"><p class="cmd-empty-title">正在加载检索索引…</p></li>';
+          ensureIndex()
+            .then(function () { if (!backdrop.hidden) renderCmdResults(); })
+            .catch(function () {
+              if (!backdrop.hidden) {
+                cmdCountEl.textContent = '加载失败';
+                cmdResultsEl.innerHTML = '<li class="cmd-empty" role="status"><p class="cmd-empty-title">检索索引加载失败，请刷新重试。</p></li>';
+              }
+            });
+          return;
+        }
+        renderCmdResults();
       }
       function closeCmd() {
         backdrop.hidden = true;
@@ -1003,11 +1376,15 @@ const serialized = JSON.stringify(clientData)
       function activateCmdItem(idx) {
         var it = cmdState.items[idx];
         if (!it) return;
-        if (it.ext) {
+        if (it.kind === 'site') {
           var s = siteMap[it.trackId];
           if (s) recordRecent({ id: 'site:' + s.id, type: 'site', name: shortSiteName(s), href: s.url });
-          window.open(it.href, '_blank', 'noopener,noreferrer');
-          closeCmd();
+          if (it.ext) {
+            window.open(it.href, '_blank', 'noopener,noreferrer');
+            closeCmd();
+          } else {
+            window.location.href = it.href;
+          }
         } else {
           var inst = instBySlug[it.trackId];
           if (inst) recordRecent({ id: 'inst:' + inst.slug, type: 'inst', name: inst.name, href: it.href });
@@ -1021,7 +1398,7 @@ const serialized = JSON.stringify(clientData)
       cmdInput.addEventListener('input', function () {
         cmdState.q = cmdInput.value;
         cmdState.activeIdx = 0;
-        renderCmdResults();
+        ensureIndex().then(renderCmdResults).catch(function () {});
       });
       cmdCatsEl.addEventListener('click', function (e) {
         var btn = e.target.closest('[data-scope]');
@@ -1031,7 +1408,7 @@ const serialized = JSON.stringify(clientData)
         Array.prototype.forEach.call(cmdCatsEl.querySelectorAll('[data-scope]'), function (b) {
           b.classList.toggle('is-active', b === btn);
         });
-        renderCmdResults();
+        ensureIndex().then(renderCmdResults).catch(function () {});
       });
       cmdResultsEl.addEventListener('click', function (e) {
         if (e.target.closest('[data-cmd-reset]')) {
@@ -1098,15 +1475,23 @@ const serialized = JSON.stringify(clientData)
         if (e.key === 'Escape' && document.activeElement === searchInput && searchInput.value) {
           state.query = '';
           searchInput.value = '';
-          renderAll();
+          ensureIndex().then(renderAll).catch(function () {});
         }
       });
 
-      renderPins();
+      // Hydrate recent visits immediately & preload search index asynchronously
       renderRecent();
-      renderAtlas();
-      renderInstCatPills();
-      renderAll();
+      ensureIndex()
+        .then(function () {
+          if (state.hasCustomPins) {
+            renderPins();
+            if (!state.query && state.region === 'all') renderDirectory();
+          }
+          if (state.query || state.region !== 'all' || state.instCat !== 'all' || state.instStatus !== 'all' || state.instExpanded) {
+            renderAll();
+          }
+        })
+        .catch(function () {});
     })();
   </script>
 </BaseLayout>

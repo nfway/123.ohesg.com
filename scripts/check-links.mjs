@@ -1,13 +1,14 @@
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 
-const directorySource = readFileSync(
-  resolve(process.cwd(), 'src/data/directory.ts'),
-  'utf8'
-);
+const cwd = process.cwd();
+const directorySource = readFileSync(resolve(cwd, 'src/data/directory.ts'), 'utf8');
 
-const urls = Array.from(
+const externalUrls = Array.from(
   new Set(Array.from(directorySource.matchAll(/url:\s*'(https?:\/\/[^']+)'/g), (m) => m[1]))
+);
+const internalPaths = Array.from(
+  new Set(Array.from(directorySource.matchAll(/url:\s*'(\/123\/[^']*)'/g), (m) => m[1]))
 );
 
 const CONCURRENCY = 6;
@@ -39,21 +40,41 @@ async function checkOne(url) {
   }
 }
 
+function checkInternalPath(routePath) {
+  const rel = routePath.replace(/^\/123\/?/, '');
+  const candidates = [
+    join(cwd, 'dist', rel, 'index.html'),
+    join(cwd, 'dist', rel),
+    join(cwd, 'public', rel, 'index.html'),
+    join(cwd, 'public', rel),
+  ];
+  const hit = candidates.find((p) => existsSync(p));
+  return { url: routePath, ok: Boolean(hit), status: hit ? 'LOCAL_OK' : 'MISSING' };
+}
+
 async function run() {
-  console.log(`Checking ${urls.length} directory URLs (concurrency=${CONCURRENCY}, timeout=${TIMEOUT_MS}ms)...`);
+  console.log(`Checking ${internalPaths.length} internal paths and ${externalUrls.length} external URLs (concurrency=${CONCURRENCY}, timeout=${TIMEOUT_MS}ms)...`);
+
+  const internalResults = internalPaths.map(checkInternalPath);
+  for (const item of internalResults) {
+    console.log(`[${item.ok ? 'OK' : 'FAIL'}] ${item.status} ${item.url}`);
+  }
+
   const results = [];
-  for (let i = 0; i < urls.length; i += CONCURRENCY) {
-    const batch = urls.slice(i, i + CONCURRENCY);
+  for (let i = 0; i < externalUrls.length; i += CONCURRENCY) {
+    const batch = externalUrls.slice(i, i + CONCURRENCY);
     const settled = await Promise.all(batch.map(checkOne));
     for (const item of settled) {
       results.push(item);
-      const mark = item.ok ? 'OK' : 'WARN';
-      console.log(`[${mark}] ${item.status} ${item.url}`);
+      console.log(`[${item.ok ? 'OK' : 'WARN'}] ${item.status} ${item.url}`);
     }
   }
-  const failed = results.filter((r) => !r.ok);
-  console.log(`\nSummary: ${results.length - failed.length} OK, ${failed.length} WARN/FAIL out of ${results.length}`);
-  if (failed.length > 0) process.exitCode = 1;
+
+  const failedInternal = internalResults.filter((r) => !r.ok);
+  const failedExternal = results.filter((r) => !r.ok);
+  console.log(`\nInternal: ${internalResults.length - failedInternal.length} OK, ${failedInternal.length} MISSING out of ${internalResults.length}`);
+  console.log(`External: ${results.length - failedExternal.length} OK, ${failedExternal.length} WARN/FAIL out of ${results.length}`);
+  if (failedInternal.length > 0 || failedExternal.length > 0) process.exitCode = 1;
 }
 
 run();

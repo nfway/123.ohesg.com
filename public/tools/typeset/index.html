@@ -14,12 +14,31 @@
   <meta property="og:url" content="https://ohesg.com/123/tools/typeset/">
   <script>
     if (location.hostname === 'ohesg.com') {
+      var g = document.createElement('script');
+      g.async = true;
+      g.src = 'https://www.googletagmanager.com/gtag/js?id=G-2F0JESN87X';
+      document.head.appendChild(g);
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-2F0JESN87X');
+      window.__ohesgUmamiNormalize = function (type, payload) {
+        if (!payload || typeof payload.url !== 'string') return payload;
+        var p;
+        try { p = new URL(payload.url, location.href).pathname; } catch (e) { return payload; }
+        if (p === '/cdn-cgi' || p.indexOf('/cdn-cgi/') === 0) return false;
+        var r = document.querySelector('meta[name=robots]');
+        if (r && /noindex/i.test(r.getAttribute('content') || '')) return false;
+        payload.url = p.replace(//index.html$/, '/').replace(/.html$/, '').replace(//$/, '') || '/';
+        return payload;
+      };
       var s = document.createElement('script');
       s.defer = true;
       s.src = 'https://umami.ohesg.com/script.js';
       s.setAttribute('data-website-id', '288fc024-4f9d-4ba8-bd5d-f06191fd34d5');
-      s.setAttribute('data-domains', 'ohesg.com');
       s.setAttribute('data-exclude-hash', 'true');
+      s.setAttribute('data-before-send', '__ohesgUmamiNormalize');
+      s.setAttribute('data-domains', 'ohesg.com');
       document.head.appendChild(s);
     }
   </script>

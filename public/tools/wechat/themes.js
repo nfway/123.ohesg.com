@@ -104,6 +104,8 @@
       h2Inner: '',
       h2Suffix: '',
       h4: 'margin:20px 0 10px 0;padding:0;font-size:' + fs + 'px;font-weight:bold;line-height:1.5;color:#000000;',
+      h5: 'margin:16px 0 8px 0;padding:0;font-size:' + Math.max(13, fs - 1) + 'px;font-weight:bold;line-height:1.5;color:#2c3230;',
+      h6: 'margin:14px 0 8px 0;padding:0;font-size:' + Math.max(12, fs - 2) + 'px;font-weight:bold;line-height:1.5;color:#5c6560;',
       ul: 'margin:8px 0 12px 0;padding-left:24px;font-size:' + fs + 'px;line-height:' + pLine + ';color:#000000;',
       ol: 'margin:8px 0 12px 0;padding-left:24px;font-size:' + fs + 'px;line-height:' + pLine + ';color:#000000;',
       li: 'margin:5px 0;padding:0;font-size:' + fs + 'px;line-height:' + pLine + ';color:#000000;',

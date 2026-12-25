@@ -1,7 +1,6 @@
 import rawInstitutions from '../data/institutions/institutions.json';
 import rawCategories from '../data/institutions/categories.json';
 import rawRelations from '../data/institutions/relations.json';
-import rawTimeline from '../data/institutions/timeline.json';
 
 export interface InstitutionCategory {
   id: string;
@@ -64,19 +63,29 @@ export interface RelationGroup {
   nodes: RelationNode[];
 }
 
-export interface TimelineEvent {
-  year: string;
-  month?: string;
-  tag: string;
-  actor: string;
-  event: string;
-  summary: string;
-  linkChannel?: string;
+function decodeHtmlEntities(text: string): string {
+  return text
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+      const cp = parseInt(hex, 16);
+      return cp >= 0x20 && cp <= 0x10ffff ? String.fromCodePoint(cp) : '';
+    })
+    .replace(/&#(\d+);/g, (_, dec) => {
+      const cp = parseInt(dec, 10);
+      return cp >= 0x20 && cp <= 0x10ffff ? String.fromCodePoint(cp) : '';
+    });
 }
 
 function stripHtmlTags(text?: string): string {
   if (!text) return '';
-  return text.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  return decodeHtmlEntities(text.replace(/<[^>]+>/g, ''))
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 export const institutionCategories = rawCategories as InstitutionCategory[];
@@ -86,7 +95,6 @@ export const institutions: Institution[] = (rawInstitutions as Institution[]).ma
 }));
 export const relationGroups = ((rawRelations as { groups: RelationGroup[] }).groups ||
   []) as RelationGroup[];
-export const timelineEvents = rawTimeline as TimelineEvent[];
 
 const categoryById = new Map<string, InstitutionCategory>(
   institutionCategories.map((c) => [c.id, c])
