@@ -12,6 +12,7 @@ export const GET: APIRoute = () => {
     `- 规范主地址：${absUrl('/')}`,
     `- 常用官网入口：${TOTAL_SITES} 个（覆盖中国本土监管、交易所、评级查询、碳市场、欧盟出海合规与 ohESG 站内工具）`,
     `- 国际机构百科：${absUrl('/institutions/')}（${institutions.length} 家国际 ESG 机构档案）`,
+    `- 中文一键排版：${absUrl('/tools/typeset/')}（智能删中文空格、中英混排加空格、PDF 断行修复、标点繁简与查找替换，纯本地运行）`,
     '',
   ];
 

@@ -490,6 +490,17 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         pinnedDefault: true,
       },
       {
+        id: 'cn-typeset',
+        name: '中文一键排版工作台',
+        shortName: '一键排版',
+        shortDesc: '离线整理中文空格、PDF 断行修复、标点引号、繁简转换、查找替换与多步方案流水线',
+        url: '/123/tools/typeset/',
+        region: 'ohesg',
+        tags: ['排版', '离线工具'],
+        synonyms: '中文排版 一键排版 删空格 中英加空格 pdf断行 合并段落 标点转换 繁简转换 查找替换',
+        pinnedDefault: true,
+      },
+      {
         id: 'ohesg-eu-carbon',
         name: '欧盟碳合规法规库',
         shortName: '欧盟碳合规库',
