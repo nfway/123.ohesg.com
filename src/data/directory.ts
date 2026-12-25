@@ -493,7 +493,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         id: 'cn-typeset',
         name: '中文一键排版工作台',
         shortName: '一键排版',
-        shortDesc: '离线整理中文空格、PDF 断行修复、标点引号、繁简转换、查找替换与多步方案流水线',
+        shortDesc: '离线整理中文空格、PDF 断行修复、排版体检、修改前后对比、词组级繁简与可视化流水线',
         url: '/123/tools/typeset/',
         region: 'ohesg',
         tags: ['排版', '离线工具'],

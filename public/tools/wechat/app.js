@@ -7,6 +7,9 @@
 
   const DRAFT_KEY = 'ohesg_wechat_draft_v1';
   const PREF_KEY = 'ohesg_wechat_prefs_v1';
+  const HANDOFF_KEY = 'ohesg_tools_handoff_v1';
+  const DRAFT_BACKUP_KEY = 'ohesg_wechat_draft_backup_v1';
+  const HANDOFF_TTL_MS = 10 * 60 * 1000;
 
   const SAMPLE_MD = `# 出口欧盟企业：2026 年 CBAM 准备清单
 
@@ -496,6 +499,48 @@
     });
   }
 
+  function consumeTypesetHandoff(hasUserDraft) {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('from') !== 'typeset') return false;
+
+    let payload = null;
+    try {
+      const raw = window.localStorage.getItem(HANDOFF_KEY);
+      if (raw) payload = JSON.parse(raw);
+      window.localStorage.removeItem(HANDOFF_KEY);
+    } catch {
+      payload = null;
+    }
+
+    if (window.history && window.history.replaceState) {
+      params.delete('from');
+      const qs = params.toString();
+      const cleanUrl = `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`;
+      window.history.replaceState(null, '', cleanUrl);
+    }
+
+    if (!payload || payload.version !== 1 || payload.source !== 'typeset') return false;
+    if (typeof payload.text !== 'string' || !payload.text.trim()) return false;
+    if (payload.createdAt && Date.now() - payload.createdAt > HANDOFF_TTL_MS) return false;
+
+    let backedUp = false;
+    if (hasUserDraft && els.mdInput.value.trim() !== payload.text.trim()) {
+      try {
+        window.localStorage.setItem(DRAFT_BACKUP_KEY, els.mdInput.value);
+        backedUp = true;
+      } catch {}
+    }
+
+    els.mdInput.value = payload.text;
+    try {
+      window.localStorage.setItem(DRAFT_KEY, payload.text);
+    } catch {}
+    els.draftStatus.textContent = '已接收一键排版文本';
+    render();
+    toast(backedUp ? '已接收来自「中文一键排版」的文本（原草稿已备份至本机）' : '已接收来自「中文一键排版」的文本');
+    return true;
+  }
+
   function init() {
     loadPrefs();
     renderThemeButtons();
@@ -504,6 +549,7 @@
 
     let savedDraft = null;
     try { savedDraft = window.localStorage.getItem(DRAFT_KEY); } catch {}
+    const hasUserDraft = savedDraft !== null && savedDraft.trim().length > 0 && savedDraft.trim() !== SAMPLE_MD.trim();
     if (savedDraft !== null && savedDraft.length > 0) {
       els.mdInput.value = savedDraft;
       els.draftStatus.textContent = '已恢复本地草稿';
@@ -511,6 +557,7 @@
       els.mdInput.value = SAMPLE_MD;
     }
     render();
+    consumeTypesetHandoff(hasUserDraft);
 
     const activeNav = document.querySelector('.topnav a.is-active');
     if (activeNav && typeof activeNav.scrollIntoView === 'function') {

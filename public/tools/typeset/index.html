@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>中文一键排版 · ohESG 123</title>
-  <meta name="description" content="中文文本一键排版工具：智能删中文空格、中英混排加空格、PDF 断行修复、标点引号互转、查找替换、繁简转换与多步方案流水线。浏览器本地处理，文本不上传。">
+  <meta name="description" content="中文文本一键排版工具：智能标点保护、中英混排加空格、PDF 断行修复、排版体检、修改前后对比、词组级繁简转换与可视化方案流水线。浏览器本地处理，文本不上传。">
   <link rel="canonical" href="https://ohesg.com/123/tools/typeset/">
   <link rel="icon" href="https://media.ohesg.com/favicon.ico">
   <meta property="og:title" content="中文一键排版 · ohESG 123">
-  <meta property="og:description" content="智能删中文空格、PDF 断行修复、标点引号转换、繁简互转与多步方案流水线，纯浏览器本地处理。">
+  <meta property="og:description" content="智能标点保护、PDF 断行修复、排版体检、Diff 对比、词组级繁简转换与可视化方案流水线，纯浏览器本地处理。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:url" content="https://ohesg.com/123/tools/typeset/">
@@ -23,7 +23,7 @@
       document.head.appendChild(s);
     }
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=bcd3c5b7">
 </head>
 <body>
   <a class="skip-link" href="#editor">跳至文本编辑区</a>
@@ -57,19 +57,28 @@
 
   <section class="intro-strip">
     <h1>中文一键排版</h1>
-    <p>支持 Ctrl / ⌘ + Enter 快速执行当前选中的场景预设，所有编辑均可撤销。</p>
+    <p>支持 Ctrl / ⌘ + Enter 快速执行当前场景预设、Ctrl / ⌘ + Z 随时撤销、拖拽导入 UTF-8 / GBK / UTF-16 文件。</p>
   </section>
 
   <main class="workspace">
-    <section class="editor-card" aria-label="文本编辑区">
+    <section class="editor-card" id="editorCard" aria-label="文本编辑区">
       <div class="toolbar" role="toolbar" aria-label="文件与编辑操作">
         <button id="btnOpen" class="btn" type="button">打开文件</button>
+        <select id="encodingSelect" class="encoding-select" aria-label="文件编码" title="切换导入文件的字符编码" hidden>
+          <option value="auto">自动编码</option>
+          <option value="utf-8">UTF-8</option>
+          <option value="gb18030">GBK / GB18030</option>
+          <option value="utf-16le">UTF-16 LE</option>
+          <option value="utf-16be">UTF-16 BE</option>
+        </select>
         <button id="btnSave" class="btn" type="button">导出文本</button>
         <span class="sep" aria-hidden="true"></span>
-        <button id="btnUndo" class="btn ghost" type="button">撤销</button>
-        <button id="btnRedo" class="btn ghost" type="button">重做</button>
+        <button id="btnUndo" class="btn ghost" type="button" title="撤销 (Ctrl/⌘+Z)">撤销</button>
+        <button id="btnRedo" class="btn ghost" type="button" title="重做 (Ctrl/⌘+Shift+Z)">重做</button>
+        <button id="btnDiff" class="btn ghost" type="button" disabled title="查看最近一次排版的修改前后对比">对比</button>
         <span class="sep" aria-hidden="true"></span>
         <button id="btnCopy" class="btn ghost" type="button">复制全文</button>
+        <button id="btnWechat" class="btn ghost" type="button" title="将排版好的文本发送到公众号排版工具">发往公众号</button>
         <button id="btnDemo" class="btn ghost" type="button">示例</button>
         <button id="btnClear" class="btn ghost danger" type="button">清空</button>
 
@@ -90,26 +99,36 @@
           <input id="chkSelection" type="checkbox" checked>
           <span>优先选区</span>
         </label>
-        <input id="fileInput" type="file" accept=".txt,.md,.html,.htm,text/plain" hidden>
+        <input id="fileInput" type="file" accept=".txt,.md,.html,.htm,.csv,.xml,.json,.srt,.vtt,.log,.ini,text/plain" hidden>
       </div>
 
-      <div class="editor-wrap">
+      <div class="editor-wrap" id="editorWrap">
         <pre id="lineNumbers" class="line-numbers" aria-hidden="true">1</pre>
-        <textarea id="editor" spellcheck="false" wrap="soft" aria-label="待排版文本" placeholder="在此粘贴或输入需要排版的中文文本……&#10;&#10;可直接点击右侧「一键场景预设」，或先选中部分文字再单独处理。"></textarea>
+        <textarea id="editor" spellcheck="false" wrap="soft" aria-label="待排版文本" placeholder="在此粘贴、输入或直接拖入需要排版的中文文本……&#10;&#10;可直接点击右侧「一键场景预设」，或先选中部分文字再单独处理。"></textarea>
         <div id="wrapMirror" class="wrap-mirror" aria-hidden="true"></div>
+        <div id="diffView" class="diff-view" hidden aria-label="修改前后对比视图"></div>
+        <div id="dropOverlay" class="drop-overlay" hidden aria-hidden="true">
+          <div class="drop-overlay-box">
+            <strong>松开鼠标导入文件</strong>
+            <span>自动识别 UTF-8 / GBK / UTF-16 编码，纯本地读取</span>
+          </div>
+        </div>
       </div>
+
+      <div id="statsDrawer" class="stats-drawer" hidden aria-label="详细字数统计"></div>
 
       <div class="statusbar">
         <span id="selInfo">选区：无（整篇）</span>
         <span class="draft-tip" id="draftInfo"></span>
         <span class="status-spacer"></span>
-        <span id="statInfo">字数 0 · 行 0 · 全角 0 · 半角 0</span>
+        <button id="statInfo" class="stat-trigger" type="button" aria-expanded="false" title="点击展开或收起详细字数与关键字统计">字数 0 · 行 0 · 全角 0 · 半角 0</button>
       </div>
     </section>
 
     <aside class="side-card" aria-label="排版操作面板">
       <nav class="tabs" id="tabs" role="tablist">
         <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="quick">快捷</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-tab="lint">体检<span id="lintBadge" class="tab-badge" hidden>0</span></button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-tab="punct">标点</button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-tab="replace">替换与清理</button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-tab="symbols">繁简与符号</button>
@@ -117,6 +136,7 @@
       </nav>
       <div class="panes">
         <div class="pane active" id="pane-quick" role="tabpanel"></div>
+        <div class="pane" id="pane-lint" role="tabpanel"></div>
         <div class="pane" id="pane-punct" role="tabpanel"></div>
         <div class="pane" id="pane-replace" role="tabpanel"></div>
         <div class="pane" id="pane-symbols" role="tabpanel"></div>
@@ -141,8 +161,8 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="dict.js"></script>
-  <script src="engine.js"></script>
-  <script src="app.js"></script>
+  <script defer src="dict.js?v=82e66662"></script>
+  <script defer src="engine.js?v=8194ab71"></script>
+  <script defer src="app.js?v=a3e07b44"></script>
 </body>
 </html>
