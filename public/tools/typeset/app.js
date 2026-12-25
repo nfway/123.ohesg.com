@@ -46,7 +46,8 @@
     future: [],
     toastTimer: 0,
     draftTimer: 0,
-    symbolCategory: Object.keys(TE.SPECIAL_TABLES)[0]
+    symbolCategory: Object.keys(TE.SPECIAL_TABLES)[0],
+    prefs: { font: 'sans', size: 'md', activePreset: '报告公文规范' }
   };
 
   /* ---------- DOM 工具 ---------- */
@@ -284,10 +285,54 @@
 
   /* ---------- 常用预设 ---------- */
 
+  const PRESETS = [
+    {
+      name: '报告公文规范',
+      label: '报告 / 公文规范',
+      desc: '合并断行、去多余空格、中文标点、首行缩进两格',
+      run: () => runPresetByName('报告公文规范')
+    },
+    {
+      name: '公众号阅读版',
+      label: '公众号阅读版',
+      desc: '合并断行、中英加空格、全角标点、段间空一行',
+      run: () => runPresetByName('公众号阅读版')
+    },
+    {
+      name: 'PDF 断行修复',
+      label: 'PDF 断行修复',
+      desc: '合并句中硬换行，保留编号列表与自然空行',
+      run: () => runPresetByName('PDF 断行修复')
+    },
+    {
+      name: '中英混排规范',
+      label: '中英混排规范',
+      desc: '删中文间空格，在中文与英文/数字间补一格',
+      run: () => applyTransform(t => TE.panguSpacing(TE.removeCjkSpaces(t)), '中英混排规范')
+    }
+  ];
+
+  function savePrefs() {
+    try { window.localStorage.setItem(PREF_KEY, JSON.stringify(state.prefs)); } catch {}
+  }
+
+  function syncPresetButtons() {
+    document.querySelectorAll('.preset-btn[data-preset]').forEach(btn => {
+      const active = btn.dataset.preset === state.prefs.activePreset;
+      btn.classList.toggle('is-primary', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+
   function runPresetByName(name) {
     const scheme = TE.BUILTIN_SCHEMES.find(s => s.name === name);
     if (!scheme) return;
     applyTransform(t => TE.runScheme(t, scheme, { indentCount: 2, indentUnit: 'full', lineBytes: 80 }), scheme.name);
+  }
+
+  function runActivePreset() {
+    const preset = PRESETS.find(p => p.name === state.prefs.activePreset) || PRESETS[0];
+    preset.run();
   }
 
   /* ---------- 面板 1：快捷 ---------- */
@@ -295,40 +340,24 @@
   function renderQuickPane() {
     const pane = $('pane-quick');
 
-    const presetGrid = el('div', { class: 'preset-grid' }, [
-      el('button', {
-        class: 'preset-btn is-primary',
+    const presetGrid = el('div', { class: 'preset-grid' }, PRESETS.map(preset => {
+      const isActive = preset.name === state.prefs.activePreset;
+      return el('button', {
+        class: `preset-btn${isActive ? ' is-primary' : ''}`,
         type: 'button',
-        onclick: () => runPresetByName('报告公文规范')
+        'data-preset': preset.name,
+        'aria-pressed': isActive ? 'true' : 'false',
+        onclick: () => {
+          state.prefs.activePreset = preset.name;
+          savePrefs();
+          syncPresetButtons();
+          preset.run();
+        }
       }, [
-        el('strong', { text: '报告 / 公文规范' }),
-        el('span', { text: '合并断行、去多余空格、中文标点、首行缩进两格' })
-      ]),
-      el('button', {
-        class: 'preset-btn',
-        type: 'button',
-        onclick: () => runPresetByName('公众号阅读版')
-      }, [
-        el('strong', { text: '公众号阅读版' }),
-        el('span', { text: '合并断行、中英加空格、全角标点、段间空一行' })
-      ]),
-      el('button', {
-        class: 'preset-btn',
-        type: 'button',
-        onclick: () => runPresetByName('PDF 断行修复')
-      }, [
-        el('strong', { text: 'PDF 断行修复' }),
-        el('span', { text: '合并句中硬换行，保留编号列表与自然空行' })
-      ]),
-      el('button', {
-        class: 'preset-btn',
-        type: 'button',
-        onclick: () => applyTransform(t => TE.panguSpacing(TE.removeCjkSpaces(t)), '中英混排规范')
-      }, [
-        el('strong', { text: '中英混排规范' }),
-        el('span', { text: '删中文间空格，在中文与英文/数字间补一格' })
-      ])
-    ]);
+        el('strong', { text: preset.label }),
+        el('span', { text: preset.desc })
+      ]);
+    }));
 
     const trimKind = selectBox([['all', '全部'], ['half', '半角'], ['full', '全角'], ['tab', 'Tab']], 'all');
     const indentUnit = selectBox([['full', '全角空格'], ['half', '半角空格'], ['tab', 'Tab']], 'full');
@@ -796,29 +825,31 @@
     document.querySelectorAll('[data-size]').forEach(b => {
       b.setAttribute('aria-pressed', b.dataset.size === prefs.size ? 'true' : 'false');
     });
+    syncPresetButtons();
     refreshLineNumbers();
   }
 
   function setupPrefs() {
-    let prefs = { font: 'sans', size: 'md' };
+    const prefs = state.prefs;
     try {
       const saved = JSON.parse(window.localStorage.getItem(PREF_KEY) || 'null');
       if (saved && (saved.font === 'sans' || saved.font === 'serif')) prefs.font = saved.font;
       if (saved && ['sm', 'md', 'lg'].includes(saved.size)) prefs.size = saved.size;
+      if (saved && PRESETS.some(p => p.name === saved.activePreset)) prefs.activePreset = saved.activePreset;
     } catch {}
     applyPrefs(prefs);
 
     document.querySelectorAll('[data-font]').forEach(btn => {
       btn.addEventListener('click', () => {
         prefs.font = btn.dataset.font;
-        try { window.localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch {}
+        savePrefs();
         applyPrefs(prefs);
       });
     });
     document.querySelectorAll('[data-size]').forEach(btn => {
       btn.addEventListener('click', () => {
         prefs.size = btn.dataset.size;
-        try { window.localStorage.setItem(PREF_KEY, JSON.stringify(prefs)); } catch {}
+        savePrefs();
         applyPrefs(prefs);
       });
     });
@@ -942,7 +973,7 @@
     document.addEventListener('keydown', e => {
       if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
         e.preventDefault();
-        runPresetByName('报告公文规范');
+        runActivePreset();
       } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') {
         if (document.activeElement === els.editor && !e.shiftKey) return;
         e.preventDefault();

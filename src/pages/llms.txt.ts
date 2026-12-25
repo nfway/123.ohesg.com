@@ -13,6 +13,7 @@ export const GET: APIRoute = () => {
     `- 常用官网入口：${TOTAL_SITES} 个（覆盖中国本土监管、交易所、评级查询、碳市场、欧盟出海合规与 ohESG 站内工具）`,
     `- 国际机构百科：${absUrl('/institutions/')}（${institutions.length} 家国际 ESG 机构档案）`,
     `- 中文一键排版：${absUrl('/tools/typeset/')}（智能删中文空格、中英混排加空格、PDF 断行修复、标点繁简与查找替换，纯本地运行）`,
+    `- 微信公众号排版：${absUrl('/tools/wechat/')}（Markdown 转公众号纯内联样式 HTML，内置素墨、浅绿、湖蓝、山吹黄、墨绿五套配色与外链转脚注）`,
     '',
   ];
 

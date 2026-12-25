@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>微信公众号排版 · ohESG 123</title>
+  <meta name="description" content="Markdown 转微信公众号排版工具：复刻经典衬线/无衬线字体栈，内置素墨、浅绿、湖蓝、山吹黄、墨绿五套配色主题，支持深色预览、外链转脚注与一键复制。纯浏览器本地处理。">
+  <link rel="canonical" href="https://ohesg.com/123/tools/wechat/">
+  <link rel="icon" href="https://media.ohesg.com/favicon.ico">
+  <meta property="og:title" content="微信公众号排版 · ohESG 123">
+  <meta property="og:description" content="五套配色主题、纯内联样式 HTML、外链转脚注，一键复制到公众号后台，纯浏览器本地处理。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://ohesg.com/123/tools/wechat/">
+  <script>
+    if (location.hostname === 'ohesg.com') {
+      var s = document.createElement('script');
+      s.defer = true;
+      s.src = 'https://umami.ohesg.com/script.js';
+      s.setAttribute('data-website-id', '288fc024-4f9d-4ba8-bd5d-f06191fd34d5');
+      s.setAttribute('data-domains', 'ohesg.com');
+      s.setAttribute('data-exclude-hash', 'true');
+      document.head.appendChild(s);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#mdInput">跳至 Markdown 编辑区</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/123/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="currentColor" stroke="none"></polygon>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name"><span class="brand-ohesg">ohESG</span><span class="brand-slash" aria-hidden="true">/</span><span class="brand-123">123</span></span>
+          <span class="brand-sub">ESG 中文网址导航与国际机构百科</span>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <nav class="topnav" aria-label="主导航">
+          <a href="/123/#directory">官方导航</a>
+          <a href="/123/#relations-atlas">生态图谱</a>
+          <a href="/123/institutions/">机构百科</a>
+          <a href="/123/tools/typeset/">一键排版</a>
+          <a href="/123/tools/wechat/" class="is-active" aria-current="page">公众号排版</a>
+          <a href="https://ohesg.com/" target="_blank" rel="noopener noreferrer">ohESG 主站</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro-strip">
+    <div class="intro-text">
+      <h1>微信公众号排版</h1>
+      <p>输入 Markdown 即可实时生成适配公众号编辑器的内联样式，内容全程在当前浏览器本地处理。</p>
+    </div>
+    <div class="intro-actions">
+      <button id="btnCopyHtml" class="btn" type="button">复制 HTML</button>
+      <button id="btnCopyWechat" class="btn primary" type="button">一键复制到公众号</button>
+    </div>
+  </section>
+
+  <section class="controls-bar" aria-label="主题与排版设置">
+    <div class="theme-group" role="radiogroup" aria-label="配色主题" id="themeList"></div>
+
+    <div class="style-controls">
+      <div class="control-item">
+        <span class="control-label">字体</span>
+        <div class="seg-group" role="group" aria-label="正文字体">
+          <button type="button" class="seg-btn" data-font="serif" aria-pressed="true">衬线</button>
+          <button type="button" class="seg-btn" data-font="sans" aria-pressed="false">无衬线</button>
+        </div>
+      </div>
+
+      <div class="control-item">
+        <span class="control-label">字号</span>
+        <div class="seg-group" role="group" aria-label="正文字号">
+          <button type="button" class="seg-btn" data-fs="14" aria-pressed="false">14</button>
+          <button type="button" class="seg-btn" data-fs="15" aria-pressed="false">15</button>
+          <button type="button" class="seg-btn" data-fs="16" aria-pressed="true">16</button>
+        </div>
+      </div>
+
+      <div class="control-item">
+        <span class="control-label">预览</span>
+        <div class="seg-group" role="group" aria-label="预览宽度">
+          <button type="button" class="seg-btn" data-width="mobile" aria-pressed="true">手机</button>
+          <button type="button" class="seg-btn" data-width="wide" aria-pressed="false">宽屏</button>
+        </div>
+      </div>
+
+      <div class="control-item">
+        <span class="control-label">外观</span>
+        <div class="seg-group" role="group" aria-label="浅色或深色模式">
+          <button type="button" class="seg-btn" data-mode="light" aria-pressed="true">浅色</button>
+          <button type="button" class="seg-btn" data-mode="dark" aria-pressed="false">深色</button>
+        </div>
+      </div>
+
+      <label class="toggle-chip" title="将正文中的外部链接自动转换为文末参考链接脚注">
+        <input id="chkFootnotes" type="checkbox" checked>
+        <span>外链转脚注</span>
+      </label>
+
+      <label class="toggle-chip" title="为二级标题自动添加序号徽章">
+        <input id="chkAutoNumber" type="checkbox">
+        <span>二级标题编号</span>
+      </label>
+    </div>
+  </section>
+
+  <div class="mobile-switch" role="tablist" aria-label="切换编辑与预览">
+    <button type="button" class="mobile-tab active" role="tab" aria-selected="true" data-pane="editor">编辑</button>
+    <button type="button" class="mobile-tab" role="tab" aria-selected="false" data-pane="preview">预览</button>
+  </div>
+
+  <main class="workspace" id="workspace" data-mobile-pane="editor">
+    <section class="panel editor-panel" aria-label="Markdown 编辑区">
+      <div class="panel-toolbar" role="toolbar" aria-label="Markdown 快捷插入与文件操作">
+        <div class="insert-tools" id="insertTools">
+          <button type="button" class="tool-btn" data-insert="h2" title="二级标题">H2</button>
+          <button type="button" class="tool-btn" data-insert="h3" title="三级标题">H3</button>
+          <button type="button" class="tool-btn" data-insert="bold" title="粗体"><strong>B</strong></button>
+          <button type="button" class="tool-btn" data-insert="italic" title="斜体"><em>I</em></button>
+          <button type="button" class="tool-btn" data-insert="quote" title="引用块">引用</button>
+          <button type="button" class="tool-btn" data-insert="ul" title="无序列表">列表</button>
+          <button type="button" class="tool-btn" data-insert="code" title="代码块">代码</button>
+          <button type="button" class="tool-btn" data-insert="table" title="插入表格">表格</button>
+          <button type="button" class="tool-btn" data-insert="link" title="插入链接">链接</button>
+          <button type="button" class="tool-btn" data-insert="hr" title="分割线">分割线</button>
+        </div>
+        <div class="file-tools">
+          <button id="btnImport" type="button" class="tool-btn">导入 .md</button>
+          <button id="btnExport" type="button" class="tool-btn">导出</button>
+          <button id="btnDemo" type="button" class="tool-btn">示例</button>
+          <button id="btnClear" type="button" class="tool-btn danger">清空</button>
+          <input id="fileInput" type="file" accept=".md,.markdown,.txt,text/markdown,text/plain" hidden>
+        </div>
+      </div>
+
+      <textarea id="mdInput" class="md-editor" spellcheck="false" aria-label="Markdown 正文输入" placeholder="在此输入或粘贴 Markdown 文章……&#10;&#10;支持标题、粗斜体、引用、列表、表格、代码块、图片和外链自动转脚注。"></textarea>
+
+      <div class="statusbar">
+        <span id="statSummary">字数 0 · 约 0 分钟阅读</span>
+        <span class="status-sep">·</span>
+        <span id="statRefs">脚注 0 条</span>
+        <span class="status-spacer"></span>
+        <span id="draftStatus">草稿自动存本机</span>
+      </div>
+    </section>
+
+    <section class="panel preview-panel" aria-label="微信公众号预览">
+      <div class="preview-header">
+        <div class="preview-theme-tag">
+          <span class="theme-dot" id="previewDot" aria-hidden="true"></span>
+          <span id="previewThemeName">当前主题：素墨</span>
+        </div>
+        <span class="preview-width-note" id="previewWidthNote">手机阅读宽度 · 390px</span>
+      </div>
+
+      <div class="preview-stage">
+        <article class="preview-frame is-mobile" id="previewFrame" aria-label="文章排版效果预览">
+          <div id="previewContent" class="preview-content"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>ohESG 123 · 微信公众号排版（纯浏览器本地处理，文稿不上传服务器）</span>
+      <div class="footer-links">
+        <a href="/123/#directory">官方导航</a>
+        <a href="/123/#relations-atlas">生态图谱</a>
+        <a href="/123/institutions/">国际机构百科</a>
+        <a href="/123/tools/typeset/">一键排版</a>
+        <a href="/123/tools/wechat/">公众号排版</a>
+        <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">纠错与收录</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="themes.js"></script>
+  <script src="markdown.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -501,6 +501,17 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         pinnedDefault: true,
       },
       {
+        id: 'ohesg-wechat',
+        name: '微信公众号排版',
+        shortName: '公众号排版',
+        shortDesc: 'Markdown 转公众号内联样式 HTML，内置素墨、浅绿、湖蓝、山吹黄、墨绿五套主题与外链转脚注',
+        url: '/123/tools/wechat/',
+        region: 'ohesg',
+        tags: ['公众号', 'Markdown'],
+        synonyms: '公众号排版 微信排版 markdown 排版 素墨 浅绿 湖蓝 山吹黄 墨绿 脚注',
+        pinnedDefault: true,
+      },
+      {
         id: 'ohesg-eu-carbon',
         name: '欧盟碳合规法规库',
         shortName: '欧盟碳合规库',

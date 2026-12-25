@@ -7,6 +7,7 @@ export const GET: APIRoute = () => {
     absUrl('/'),
     absUrl('/institutions/'),
     absUrl('/tools/typeset/'),
+    absUrl('/tools/wechat/'),
     ...institutions.map((item) => absUrl(`/institutions/${item.slug}/`)),
   ];
 
