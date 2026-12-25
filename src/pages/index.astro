@@ -96,24 +96,10 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
       <div class="container">
         <div class="hero-top">
           <div class="hero-copy">
-            <h1 id="hero-title">ESG 权威入口与国际机构速查</h1>
+            <h1 id="hero-title">ESG网址导航与速查</h1>
             <p class="hero-desc">
               直达中国监管、交易所披露、主流评级与欧盟合规官网，并检索 {institutions.length} 家国际 ESG 机构档案与整合脉络。
             </p>
-          </div>
-          <div class="hero-metrics" aria-label="收录规模">
-            <div class="metric-item">
-              <span class="metric-num" id="stat-sites">{TOTAL_SITES}</span>
-              <span class="metric-label">ESG 入口</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-num" id="stat-insts">{institutions.length}</span>
-              <span class="metric-label">国际机构</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-num" id="stat-groups">{relationGroups.length}</span>
-              <span class="metric-label">体系图谱</span>
-            </div>
           </div>
         </div>
 
@@ -181,9 +167,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
               <button type="button" class="quick-chip" data-q="财政部">财政部</button>
             </div>
             <div class="search-status-wrap">
-              <span class="search-status" id="search-status" aria-live="polite">
-                共收录 {TOTAL_SITES} 个 ESG 入口 · {institutions.length} 家国际机构
-              </span>
+              <span class="search-status" id="search-status" aria-live="polite" hidden></span>
               <a class="jump-inst-pill" id="jump-inst-pill" href="#institutions" hidden></a>
             </div>
           </div>
@@ -269,6 +253,12 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             <a class="cat-rail-link" href="#institutions">
               <span>国际机构百科</span>
               <span class="cat-rail-count">{institutions.length}</span>
+            </a>
+          </li>
+          <li>
+            <a class="cat-rail-link" href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">
+              <span>纠错与收录</span>
+              <span class="cat-rail-count" aria-hidden="true">↗</span>
             </a>
           </li>
         </ul>
@@ -874,6 +864,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         html += '<li class="cat-rail-divider" role="separator"></li>';
         html += '<li><a class="cat-rail-link" href="#relations-atlas"><span>生态关系图谱</span><span class="cat-rail-count">' + relGroups.length + '</span></a></li>';
         html += '<li><a class="cat-rail-link" href="#institutions"><span>国际机构百科</span><span class="cat-rail-count">' + insts.length + '</span></a></li>';
+        html += '<li><a class="cat-rail-link" href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer"><span>纠错与收录</span><span class="cat-rail-count" aria-hidden="true">↗</span></a></li>';
         el.innerHTML = html;
       }
 
@@ -1103,6 +1094,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
           if (q) prefixParts.push('「' + q + '」');
           if (state.region !== 'all') prefixParts.push(regionLabels[state.region] || state.region);
           statusEl.textContent = (prefixParts.length ? prefixParts.join(' · ') + '：' : '') + '命中 ' + siteHits + ' 个官方入口 · ' + instHits + ' 家国际机构';
+          statusEl.hidden = false;
           if (q && instHits > 0) {
             jumpEl.textContent = '直达 ' + instHits + ' 家匹配机构 ↓';
             jumpEl.hidden = false;
@@ -1110,7 +1102,8 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             jumpEl.hidden = true;
           }
         } else {
-          statusEl.textContent = '共收录 ' + allSites.length + ' 个 ESG 入口 · ' + insts.length + ' 家国际机构';
+          statusEl.textContent = '';
+          statusEl.hidden = true;
           jumpEl.hidden = true;
         }
       }
