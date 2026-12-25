@@ -1,294 +1,237 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
-  getInstitutionsByCategory,
+  getInstitutionCategory,
+  getInstitutionStatusInfo,
   institutionCategories,
   institutions,
 } from '../../lib/institutions';
 import { u } from '../../lib/site';
 
-const title = '国际 ESG 机构百科（103 家）· ohESG 123';
+const title = `国际 ESG 机构百科（${institutions.length} 家）· ohESG 123`;
 const description =
-  '按标准制定方、政府监管方、评级与数据、第三方鉴证、联盟与倡议 5 大角色整理 103 家国际 ESG 关键机构档案与官网直达。';
+  `按标准制定方、政府监管方、评级与数据、第三方鉴证、联盟与倡议 5 大角色整理 ${institutions.length} 家国际 ESG 关键机构档案、存续状态与官网入口。`;
+
+const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare(b.name, 'en'));
 ---
 
 <BaseLayout
   title={title}
   description={description}
   canonicalPath="/institutions/"
-  activeTab="institutions"
+  activeNav="institutions"
 >
-  <div class="shell wiki-wrap">
-    <nav class="breadcrumb" aria-label="面包屑导航">
-      <a href={u('/')}>网址导航</a>
-      <span aria-hidden="true">/</span>
-      <span>机构百科</span>
-    </nav>
-
-    <section class="wiki-head">
-      <div>
-        <h1>国际 ESG 机构百科</h1>
-        <p>
-          迁移自原 <code>/tool/nav/</code>，共收录 {institutions.length} 家国际机构，按 5 大生态角色分组，支持即时检索。
-        </p>
-      </div>
-      <input
-        id="inst-search"
-        type="search"
-        placeholder="筛选机构名称或中文全称（如 ISSB / MSCI / 森林）"
-        aria-label="筛选国际 ESG 机构"
-      />
-    </section>
-
-    <div class="role-tabs">
-      {institutionCategories.map((cat) => (
-        <a href={`#role-${cat.id}`} class="role-tab">
-          {cat.name}
-          <span>{getInstitutionsByCategory(cat.id).length}</span>
-        </a>
-      ))}
+  <main id="main-content" class="container detail-page">
+    <div class="breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href={u('/')}>ohESG 123 首页</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span class="breadcrumb-current" aria-current="page">国际机构百科</span>
+      </nav>
     </div>
 
-    {institutionCategories.map((cat) => {
-      const list = getInstitutionsByCategory(cat.id);
-      return (
-        <section class="role-section" id={`role-${cat.id}`} data-role-section>
-          <div class="role-head">
-            <h2>{cat.name}</h2>
-            <p>{cat.info}</p>
-          </div>
-          <div class="inst-grid">
-            {list.map((inst) => {
-              const hay = [inst.name, inst.longName, inst.longNameZh, inst.aboutZh]
-                .filter(Boolean)
-                .join(' ')
-                .toLowerCase();
-              return (
-                <a
-                  class="inst-card"
-                  href={u(`/institutions/${inst.slug}/`)}
-                  data-inst-card
-                  data-search={hay}
-                >
-                  <div class="inst-top">
-                    <span class="inst-name">{inst.name}</span>
-                    {inst.established && <span class="inst-year">{inst.established}</span>}
-                  </div>
-                  {(inst.longNameZh || inst.longName) && (
-                    <div class="inst-sub">{inst.longNameZh || inst.longName}</div>
-                  )}
-                </a>
-              );
-            })}
-          </div>
-        </section>
-      );
-    })}
+    <section class="detail-hero" aria-labelledby="wiki-title">
+      <h1 id="wiki-title">国际 ESG 机构百科</h1>
+      <p class="detail-summary">
+        收录 {institutions.length} 家国际 ESG 关键机构，按五大生态角色与存续状态组织，点击任意卡片可查看完整机构档案、核心事实与体系整合脉络。
+      </p>
+      <div class="search-box" style="max-width:520px;margin-top:16px">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <label class="sr-only" for="inst-search">筛选国际 ESG 机构</label>
+        <input
+          id="inst-search"
+          class="search-input"
+          type="search"
+          autocomplete="off"
+          placeholder="筛选机构缩写、中文名称或领域（如 ISSB / MSCI / 气候）..."
+        />
+        <button type="button" class="search-clear" id="inst-clear" hidden aria-label="清空">清空</button>
+      </div>
+    </section>
 
-    <p id="inst-empty" class="inst-empty" hidden>
-      未找到匹配机构，请尝试其他中英文简称。
-    </p>
-  </div>
-</BaseLayout>
+    <section class="inst-section" style="margin-top:24px" aria-label="全部机构列表">
+      <div class="inst-controls">
+        <div class="pill-row" id="inst-cat-pills" role="group" aria-label="按机构角色筛选">
+          <span class="pill-row-label">机构角色：</span>
+          <button type="button" class="filter-pill is-active" data-icat="all" aria-pressed="true">
+            全部角色（{institutions.length}）
+          </button>
+          {institutionCategories.map((c) => (
+            <button type="button" class="filter-pill" data-icat={c.id} aria-pressed="false">
+              <span class="pill-dot" style={`background:${c.accent}`} aria-hidden="true"></span>
+              {c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）
+            </button>
+          ))}
+        </div>
 
-<style>
-  .wiki-wrap {
-    padding-top: 18px;
-  }
+        <div class="pill-row" id="inst-status-pills" role="group" aria-label="按存续状态筛选">
+          <span class="pill-row-label">存续状态：</span>
+          <button type="button" class="filter-pill is-active" data-status="all" aria-pressed="true">
+            全部状态
+          </button>
+          <button type="button" class="filter-pill" data-status="active" aria-pressed="false">
+            活跃运作中
+          </button>
+          <button type="button" class="filter-pill" data-status="consolidated" aria-pressed="false">
+            已并入 / 职能已移交
+          </button>
+        </div>
 
-  .breadcrumb {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 12.5px;
-    color: var(--ink-faint);
-    margin-bottom: 12px;
-  }
-  .breadcrumb a:hover {
-    color: var(--brand);
-    text-decoration: underline;
-  }
+        <div class="inst-toolbar-meta">
+          <span id="inst-visible-count" aria-live="polite">
+            当前显示 {institutions.length} / {institutions.length} 家机构
+          </span>
+          <span>按 / 快速搜索</span>
+        </div>
+      </div>
 
-  .wiki-head {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-md);
-    padding: 16px 18px;
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
+      <div class="inst-grid" id="inst-list-grid">
+        {sortedInstitutions.map((inst) => {
+          const cat = getInstitutionCategory(inst.categoryId) || {
+            name: '国际机构',
+            containerColor: '#e2f2e9',
+            onContainerColor: '#093a23',
+          };
+          const status = getInstitutionStatusInfo(inst);
+          const hay = [
+            inst.name,
+            inst.longName,
+            inst.longNameZh,
+            inst.aboutZh,
+            inst.mergedInto,
+            cat.name,
+            (inst.industries || []).join(' '),
+          ]
+            .filter(Boolean)
+            .join(' ')
+            .toLowerCase();
 
-  .wiki-head h1 {
-    margin: 0 0 4px;
-    font-size: 20px;
-    font-weight: 700;
-  }
+          return (
+            <a
+              class="inst-card"
+              href={u(`/institutions/${inst.slug}/`)}
+              data-icat={inst.categoryId}
+              data-status={status.isChanged ? 'consolidated' : 'active'}
+              data-search={hay}
+            >
+              <div class="inst-card-head">
+                <span class="cat-pill" style={`background:${cat.containerColor};color:${cat.onContainerColor}`}>
+                  {cat.name}
+                </span>
+                <span class={`status-badge ${status.cls}`}>{status.label}</span>
+              </div>
+              <h2 class="inst-card-name">{inst.name}</h2>
+              <p class="inst-card-about">{inst.aboutZh}</p>
+              <div class="inst-card-foot">
+                <span class="esg-mini" aria-label="ESG 覆盖维度">
+                  <span class={`esg-letter${inst.e ? ' is-on' : ''}`}>E</span>
+                  <span class={`esg-letter${inst.s ? ' is-on' : ''}`}>S</span>
+                  <span class={`esg-letter${inst.g ? ' is-on' : ''}`}>G</span>
+                  {inst.established && <span style="margin-left:4px">· {inst.established}</span>}
+                </span>
+                <span class="inst-card-cta">查看档案 →</span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
 
-  .wiki-head p {
-    margin: 0;
-    font-size: 13px;
-    color: var(--ink-muted);
-  }
+      <div class="empty-box" id="inst-empty" hidden>
+        <p>未找到匹配的国际机构，请调整关键词或筛选条件。</p>
+        <button type="button" class="btn" id="inst-reset">重置筛选</button>
+      </div>
+    </section>
+  </main>
 
-  .wiki-head input {
-    flex: 1 1 300px;
-    max-width: 420px;
-    height: 38px;
-    padding: 0 12px;
-    border: 1px solid var(--line-strong);
-    border-radius: var(--radius-sm);
-    background: var(--bg);
-    font-family: inherit;
-    font-size: 13px;
-    color: var(--ink);
-  }
+  <script is:inline>
+    (function () {
+      'use strict';
+      var input = document.getElementById('inst-search');
+      var clearBtn = document.getElementById('inst-clear');
+      var countEl = document.getElementById('inst-visible-count');
+      var emptyEl = document.getElementById('inst-empty');
+      var resetBtn = document.getElementById('inst-reset');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#inst-list-grid .inst-card'));
+      var catBtns = Array.prototype.slice.call(document.querySelectorAll('#inst-cat-pills [data-icat]'));
+      var stBtns = Array.prototype.slice.call(document.querySelectorAll('#inst-status-pills [data-status]'));
+      var state = { cat: 'all', status: 'all' };
 
-  .role-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 14px 0 20px;
-  }
-
-  .role-tab {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 11px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface);
-    font-size: 12.5px;
-    color: var(--ink-muted);
-  }
-  .role-tab:hover {
-    border-color: var(--brand);
-    color: var(--brand);
-  }
-  .role-tab span {
-    font-size: 11px;
-    color: var(--ink-faint);
-  }
-
-  .role-section {
-    scroll-margin-top: 72px;
-    margin-bottom: 26px;
-  }
-
-  .role-head {
-    margin-bottom: 10px;
-  }
-  .role-head h2 {
-    margin: 0 0 4px;
-    font-size: 16px;
-    font-weight: 700;
-  }
-  .role-head p {
-    margin: 0;
-    font-size: 12.5px;
-    color: var(--ink-faint);
-  }
-
-  .inst-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  .inst-card {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    padding: 11px 12px;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-md);
-    background: var(--surface);
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-  }
-  .inst-card:hover {
-    border-color: var(--accent);
-    box-shadow: var(--shadow-hover);
-  }
-
-  .inst-top {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 8px;
-  }
-
-  .inst-name {
-    font-size: 13.5px;
-    font-weight: 650;
-    color: var(--ink);
-  }
-
-  .inst-year {
-    font-size: 11px;
-    color: var(--ink-faint);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .inst-sub {
-    font-size: 12px;
-    color: var(--ink-muted);
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-
-  .inst-empty {
-    text-align: center;
-    padding: 28px;
-    color: var(--ink-muted);
-    background: var(--surface);
-    border: 1px dashed var(--line-strong);
-    border-radius: var(--radius-md);
-  }
-
-  @media (max-width: 1024px) {
-    .inst-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-  @media (max-width: 720px) {
-    .inst-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-  @media (max-width: 480px) {
-    .inst-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
-
-<script is:inline>
-  (function () {
-    var input = document.getElementById('inst-search');
-    var sections = Array.prototype.slice.call(document.querySelectorAll('[data-role-section]'));
-    var empty = document.getElementById('inst-empty');
-    if (!input) return;
-
-    input.addEventListener('input', function () {
-      var q = input.value.trim().toLowerCase();
-      var total = 0;
-      sections.forEach(function (sec) {
-        var cards = sec.querySelectorAll('[data-inst-card]');
-        var count = 0;
-        Array.prototype.forEach.call(cards, function (c) {
-          var hay = c.getAttribute('data-search') || '';
-          var show = !q || hay.indexOf(q) !== -1;
-          c.hidden = !show;
-          if (show) count += 1;
+      function apply() {
+        var q = (input.value || '').trim().toLowerCase();
+        clearBtn.hidden = !q;
+        var vis = 0;
+        cards.forEach(function (card) {
+          var okCat = state.cat === 'all' || card.getAttribute('data-icat') === state.cat;
+          var okSt = state.status === 'all' || card.getAttribute('data-status') === state.status;
+          var okQ = !q || (card.getAttribute('data-search') || '').indexOf(q) !== -1;
+          var show = okCat && okSt && okQ;
+          card.hidden = !show;
+          if (show) vis += 1;
         });
-        sec.hidden = count === 0;
-        total += count;
+        emptyEl.hidden = vis > 0;
+        countEl.textContent = '当前显示 ' + vis + ' / ' + cards.length + ' 家机构';
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.cat = btn.getAttribute('data-icat') || 'all';
+          catBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          apply();
+        });
       });
-      if (empty) empty.hidden = total > 0;
-    });
-  })();
-</script>
+
+      stBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.status = btn.getAttribute('data-status') || 'all';
+          stBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          apply();
+        });
+      });
+
+      input.addEventListener('input', apply);
+      clearBtn.addEventListener('click', function () {
+        input.value = '';
+        apply();
+        input.focus();
+      });
+      resetBtn.addEventListener('click', function () {
+        input.value = '';
+        state.cat = 'all';
+        state.status = 'all';
+        catBtns.forEach(function (b) {
+          var active = b.getAttribute('data-icat') === 'all';
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        stBtns.forEach(function (b) {
+          var active = b.getAttribute('data-status') === 'all';
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        apply();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        var tag = document.activeElement && document.activeElement.tagName;
+        if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') {
+          e.preventDefault();
+          input.focus();
+        } else if (e.key === 'Escape' && document.activeElement === input && input.value) {
+          input.value = '';
+          apply();
+        }
+      });
+    })();
+  </script>
+</BaseLayout>

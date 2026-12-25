@@ -1,12 +1,20 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
+  findRelationGroupForInstitution,
   formatInstitutionCnLink,
+  getDistinctSubtitle,
+  getInstitutionBySlug,
   getInstitutionCategory,
+  getInstitutionStatusInfo,
+  getInstitutionsByCategory,
+  getRelationKindLabel,
+  institutionCategories,
   institutions,
+  resolveRelationNodeSlug,
   type Institution,
 } from '../../lib/institutions';
-import { u } from '../../lib/site';
+import { BASE_PATH, u } from '../../lib/site';
 
 export function getStaticPaths() {
   return institutions.map((institution) => ({
@@ -20,302 +28,856 @@ interface Props {
 }
 
 const { institution } = Astro.props;
-const category = getInstitutionCategory(institution.categoryId);
+const category = getInstitutionCategory(institution.categoryId) || {
+  id: institution.categoryId,
+  slug: 'other',
+  name: '国际机构',
+  nameEn: '',
+  info: '',
+  color: '#115e3b',
+  accent: '#115e3b',
+  containerColor: '#e2f2e9',
+  onContainerColor: '#093a23',
+  icon: 'compass',
+};
+const status = getInstitutionStatusInfo(institution);
 const cnToolUrl = formatInstitutionCnLink(institution.cnLink);
-const scopeLabels = [
-  institution.e ? 'E 环境' : null,
-  institution.s ? 'S 社会' : null,
-  institution.g ? 'G 治理' : null,
-].filter(Boolean) as string[];
+const distinctSub = getDistinctSubtitle(institution);
+const group = findRelationGroupForInstitution(institution);
 
-const pageTitle = `${institution.name}${institution.longNameZh ? `（${institution.longNameZh}）` : ''} · ESG 机构百科`;
+let targetSlug: string | null = null;
+let targetLabel = institution.mergedInto || '承接机构';
+if (status.isChanged && institution.mergedInto) {
+  if (institution.mergedInto.includes('IFRS') || institution.mergedInto.includes('ISSB')) {
+    targetSlug = 'issb-2021';
+    targetLabel = 'ISSB';
+  } else {
+    const matched = institutions.find(
+      (x) =>
+        x.name === institution.mergedInto ||
+        (x.longName && x.longName.includes(institution.mergedInto!))
+    );
+    if (matched) {
+      targetSlug = matched.slug;
+      targetLabel = matched.name;
+    }
+  }
+}
+
+const sameCatAll = getInstitutionsByCategory(institution.categoryId);
+const curIdx = sameCatAll.findIndex((x) => x.slug === institution.slug);
+const prevInst =
+  sameCatAll.length > 1 && curIdx !== -1
+    ? sameCatAll[(curIdx - 1 + sameCatAll.length) % sameCatAll.length]
+    : null;
+const nextInst =
+  sameCatAll.length > 1 && curIdx !== -1
+    ? sameCatAll[(curIdx + 1) % sameCatAll.length]
+    : null;
+
+const relatedItems: Array<{ inst: Institution; year: string; note: string }> = [];
+if (group && group.nodes) {
+  for (const node of group.nodes) {
+    const nSlug = resolveRelationNodeSlug(node);
+    if (!nSlug || nSlug === institution.slug) continue;
+    const rInst = getInstitutionBySlug(nSlug);
+    if (!rInst) continue;
+    if (relatedItems.some((x) => x.inst.slug === rInst.slug)) continue;
+    relatedItems.push({
+      inst: rInst,
+      year: node.year || rInst.established || '',
+      note: node.note || node.scope || rInst.longName || rInst.aboutZh || '',
+    });
+  }
+}
+if (relatedItems.length === 0) {
+  for (const p of sameCatAll.filter((x) => x.slug !== institution.slug).slice(0, 6)) {
+    relatedItems.push({
+      inst: p,
+      year: p.established || '',
+      note: p.longName || p.aboutZh || '',
+    });
+  }
+}
+
+const pageTitle = `${institution.name} · 机构档案 | ohESG 123`;
 const pageDesc =
   institution.aboutZh ||
-  `${institution.name} 机构档案：角色分类、成立时间、官网入口与适用对象。`;
+  `${institution.name} 国际 ESG 机构档案：生态角色、成立年份、存续状态与官方入口。`;
+
+const facts: Array<{ label: string; value?: string; href?: string; extLabel?: string }> = [
+  { label: '机构简称', value: institution.name },
+  { label: '英文全称', value: institution.longName || '' },
+  { label: '中文全称', value: institution.longNameZh || '' },
+  { label: '生态角色', value: `${category.name}${category.nameEn ? `（${category.nameEn}）` : ''}` },
+  { label: '存续状态', value: status.label },
+  { label: '创立年份', value: institution.established || '' },
+  { label: '发起 / 创始方', value: institution.founders || '' },
+  { label: '报告主体', value: institution.targetReporter || '' },
+  { label: '主要受众', value: institution.targetAudience || '' },
+  { label: '行业范围', value: institution.industries?.length ? institution.industries.join('、') : '通用' },
+  {
+    label: '特定行业视角',
+    value:
+      institution.industrySpecificLens === 'Yes'
+        ? '是'
+        : institution.industrySpecificLens === 'No'
+          ? '否（跨行业通用）'
+          : institution.industrySpecificLens || '',
+  },
+  {
+    label: '特定区域聚焦',
+    value:
+      institution.geographicalFocus === 'Yes'
+        ? '是'
+        : institution.geographicalFocus === 'No'
+          ? '否（全球适用）'
+          : institution.geographicalFocus || '',
+  },
+  { label: '评级模型 / 方法学', value: institution.ratingModelMethodology || '' },
+  { label: '数据供给类型', value: institution.dataProvisionType || '' },
+].filter((row) => Boolean(row.value));
+
+if (institution.website) {
+  facts.push({
+    label: '官方网站',
+    href: institution.website,
+    extLabel: institution.website.replace(/^https?:\/\//, ''),
+  });
+}
+if (cnToolUrl) {
+  facts.push({
+    label: '中文实操指南',
+    href: cnToolUrl,
+    extLabel: 'ohESG 实操专题 ↗',
+  });
+}
+
+const cmdPayload = JSON.stringify({
+  basePath: BASE_PATH,
+  currentSlug: institution.slug,
+  categories: institutionCategories.map((c) => ({
+    id: c.id,
+    name: c.name,
+    accent: c.accent,
+  })),
+  institutions: institutions.map((i) => ({
+    slug: i.slug,
+    name: i.name,
+    longName: i.longName || '',
+    longNameZh: i.longNameZh || '',
+    categoryId: i.categoryId,
+    status: i.status || 'active',
+    mergedInto: i.mergedInto || '',
+    mergedYear: i.mergedYear || '',
+    industries: i.industries || [],
+    aboutZh: i.aboutZh || '',
+  })),
+})
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026');
 ---
 
 <BaseLayout
   title={pageTitle}
   description={pageDesc}
   canonicalPath={`/institutions/${institution.slug}/`}
-  activeTab="institutions"
+  activeNav="detail"
 >
-  <div class="shell detail-wrap">
-    <nav class="breadcrumb" aria-label="面包屑导航">
-      <a href={u('/')}>网址导航</a>
-      <span aria-hidden="true">/</span>
-      <a href={u('/institutions/')}>机构百科</a>
-      <span aria-hidden="true">/</span>
-      <span>{institution.name}</span>
-    </nav>
+  <main id="main-content" class="container detail-page">
+    <div class="breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href={u('/')}>ohESG 123 首页</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <a href={u('/institutions/')}>国际机构百科</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span class="breadcrumb-current" aria-current="page">{institution.name}</span>
+      </nav>
+      <button type="button" class="cmd-trigger" id="open-cmd" aria-haspopup="dialog" aria-controls="cmd-dialog">
+        <span class="cmd-trigger-inner">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span>快速切换机构（{institutions.length}）</span>
+        </span>
+        <kbd class="kbd">⌘K</kbd>
+      </button>
+    </div>
 
-    <article class="detail-card">
-      <header class="detail-head">
-        <div>
-          {category && <span class="role-badge">{category.name}</span>}
-          <h1>{institution.name}</h1>
-          {(institution.longNameZh || institution.longName) && (
-            <p class="long-name">
-              {institution.longNameZh && <span>{institution.longNameZh}</span>}
-              {institution.longNameZh && institution.longName && institution.longName !== institution.name && (
-                <span> / </span>
-              )}
-              {institution.longName && institution.longName !== institution.name && (
-                <span>{institution.longName}</span>
-              )}
-            </p>
-          )}
+    {status.isChanged && (
+      <div
+        class={`lineage-banner ${institution.status === 'merged-into' ? 'lineage-banner--merged' : 'lineage-banner--transferred'}`}
+        role="status"
+      >
+        <div class="lineage-banner-body">
+          <span class="lineage-banner-icon" aria-hidden="true">
+            {institution.status === 'merged-into' ? (
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 4v5a4 4 0 0 0 4 4h8"></path>
+                <path d="M6 20v-5a4 4 0 0 1 4-4h8"></path>
+                <path d="m15 6 3 3-3 3"></path>
+                <path d="m15 13 3 3-3 3"></path>
+              </svg>
+            ) : (
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 7h11"></path>
+                <path d="m11 3 4 4-4 4"></path>
+                <path d="M20 17H9"></path>
+                <path d="m13 13-4 4 4 4"></path>
+              </svg>
+            )}
+          </span>
+          <div class="lineage-banner-copy">
+            <strong>
+              {institution.status === 'merged-into'
+                ? `机构整合提示：${institution.name} 已于 ${institution.mergedYear || ''} 年并入 ${institution.mergedInto || '上级机构'}`
+                : `职能移交提示：${institution.name} 的相关工作已于 ${institution.mergedYear || ''} 年移交${institution.mergedInto ? `至 ${institution.mergedInto}` : ''}`}
+            </strong>
+            <p>该机构的历史框架与技术资产已承接至现行体系中。开展当前年度披露或引用标准时，请以承接方最新生效准则为准。</p>
+          </div>
         </div>
-
-        <div class="detail-cta">
-          {institution.website && (
-            <a
-              class="btn-primary"
-              href={institution.website}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              访问官网
+        <div class="lineage-banner-actions">
+          {targetSlug && (
+            <a class="btn btn--primary" href={u(`/institutions/${targetSlug}/`)}>
+              查看承接方 {targetLabel} 档案
             </a>
           )}
-          {cnToolUrl && (
-            <a class="btn-secondary" href={cnToolUrl}>
-              ohESG 配套工具
-            </a>
+          {group && (
+            <a class="btn btn--quiet" href="#consolidation">查看整合脉络</a>
           )}
         </div>
-      </header>
-
-      {institution.aboutZh && <p class="about">{institution.aboutZh}</p>}
-
-      <dl class="facts">
-        {institution.established && (
-          <div>
-            <dt>成立时间</dt>
-            <dd>{institution.established}</dd>
-          </div>
-        )}
-        {category && (
-          <div>
-            <dt>生态角色</dt>
-            <dd>{category.name}</dd>
-          </div>
-        )}
-        {institution.targetReporter && (
-          <div>
-            <dt>主要服务对象</dt>
-            <dd>{institution.targetReporter}</dd>
-          </div>
-        )}
-        {institution.targetAudience && (
-          <div>
-            <dt>核心受众</dt>
-            <dd>{institution.targetAudience}</dd>
-          </div>
-        )}
-        {scopeLabels.length > 0 && (
-          <div>
-            <dt>覆盖维度</dt>
-            <dd>{scopeLabels.join(' / ')}</dd>
-          </div>
-        )}
-        {institution.industries && institution.industries.length > 0 && (
-          <div>
-            <dt>适用行业</dt>
-            <dd>{institution.industries.join('、')}</dd>
-          </div>
-        )}
-        {institution.status && (
-          <div>
-            <dt>当前状态</dt>
-            <dd>
-              {institution.status === 'merged' && institution.mergedInto
-                ? `已并入 ${institution.mergedInto}${institution.mergedYear ? `（${institution.mergedYear}）` : ''}`
-                : institution.status === 'active'
-                  ? '存续运营中'
-                  : institution.status}
-            </dd>
-          </div>
-        )}
-        {institution.website && (
-          <div class="full-row">
-            <dt>官方网址</dt>
-            <dd>
-              <a href={institution.website} target="_blank" rel="noopener noreferrer">
-                {institution.website}
-              </a>
-            </dd>
-          </div>
-        )}
-      </dl>
-
-      <div class="back-row">
-        <a href={u('/institutions/')}>返回机构百科列表</a>
-        <a href={u('/')}>返回 ESG 中文网址导航</a>
       </div>
-    </article>
+    )}
+
+    <section class="detail-hero" aria-label="机构概览">
+      <div class="detail-badges">
+        <span class="cat-pill" style={`background:${category.containerColor};color:${category.onContainerColor}`}>
+          {category.name}
+        </span>
+        <span class={`status-badge ${status.cls}`}>{status.label}</span>
+        {institution.established && <span class="tag-pill">创立于 {institution.established}</span>}
+      </div>
+      <h1>{institution.name}</h1>
+      {distinctSub && <p class="detail-long-name">{distinctSub}</p>}
+      <p class="detail-summary">
+        {institution.aboutZh || '该机构已收录于 ohESG 123 国际 ESG 机构百科。'}
+      </p>
+      <div class="detail-actions">
+        {institution.website && (
+          <a class="btn btn--primary" href={institution.website} target="_blank" rel="noopener noreferrer">
+            访问官方网站 ↗
+          </a>
+        )}
+        {cnToolUrl && (
+          <a class="btn" href={cnToolUrl} target="_blank" rel="noopener noreferrer">
+            ohESG 中文实操指南 ↗
+          </a>
+        )}
+        <button type="button" class="btn btn--quiet" id="copy-dossier-link">复制档案链接</button>
+        <a class="btn btn--quiet" href={u('/')}>返回网址导航</a>
+      </div>
+    </section>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <section class="card" aria-labelledby="sec-overview">
+          <h2 class="card-title" id="sec-overview">
+            <span>机构定位与 ESG 覆盖维度</span>
+            {category.nameEn && <span class="card-subtitle">{category.nameEn}</span>}
+          </h2>
+          {institution.aboutZh && <p>{institution.aboutZh}</p>}
+          <div class="esg-matrix" role="list" aria-label="E、S、G 覆盖矩阵">
+            <div class={`esg-cell${institution.e ? ' is-active' : ''}`} role="listitem">
+              <div class="esg-cell-code">E · Environment</div>
+              <div class="esg-cell-label">环境与气候</div>
+              <div class="esg-cell-state">{institution.e ? '核心覆盖' : '非主要聚焦'}</div>
+            </div>
+            <div class={`esg-cell${institution.s ? ' is-active' : ''}`} role="listitem">
+              <div class="esg-cell-code">S · Social</div>
+              <div class="esg-cell-label">社会与劳工</div>
+              <div class="esg-cell-state">{institution.s ? '核心覆盖' : '非主要聚焦'}</div>
+            </div>
+            <div class={`esg-cell${institution.g ? ' is-active' : ''}`} role="listitem">
+              <div class="esg-cell-code">G · Governance</div>
+              <div class="esg-cell-label">公司治理</div>
+              <div class="esg-cell-state">{institution.g ? '核心覆盖' : '非主要聚焦'}</div>
+            </div>
+          </div>
+        </section>
+
+        {group && (
+          <section class="card" id="consolidation" aria-labelledby="sec-consolidation">
+            <h2 class="card-title" id="sec-consolidation">
+              <span>{group.title}</span>
+              {group.subtitle && <span class="card-subtitle">{group.subtitle}</span>}
+            </h2>
+            <p>{group.summary}</p>
+
+            {group.kind === 'merger' ? (
+              <div class="rel-diagram rel-diagram--merger" aria-label="体系整合流向图">
+                <div class="rel-column">
+                  {group.nodes
+                    .filter((n) => n.kind !== 'hub')
+                    .map((n) => {
+                      const nSlug = resolveRelationNodeSlug(n);
+                      const isCur = nSlug === institution.slug;
+                      const tag = isCur
+                        ? '当前机构'
+                        : n.year
+                          ? `${n.year} · ${getRelationKindLabel(n.kind)}`
+                          : getRelationKindLabel(n.kind);
+                      const sub = n.note || n.scope || (n.via ? `经由 ${n.via}` : '');
+                      const cls = `rel-node-card${isCur ? ' is-current' : ''}`;
+                      return nSlug && !isCur ? (
+                        <a class={cls} href={u(`/institutions/${nSlug}/`)}>
+                          <span class="rel-node-main">
+                            <span class="rel-node-title">{n.label}</span>
+                            {sub && <span class="rel-node-sub">{sub}</span>}
+                          </span>
+                          <span class="rel-node-tag">{tag}</span>
+                        </a>
+                      ) : (
+                        <div class={cls}>
+                          <span class="rel-node-main">
+                            <span class="rel-node-title">{n.label}</span>
+                            {sub && <span class="rel-node-sub">{sub}</span>}
+                          </span>
+                          <span class="rel-node-tag">{tag}</span>
+                        </div>
+                      );
+                    })}
+                </div>
+                <div class="rel-bridge" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                  <span>整合汇入</span>
+                </div>
+                <div class="rel-column">
+                  {group.nodes
+                    .filter((n) => n.kind === 'hub')
+                    .map((n) => {
+                      const nSlug = resolveRelationNodeSlug(n);
+                      const isCur = nSlug === institution.slug;
+                      const tag = isCur ? '当前机构' : '核心吸纳方';
+                      const sub = n.note || n.scope || '';
+                      const cls = `rel-node-card is-hub${isCur ? ' is-current' : ''}`;
+                      return nSlug && !isCur ? (
+                        <a class={cls} href={u(`/institutions/${nSlug}/`)}>
+                          <span class="rel-node-main">
+                            <span class="rel-node-title">{n.label}</span>
+                            {sub && <span class="rel-node-sub">{sub}</span>}
+                          </span>
+                          <span class="rel-node-tag">{tag}</span>
+                        </a>
+                      ) : (
+                        <div class={cls}>
+                          <span class="rel-node-main">
+                            <span class="rel-node-title">{n.label}</span>
+                            {sub && <span class="rel-node-sub">{sub}</span>}
+                          </span>
+                          <span class="rel-node-tag">{tag}</span>
+                        </div>
+                      );
+                    })}
+                </div>
+              </div>
+            ) : (
+              <div class={group.kind === 'parallel' && group.nodes.length === 2 ? 'rel-diagram rel-diagram--pair' : 'rel-diagram rel-diagram--grid'} aria-label="生态关系图">
+                {group.nodes.map((n, idx) => {
+                  const nSlug = resolveRelationNodeSlug(n);
+                  const isCur = nSlug === institution.slug;
+                  const isHub = n.kind === 'hub' || n.kind === 'umbrella' || group.kind === 'parallel';
+                  const tag = isCur
+                    ? '当前机构'
+                    : n.year
+                      ? `${n.year} · ${getRelationKindLabel(n.kind)}`
+                      : getRelationKindLabel(n.kind);
+                  const sub = n.note || n.scope || '';
+                  const cls = `rel-node-card${isHub ? ' is-hub' : ''}${isCur ? ' is-current' : ''}`;
+                  const nodeEl = nSlug && !isCur ? (
+                    <a class={cls} href={u(`/institutions/${nSlug}/`)}>
+                      <span class="rel-node-main">
+                        <span class="rel-node-title">{n.label}</span>
+                        {sub && <span class="rel-node-sub">{sub}</span>}
+                      </span>
+                      <span class="rel-node-tag">{tag}</span>
+                    </a>
+                  ) : (
+                    <div class={cls}>
+                      <span class="rel-node-main">
+                        <span class="rel-node-title">{n.label}</span>
+                        {sub && <span class="rel-node-sub">{sub}</span>}
+                      </span>
+                      <span class="rel-node-tag">{tag}</span>
+                    </div>
+                  );
+                  return (
+                    <>
+                      {nodeEl}
+                      {group.kind === 'parallel' && group.nodes.length === 2 && idx === 0 && (
+                        <div class="rel-bridge" aria-hidden="true">
+                          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8 7l-5 5 5 5"></path>
+                            <path d="M16 7l5 5-5 5"></path>
+                            <path d="M3 12h18"></path>
+                          </svg>
+                          <span>互操作对齐</span>
+                        </div>
+                      )}
+                    </>
+                  );
+                })}
+              </div>
+            )}
+
+            <ol class="timeline">
+              {group.nodes.map((node) => {
+                const nSlug = resolveRelationNodeSlug(node);
+                const isCur = nSlug === institution.slug;
+                const extra = [
+                  getRelationKindLabel(node.kind),
+                  node.via ? `经由 ${node.via}` : '',
+                  node.note || '',
+                  node.scope || '',
+                ]
+                  .filter(Boolean)
+                  .join(' · ');
+                return (
+                  <li class={`timeline-item${isCur ? ' is-current' : ''}`}>
+                    <span class="timeline-year">{node.year || '持续'}</span>
+                    <span class="timeline-node" aria-hidden="true"></span>
+                    <div class="timeline-body">
+                      <div class="timeline-top">
+                        {nSlug && !isCur ? (
+                          <a class="timeline-name" href={u(`/institutions/${nSlug}/`)}>
+                            {node.label} →
+                          </a>
+                        ) : (
+                          <span class="timeline-name">
+                            {node.label}
+                            {isCur ? '（当前机构）' : ''}
+                          </span>
+                        )}
+                      </div>
+                      <div class="timeline-meta">{extra}</div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        )}
+
+        <section class="card" id="related" aria-labelledby="sec-related">
+          <h2 class="card-title" id="sec-related">
+            <span>{group ? '同体系关联机构' : '同分类代表机构'}</span>
+            <span class="card-subtitle">{relatedItems.length} 家</span>
+          </h2>
+          <div class="related-grid">
+            {relatedItems.map(({ inst: r, year, note }) => (
+              <a
+                class="related-card"
+                href={u(`/institutions/${r.slug}/`)}
+                data-tip-title={r.name}
+                data-tip-sub={r.longName || ''}
+                data-tip-body={r.aboutZh || note}
+              >
+                <div class="related-card-top">
+                  <span class="related-card-name">{r.name}</span>
+                  <span class="related-card-year">{year}</span>
+                </div>
+                <div class="related-card-note">{note}</div>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        {(institution.website || cnToolUrl) && (
+          <section class="card" id="sources" aria-labelledby="sec-sources">
+            <h2 class="card-title" id="sec-sources">
+              <span>权威来源与中文参考</span>
+              <span class="card-subtitle">一手入口</span>
+            </h2>
+            <div class="related-grid">
+              {institution.website && (
+                <a class="related-card" href={institution.website} target="_blank" rel="noopener noreferrer">
+                  <div class="related-card-top">
+                    <span class="related-card-name">官方网站</span>
+                    <span class="related-card-year">外部权威源 ↗</span>
+                  </div>
+                  <div class="related-card-note">{institution.website.replace(/^https?:\/\//, '')}</div>
+                </a>
+              )}
+              {cnToolUrl && (
+                <a class="related-card" href={cnToolUrl} target="_blank" rel="noopener noreferrer">
+                  <div class="related-card-top">
+                    <span class="related-card-name">ohESG 中文实操指南</span>
+                    <span class="related-card-year">站内专题 ↗</span>
+                  </div>
+                  <div class="related-card-note">面向中国企业的准则解读、披露模板与合规路径。</div>
+                </a>
+              )}
+            </div>
+          </section>
+        )}
+
+        {prevInst && nextInst && (
+          <nav class="peer-pager" aria-label="同分类机构连续浏览">
+            <a class="pager-link" href={u(`/institutions/${prevInst.slug}/`)}>
+              <span class="pager-dir">← 上一家 · {category.name}</span>
+              <span class="pager-name">{prevInst.name}</span>
+            </a>
+            <a class="pager-link pager-link--next" href={u(`/institutions/${nextInst.slug}/`)}>
+              <span class="pager-dir">下一家 · {category.name} →</span>
+              <span class="pager-name">{nextInst.name}</span>
+            </a>
+          </nav>
+        )}
+      </div>
+
+      <aside class="fact-aside" aria-labelledby="fact-aside-title">
+        <h2 class="card-title" id="fact-aside-title">核心事实档案</h2>
+        <dl class="fact-ledger">
+          {facts.map((row) => (
+            <div class="fact-row">
+              <dt>{row.label}</dt>
+              <dd>
+                {row.href ? (
+                  <a href={row.href} target="_blank" rel="noopener noreferrer">
+                    {row.extLabel}
+                  </a>
+                ) : (
+                  row.value
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        {category.info && (
+          <div class="fact-cat-note">
+            <strong>{category.name}说明：</strong>
+            {category.info}
+          </div>
+        )}
+      </aside>
+    </div>
+  </main>
+
+  <div class="cmd-backdrop" id="cmd-backdrop" hidden>
+    <div class="cmd-modal" id="cmd-dialog" role="dialog" aria-modal="true" aria-labelledby="cmd-dialog-title">
+      <h2 id="cmd-dialog-title" class="sr-only">快速搜索并切换国际 ESG 机构</h2>
+      <div class="cmd-modal-head">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <label class="sr-only" for="cmd-input">输入机构缩写、中英文名称或领域</label>
+        <input id="cmd-input" class="cmd-modal-input" type="search" autocomplete="off" placeholder="输入缩写、英文全称或关键词（如 ISSB / SASB / MSCI / 欧盟）..." />
+        <button type="button" class="cmd-modal-close" id="cmd-close" aria-label="关闭窗口">
+          <span class="cmd-close-esc" aria-hidden="true">ESC</span>
+          <span class="cmd-close-zh" aria-hidden="true">关闭</span>
+        </button>
+      </div>
+      <div class="cmd-modal-cats" id="cmd-cats" role="group" aria-label="按分类筛选机构"></div>
+      <ul class="cmd-results" id="cmd-results" role="listbox" aria-label="机构检索结果"></ul>
+      <div class="cmd-modal-foot">
+        <span class="cmd-hints">
+          <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> 选择</span>
+          <span><kbd class="kbd">Enter</kbd> 跳转</span>
+          <span><kbd class="kbd">Esc</kbd> 关闭</span>
+        </span>
+        <span id="cmd-count" aria-live="polite">{institutions.length} 家机构</span>
+      </div>
+    </div>
   </div>
+
+  <script is:inline id="inst-cmd-data" type="application/json" set:html={cmdPayload}></script>
+  <script is:inline>
+    (function () {
+      'use strict';
+      var copyBtn = document.getElementById('copy-dossier-link');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(window.location.href).catch(function () {});
+          }
+          copyBtn.textContent = '已复制档案链接';
+          setTimeout(function () { copyBtn.textContent = '复制档案链接'; }, 1800);
+        });
+      }
+
+      var activeNav = document.querySelector('.topnav a.is-active');
+      if (activeNav && activeNav.scrollIntoView) {
+        try { activeNav.scrollIntoView({ inline: 'nearest', block: 'nearest' }); } catch (e) {}
+      }
+
+      var dataEl = document.getElementById('inst-cmd-data');
+      if (!dataEl) return;
+      var DATA = JSON.parse(dataEl.textContent || '{}');
+      var BASE = DATA.basePath || '/123';
+      var insts = DATA.institutions || [];
+      var cats = DATA.categories || [];
+      var catMap = {};
+      cats.forEach(function (c) { catMap[c.id] = c; });
+
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+      function highlight(text, q) {
+        var safe = esc(text);
+        var term = (q || '').trim();
+        if (!term) return safe;
+        try {
+          return safe.replace(new RegExp('(' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark class="hl">$1</mark>');
+        } catch (e) {
+          return safe;
+        }
+      }
+      function statusInfo(inst) {
+        if (inst.status === 'merged-into') {
+          return { cls: 'status-badge--merged', text: '已并入 ' + (inst.mergedInto || '上级体系') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '') };
+        }
+        if (inst.status === 'task-transferred') {
+          return { cls: 'status-badge--transferred', text: '职能已移交' + (inst.mergedInto ? ' ' + inst.mergedInto : '') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '') };
+        }
+        return { cls: 'status-badge--active', text: '活跃运作中' };
+      }
+      function scoreInst(inst, q) {
+        if (!q) return 1;
+        var t = q.toLowerCase();
+        var name = (inst.name || '').toLowerCase();
+        var slug = (inst.slug || '').toLowerCase();
+        var longName = (inst.longName || '').toLowerCase();
+        var longZh = (inst.longNameZh || '').toLowerCase();
+        var about = (inst.aboutZh || '').toLowerCase();
+        var merged = (inst.mergedInto || '').toLowerCase();
+        var inds = (inst.industries || []).join(' ').toLowerCase();
+        if (name === t || slug === t) return 1000;
+        if (name.indexOf(t) === 0 || slug.indexOf(t) === 0) return 820;
+        if (name.indexOf(t) !== -1) return 650;
+        if (longName.indexOf(t) === 0 || longZh.indexOf(t) === 0) return 520;
+        if (longName.indexOf(t) !== -1 || longZh.indexOf(t) !== -1) return 400;
+        if (merged.indexOf(t) !== -1 || inds.indexOf(t) !== -1) return 260;
+        if (about.indexOf(t) !== -1) return 140;
+        return 0;
+      }
+
+      var backdrop = document.getElementById('cmd-backdrop');
+      var dialogEl = document.getElementById('cmd-dialog');
+      var openBtn = document.getElementById('open-cmd');
+      var closeBtn = document.getElementById('cmd-close');
+      var cmdInput = document.getElementById('cmd-input');
+      var cmdCatsEl = document.getElementById('cmd-cats');
+      var cmdResultsEl = document.getElementById('cmd-results');
+      var cmdCountEl = document.getElementById('cmd-count');
+      var cmdState = { cat: 'all', q: '', activeIdx: 0, items: [] };
+      var featuredSlugs = ['cdsb-4', 'issb-2021', 'tcfd-3', 'sasb-6', 'iirc-2', 'gri-5', 'cdp-21', 'efrag-2001', 'msci-9', 'sbti-29'];
+
+      function renderCmdCats() {
+        var html = '<button type="button" class="cmd-cat-chip' + (cmdState.cat === 'all' ? ' is-active' : '') + '" data-ccat="all">全部</button>';
+        cats.forEach(function (c) {
+          html += '<button type="button" class="cmd-cat-chip' + (cmdState.cat === c.id ? ' is-active' : '') + '" data-ccat="' + esc(c.id) + '">' + esc(c.name) + '</button>';
+        });
+        cmdCatsEl.innerHTML = html;
+      }
+
+      function renderCmdResults() {
+        var q = cmdState.q.trim();
+        var scored = [];
+        insts.forEach(function (item) {
+          if (cmdState.cat !== 'all' && item.categoryId !== cmdState.cat) return;
+          var sc = scoreInst(item, q);
+          if (sc > 0) scored.push({ inst: item, score: sc });
+        });
+        if (q) {
+          scored.sort(function (a, b) { return b.score - a.score; });
+        } else if (cmdState.cat === 'all') {
+          scored.sort(function (a, b) {
+            var ai = featuredSlugs.indexOf(a.inst.slug);
+            var bi = featuredSlugs.indexOf(b.inst.slug);
+            if (ai !== -1 && bi !== -1) return ai - bi;
+            if (ai !== -1) return -1;
+            if (bi !== -1) return 1;
+            return a.inst.name.localeCompare(b.inst.name);
+          });
+        }
+        var list = scored.map(function (x) { return x.inst; });
+        cmdState.items = list;
+        if (cmdState.activeIdx >= list.length) cmdState.activeIdx = 0;
+        cmdCountEl.textContent = list.length + ' 家机构';
+
+        if (!list.length) {
+          cmdResultsEl.innerHTML = '<li class="cmd-empty" role="status">' +
+            '<p class="cmd-empty-title">未找到匹配的机构</p>' +
+            '<p class="cmd-empty-hint">请尝试其他缩写或中文关键词，或清空当前搜索条件重新浏览全部 ' + insts.length + ' 家机构。</p>' +
+            '<button type="button" class="btn cmd-empty-reset" data-cmd-reset>清空搜索条件</button>' +
+          '</li>';
+          return;
+        }
+
+        var html = [];
+        if (!q && cmdState.cat === 'all') {
+          html.push('<li class="cmd-group-label" role="presentation">代表机构与整合案例（共 ' + insts.length + ' 家）</li>');
+        }
+        list.forEach(function (item, idx) {
+          var c = catMap[item.categoryId] || { name: '国际机构', accent: '#115e3b' };
+          var st = statusInfo(item);
+          var isCur = item.slug === DATA.currentSlug;
+          var isHi = idx === cmdState.activeIdx;
+          html.push('<li role="option" aria-selected="' + (isHi ? 'true' : 'false') + '">' +
+            '<button type="button" class="cmd-option' + (isHi ? ' is-highlighted' : '') + '" data-cmd-slug="' + esc(item.slug) + '">' +
+              '<span class="cmd-option-main">' +
+                '<span class="cmd-option-title"><span class="cmd-dot" style="background:' + esc(c.accent) + '"></span>' + highlight(item.name, q) + (isCur ? '<span class="cmd-current-tag">当前</span>' : '') + '</span>' +
+                '<span class="cmd-option-sub">' + highlight(item.longName || item.aboutZh || '', q) + '</span>' +
+              '</span>' +
+              '<span class="cmd-option-meta">' +
+                (item.status !== 'active' ? '<span class="status-badge ' + esc(st.cls) + '">' + esc(st.text) + '</span>' : '<span class="tag-pill">' + esc(c.name) + '</span>') +
+              '</span>' +
+            '</button></li>');
+        });
+        cmdResultsEl.innerHTML = html.join('');
+      }
+
+      function goTo(slug) {
+        window.location.href = BASE + '/institutions/' + encodeURIComponent(slug) + '/';
+      }
+      function openCmd() {
+        backdrop.hidden = false;
+        cmdState.activeIdx = 0;
+        renderCmdCats();
+        renderCmdResults();
+        cmdInput.focus();
+      }
+      function closeCmd() {
+        backdrop.hidden = true;
+        if (openBtn) openBtn.focus();
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openCmd);
+      closeBtn.addEventListener('click', closeCmd);
+      backdrop.addEventListener('click', function (e) { if (e.target === backdrop) closeCmd(); });
+      cmdInput.addEventListener('input', function () {
+        cmdState.q = cmdInput.value;
+        cmdState.activeIdx = 0;
+        renderCmdResults();
+      });
+      cmdCatsEl.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-ccat]');
+        if (!btn) return;
+        cmdState.cat = btn.getAttribute('data-ccat');
+        cmdState.activeIdx = 0;
+        renderCmdCats();
+        renderCmdResults();
+      });
+      cmdResultsEl.addEventListener('click', function (e) {
+        if (e.target.closest('[data-cmd-reset]')) {
+          cmdState.q = '';
+          cmdState.cat = 'all';
+          cmdState.activeIdx = 0;
+          cmdInput.value = '';
+          renderCmdCats();
+          renderCmdResults();
+          cmdInput.focus();
+          return;
+        }
+        var btn = e.target.closest('[data-cmd-slug]');
+        if (btn) goTo(btn.getAttribute('data-cmd-slug'));
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          if (backdrop.hidden) openCmd(); else closeCmd();
+          return;
+        }
+        if (!backdrop.hidden) {
+          if (e.key === 'Escape') { e.preventDefault(); closeCmd(); return; }
+          if (e.key === 'ArrowDown' && cmdState.items.length) {
+            e.preventDefault();
+            cmdState.activeIdx = (cmdState.activeIdx + 1) % cmdState.items.length;
+            renderCmdResults();
+            var hiD = cmdResultsEl.querySelector('.cmd-option.is-highlighted');
+            if (hiD) hiD.scrollIntoView({ block: 'nearest' });
+            return;
+          }
+          if (e.key === 'ArrowUp' && cmdState.items.length) {
+            e.preventDefault();
+            cmdState.activeIdx = (cmdState.activeIdx - 1 + cmdState.items.length) % cmdState.items.length;
+            renderCmdResults();
+            var hiU = cmdResultsEl.querySelector('.cmd-option.is-highlighted');
+            if (hiU) hiU.scrollIntoView({ block: 'nearest' });
+            return;
+          }
+          if (e.key === 'Enter' && cmdState.items.length) {
+            e.preventDefault();
+            var t = cmdState.items[cmdState.activeIdx];
+            if (t) goTo(t.slug);
+            return;
+          }
+          if (e.key === 'Tab') {
+            var focusables = Array.prototype.slice.call(dialogEl.querySelectorAll('button:not([disabled]), input:not([disabled])'));
+            if (focusables.length) {
+              var first = focusables[0], last = focusables[focusables.length - 1];
+              if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+              else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+            }
+          }
+          return;
+        }
+        var tag = document.activeElement && document.activeElement.tagName;
+        if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') {
+          e.preventDefault();
+          openCmd();
+        }
+      });
+
+      var tipEl = document.getElementById('hover-tip');
+      var tipActiveTarget = null;
+      function showTip(target) {
+        if (!tipEl || !target) return;
+        var tTitle = target.getAttribute('data-tip-title') || '';
+        var tSub = target.getAttribute('data-tip-sub') || '';
+        var tBody = target.getAttribute('data-tip-body') || '';
+        if (!tTitle && !tBody) return;
+        tipActiveTarget = target;
+        tipEl.innerHTML = (tTitle ? '<span class="hover-tip-title">' + esc(tTitle) + '</span>' : '') +
+          (tSub ? '<span class="hover-tip-sub">' + esc(tSub) + '</span>' : '') +
+          (tBody ? '<span class="hover-tip-body">' + esc(tBody) + '</span>' : '');
+        tipEl.hidden = false;
+        var r = target.getBoundingClientRect();
+        var tr = tipEl.getBoundingClientRect();
+        var left = Math.max(12, Math.min(r.left, window.innerWidth - tr.width - 12));
+        var top = (r.bottom + 8 + tr.height <= window.innerHeight - 12) ? (r.bottom + 8) : Math.max(12, r.top - tr.height - 8);
+        tipEl.style.left = Math.round(left) + 'px';
+        tipEl.style.top = Math.round(top) + 'px';
+      }
+      function hideTip() {
+        if (!tipEl) return;
+        tipEl.hidden = true;
+        tipActiveTarget = null;
+      }
+      document.addEventListener('pointerover', function (e) {
+        if (e.pointerType === 'touch') return;
+        var t = e.target.closest('[data-tip-title]');
+        if (t && t !== tipActiveTarget) showTip(t);
+      });
+      document.addEventListener('pointerout', function (e) {
+        if (!tipActiveTarget) return;
+        var to = e.relatedTarget;
+        if (!to || !tipActiveTarget.contains(to)) hideTip();
+      });
+      document.addEventListener('focusin', function (e) {
+        var t = e.target.closest('[data-tip-title]');
+        if (t) showTip(t);
+      });
+      document.addEventListener('focusout', hideTip);
+      window.addEventListener('scroll', hideTip, { passive: true });
+    })();
+  </script>
 </BaseLayout>
-
-<style>
-  .detail-wrap {
-    padding-top: 18px;
-    max-width: 920px;
-  }
-
-  .breadcrumb {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 12.5px;
-    color: var(--ink-faint);
-    margin-bottom: 12px;
-    flex-wrap: wrap;
-  }
-  .breadcrumb a:hover {
-    color: var(--brand);
-    text-decoration: underline;
-  }
-
-  .detail-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-md);
-    padding: 24px;
-    box-shadow: var(--shadow-card);
-  }
-
-  .detail-head {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-    padding-bottom: 16px;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .role-badge {
-    display: inline-block;
-    padding: 2px 8px;
-    border-radius: 4px;
-    background: var(--brand-soft);
-    color: var(--brand);
-    font-size: 12px;
-    font-weight: 600;
-    margin-bottom: 8px;
-  }
-
-  h1 {
-    margin: 0;
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-
-  .long-name {
-    margin: 6px 0 0;
-    color: var(--ink-muted);
-    font-size: 14px;
-  }
-
-  .detail-cta {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    padding: 8px 14px;
-    border-radius: var(--radius-sm);
-    font-size: 13px;
-    font-weight: 600;
-  }
-
-  .btn-primary {
-    background: var(--brand);
-    color: #fff;
-  }
-  .btn-primary:hover {
-    background: #166534;
-  }
-
-  .btn-secondary {
-    background: var(--surface-soft);
-    color: var(--ink);
-    border: 1px solid var(--line-strong);
-  }
-  .btn-secondary:hover {
-    background: var(--line);
-  }
-
-  .about {
-    margin: 18px 0 20px;
-    font-size: 14.5px;
-    line-height: 1.7;
-    color: var(--ink);
-  }
-
-  .facts {
-    margin: 0;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .facts > div {
-    background: var(--bg);
-    border: 1px solid var(--line);
-    border-radius: var(--radius-sm);
-    padding: 10px 12px;
-  }
-
-  .facts .full-row {
-    grid-column: 1 / -1;
-  }
-
-  dt {
-    font-size: 11.5px;
-    color: var(--ink-faint);
-    margin-bottom: 3px;
-  }
-
-  dd {
-    margin: 0;
-    font-size: 13.5px;
-    color: var(--ink);
-    word-break: break-word;
-  }
-
-  dd a {
-    color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-  }
-
-  .back-row {
-    margin-top: 22px;
-    padding-top: 16px;
-    border-top: 1px solid var(--line);
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
-    font-size: 13px;
-    color: var(--accent);
-  }
-  .back-row a:hover {
-    text-decoration: underline;
-  }
-
-  @media (max-width: 600px) {
-    .detail-card {
-      padding: 16px;
-    }
-    .facts {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>

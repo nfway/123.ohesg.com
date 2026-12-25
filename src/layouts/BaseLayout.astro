@@ -1,9 +1,8 @@
 ---
+import '../styles/main.css';
 import {
   ANALYTICS,
   SITE_DESCRIPTION,
-  SITE_SHORT_TITLE,
-  SITE_SUBTITLE,
   SITE_TITLE,
   absUrl,
   u,
@@ -13,14 +12,16 @@ interface Props {
   title?: string;
   description?: string;
   canonicalPath?: string;
-  activeTab?: 'directory' | 'institutions';
+  activeNav?: 'directory' | 'atlas' | 'institutions' | 'detail';
+  showHomeCmd?: boolean;
 }
 
 const {
   title = SITE_TITLE,
   description = SITE_DESCRIPTION,
   canonicalPath = '/',
-  activeTab = 'directory',
+  activeNav = 'directory',
+  showHomeCmd = false,
 } = Astro.props;
 
 const canonicalUrl = absUrl(canonicalPath);
@@ -31,7 +32,7 @@ const isProd = import.meta.env.PROD;
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
@@ -84,265 +85,115 @@ const isProd = import.meta.env.PROD;
         ></script>
       </>
     )}
-    <style is:global>
-      :root {
-        --bg: #f6f8f7;
-        --surface: #ffffff;
-        --surface-soft: #eef3f0;
-        --ink: #0f172a;
-        --ink-muted: #475569;
-        --ink-faint: #64748b;
-        --line: #e2e8f0;
-        --line-strong: #cbd5e1;
-        --brand: #14532d;
-        --brand-soft: #dcfce7;
-        --accent: #0f766e;
-        --accent-soft: #ccfbf1;
-        --amber: #b45309;
-        --amber-soft: #fef3c7;
-        --radius-sm: 6px;
-        --radius-md: 10px;
-        --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
-        --shadow-hover: 0 4px 12px rgba(15, 23, 42, 0.07);
-        --font-sans: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC',
-          system-ui, -apple-system, sans-serif;
-        --max-w: 1240px;
-      }
-
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html {
-        scroll-behavior: smooth;
-      }
-
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: var(--font-sans);
-        font-size: 14px;
-        line-height: 1.55;
-        -webkit-font-smoothing: antialiased;
-      }
-
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
-
-      a:focus-visible,
-      button:focus-visible,
-      input:focus-visible {
-        outline: 2px solid var(--accent);
-        outline-offset: 2px;
-      }
-
-      .skip-link {
-        position: absolute;
-        left: -9999px;
-        top: 0;
-        background: var(--brand);
-        color: #fff;
-        padding: 8px 14px;
-        z-index: 100;
-        border-radius: 0 0 6px 0;
-      }
-      .skip-link:focus {
-        left: 0;
-      }
-
-      .shell {
-        max-width: var(--max-w);
-        margin: 0 auto;
-        padding: 0 20px;
-      }
-
-      .site-header {
-        position: sticky;
-        top: 0;
-        z-index: 40;
-        background: rgba(255, 255, 255, 0.94);
-        backdrop-filter: blur(8px);
-        border-bottom: 1px solid var(--line);
-      }
-
-      .header-inner {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        height: 56px;
-      }
-
-      .brand {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        flex-shrink: 0;
-      }
-
-      .brand-mark {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 30px;
-        height: 30px;
-        border-radius: 8px;
-        background: var(--brand);
-        color: #fff;
-        font-weight: 700;
-        font-size: 12px;
-        letter-spacing: -0.03em;
-      }
-
-      .brand-text {
-        display: flex;
-        align-items: baseline;
-        gap: 8px;
-      }
-
-      .brand-title {
-        font-size: 16px;
-        font-weight: 700;
-        color: var(--ink);
-        letter-spacing: -0.015em;
-      }
-
-      .brand-sub {
-        font-size: 12px;
-        color: var(--ink-muted);
-      }
-
-      .top-nav {
-        display: flex;
-        align-items: center;
-        gap: 4px;
-        overflow-x: auto;
-        scrollbar-width: none;
-      }
-      .top-nav::-webkit-scrollbar {
-        display: none;
-      }
-
-      .top-nav a {
-        padding: 6px 11px;
-        border-radius: var(--radius-sm);
-        font-size: 13px;
-        font-weight: 500;
-        color: var(--ink-muted);
-        white-space: nowrap;
-        transition: background-color 0.15s ease, color 0.15s ease;
-      }
-
-      .top-nav a:hover {
-        background: var(--surface-soft);
-        color: var(--ink);
-      }
-
-      .top-nav a.is-active {
-        background: var(--brand-soft);
-        color: var(--brand);
-        font-weight: 600;
-      }
-
-      .site-footer {
-        margin-top: 48px;
-        border-top: 1px solid var(--line);
-        background: var(--surface);
-        padding: 24px 0;
-        color: var(--ink-faint);
-        font-size: 12px;
-      }
-
-      .footer-inner {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-      }
-
-      .footer-links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 16px;
-      }
-
-      .footer-links a:hover {
-        color: var(--brand);
-        text-decoration: underline;
-        text-underline-offset: 2px;
-      }
-
-      @media (max-width: 640px) {
-        .shell {
-          padding: 0 14px;
-        }
-        .brand-sub {
-          display: none;
-        }
-        .top-nav a {
-          padding: 6px 8px;
-          font-size: 12.5px;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        html {
-          scroll-behavior: auto;
-        }
-        *,
-        *::before,
-        *::after {
-          transition-duration: 0.01ms !important;
-        }
-      }
-    </style>
   </head>
   <body>
-    <a class="skip-link" href="#main">跳到主内容</a>
-    <header class="site-header">
-      <div class="shell header-inner">
+    <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+    <header class="topbar">
+      <div class="container topbar-inner">
         <a class="brand" href={u('/')}>
-          <span class="brand-mark" aria-hidden="true">123</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="9"></circle>
+              <polygon
+                points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"
+                fill="currentColor"
+                stroke="none"
+              ></polygon>
+            </svg>
+          </span>
           <span class="brand-text">
-            <span class="brand-title">{SITE_SHORT_TITLE}</span>
-            <span class="brand-sub">{SITE_SUBTITLE}</span>
+            <span class="brand-name">
+              <span class="brand-ohesg">ohESG</span>
+              <span class="brand-slash" aria-hidden="true">/</span>
+              <span class="brand-123">123</span>
+            </span>
+            <span class="brand-sub">ESG 中文网址导航与国际机构百科</span>
           </span>
         </a>
-        <nav class="top-nav" aria-label="主导航">
-          <a href={u('/')} class={activeTab === 'directory' ? 'is-active' : undefined}>网址导航</a>
-          <a
-            href={u('/institutions/')}
-            class={activeTab === 'institutions' ? 'is-active' : undefined}
-          >
-            机构百科
-          </a>
-          <a href="https://ohesg.com/tool/" target="_blank" rel="noopener">实践工具</a>
-          <a href="https://ohesg.com/" target="_blank" rel="noopener">ohESG 主站</a>
-        </nav>
+
+        <div class="topbar-right">
+          <nav class="topnav" aria-label="主导航">
+            <a
+              href={u('/#directory')}
+              class={activeNav === 'directory' ? 'is-active' : undefined}
+              aria-current={activeNav === 'directory' ? 'page' : undefined}
+            >
+              官方导航
+            </a>
+            <a
+              href={u('/#relations-atlas')}
+              class={activeNav === 'atlas' ? 'is-active' : undefined}
+            >
+              生态图谱
+            </a>
+            <a
+              href={activeNav === 'directory' ? '#institutions' : u('/institutions/')}
+              class={activeNav === 'institutions' || activeNav === 'detail' ? 'is-active' : undefined}
+              aria-current={activeNav === 'institutions' ? 'page' : undefined}
+            >
+              机构百科
+            </a>
+            <a href="https://ohesg.com/" target="_blank" rel="noopener noreferrer">
+              ohESG 主站
+            </a>
+          </nav>
+
+          {showHomeCmd && (
+            <button
+              type="button"
+              class="topbar-cmd"
+              id="open-home-cmd"
+              aria-haspopup="dialog"
+              aria-controls="cmd-dialog"
+              aria-label="打开全站速查"
+            >
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <span class="topbar-cmd-text">全站速查</span>
+              <kbd class="kbd">⌘K</kbd>
+            </button>
+          )}
+        </div>
       </div>
     </header>
 
-    <main id="main">
-      <slot />
-    </main>
+    <slot />
 
     <footer class="site-footer">
-      <div class="shell footer-inner">
-        <span>非官方机构产品，商标与内容归各权利人所有 · 由 ohESG 整理维护（ohesg.com/123）</span>
+      <div class="container footer-inner">
+        <div>ohESG 123 · 中文 ESG 权威网址导航与国际机构百科（非官方机构产品，商标与内容归各权利人所有）</div>
         <div class="footer-links">
-          <a href={u('/')}>网址导航</a>
-          <a href={u('/institutions/')}>机构百科（103）</a>
-          <a href="https://ohesg.com/service/">纠错 / 收录建议</a>
+          <a href={u('/#directory')}>官方导航</a>
+          <a href={u('/#relations-atlas')}>生态图谱</a>
+          <a href={u('/institutions/')}>国际机构百科</a>
+          <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">纠错与收录</a>
           <a href={u('/sitemap.xml')}>Sitemap</a>
-          <a href={u('/llms.txt')}>llms.txt</a>
         </div>
       </div>
     </footer>
+
+    <div class="hover-tip" id="hover-tip" role="tooltip" hidden></div>
   </body>
 </html>

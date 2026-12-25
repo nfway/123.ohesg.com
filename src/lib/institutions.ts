@@ -1,5 +1,7 @@
 import rawInstitutions from '../data/institutions/institutions.json';
 import rawCategories from '../data/institutions/categories.json';
+import rawRelations from '../data/institutions/relations.json';
+import rawTimeline from '../data/institutions/timeline.json';
 
 export interface InstitutionCategory {
   id: string;
@@ -42,12 +44,100 @@ export interface Institution {
   industries?: string[];
 }
 
+export interface RelationNode {
+  id: string;
+  label: string;
+  kind: string;
+  year?: string;
+  via?: string;
+  note?: string;
+  scope?: string;
+  parent?: string;
+}
+
+export interface RelationGroup {
+  id: string;
+  title: string;
+  subtitle?: string;
+  kind: string;
+  summary: string;
+  nodes: RelationNode[];
+}
+
+export interface TimelineEvent {
+  year: string;
+  month?: string;
+  tag: string;
+  actor: string;
+  event: string;
+  summary: string;
+  linkChannel?: string;
+}
+
+function stripHtmlTags(text?: string): string {
+  if (!text) return '';
+  return text.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+}
+
 export const institutionCategories = rawCategories as InstitutionCategory[];
-export const institutions = rawInstitutions as Institution[];
+export const institutions: Institution[] = (rawInstitutions as Institution[]).map((item) => ({
+  ...item,
+  aboutZh: stripHtmlTags(item.aboutZh),
+}));
+export const relationGroups = ((rawRelations as { groups: RelationGroup[] }).groups ||
+  []) as RelationGroup[];
+export const timelineEvents = rawTimeline as TimelineEvent[];
 
 const categoryById = new Map<string, InstitutionCategory>(
   institutionCategories.map((c) => [c.id, c])
 );
+
+const institutionBySlug = new Map<string, Institution>(
+  institutions.map((item) => [item.slug, item])
+);
+
+const institutionByKey = new Map<string, Institution>();
+for (const item of institutions) {
+  institutionByKey.set(item.name.toLowerCase(), item);
+  institutionByKey.set(item.slug.toLowerCase(), item);
+  const prefix = item.slug.split('-')[0].toLowerCase();
+  if (!institutionByKey.has(prefix)) {
+    institutionByKey.set(prefix, item);
+  }
+}
+
+export const RELATION_NODE_SLUG_MAP: Record<string, string> = {
+  issb: 'issb-2021',
+  esrs: 'esrs-2026',
+  efrag: 'efrag-2001',
+  cdsb: 'cdsb-4',
+  tcfd: 'tcfd-3',
+  sasb: 'sasb-6',
+  iirc: 'iirc-2',
+  cdp: 'cdp-21',
+  msci: 'msci-9',
+  sbti: 'sbti-29',
+  'sbti-flag': 'sbti-flag-2022',
+  tnfd: 'tnfd-2021',
+  tpt: 'tpt-2022',
+  gfanz: 'gfanz-2021',
+  nzba: 'nzba-2021',
+  pcaf: 'pcaf-2015',
+  slbp: 'icma-slbp-2020',
+  ctb: 'icma-ctb-2025',
+  cbs: 'cbs-v43-2025',
+  'cbi-res': 'cbi-resilience-2025',
+};
+
+export function resolveRelationNodeSlug(node: Pick<RelationNode, 'id' | 'label'>): string | null {
+  if (!node) return null;
+  const mapped = RELATION_NODE_SLUG_MAP[node.id];
+  if (mapped && institutionBySlug.has(mapped)) return mapped;
+  const hit =
+    institutionByKey.get((node.id || '').toLowerCase()) ||
+    institutionByKey.get((node.label || '').toLowerCase());
+  return hit ? hit.slug : null;
+}
 
 export function getInstitutionCategory(id: string): InstitutionCategory | undefined {
   return categoryById.get(id);
@@ -60,12 +150,96 @@ export function getInstitutionsByCategory(categoryId: string): Institution[] {
 }
 
 export function getInstitutionBySlug(slug: string): Institution | undefined {
-  return institutions.find((item) => item.slug === slug);
+  return institutionBySlug.get(slug);
+}
+
+export function getInstitutionStatusInfo(inst: Institution): {
+  cls: string;
+  label: string;
+  isChanged: boolean;
+} {
+  if (inst.status === 'merged-into') {
+    const target = inst.mergedInto || '相关体系';
+    const year = inst.mergedYear ? `（${inst.mergedYear}）` : '';
+    return {
+      cls: 'status-badge--merged',
+      label: `已并入 ${target}${year}`,
+      isChanged: true,
+    };
+  }
+  if (inst.status === 'task-transferred') {
+    const target = inst.mergedInto || '相关体系';
+    const year = inst.mergedYear ? `（${inst.mergedYear}）` : '';
+    return {
+      cls: 'status-badge--transferred',
+      label: `职能已移交${target ? ` ${target}` : ''}${year}`,
+      isChanged: true,
+    };
+  }
+  return {
+    cls: 'status-badge--active',
+    label: '活跃运作中',
+    isChanged: false,
+  };
 }
 
 export function formatInstitutionCnLink(cnLink?: string): string | null {
   if (!cnLink) return null;
   if (/^https?:\/\//i.test(cnLink)) return cnLink;
-  if (cnLink.startsWith('/')) return `https://ohesg.com${cnLink}`;
-  return `https://ohesg.com/tool/${cnLink.replace(/^\.\//, '')}`;
+  return `https://ohesg.com/tool${cnLink.startsWith('/') ? cnLink : `/${cnLink}`}`;
+}
+
+export function getDistinctSubtitle(inst: Institution): string {
+  const longZh = (inst.longNameZh || '').trim();
+  const longEn = (inst.longName || '').trim();
+  if (longZh && longEn && longEn.toLowerCase() !== inst.name.trim().toLowerCase()) {
+    return `${longEn} · ${longZh}`;
+  }
+  if (longZh) return longZh;
+  if (longEn && longEn.toLowerCase() !== inst.name.trim().toLowerCase()) return longEn;
+  return '';
+}
+
+export function findRelationGroupForInstitution(inst: Institution): RelationGroup | null {
+  const slugPrefix = inst.slug.split('-')[0].toLowerCase();
+  const nameKey = inst.name.toLowerCase();
+  for (const group of relationGroups) {
+    for (const node of group.nodes || []) {
+      const resolved = resolveRelationNodeSlug(node);
+      if (
+        resolved === inst.slug ||
+        (node.id || '').toLowerCase() === slugPrefix ||
+        (node.label || '').toLowerCase() === nameKey
+      ) {
+        return group;
+      }
+    }
+  }
+  if (inst.slug === 'ifrs-foundation-2001' || inst.slug === 'ifrs-s1-2023' || inst.slug === 'ifrs-s2-2023') {
+    return relationGroups.find((g) => g.id === 'ifrs-consolidation') || null;
+  }
+  return null;
+}
+
+export function getRelationKindLabel(kind: string): string {
+  const map: Record<string, string> = {
+    absorbed: '并入',
+    transferred: '移交',
+    aligned: '协作接入',
+    hub: '核心吸纳方',
+    system: '核心体系',
+    'principles-maker': '原则制定方',
+    principle: '原则集',
+    certifier: '认证方',
+    standard: '认证标准',
+    umbrella: '伞形联盟',
+    sub: '成员联盟',
+    'sub-weak': '退出/调整',
+    method: '核算方法学',
+    'new-track': '新兴议题',
+    certification: '认证体系',
+    member: '成员联盟',
+    track: '新兴议题',
+  };
+  return map[kind] || '关联节点';
 }
