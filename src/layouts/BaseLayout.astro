@@ -131,17 +131,17 @@ const isProd = import.meta.env.PROD;
               ESG导航
             </a>
             <a
-              href={u('/#relations-atlas')}
-              class={activeNav === 'atlas' ? 'is-active' : undefined}
-            >
-              生态图谱
-            </a>
-            <a
               href={activeNav === 'directory' ? '#institutions' : u('/institutions/')}
               class={activeNav === 'institutions' || activeNav === 'detail' ? 'is-active' : undefined}
               aria-current={activeNav === 'institutions' ? 'page' : undefined}
             >
               机构百科
+            </a>
+            <a
+              href={u('/#relations-atlas')}
+              class={activeNav === 'atlas' ? 'is-active' : undefined}
+            >
+              生态图谱
             </a>
             <a href={u('/tools/typeset/')}>一键排版</a>
             <a href={u('/tools/wechat/')}>公众号排版</a>
@@ -188,8 +188,8 @@ const isProd = import.meta.env.PROD;
         <div>ohESG 123 · 中文 ESG网址导航与国际机构百科（非官方机构产品，商标与内容归各权利人所有）</div>
         <div class="footer-links">
           <a href={u('/#directory')}>ESG导航</a>
-          <a href={u('/#relations-atlas')}>生态图谱</a>
           <a href={u('/institutions/')}>国际机构百科</a>
+          <a href={u('/#relations-atlas')}>生态图谱</a>
           <a href={u('/tools/typeset/')}>一键排版</a>
           <a href={u('/tools/wechat/')}>公众号排版</a>
           <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">纠错与收录</a>

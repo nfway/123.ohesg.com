@@ -309,7 +309,7 @@ mark.hl {
 
 /* ---------------- Homepage Hero ---------------- */
 .hero {
-  padding: var(--space-6) 0 var(--space-5);
+  padding: 20px 0 16px;
   border-bottom: 1px solid var(--line);
   background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
 }
@@ -319,16 +319,16 @@ mark.hl {
   justify-content: space-between;
   gap: var(--space-5);
   flex-wrap: wrap;
-  margin-bottom: var(--space-4);
+  margin-bottom: 12px;
 }
 .hero-copy {
   flex: 1 1 520px;
   min-width: 0;
 }
 .hero h1 {
-  margin: 0 0 8px;
+  margin: 0 0 4px;
   font-family: var(--font-display);
-  font-size: clamp(26px, 3vw, 34px);
+  font-size: clamp(24px, 2.8vw, 31px);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.02em;
@@ -373,7 +373,7 @@ mark.hl {
   background: var(--surface);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
-  padding: var(--space-3);
+  padding: 10px 12px;
 }
 .search-row {
   display: flex;
@@ -539,6 +539,46 @@ mark.hl {
   white-space: nowrap;
 }
 .jump-inst-pill:hover { background: var(--brand); color: #ffffff; }
+
+/* Search Focus Mode */
+main.is-searching .workspace-strip,
+main.is-searching .quick-chips,
+main.is-searching .cat-rail {
+  display: none;
+}
+main.is-searching .search-subrow {
+  margin-top: 6px;
+  padding-top: 6px;
+}
+main.is-searching .main-shell {
+  grid-template-columns: minmax(0, 1fr);
+  padding-top: var(--space-4);
+}
+main.is-searching .content-col {
+  gap: var(--space-5);
+}
+main.is-searching .dir-section-head {
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+.inst-filter-toggle {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color var(--dur) var(--ease-out), background var(--dur) var(--ease-out), color var(--dur) var(--ease-out);
+}
+.inst-filter-toggle:hover,
+.inst-filter-toggle.is-open {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand-ink);
+}
 
 /* ---------------- Compact Utility Strip (Pins + Recent) ---------------- */
 .workspace-strip {
@@ -1992,6 +2032,7 @@ a.related-card:hover .related-card-name { color: var(--brand); }
   .cmd-close-esc { display: none; }
   .cmd-close-zh { display: inline; font-family: var(--font-sans); }
   .cmd-hints { display: none; }
+  .inst-filter-toggle { min-height: 44px; }
 }
 
 @media (max-width: 420px) {

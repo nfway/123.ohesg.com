@@ -147,7 +147,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         url: 'https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=zh',
         region: 'cn',
         tags: ['港股', '报告下载'],
-        synonyms: '港交所 披露易 hkexnews esg报告 年报',
+        synonyms: '香港 香港交易所 港交所 披露易 hkexnews esg报告 年报',
         pinnedDefault: true,
         ohesgLink: {
           label: '披露专题',
@@ -163,7 +163,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         url: 'https://www.hkex.com.hk/Listing/Sustainability?sc_lang=zh-HK',
         region: 'cn',
         tags: ['港股', '气候披露'],
-        synonyms: '港交所 esg academy 守则 气候披露 hkex',
+        synonyms: '香港 港交所 esg academy 守则 气候披露 hkex',
         institutionSlug: 'hkex-104',
       },
       {

@@ -244,15 +244,15 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
           ))}
           <li class="cat-rail-divider" role="separator"></li>
           <li>
-            <a class="cat-rail-link" href="#relations-atlas">
-              <span>生态关系图谱</span>
-              <span class="cat-rail-count">{relationGroups.length}</span>
-            </a>
-          </li>
-          <li>
             <a class="cat-rail-link" href="#institutions">
               <span>国际机构百科</span>
               <span class="cat-rail-count">{institutions.length}</span>
+            </a>
+          </li>
+          <li>
+            <a class="cat-rail-link" href="#relations-atlas">
+              <span>生态关系图谱</span>
+              <span class="cat-rail-count">{relationGroups.length}</span>
             </a>
           </li>
           <li>
@@ -334,9 +334,113 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         </div>
 
         <div id="directory-empty" class="empty-box" hidden>
-          <p>当前筛选条件下未找到匹配的官方入口。</p>
+          <p id="directory-empty-text">当前筛选条件下未找到匹配的官方入口。</p>
           <button type="button" class="btn" id="reset-all-filters">重置搜索与地区筛选</button>
         </div>
+
+        <section class="inst-section" id="institutions" aria-labelledby="inst-section-title">
+          <div class="dir-section-head">
+            <h2 class="dir-section-title" id="inst-section-title">
+              国际 ESG 机构百科
+              <span class="dir-section-count" id="inst-total-badge">{institutions.length}</span>
+            </h2>
+            <p class="dir-section-desc" id="inst-section-desc">按五大生态角色与存续状态筛选，点击进入完整机构档案与整合脉络</p>
+            <button
+              type="button"
+              class="inst-filter-toggle"
+              id="inst-filter-toggle"
+              hidden
+              aria-expanded="false"
+              aria-controls="inst-controls"
+            >
+              按角色/状态筛选
+            </button>
+          </div>
+
+          <div class="inst-controls" id="inst-controls">
+            <div class="pill-row" id="inst-cat-pills" role="group" aria-label="按机构分类筛选">
+              <span class="pill-row-label">机构角色：</span>
+              <button type="button" class="filter-pill is-active" data-icat="all" aria-pressed="true">
+                全部角色（{institutions.length}）
+              </button>
+              {institutionCategories.map((c) => (
+                <button type="button" class="filter-pill" data-icat={c.id} aria-pressed="false">
+                  <span class="pill-dot" style={`background:${c.accent}`} aria-hidden="true"></span>
+                  {c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）
+                </button>
+              ))}
+            </div>
+            <div class="pill-row" id="inst-status-pills" role="group" aria-label="按存续状态筛选">
+              <span class="pill-row-label">存续状态：</span>
+              <button type="button" class="filter-pill is-active" data-status="all" aria-pressed="true">
+                全部状态
+              </button>
+              <button type="button" class="filter-pill" data-status="active" aria-pressed="false">
+                活跃运作中
+              </button>
+              <button type="button" class="filter-pill" data-status="consolidated" aria-pressed="false">
+                已并入 / 职能已移交
+              </button>
+            </div>
+            <div class="inst-toolbar-meta">
+              <span id="inst-visible-count" aria-live="polite">
+                当前显示 {initialInstitutions.length} / 共匹配 {institutions.length} 家机构
+              </span>
+              <span>点击任意机构卡片进入详情档案</span>
+            </div>
+          </div>
+
+          <div class="inst-grid" id="inst-grid">
+            {initialInstitutions.map((inst) => {
+              const cat = getInstitutionCategory(inst.categoryId) || {
+                name: '国际机构',
+                accent: '#115e3b',
+                containerColor: '#e2f2e9',
+                onContainerColor: '#093a23',
+              };
+              const status = getInstitutionStatusInfo(inst);
+              const tipTitle = inst.name + (inst.established ? `（${inst.established}）` : '');
+              const tipSub = inst.longName || cat.name;
+              const tipBody = inst.aboutZh || '';
+              return (
+                <a
+                  class="inst-card"
+                  href={u(`/institutions/${inst.slug}/`)}
+                  data-track-inst={inst.slug}
+                  title={buildNativeTip(tipTitle, tipSub, tipBody)}
+                  data-tip-title={tipTitle}
+                  data-tip-sub={tipSub}
+                  data-tip-body={tipBody}
+                >
+                  <div class="inst-card-head">
+                    <span class="cat-pill" style={`background:${cat.containerColor};color:${cat.onContainerColor}`}>
+                      {cat.name}
+                    </span>
+                    <span class={`status-badge ${status.cls}`}>{status.label}</span>
+                  </div>
+                  <h3 class="inst-card-name">{inst.name}</h3>
+                  <p class="inst-card-about">{inst.aboutZh || ''}</p>
+                  <div class="inst-card-foot">
+                    <span class="esg-mini" aria-label="ESG 覆盖维度">
+                      <span class={`esg-letter${inst.e ? ' is-on' : ''}`}>E</span>
+                      <span class={`esg-letter${inst.s ? ' is-on' : ''}`}>S</span>
+                      <span class={`esg-letter${inst.g ? ' is-on' : ''}`}>G</span>
+                      {inst.established && <span style="margin-left:4px">· {inst.established}</span>}
+                    </span>
+                    <span class="inst-card-cta">查看档案 →</span>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
+          <div id="inst-empty" class="empty-box" hidden>
+            <p>未找到匹配的国际机构。请调整关键词，或切换机构分类与存续状态筛选。</p>
+            <button type="button" class="btn" id="reset-inst-filters" hidden>清除角色与状态筛选</button>
+          </div>
+          <div class="show-more-wrap" id="inst-more-wrap" hidden={institutions.length <= 12}>
+            <button type="button" class="btn" id="inst-show-more">展开全部 {institutions.length} 家机构</button>
+          </div>
+        </section>
 
         <section class="atlas-section" id="relations-atlas" aria-labelledby="atlas-title">
           <div class="atlas-head">
@@ -481,99 +585,6 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             })()}
           </div>
         </section>
-
-        <section class="inst-section" id="institutions" aria-labelledby="inst-section-title">
-          <div class="dir-section-head">
-            <h2 class="dir-section-title" id="inst-section-title">
-              国际 ESG 机构百科
-              <span class="dir-section-count" id="inst-total-badge">{institutions.length}</span>
-            </h2>
-            <p class="dir-section-desc">按五大生态角色与存续状态筛选，点击进入完整机构档案与整合脉络</p>
-          </div>
-
-          <div class="inst-controls">
-            <div class="pill-row" id="inst-cat-pills" role="group" aria-label="按机构分类筛选">
-              <span class="pill-row-label">机构角色：</span>
-              <button type="button" class="filter-pill is-active" data-icat="all" aria-pressed="true">
-                全部角色（{institutions.length}）
-              </button>
-              {institutionCategories.map((c) => (
-                <button type="button" class="filter-pill" data-icat={c.id} aria-pressed="false">
-                  <span class="pill-dot" style={`background:${c.accent}`} aria-hidden="true"></span>
-                  {c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）
-                </button>
-              ))}
-            </div>
-            <div class="pill-row" id="inst-status-pills" role="group" aria-label="按存续状态筛选">
-              <span class="pill-row-label">存续状态：</span>
-              <button type="button" class="filter-pill is-active" data-status="all" aria-pressed="true">
-                全部状态
-              </button>
-              <button type="button" class="filter-pill" data-status="active" aria-pressed="false">
-                活跃运作中
-              </button>
-              <button type="button" class="filter-pill" data-status="consolidated" aria-pressed="false">
-                已并入 / 职能已移交
-              </button>
-            </div>
-            <div class="inst-toolbar-meta">
-              <span id="inst-visible-count" aria-live="polite">
-                当前显示 {initialInstitutions.length} / 共匹配 {institutions.length} 家机构
-              </span>
-              <span>点击任意机构卡片进入详情档案</span>
-            </div>
-          </div>
-
-          <div class="inst-grid" id="inst-grid">
-            {initialInstitutions.map((inst) => {
-              const cat = getInstitutionCategory(inst.categoryId) || {
-                name: '国际机构',
-                accent: '#115e3b',
-                containerColor: '#e2f2e9',
-                onContainerColor: '#093a23',
-              };
-              const status = getInstitutionStatusInfo(inst);
-              const tipTitle = inst.name + (inst.established ? `（${inst.established}）` : '');
-              const tipSub = inst.longName || cat.name;
-              const tipBody = inst.aboutZh || '';
-              return (
-                <a
-                  class="inst-card"
-                  href={u(`/institutions/${inst.slug}/`)}
-                  data-track-inst={inst.slug}
-                  title={buildNativeTip(tipTitle, tipSub, tipBody)}
-                  data-tip-title={tipTitle}
-                  data-tip-sub={tipSub}
-                  data-tip-body={tipBody}
-                >
-                  <div class="inst-card-head">
-                    <span class="cat-pill" style={`background:${cat.containerColor};color:${cat.onContainerColor}`}>
-                      {cat.name}
-                    </span>
-                    <span class={`status-badge ${status.cls}`}>{status.label}</span>
-                  </div>
-                  <h3 class="inst-card-name">{inst.name}</h3>
-                  <p class="inst-card-about">{inst.aboutZh || ''}</p>
-                  <div class="inst-card-foot">
-                    <span class="esg-mini" aria-label="ESG 覆盖维度">
-                      <span class={`esg-letter${inst.e ? ' is-on' : ''}`}>E</span>
-                      <span class={`esg-letter${inst.s ? ' is-on' : ''}`}>S</span>
-                      <span class={`esg-letter${inst.g ? ' is-on' : ''}`}>G</span>
-                      {inst.established && <span style="margin-left:4px">· {inst.established}</span>}
-                    </span>
-                    <span class="inst-card-cta">查看档案 →</span>
-                  </div>
-                </a>
-              );
-            })}
-          </div>
-          <div id="inst-empty" class="empty-box" hidden>
-            <p>未找到匹配的国际机构。请调整关键词，或切换机构分类与存续状态筛选。</p>
-          </div>
-          <div class="show-more-wrap" id="inst-more-wrap" hidden={institutions.length <= 12}>
-            <button type="button" class="btn" id="inst-show-more">展开全部 {institutions.length} 家机构</button>
-          </div>
-        </section>
       </div>
     </div>
   </main>
@@ -655,6 +666,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         instCat: 'all',
         instStatus: 'all',
         instExpanded: false,
+        instFiltersOpen: false,
         activeAtlas: '',
         pins: loadJson(PIN_KEY, []),
         hasCustomPins: savedPinsRaw !== null,
@@ -862,10 +874,40 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
           return '<li><a class="cat-rail-link" href="#cat-' + esc(cat.id) + '"><span>' + esc(cat.name) + '</span><span class="cat-rail-count">' + cnt + '</span></a></li>';
         }).join('');
         html += '<li class="cat-rail-divider" role="separator"></li>';
-        html += '<li><a class="cat-rail-link" href="#relations-atlas"><span>生态关系图谱</span><span class="cat-rail-count">' + relGroups.length + '</span></a></li>';
         html += '<li><a class="cat-rail-link" href="#institutions"><span>国际机构百科</span><span class="cat-rail-count">' + insts.length + '</span></a></li>';
+        html += '<li><a class="cat-rail-link" href="#relations-atlas"><span>生态关系图谱</span><span class="cat-rail-count">' + relGroups.length + '</span></a></li>';
         html += '<li><a class="cat-rail-link" href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer"><span>纠错与收录</span><span class="cat-rail-count" aria-hidden="true">↗</span></a></li>';
         el.innerHTML = html;
+      }
+
+      function renderSiteCard(s, q, catName) {
+        var ext = isExternalUrl(s.url);
+        var pinned = state.pins.indexOf(s.id) !== -1;
+        var regLabel = regionLabels[s.region] || s.region;
+        var host = ext ? extractHost(s.url) : s.url;
+        var hostLabel = ext ? highlight(host, q) : '站内直达';
+        if (catName) hostLabel += ' · ' + esc(catName);
+        var sLabel = shortSiteName(s);
+        var tagsHtml = (s.tags || []).map(function (t) { return '<span class="tag-pill">' + highlight(t, q) + '</span>'; }).join('');
+        return '<article class="site-card">' +
+          '<div class="site-card-top">' +
+            '<a class="site-card-link site-title-link" href="' + esc(s.url) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' data-track-site="' + esc(s.id) + '"' + tipAttrs(s.name, host + ' · ' + regLabel, s.shortDesc) + '>' +
+              '<b class="site-monogram site-monogram--' + esc(s.region) + '" aria-hidden="true">' + esc(siteMonogram(s)) + '</b>' +
+              '<div class="site-title-block">' +
+                '<span class="site-name">' + highlight(sLabel, q) + '</span>' +
+                '<small class="site-host">' + hostLabel + '</small>' +
+              '</div>' +
+            '</a>' +
+            '<button type="button" class="pin-btn star-btn' + (pinned ? ' is-pinned' : '') + '" data-pin-id="' + esc(s.id) + '" aria-pressed="' + (pinned ? 'true' : 'false') + '" aria-label="' + (pinned ? '取消置顶 ' : '置顶 ') + esc(s.name) + '">' +
+              '<svg width="16" height="16" viewBox="0 0 24 24" fill="' + (pinned ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>' +
+            '</button>' +
+          '</div>' +
+          '<p class="site-desc">' + highlight(s.shortDesc, q) + '</p>' +
+          '<div class="site-foot">' +
+            '<div class="tag-row">' + tagsHtml + '</div>' +
+            '<span class="region-badge region-badge--' + esc(s.region) + '">' + esc(regLabel) + '</span>' +
+          '</div>' +
+        '</article>';
       }
 
       function renderDirectory() {
@@ -876,6 +918,48 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         var countsByCat = {};
         var html = '';
 
+        if (q) {
+          var flatScored = [];
+          dir.categories.forEach(function (cat) {
+            var catCount = 0;
+            cat.sites.forEach(function (s) {
+              if (state.region !== 'all' && s.region !== state.region) return;
+              var sc = scoreSite(s, q);
+              if (sc > 0) {
+                flatScored.push({ site: s, cat: cat, score: sc });
+                catCount += 1;
+              }
+            });
+            countsByCat[cat.id] = catCount;
+          });
+          flatScored.sort(function (a, b) { return b.score - a.score; });
+          totalVisible = flatScored.length;
+
+          if (totalVisible === 0) {
+            container.innerHTML = '';
+            container.hidden = true;
+            renderCatRail(countsByCat);
+            return 0;
+          }
+
+          container.hidden = false;
+          html = '<section class="dir-section dir-section--search" id="search-sites-section" aria-labelledby="heading-search-sites">' +
+            '<div class="dir-section-head">' +
+              '<h2 class="dir-section-title" id="heading-search-sites">官方入口<span class="dir-section-count">' + totalVisible + '</span></h2>' +
+              '<p class="dir-section-desc">按匹配度排序，悬停卡片查看完整说明</p>' +
+            '</div>' +
+            '<div class="site-grid">' +
+            flatScored.map(function (entry) {
+              return renderSiteCard(entry.site, q, entry.cat.name);
+            }).join('') +
+            '</div></section>';
+
+          container.innerHTML = html;
+          renderCatRail(countsByCat);
+          return totalVisible;
+        }
+
+        container.hidden = false;
         dir.categories.forEach(function (cat) {
           var scored = [];
           cat.sites.forEach(function (s) {
@@ -883,7 +967,6 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             var sc = scoreSite(s, q);
             if (sc > 0) scored.push({ site: s, score: sc });
           });
-          if (q) scored.sort(function (a, b) { return b.score - a.score; });
           countsByCat[cat.id] = scored.length;
           if (!scored.length) return;
           totalVisible += scored.length;
@@ -895,33 +978,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             '</div>' +
             '<div class="site-grid">' +
             scored.map(function (entry) {
-              var s = entry.site;
-              var ext = isExternalUrl(s.url);
-              var pinned = state.pins.indexOf(s.id) !== -1;
-              var regLabel = regionLabels[s.region] || s.region;
-              var host = ext ? extractHost(s.url) : s.url;
-              var hostLabel = ext ? highlight(host, q) : '站内直达';
-              var sLabel = shortSiteName(s);
-              var tagsHtml = (s.tags || []).map(function (t) { return '<span class="tag-pill">' + highlight(t, q) + '</span>'; }).join('');
-              return '<article class="site-card">' +
-                '<div class="site-card-top">' +
-                  '<a class="site-card-link site-title-link" href="' + esc(s.url) + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + ' data-track-site="' + esc(s.id) + '"' + tipAttrs(s.name, host + ' · ' + regLabel, s.shortDesc) + '>' +
-                    '<b class="site-monogram site-monogram--' + esc(s.region) + '" aria-hidden="true">' + esc(siteMonogram(s)) + '</b>' +
-                    '<div class="site-title-block">' +
-                      '<span class="site-name">' + highlight(sLabel, q) + '</span>' +
-                      '<small class="site-host">' + hostLabel + '</small>' +
-                    '</div>' +
-                  '</a>' +
-                  '<button type="button" class="pin-btn star-btn' + (pinned ? ' is-pinned' : '') + '" data-pin-id="' + esc(s.id) + '" aria-pressed="' + (pinned ? 'true' : 'false') + '" aria-label="' + (pinned ? '取消置顶 ' : '置顶 ') + esc(s.name) + '">' +
-                    '<svg width="16" height="16" viewBox="0 0 24 24" fill="' + (pinned ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>' +
-                  '</button>' +
-                '</div>' +
-                '<p class="site-desc">' + highlight(s.shortDesc, q) + '</p>' +
-                '<div class="site-foot">' +
-                  '<div class="tag-row">' + tagsHtml + '</div>' +
-                  '<span class="region-badge region-badge--' + esc(s.region) + '">' + esc(regLabel) + '</span>' +
-                '</div>' +
-              '</article>';
+              return renderSiteCard(entry.site, q, '');
             }).join('') +
             '</div></section>';
         });
@@ -1023,13 +1080,37 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         panelEl.innerHTML = '<p class="atlas-summary">' + esc(grp.summary || '') + '</p>' + diagramHtml;
       }
 
+      function syncInstFilterPills() {
+        Array.prototype.forEach.call(document.querySelectorAll('#inst-cat-pills [data-icat]'), function (b) {
+          var active = b.getAttribute('data-icat') === state.instCat;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          var dot = b.querySelector('.pill-dot');
+          if (dot) {
+            var c = instCatMap[b.getAttribute('data-icat')];
+            dot.style.background = active ? '#ffffff' : (c ? c.accent : '#115e3b');
+          }
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('#inst-status-pills [data-status]'), function (b) {
+          var active = b.getAttribute('data-status') === state.instStatus;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+      }
+
       function renderInstitutions() {
         var gridEl = document.getElementById('inst-grid');
         var emptyEl = document.getElementById('inst-empty');
         var moreWrap = document.getElementById('inst-more-wrap');
         var moreBtn = document.getElementById('inst-show-more');
         var countEl = document.getElementById('inst-visible-count');
+        var badgeEl = document.getElementById('inst-total-badge');
+        var descEl = document.getElementById('inst-section-desc');
+        var controlsEl = document.getElementById('inst-controls');
+        var toggleBtn = document.getElementById('inst-filter-toggle');
+        var resetInstBtn = document.getElementById('reset-inst-filters');
         var q = state.query.trim();
+        var hasInstFilter = state.instCat !== 'all' || state.instStatus !== 'all';
 
         var scored = [];
         insts.forEach(function (item) {
@@ -1044,6 +1125,29 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         var total = scored.length;
         var limit = (state.instExpanded || q) ? total : 12;
         var visible = scored.slice(0, limit);
+
+        if (badgeEl) badgeEl.textContent = String(total);
+        if (descEl) {
+          descEl.textContent = q
+            ? '共匹配 ' + total + ' 家机构，点击卡片查看完整档案'
+            : '按五大生态角色与存续状态筛选，点击进入完整机构档案与整合脉络';
+        }
+        if (controlsEl && toggleBtn) {
+          if (q) {
+            var showControls = state.instFiltersOpen || hasInstFilter;
+            controlsEl.hidden = !showControls;
+            toggleBtn.hidden = false;
+            toggleBtn.setAttribute('aria-expanded', showControls ? 'true' : 'false');
+            toggleBtn.classList.toggle('is-open', showControls);
+            toggleBtn.textContent = showControls ? '收起筛选' : '按角色/状态筛选';
+          } else {
+            controlsEl.hidden = false;
+            toggleBtn.hidden = true;
+            toggleBtn.setAttribute('aria-expanded', 'false');
+            toggleBtn.classList.remove('is-open');
+          }
+        }
+        if (resetInstBtn) resetInstBtn.hidden = !hasInstFilter;
 
         countEl.textContent = '当前显示 ' + visible.length + ' / 共匹配 ' + total + ' 家机构';
         emptyEl.hidden = total > 0;
@@ -1079,13 +1183,42 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
       }
 
       function renderAll() {
+        var q = state.query.trim();
+        var isSearching = Boolean(q);
+        var hasInstFilter = state.instCat !== 'all' || state.instStatus !== 'all';
+        mainEl.classList.toggle('is-searching', isSearching);
+
         var siteHits = renderDirectory();
         var instHits = renderInstitutions();
         var statusEl = document.getElementById('search-status');
         var jumpEl = document.getElementById('jump-inst-pill');
         var clearBtn = document.getElementById('search-clear');
         var kbdEl = document.getElementById('search-kbd');
-        var q = state.query.trim();
+        var atlasEl = document.getElementById('relations-atlas');
+        var instSectionEl = document.getElementById('institutions');
+        var dirSectionsEl = document.getElementById('directory-sections');
+        var dirEmptyEl = document.getElementById('directory-empty');
+        var dirEmptyTextEl = document.getElementById('directory-empty-text');
+
+        if (isSearching) {
+          atlasEl.hidden = true;
+          dirSectionsEl.hidden = (siteHits === 0);
+          var showInstSection = instHits > 0 || hasInstFilter;
+          instSectionEl.hidden = !showInstSection;
+          var showUnifiedEmpty = siteHits === 0 && !showInstSection;
+          dirEmptyEl.hidden = !showUnifiedEmpty;
+          if (showUnifiedEmpty && dirEmptyTextEl) {
+            dirEmptyTextEl.textContent = '未找到与「' + q + '」匹配的官方入口或国际机构。';
+          }
+        } else {
+          atlasEl.hidden = false;
+          dirSectionsEl.hidden = false;
+          instSectionEl.hidden = false;
+          dirEmptyEl.hidden = (siteHits > 0);
+          if (siteHits === 0 && dirEmptyTextEl) {
+            dirEmptyTextEl.textContent = '当前筛选条件下未找到匹配的官方入口。';
+          }
+        }
 
         clearBtn.hidden = !q;
         if (kbdEl) kbdEl.hidden = Boolean(q);
@@ -1095,7 +1228,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
           if (state.region !== 'all') prefixParts.push(regionLabels[state.region] || state.region);
           statusEl.textContent = (prefixParts.length ? prefixParts.join(' · ') + '：' : '') + '命中 ' + siteHits + ' 个官方入口 · ' + instHits + ' 家国际机构';
           statusEl.hidden = false;
-          if (q && instHits > 0) {
+          if (q && siteHits > 0 && instHits > 0) {
             jumpEl.textContent = '直达 ' + instHits + ' 家匹配机构 ↓';
             jumpEl.hidden = false;
           } else {
@@ -1117,6 +1250,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
 
       document.getElementById('search-clear').addEventListener('click', function () {
         state.query = '';
+        state.instFiltersOpen = false;
         searchInput.value = '';
         ensureIndex().then(function () {
           renderAll();
@@ -1147,12 +1281,17 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
       document.getElementById('reset-all-filters').addEventListener('click', function () {
         state.query = '';
         state.region = 'all';
+        state.instCat = 'all';
+        state.instStatus = 'all';
+        state.instExpanded = false;
+        state.instFiltersOpen = false;
         searchInput.value = '';
         Array.prototype.forEach.call(document.querySelectorAll('#region-filter [data-region]'), function (b) {
           var active = b.getAttribute('data-region') === 'all';
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
+        syncInstFilterPills();
         ensureIndex().then(renderAll).catch(function () {});
       });
 
@@ -1183,7 +1322,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             state.hasCustomPins = true;
             saveJson(PIN_KEY, state.pins);
             renderPins();
-            renderDirectory();
+            renderAll();
           }).catch(function () {});
           return;
         }
@@ -1217,22 +1356,26 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         ensureIndex().then(renderAtlas).catch(function () {});
       });
 
+      document.getElementById('inst-filter-toggle').addEventListener('click', function () {
+        state.instFiltersOpen = !state.instFiltersOpen;
+        ensureIndex().then(renderAll).catch(function () {});
+      });
+
+      document.getElementById('reset-inst-filters').addEventListener('click', function () {
+        state.instCat = 'all';
+        state.instStatus = 'all';
+        state.instExpanded = false;
+        syncInstFilterPills();
+        ensureIndex().then(renderAll).catch(function () {});
+      });
+
       document.getElementById('inst-cat-pills').addEventListener('click', function (e) {
         var btn = e.target.closest('[data-icat]');
         if (!btn) return;
         state.instCat = btn.getAttribute('data-icat');
         state.instExpanded = false;
-        Array.prototype.forEach.call(document.querySelectorAll('#inst-cat-pills [data-icat]'), function (b) {
-          var active = b === btn;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-pressed', active ? 'true' : 'false');
-          var dot = b.querySelector('.pill-dot');
-          if (dot) {
-            var c = instCatMap[b.getAttribute('data-icat')];
-            dot.style.background = active ? '#ffffff' : (c ? c.accent : '#115e3b');
-          }
-        });
-        ensureIndex().then(renderInstitutions).catch(function () {});
+        syncInstFilterPills();
+        ensureIndex().then(renderAll).catch(function () {});
       });
 
       document.getElementById('inst-status-pills').addEventListener('click', function (e) {
@@ -1240,12 +1383,29 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         if (!btn) return;
         state.instStatus = btn.getAttribute('data-status');
         state.instExpanded = false;
-        Array.prototype.forEach.call(document.querySelectorAll('#inst-status-pills [data-status]'), function (b) {
-          var active = b === btn;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-pressed', active ? 'true' : 'false');
-        });
-        ensureIndex().then(renderInstitutions).catch(function () {});
+        syncInstFilterPills();
+        ensureIndex().then(renderAll).catch(function () {});
+      });
+
+      function exitSearchForAtlas(e) {
+        if (!state.query.trim()) return;
+        if (e) e.preventDefault();
+        state.query = '';
+        state.instFiltersOpen = false;
+        searchInput.value = '';
+        ensureIndex().then(function () {
+          renderAll();
+          var el = document.getElementById('relations-atlas');
+          if (el) el.scrollIntoView();
+        }).catch(function () {});
+      }
+
+      document.addEventListener('click', function (e) {
+        var link = e.target && e.target.closest ? e.target.closest('a[href$="#relations-atlas"]') : null;
+        if (link) exitSearchForAtlas(e);
+      });
+      window.addEventListener('hashchange', function () {
+        if (window.location.hash === '#relations-atlas') exitSearchForAtlas();
       });
 
       document.getElementById('inst-show-more').addEventListener('click', function () {
@@ -1467,6 +1627,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         }
         if (e.key === 'Escape' && document.activeElement === searchInput && searchInput.value) {
           state.query = '';
+          state.instFiltersOpen = false;
           searchInput.value = '';
           ensureIndex().then(renderAll).catch(function () {});
         }
