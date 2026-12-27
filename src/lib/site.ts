@@ -7,7 +7,7 @@ export const SITE_TITLE = 'ohESG 123 · ESG 中文网址导航';
 export const SITE_SHORT_TITLE = 'ohESG 123';
 export const SITE_SUBTITLE = 'ESG 中文网址导航';
 export const SITE_DESCRIPTION =
-  'ESG 从业者常用中文网址导航：覆盖中国监管与交易所披露、ESG 评级查询入口、碳市场与排放因子库、欧盟出海合规官方入口、103 家国际 ESG 机构百科与 ohESG 实操工具。';
+  'ESG 从业者常用中文网址导航：覆盖中国监管与交易所披露、ESG 评级查询入口、碳市场与排放因子库、欧盟出海合规官方入口、104 家国际 ESG 机构百科与 ohESG 实操工具。';
 
 export const ANALYTICS = {
   ga4Id: 'G-2F0JESN87X',

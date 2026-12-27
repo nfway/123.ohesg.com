@@ -5,7 +5,7 @@
 ## 技术栈选型与理由
 
 - **Astro 7 纯静态 SSG（`base: '/123'`）**：与 `blog.ohesg.com` 完全一致，零运行时服务端成本、秒级构建（100+ 页面几秒完成）、首屏纯 HTML 极利于百度/Google 抓取。
-- **TypeScript + JSON 数据层**：网址词条集中在 `src/data/directory.ts`，103 家国际机构百科直接复用原 `tool.ohesg.com/nav/data/` 的 JSON 文件，维护门槛低、改 PR 直观。
+- **TypeScript + JSON 数据层**：网址词条集中在 `src/data/directory.ts`，104 家国际机构百科直接复用原 `tool.ohesg.com/nav/data/` 的 JSON 文件，维护门槛低、改 PR 直观。
 - **零框架轻量原生 JS**：即搜即得（`/` 快捷键聚焦）、地区筛选、星标置顶与最近访问（纯 `localStorage`，无需登录后端）。
 - **双平台兼容部署**：已内置 `vercel.json` 与 `netlify.toml`，部署到任一平台即可配合主站 `ESG/netlify.toml` 反代上线。
 
@@ -13,11 +13,11 @@
 
 - `src/lib/site.ts`：站点标题、域名、`/123` 路径前缀、GA4 与自建 Umami 配置
 - `src/data/directory.ts`：中文 ESG 网址导航分类与词条（唯一数据源）
-- `src/data/institutions/`：从 `tool.ohesg.com/nav/data/` 迁移的 103 家国际机构 JSON（`institutions.json`、`categories.json`、`relations.json`、`timeline.json`）
+- `src/data/institutions/`：从 `tool.ohesg.com/nav/data/` 迁移的 104 家国际机构 JSON（`institutions.json`、`categories.json`、`relations.json`、`timeline.json`）
 - `src/layouts/BaseLayout.astro`：统一页头、页脚、样式变量与生产环境统计脚本
 - `src/pages/index.astro`：高密度中文网址导航首页（搜索 + 筛选 + 我的常用 + 分类网格）
-- `src/pages/institutions/index.astro`：103 家国际 ESG 机构百科列表页
-- `src/pages/institutions/[slug].astro`：103 个国际机构独立详情页
+- `src/pages/institutions/index.astro`：104 家国际 ESG 机构百科列表页
+- `src/pages/institutions/[slug].astro`：104 个国际机构独立详情页
 - `src/pages/sitemap.xml.ts` / `src/pages/llms.txt.ts`：单文件 sitemap 与 GEO/LLM 摘要
 - `scripts/check-links.mjs`：外链可用性巡检脚本（Node 20+ 原生 `fetch`）
 

@@ -2089,6 +2089,35 @@
     ]
   },
   {
+    "categoryId": "4",
+    "sourceCategoryId": "8",
+    "name": "HKQAA",
+    "longName": "Hong Kong Quality Assurance Agency",
+    "longNameZh": "香港品质保证局",
+    "established": "1989",
+    "website": "https://www.hkqaa.org/",
+    "founders": "香港政府",
+    "targetReporter": "企业",
+    "targetAudience": "所有利益相关方",
+    "e": "x",
+    "s": "x",
+    "g": "x",
+    "industrySpecificLens": "No",
+    "geographicalFocus": "Yes",
+    "ratingModelMethodology": "",
+    "dataProvisionType": "",
+    "slug": "hkqaa-1989",
+    "aboutZh": "香港品质保证局（HKQAA）于 1989 年由香港政府成立，是非牟利公营机构及区内领先的合格评定机构之一。提供认证、评审、注册、培训和研究服务，覆盖质量、环境及气候变化、绿色及可持续金融、ESG 与食品等领域，并在广州、上海、西安及澳门设有子公司或办事处。ESG 相关工作包括：2016 年起推动绿色金融认证计划、2018 年正式推出；2019/2020 年扩展至绿色基金与 ESG 基金认证；2021 年推出绿色和可持续金融认证计划，并获香港金管局认可为绿色和可持续金融资助计划的外部评审机构；现提供 ESG 及可持续核证、香港交易所绿色股权框架评审，以及 ESG Nexus 数据披露与质量保证服务。",
+    "cnLink": "",
+    "status": "active",
+    "mergedInto": "",
+    "mergedYear": "",
+    "addedIn": "enrich-2026",
+    "industries": [
+      "通用"
+    ]
+  },
+  {
     "categoryId": "5",
     "sourceCategoryId": "9",
     "name": "2°ii",
