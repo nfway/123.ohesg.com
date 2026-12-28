@@ -10,9 +10,9 @@ import {
 } from '../../lib/institutions';
 import { SITE_ORG_ID, TITLE_SUFFIX, absUrl, u } from '../../lib/site';
 
-const title = `国际 ESG 机构、标准与法规百科（${institutions.length} 个档案）${TITLE_SUFFIX}`;
+const title = `机构与准则百科：国内外 ESG 机构、标准与法规档案（${institutions.length} 个）${TITLE_SUFFIX}`;
 const description =
-  `收录 ${institutions.length} 个国际 ESG 机构、标准与法规档案，按五大生态角色与存续状态整理，提供核心准则版本、实施进展、中国合规衔接、官网入口与一手来源核验。`;
+  `收录 ${institutions.length} 个国内外 ESG 机构、标准与法规档案，按五大生态角色与存续状态整理，提供核心准则版本、实施进展、中国合规衔接、官网入口与一手来源核验。`;
 
 const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare(b.name, 'en'));
 const changedCount = institutions.filter((i) => getInstitutionStatusInfo(i).isChanged).length;
@@ -50,8 +50,8 @@ const wikiJsonLd = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'ESG网址导航与国际机构百科', item: absUrl('/') },
-        { '@type': 'ListItem', position: 2, name: '国际机构百科', item: absUrl('/institutions/') },
+        { '@type': 'ListItem', position: 1, name: 'ESG网址导航与机构准则百科', item: absUrl('/') },
+        { '@type': 'ListItem', position: 2, name: '机构与准则百科', item: absUrl('/institutions/') },
       ],
     },
   ],
@@ -70,21 +70,21 @@ const wikiJsonLd = {
       <nav class="breadcrumb" aria-label="当前位置">
         <a href={u('/')}>ohESG/123 首页</a>
         <span class="breadcrumb-sep" aria-hidden="true">/</span>
-        <span class="breadcrumb-current" aria-current="page">国际机构百科</span>
+        <span class="breadcrumb-current" aria-current="page">机构与准则百科</span>
       </nav>
     </div>
 
     <section class="detail-hero" aria-labelledby="wiki-title">
-      <h1 id="wiki-title">国际 ESG 机构百科</h1>
+      <h1 id="wiki-title">机构与准则百科</h1>
       <p class="detail-summary">
-        收录 {institutions.length} 个国际 ESG 机构、标准与法规条目（含 {changedCount} 个已并入、职能移交或停止运作条目，均已标注最新状态），按五大生态角色组织。点击卡片可查看完整档案、核心准则版本、中国合规衔接与一手信源。
+        收录 {institutions.length} 个国内外 ESG 机构、标准与法规条目（含 {changedCount} 个已并入、职能移交或停止运作条目，均已标注最新状态），按五大生态角色组织。点击卡片可查看完整档案、核心准则版本、中国合规衔接与一手信源。
       </p>
       <div class="search-box" style="max-width:520px;margin-top:16px">
         <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
           <path d="m21 21-4.3-4.3"></path>
         </svg>
-        <label class="sr-only" for="inst-search">筛选国际 ESG 机构</label>
+        <label class="sr-only" for="inst-search">筛选机构、标准与法规</label>
         <input
           id="inst-search"
           class="search-input"
@@ -117,7 +117,7 @@ const wikiJsonLd = {
             全部状态
           </button>
           <button type="button" class="filter-pill" data-status="active" aria-pressed="false">
-            活跃运作中
+            现行有效 / 活跃
           </button>
           <button type="button" class="filter-pill" data-status="consolidated" aria-pressed="false">
             已并入 / 移交 / 终止
@@ -126,7 +126,7 @@ const wikiJsonLd = {
 
         <div class="inst-toolbar-meta">
           <span id="inst-visible-count" aria-live="polite">
-            当前显示 {institutions.length} / {institutions.length} 家机构
+            当前显示 {institutions.length} / {institutions.length} 个条目
           </span>
           <span>按 / 快速搜索</span>
         </div>
@@ -144,7 +144,7 @@ const wikiJsonLd = {
         </div>
       </section>
 
-      <h2 class="sr-only">全部国际 ESG 机构、标准与法规档案列表</h2>
+      <h2 class="sr-only">全部国内外 ESG 机构、标准与法规档案列表</h2>
       <div class="inst-grid" id="inst-list-grid">
         {sortedInstitutions.map((inst) => {
           const cat = getInstitutionCategory(inst.categoryId) || {
@@ -240,7 +240,7 @@ const wikiJsonLd = {
           if (show) vis += 1;
         });
         emptyEl.hidden = vis > 0;
-        countEl.textContent = '当前显示 ' + vis + ' / ' + cards.length + ' 家机构';
+        countEl.textContent = '当前显示 ' + vis + ' / ' + cards.length + ' 个条目';
       }
 
       catBtns.forEach(function (btn) {

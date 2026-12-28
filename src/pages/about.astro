@@ -5,7 +5,7 @@ import { institutions } from '../lib/institutions';
 
 const title = `编制说明、信源核验与纠错机制${TITLE_SUFFIX}`;
 const description =
-  '了解 ohESG/123 国际机构百科与 ESG 网址导航的编制团队、一手信源核验标准、AI 辅助起草与人工复核流程、存续状态口径、更新频率与纠错反馈渠道。';
+  '了解 ohESG/123 机构与准则百科及 ESG 网址导航的编制团队、一手信源核验标准、AI 辅助起草与人工复核流程、存续状态口径、更新频率与纠错反馈渠道。';
 const pageUrl = absUrl('/about/');
 const aboutJsonLd = {
   '@context': 'https://schema.org',
@@ -32,7 +32,7 @@ const aboutJsonLd = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'ESG网址导航与国际机构百科', item: absUrl('/') },
+        { '@type': 'ListItem', position: 1, name: 'ESG网址导航与机构准则百科', item: absUrl('/') },
         { '@type': 'ListItem', position: 2, name: '编制说明与纠错机制', item: pageUrl },
       ],
     },
@@ -108,7 +108,7 @@ const aboutJsonLd = {
         请通过主站服务与合作页 <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">https://ohesg.com/service/</a> 与我们联系，并在留言中附上：<strong>出错页面网址</strong>、<strong>需要更正的具体内容</strong> 以及 <strong>对应的官方一手证据链接</strong>。ohESG 团队核实后会更新条目内容、同步修正 <code>lastVerified</code> 日期并重新发布。
       </p>
       <p>
-        您也可以回到 <a href={u('/institutions/')}>国际机构百科</a> 或 <a href={u('/')}>ESG 网址导航首页</a> 继续查阅。
+        您也可以回到 <a href={u('/institutions/')}>机构与准则百科</a> 或 <a href={u('/')}>ESG 网址导航首页</a> 继续查阅。
       </p>
     </article>
   </main>

@@ -65,6 +65,16 @@ const CONSOLIDATION_TARGET_SLUGS: Record<string, string> = {
   'IFRS Foundation': 'ifrs-foundation-2001',
   'IFRS-ISSB': 'issb-2021',
   ISSB: 'issb-2021',
+  MSCI: 'msci-9',
+  ISS: 'iss-13',
+  'S&P Global': 's-p-24',
+  LSEG: 'lseg-2007',
+  FactSet: 'factset-1978',
+  "Moody's": 'moodys-1909',
+  可持续金融观察站: 'sfo-2025',
+  'Impact Management Platform': 'imp-platform-2021',
+  'Capitals Coalition': 'capitals-coalition-2020',
+  NZAOA: 'nzaoa-2019',
 };
 let targetSlug: string | null = null;
 let targetLabel = institution.mergedInto || '承接机构';
@@ -92,9 +102,9 @@ const nextInst =
     : null;
 
 const relatedItems: Array<{ inst: Institution; year: string; note: string }> = [];
-let relatedHeading = group ? '同体系关联机构' : '同分类代表机构';
+let relatedHeading = group ? '同体系相关条目' : '同分类相关条目';
 if (profile?.relatedSlugs?.length) {
-  relatedHeading = '核心关联机构';
+  relatedHeading = '核心关联条目';
   for (const rSlug of profile.relatedSlugs) {
     if (!rSlug || rSlug === institution.slug) continue;
     const rInst = getInstitutionBySlug(rSlug);
@@ -242,13 +252,13 @@ const jsonLdGraph: Record<string, unknown>[] = [
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'ESG网址导航与国际机构百科',
+        name: 'ESG网址导航与机构准则百科',
         item: absUrl('/'),
       },
       {
         '@type': 'ListItem',
         position: 2,
-        name: '国际机构百科',
+        name: '机构与准则百科',
         item: absUrl('/institutions/'),
       },
       {
@@ -340,8 +350,6 @@ const lineageFallbackBody =
       ? '该机构的历史框架与技术资产已承接至现行体系中。开展当前年度披露或引用标准时，请以承接方最新生效准则为准。'
       : '本条目所述规则/准则的后续维护与实施衔接至承接体系，引用条款与合规判断请以现行官方文本为准。';
 const estTagPrefix = isOrg ? '创立于' : '发布于';
-const relatedHeadingAdjusted =
-  relatedHeading === '同体系关联机构' ? '同体系关联条目' : relatedHeading === '同分类代表机构' ? '同分类相关条目' : relatedHeading;
 
 if (institution.website) {
   facts.push({
@@ -398,7 +406,7 @@ const esgDimensions = [
       <nav class="breadcrumb" aria-label="当前位置">
         <a href={u('/')}>ohESG 123 首页</a>
         <span class="breadcrumb-sep" aria-hidden="true">/</span>
-        <a href={u('/institutions/')}>国际机构百科</a>
+        <a href={u('/institutions/')}>机构与准则百科</a>
         <span class="breadcrumb-sep" aria-hidden="true">/</span>
         <span class="breadcrumb-current" aria-current="page">{institution.name}</span>
       </nav>
@@ -812,7 +820,7 @@ const esgDimensions = [
 
         <section class="card" id="related" aria-labelledby="sec-related">
           <h2 class="card-title" id="sec-related">
-            <span>{relatedHeadingAdjusted}</span>
+            <span>{relatedHeading}</span>
             <span class="card-subtitle">{relatedItems.length} 家</span>
           </h2>
           <div class="related-grid">
@@ -925,7 +933,7 @@ const esgDimensions = [
     hidden
   >
     <div class="cmd-modal" id="cmd-dialog" role="dialog" aria-modal="true" aria-labelledby="cmd-dialog-title">
-      <h2 id="cmd-dialog-title" class="sr-only">快速搜索并切换国际 ESG 机构</h2>
+      <h2 id="cmd-dialog-title" class="sr-only">快速搜索并切换机构与标准档案</h2>
       <div class="cmd-modal-head">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
