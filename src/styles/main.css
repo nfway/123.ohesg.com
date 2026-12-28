@@ -2308,3 +2308,16 @@ a.related-card:hover .related-card-name { color: var(--brand); }
   line-height: 1.7;
   color: var(--ink-2);
 }
+
+.btn-fa-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.btn--copy-muted {
+  color: var(--ink-3);
+  font-weight: 500;
+}
+.btn--copy-muted:hover {
+  color: var(--ink-2);
+}

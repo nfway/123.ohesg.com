@@ -221,7 +221,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -362,7 +363,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ghg-protocol"
   },
   {
     "categoryId": "1",
@@ -391,7 +393,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "gri-standards"
   },
   {
     "categoryId": "1",
@@ -418,7 +421,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "能源"
-    ]
+    ],
+    "newsInstrument": "gri-standards"
   },
   {
     "categoryId": "1",
@@ -445,7 +449,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "能源"
-    ]
+    ],
+    "newsInstrument": "gri-standards"
   },
   {
     "categoryId": "1",
@@ -472,7 +477,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "必需消费"
-    ]
+    ],
+    "newsInstrument": "gri-standards"
   },
   {
     "categoryId": "1",
@@ -501,7 +507,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "hkex-climate"
   },
   {
     "categoryId": "1",
@@ -588,7 +595,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -617,7 +625,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -646,7 +655,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -675,7 +685,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -704,7 +715,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "iso-net-zero"
   },
   {
     "categoryId": "1",
@@ -733,7 +745,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -900,7 +913,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -929,7 +943,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "sbti-net-zero"
   },
   {
     "categoryId": "1",
@@ -958,7 +973,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "原材料"
-    ]
+    ],
+    "newsInstrument": "sbti-net-zero"
   },
   {
     "categoryId": "1",
@@ -987,7 +1003,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "sgx-climate"
   },
   {
     "categoryId": "1",
@@ -1016,7 +1033,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "ifrs-s1-s2"
   },
   {
     "categoryId": "1",
@@ -1045,7 +1063,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "tnfd"
   },
   {
     "categoryId": "1",
@@ -1130,7 +1149,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "csddd"
   },
   {
     "categoryId": "2",
@@ -1159,7 +1179,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "csrd"
   },
   {
     "categoryId": "2",
@@ -1188,7 +1209,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "csrd"
   },
   {
     "categoryId": "2",
@@ -1217,7 +1239,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "csrd"
   },
   {
     "categoryId": "2",
@@ -1246,7 +1269,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "金融"
-    ]
+    ],
+    "newsInstrument": "eu-green-bond-standard"
   },
   {
     "categoryId": "2",
@@ -1275,7 +1299,8 @@
     "addedIn": "enrich-2020plus",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "sec-climate-rule"
   },
   {
     "categoryId": "2",
@@ -1449,7 +1474,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1478,7 +1504,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1593,7 +1620,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1622,7 +1650,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1651,7 +1680,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1680,7 +1710,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1709,7 +1740,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1738,7 +1770,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1767,7 +1800,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "3",
@@ -1883,7 +1917,8 @@
     "addedIn": "raw-2019",
     "industries": [
       "通用"
-    ]
+    ],
+    "newsInstrument": "eu-esg-ratings"
   },
   {
     "categoryId": "4",

@@ -36,6 +36,7 @@ export interface Institution {
   slug: string;
   aboutZh?: string;
   cnLink?: string;
+  newsInstrument?: string;
   status?: string;
   mergedInto?: string;
   mergedYear?: string;
@@ -189,6 +190,12 @@ export function getInstitutionStatusInfo(inst: Institution): {
     label: '活跃运作中',
     isChanged: false,
   };
+}
+
+export function formatInstitutionNewsLink(newsInstrument?: string): string | null {
+  if (!newsInstrument || !newsInstrument.trim()) return null;
+  const clean = newsInstrument.trim().split("/").filter(Boolean).join("/");
+  return `https://news.ohesg.com/instruments/${clean}/`;
 }
 
 export function formatInstitutionCnLink(cnLink?: string): string | null {
