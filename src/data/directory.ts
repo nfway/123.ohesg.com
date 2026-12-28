@@ -498,7 +498,6 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'ohesg',
         tags: ['排版', '离线工具'],
         synonyms: '中文排版 一键排版 删空格 中英加空格 pdf断行 合并段落 标点转换 繁简转换 查找替换',
-        pinnedDefault: true,
       },
       {
         id: 'ohesg-wechat',
@@ -509,7 +508,6 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'ohesg',
         tags: ['公众号', 'Markdown'],
         synonyms: '公众号排版 微信排版 markdown 排版 素墨 浅绿 湖蓝 山吹黄 墨绿 脚注',
-        pinnedDefault: true,
       },
       {
         id: 'ohesg-eu-carbon',

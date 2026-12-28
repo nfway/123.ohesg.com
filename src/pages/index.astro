@@ -186,7 +186,10 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
                 </svg>
                 我的置顶入口
               </h2>
-              <button type="button" class="tray-action" id="reset-pins">恢复默认</button>
+              <div class="tray-actions">
+                <button type="button" class="tray-action" id="clear-pins" hidden={defaultPinSites.length === 0}>一键清空</button>
+                <button type="button" class="tray-action" id="restore-pins" hidden>还原</button>
+              </div>
             </div>
             <div class="chip-list" id="pin-list">
               {defaultPinSites.map((s) => {
@@ -670,6 +673,9 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         activeAtlas: '',
         pins: loadJson(PIN_KEY, []),
         hasCustomPins: savedPinsRaw !== null,
+        showRestorePins: false,
+        clearedPinsBackup: [],
+        clearedHadCustomPins: false,
         recent: loadJson(RECENT_KEY, []),
       };
 
@@ -836,6 +842,10 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
       function renderPins() {
         var el = document.getElementById('pin-list');
         var validPins = state.pins.map(function (id) { return siteMap[id]; }).filter(Boolean);
+        var clearPinsBtn = document.getElementById('clear-pins');
+        var restorePinsBtn = document.getElementById('restore-pins');
+        if (clearPinsBtn) clearPinsBtn.hidden = validPins.length === 0;
+        if (restorePinsBtn) restorePinsBtn.hidden = !state.showRestorePins;
         if (!validPins.length) {
           el.innerHTML = '<p class="tray-empty">点击站点右上角星标，即可固定到此处。</p>';
           return;
@@ -1295,13 +1305,32 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         ensureIndex().then(renderAll).catch(function () {});
       });
 
-      document.getElementById('reset-pins').addEventListener('click', function () {
+      document.getElementById('clear-pins').addEventListener('click', function () {
         ensureIndex().then(function () {
-          state.pins = defaultPins.slice();
-          state.hasCustomPins = false;
-          saveJson(PIN_KEY, state.pins);
+          var prevPins = state.pins.slice();
+          state.clearedPinsBackup = prevPins.length ? prevPins : defaultPins.slice();
+          state.clearedHadCustomPins = state.hasCustomPins;
+          state.pins = [];
+          state.hasCustomPins = true;
+          state.showRestorePins = true;
+          saveJson(PIN_KEY, []);
           renderPins();
-          renderDirectory();
+          renderAll();
+        }).catch(function () {});
+      });
+
+      document.getElementById('restore-pins').addEventListener('click', function () {
+        ensureIndex().then(function () {
+          state.pins = state.clearedPinsBackup.length ? state.clearedPinsBackup.slice() : defaultPins.slice();
+          state.hasCustomPins = state.clearedHadCustomPins;
+          state.showRestorePins = false;
+          if (state.hasCustomPins) {
+            saveJson(PIN_KEY, state.pins);
+          } else {
+            try { localStorage.removeItem(PIN_KEY); } catch (e) {}
+          }
+          renderPins();
+          renderAll();
         }).catch(function () {});
       });
 
@@ -1320,6 +1349,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             if (idx !== -1) state.pins.splice(idx, 1);
             else state.pins.unshift(id);
             state.hasCustomPins = true;
+            state.showRestorePins = false;
             saveJson(PIN_KEY, state.pins);
             renderPins();
             renderAll();
