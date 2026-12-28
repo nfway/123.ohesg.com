@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "sac-2009",
+  "name": "SAC",
+  "longName": "Sustainable Apparel Coalition (Cascale)",
+  "longNameZh": "可持续服装联盟（现 Cascale）",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "SAC（可持续服装联盟（现 Cascale））是什么？Higg FEM/FSLM 与 2026 CAF v2.0 指南",
+  "metaDescription": "SAC（可持续服装联盟）于 2024 年正式更名为 Cascale，是全球鞋服、纺织与消费品行业最具影响力的可持续联盟，拥有著名的 Higg Index 工具套件（托管于 Worldly），2026 年推出升级版 Higg FSLM CAF v2.0。",
+  "tldr": "SAC（可持续服装联盟）成立于 2009 年，2024 年起正式更名为 Cascale，覆盖全球数百家鞋服、纺织、家纺品牌与制造商。其拥有的 Higg Index 工具套件（含工厂环境模块 FEM、社会劳工模块 FSLM 与材料指数 MSI，由 Worldly 独家运营）是中国纺织服装出口工厂最常面临的年度评估体系。",
+  "wikidataOrSameAs": [
+    "https://cascale.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "Higg FEM（工厂环境模块）：能源、温室气体、水耗、废水、废气、废弃物与化学品全维度评分",
+      "Higg MSI（材料可持续指数）与产品模块（PM）：摇篮到大门/坟墓 LCA 环境足迹量化",
+      "推进服装制造业脱碳计划（Decarbonization Program）与清洁电力韧性倡导"
+    ],
+    "s": [
+      "Higg FSLM（工厂社会劳工模块）：对接 SLCP 整合评估框架，2026 年更新 CAF v2.0 强化工人参与",
+      "体面薪酬、工时合规、职业健康安全与供应链劳工权益风险验证",
+      "消除“审核疲劳”，推动一份经核验的 FSLM 报告被多家国际品牌互认共享"
+    ],
+    "g": [
+      "Higg BRM（品牌与零售商模块）：衡量下游品牌自身 ESG 管理与负责任采购实践",
+      "Cascale 负责标准治理、Worldly 负责商业软件平台运营的政企分离架构",
+      "对接欧盟产品环境足迹（PEF）及欧美纺织可持续监管法规"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Higg Index 工厂与产品可持续工具套件（FEM / FSLM / MSI / PM / BRM）",
+      "version": "Higg FEM 4.0 / Higg FSLM 2026（CAF v2.0）现行版",
+      "scope": "由 Cascale（原 SAC）拥有、Worldly 平台独家托管运营的行业标准工具群：工厂端包含环境模块（FEM）与社会劳工模块（FSLM，2026 年升级 CAF v2.0 精简题项并强制工人参与）；产品端包含材料指数（MSI）与产品模块（PM）；品牌端包含 BRM。",
+      "mandatory": "全球头部运动、快时尚与户外鞋服品牌供应链准入与年度验厂刚性要求",
+      "url": "https://howtohigg.cascale.org/"
+    },
+    {
+      "name": "Cascale（原 SAC）Higg 产品工具独立评审与欧盟 PEF 对齐框架",
+      "version": "2023 独立评审后持续迭代（2024 更名 Cascale，2026 持续更新）",
+      "scope": "针对 Higg MSI 与 PM 开展独立外部科学评审，持续改进材料生命周期数据透明度并与欧盟产品环境足迹（PEF）方法学对齐，同时推动成员企业制定科学减排目标（SBTi）。",
+      "mandatory": "鞋服纺织行业供应链环境与劳工绩效统一评估基准",
+      "url": "https://cascale.org/resources/press-news/press-releases/sustainable-apparel-coalition-shares-independent-review-of-higg-index-product-tools/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球最大的纺织品、成衣、鞋类与箱包制造基地，耐克、阿迪达斯、H&M、优衣库、彪马、巴塔哥尼亚等几乎所有国际品牌都要求中国供应商在 Worldly 平台完成 Higg FEM 与 FSLM 自评及第三方验证（vFEM/vFSLM）。",
+    "points": [
+      {
+        "title": "品牌更名消歧：SAC → Cascale，填报平台叫 Worldly",
+        "detail": "2024 年起原“可持续服装联盟（SAC）”已正式更名为 Cascale（寓意规模化集体行动），而工厂实际登录填写 Higg FEM/FSLM 的商业 SaaS 平台名为 Worldly（原 Higg Co），两者分工清晰。"
+      },
+      {
+        "title": "Higg FEM 4.0 与 2026 Higg FSLM（CAF v2.0）双双趋严",
+        "detail": "环境端 FEM 4.0 显著加重了碳排放基线、科学减排目标与化学品管理的分值；社会端 2026 年更新的 FSLM CAF v2.0 虽然精简了问卷，却把“强制工人参与调研”和风险导向验证设为硬要求。"
+      },
+      {
+        "title": "一份高分经核验报告（vFEM / vFSLM）可一键共享多家大牌",
+        "detail": "中国代工厂在 Worldly 上完成一次第三方现场验证后，可直接向所有合作国际品牌共享验证模块，大幅降低传统客户各自派人重复验厂的时间和费用消耗。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国纺织鞋服工厂完成 Higg FEM / FSLM 年度评估与验证的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "在 Worldly 平台购买对应年度 FEM / FSLM 模块",
+        "detail": "依据品牌客户通知，每年初在 Worldly 平台开通当前周期的 Higg FEM（环境）与 FSLM（社会劳工）模块，并核对最新题目与 2026 CAF v2.0 指南。"
+      },
+      {
+        "step": 2,
+        "name": "整理全年能耗、水耗、排污、化学品与人事工时台账",
+        "detail": "对照 FEM 4.0 核实电表、蒸汽、燃煤/燃气、废水检测、危废联单与 ZDHC 化学品清单；对照 FSLM 整理考勤、薪资、社保、消防及工人申诉记录。"
+      },
+      {
+        "step": 3,
+        "name": "完成自评提交并预约认可验证机构（VB）现场核验",
+        "detail": "自评模块提交后，委托经批准的第三方验证机构（Verifier Body）入厂核查真实性（vFEM / vFSLM），确保填报数据与现场表计和员工访谈一致。"
+      },
+      {
+        "step": 4,
+        "name": "一键共享给国际品牌买家并推进年度持续改善",
+        "detail": "验证报告定稿后在 Worldly 平台批量授权给各品牌客户查看，并将低分模块转化为次年节能技改、绿电采购与工时优化行动计划。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SAC（Cascale / Higg）与鞋服纺织其他主流标准对比",
+    "columns": [
+      "组织/标准",
+      "覆盖环节",
+      "核心工具/产品",
+      "2026 关键特点",
+      "与工厂关系"
+    ],
+    "rows": [
+      [
+        "SAC（现 Cascale / Higg）",
+        "全品类鞋服、家纺、面料厂与品牌",
+        "Higg FEM / FSLM / MSI / PM / BRM",
+        "已更名 Cascale，2026 推出 FSLM CAF v2.0",
+        "中国出口服装与鞋厂年度高频刚需审核"
+      ],
+      [
+        "BCI（良好棉花）",
+        "原棉种植至棉纺供应链",
+        "独立认证体系 + 物理可追溯 CoC",
+        "2025 独立认证，2026 升级再生农业标准",
+        "聚焦上游原棉可持续与物理监管链追溯"
+      ],
+      [
+        "LWG（皮革工作组）",
+        "制革厂与皮革贸易/分包商",
+        "P7 制革厂环保与化学品审计协议",
+        "颁发金/银/铜牌（2 年有效）",
+        "聚焦皮革制造高污染环节专项审核"
+      ],
+      [
+        "Drive Sustainability",
+        "汽车与动力电池供应链",
+        "SAQ 5.0 工厂自评问卷",
+        "按工厂 DUNS 编码打分共享",
+        "汽车行业版的“供应链统一问卷”"
+      ]
+    ],
+    "takeaway": "在服装和鞋类出口制造业，Higg Index（现归 Cascale 治理、Worldly 运营）就是全球品牌的统一考卷——先把 FEM 4.0 的碳水化台账和 FSLM 2026 的工人参与做好，就能大幅提升大牌订单粘性。"
+  },
+  "faqs": [
+    {
+      "q": "SAC、Cascale、Higg Index 和 Worldly 四个名字经常混在一起，到底是什么关系？",
+      "a": "SAC（可持续服装联盟）是组织原名，2024 年起已正式更名为 Cascale，属于非营利行业标准与联盟组织；Higg Index 是 Cascale 拥有的一整套可持续评估工具（含 FEM、FSLM、MSI 等）；而 Worldly 则是获 Cascale 独家授权运营 Higg Index 商业软件平台的技术公司。"
+    },
+    {
+      "q": "工厂做 Higg FEM 只做自评不请第三方验证（vFEM）可以吗？",
+      "a": "大多数一线国际品牌（如耐克、阿迪达斯、H&M 等）对核心战略供应商都强制要求经过第三方机构现场核验的 vFEM（Verified FEM）和 vFSLM；仅做未核验的自评通常只适用于初期摸底或小型次级供应商。"
+    },
+    {
+      "q": "2026 年 Cascale 发布的 Higg FSLM CAF v2.0 更新主要改了什么？",
+      "a": "FSLM 2026（CAF v2.0）采用了更精简、贴合工厂场景的定制化评估结构，同时引入了强制性的工人参与（Mandatory Worker Engagement）机制以及更具针对性的风险导向核验，旨在让劳工评估更真实可操作。"
+    }
+  ],
+  "relatedSlugs": [
+    "bci-2009",
+    "lwg-2005",
+    "drive-sustainability-2017",
+    "tfs-2011",
+    "bureau-veritas-68"
+  ],
+  "sources": [
+    {
+      "title": "Cascale（原 SAC）：How to Higg 官方工具学习中心",
+      "url": "https://howtohigg.cascale.org/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Cascale 官网新闻稿：Higg Index 产品工具独立评审与 2026 FSLM 更新",
+      "url": "https://cascale.org/resources/press-news/press-releases/sustainable-apparel-coalition-shares-independent-review-of-higg-index-product-tools/",
+      "type": "official-directory"
+    }
+  ]
+}

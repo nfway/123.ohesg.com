@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "2-ii-90",
+  "name": "2°ii",
+  "longName": "2 degrees Investing Initiative",
+  "longNameZh": "2度投资倡议（现可持续金融观察站）",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "2°ii（2度投资倡议（现可持续金融观察站））是什么？PACTA 气候情景分析工具解读",
+  "metaDescription": "2°ii（2 degrees Investing Initiative）是总部位于欧洲的可持续金融智库，开发了全球著名的 PACTA 气候情景对齐工具（2022 年移交 RMI 运营），并于 2025 年正式更名为 Sustainable Finance Observatory。",
+  "tldr": "2°ii（2度投资倡议）是专注于金融市场与《巴黎协定》气候目标对齐的国际非营利智库，因开发免费开源的 PACTA 投资组合与信贷气候情景工具闻名全球；其于 2022 年将 PACTA 运营权移交落基山研究所（RMI），并于 2025 年正式更名为 Sustainable Finance Observatory。",
+  "wikidataOrSameAs": [
+    "https://sustainablefinanceobservatory.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "资产组合前瞻性 5 年物理产能与《巴黎协定》气候情景对齐测试（PACTA）",
+      "电力、油气、煤炭、汽车、钢铁、水泥与航空等高碳行业资本开支追踪",
+      "实体经济真实减排（Tracking Asset-level Changes）与纸面调仓剥离评估"
+    ],
+    "s": [
+      "零售投资者可持续偏好调研与金融消费者“防漂绿”保护",
+      "金融产品气候影响力声明的透明度与可验证性规范",
+      "监管机构气候压力测试能力建设"
+    ],
+    "g": [
+      "金融机构气候影响管理体系（CIMS）方法学设计",
+      "央行与金融监管部门气候情景测试公共工具开源治理",
+      "欧盟可持续金融监管政策研究与建言"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "PACTA（巴黎协定资本转型评估工具，现由 RMI 维护）",
+      "version": "PACTA for Investors / PACTA for Banks（2022 移交 RMI）",
+      "scope": "全球使用最广泛的开源金融组合气候情景分析工具，基于未来 5 年底层实体资产（电厂、车企产能、油气井等）生产计划而非历史碳排放，评估股债与银行信贷组合与不同温升情景的匹配度。",
+      "mandatory": "自愿开源工具（被瑞士、加州等多地金融监管机构采纳用于全市场测试）",
+      "url": "https://sustainablefinanceobservatory.org/2-investing-initiative-transfers-stewardship-of-pacta-to-rmi/"
+    },
+    {
+      "name": "Sustainable Finance Observatory（原 2°ii）气候影响力与监管研究框架",
+      "version": "2025 更名后现行研究体系",
+      "scope": "聚焦追踪金融机构行动是否真正带来实体经济减排（TAC 方法学），并持续发布欧盟与全球可持续金融防漂绿、零售投资者偏好及转型影响力评估报告。",
+      "mandatory": "智库公开研究与方法学参考",
+      "url": "https://sustainablefinanceobservatory.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中资银行、保险资管与头部基金在应对人民银行气候风险压力测试和 IFRS S2 气候情景分析时，常借鉴 2°ii 开创的 PACTA 资产级前瞻测算思路，避免只看滞后历史碳排数据。",
+    "points": [
+      {
+        "title": "弥补 PCAF 历史碳排核算的“后视镜”局限",
+        "detail": "PCAF 侧重核算过去一年的存量投融资碳排放，而 2°ii 开发的 PACTA 工具直接看企业未来 5 年的电厂、汽车产线与油气资本开支计划，更适合评估中资新能源或传统能源客户的真实转型速度。"
+      },
+      {
+        "title": "区分“真实实体减排”与“组合纸面漂绿”",
+        "detail": "2°ii 提出的资产级变动追踪（TAC）方法直指金融业痛点：仅仅卖掉煤电股买进科技股并不能减少地球一吨碳排放，监管机构正日益关注银行是否通过融资推动高碳客户真正技改降碳。"
+      },
+      {
+        "title": "2025 年品牌更名与 PACTA 移交 RMI 须知",
+        "detail": "查阅最新资料或部署 PACTA 工具时需注意：PACTA 软件与数据库已由 RMI（落基山研究所，在北京设有办公室）接管运营，原 2°ii 智库本体则已更名为 Sustainable Finance Observatory。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "金融机构运用 2°ii / PACTA 方法开展组合气候对齐测试的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "整理股债持仓或银行对公贷款敞口清单",
+        "detail": "提取报告期末的股票、企业债 ISIN 代码或银行高碳行业授信企业名单与余额，覆盖电力、油气、煤炭、汽车、钢铁、水泥与航空等重点行业。"
+      },
+      {
+        "step": 2,
+        "name": "匹配底层实体资产未来 5 年产能计划数据",
+        "detail": "将持仓或授信主体映射至全球物理资产数据库，识别被投企业在煤电退出、风光电装机或电动车产线扩张上的前瞻投资布局。"
+      },
+      {
+        "step": 3,
+        "name": "对比 IEA 等权威气候情景并量化偏离度",
+        "detail": "运行 PACTA 模型测算组合各技术路线（如新能源 vs 化石能源）与 1.5°C/2°C 情景基准的缺口，定位拖累整体对齐度的核心持仓。"
+      },
+      {
+        "step": 4,
+        "name": "制定客户沟通策略并写入气候情景披露报告",
+        "detail": "将测试结果纳入 IFRS S2 或 TCFD 气候情景分析章节，并对偏离严重的重点借款人或被投企业启动转型金融沟通。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "2°ii（PACTA）与其他金融气候分析框架对比",
+    "columns": [
+      "机构/工具",
+      "核心视角",
+      "数据底座",
+      "是否开源免费",
+      "典型用途"
+    ],
+    "rows": [
+      [
+        "2°ii / PACTA（现归 RMI）",
+        "未来 5 年实体产能与气候情景对齐",
+        "物理资产级别前瞻产能数据",
+        "是（核心工具开源免费）",
+        "央行压力测试、银行/资管转型对齐分析"
+      ],
+      [
+        "PCAF",
+        "过去年度投融资历史碳排放核算",
+        "企业财报 EVIC + 范围一二三排放",
+        "标准公开免费（数据库需授权）",
+        "IFRS S2 Scope 3 类别 15 法定披露"
+      ],
+      [
+        "MSCI Climate VaR（原 Carbon Delta）",
+        "气候政策与物理风险对资产估值冲击",
+        "专利、碳价情景与财务估值模型",
+        "否（商业付费订阅）",
+        "机构投资者组合估值风险量化"
+      ],
+      [
+        "TPT（现归 IFRS）",
+        "企业与金融机构转型计划信息披露",
+        "战略、CapEx 预算与治理披露框架",
+        "是（公开框架）",
+        "撰写与审查可信气候转型计划"
+      ]
+    ],
+    "takeaway": "PCAF 算“过去排了多少”，2°ii 开创的 PACTA 看“未来 5 年产能往哪走”，两者配合使用才能讲清楚一家金融机构真实的气候转型故事。"
+  },
+  "faqs": [
+    {
+      "q": "2°ii 和 Sustainable Finance Observatory、RMI 是什么关系？",
+      "a": "2° Investing Initiative（2°ii）是最初开发 PACTA 工具的欧洲气候金融智库。2022 年 6 月，2°ii 将 PACTA 工具及团队的长期运营权正式移交给了落基山研究所（RMI）；2025 年，2°ii 智库本体更名为 Sustainable Finance Observatory，继续深耕可持续金融政策与防漂绿研究。"
+    },
+    {
+      "q": "PACTA 工具和普通的组合碳足迹核算有什么不同？",
+      "a": "传统碳足迹核算只能反映企业过去一年的历史排放，往往滞后 1–2 年；PACTA 则直接穿透到企业旗下电厂、矿山、车厂未来 5 年的规划与在建产能，能够更前瞻地判断一家高碳企业究竟是在加速转型还是继续扩张高碳产能。"
+    },
+    {
+      "q": "中资银行和资管公司可以免费使用 PACTA 做气候情景分析吗？",
+      "a": "可以。PACTA for Investors 在线工具与 PACTA for Banks 开源代码均免费向金融机构开放，不过金融机构在本地运行银行信贷版时，通常需要自行对接商业资产数据库或补充本土企业产能数据。"
+    }
+  ],
+  "relatedSlugs": [
+    "pcaf-2015",
+    "carbon-delta-71",
+    "tpt-2022",
+    "unep-fi-75",
+    "gfanz-2021"
+  ],
+  "sources": [
+    {
+      "title": "Sustainable Finance Observatory（原 2°ii）官方网站",
+      "url": "https://sustainablefinanceobservatory.org/",
+      "type": "official-directory"
+    },
+    {
+      "title": "Sustainable Finance Observatory：2°ii 将 PACTA 移交 RMI 官方公告",
+      "url": "https://sustainablefinanceobservatory.org/2-investing-initiative-transfers-stewardship-of-pacta-to-rmi/",
+      "type": "official-standard"
+    }
+  ]
+}

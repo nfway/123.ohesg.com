@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "gsma-1995",
+  "name": "GSMA",
+  "longName": "Global System for Mobile Communications Association",
+  "longNameZh": "全球移动通信系统协会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "GSMA（全球移动通信系统协会）是什么？移动行业 ESG 指标框架与 2026 对标报告解读",
+  "metaDescription": "GSMA（全球移动通信系统协会）代表全球移动通信运营商与产业生态；2022 年推出《移动行业 ESG 指标框架》（ESG Metrics for Mobile），覆盖环境、数字包容、数字诚信与供应链四大维度，并于 2026 年 2 月发布最新年度对标报告。",
+  "tldr": "GSMA（全球移动通信系统协会）是全球移动通信运营商核心行业组织。其于 2022 年推出《移动行业 ESG 指标框架》（ESG Metrics for Mobile），围绕环境、数字包容、数字诚信与供应链统一核心 KPI，并由 GSMA Intelligence 逐年发布全球基准对标报告（最新一版于 2026 年 2 月发布）。",
+  "wikidataOrSameAs": [
+    "https://www.gsma.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "5G 基站与核心网能耗效率、可再生电力采购与全行业 2050 净零路径",
+      "移动终端与网络设备循环经济、维修翻新及电子垃圾回收率",
+      "温室气体范围一、二及供应链范围三排放统一口径披露"
+    ],
+    "s": [
+      "数字包容性（Digital Inclusion）：农村网络覆盖、资费可负担性与数字技能培训",
+      "弥合性别数字鸿沟（Mobile Gender Gap）与弱势群体无障碍通信",
+      "员工多元包容与高空/基站运维职业健康安全"
+    ],
+    "g": [
+      "数字诚信（Digital Integrity）：网络安全、数据隐私保护与防电信诈骗治理",
+      "电信设备与基建供应链 ESG 评估与审核覆盖率",
+      "统一移动行业 ESG KPI 对接 ISSB/GRI 与投资者横向对标"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "移动行业 ESG 指标框架（ESG Metrics for Mobile）",
+      "version": "2022 发布（2026 持续推广与年度对标）",
+      "scope": "由 GSMA 联合全球主流移动运营商共同制定的行业核心 ESG KPI 集合，围绕环境（碳排、能耗、循环）、数字包容、数字诚信（隐私安全）与供应链四大支柱设计，补足通用 ESG 准则在电信业务特异指标上的空白。",
+      "mandatory": "全球移动通信运营商自愿统一行业披露框架",
+      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/esg-metrics-for-mobile/"
+    },
+    {
+      "name": "GSMA Intelligence 移动行业 ESG 年度基准对标研究",
+      "version": "Benchmarking 2025（2026-02-25 发布）",
+      "scope": "覆盖 23 家主流移动运营商（约占全球移动连接数的 25%），追踪行业在碳排放与能耗披露上的显著进步，同时点出设备循环利用、数字技能与供应链评估三大共性短板。",
+      "mandatory": "电信运营商 ESG 绩效横向对标权威研究",
+      "url": "https://www.gsmaintelligence.com/research/esg-metrics-for-mobile-benchmarking-2025"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国移动、中国电信、中国联通及华为、中兴等国内通信产业链核心企业均深度参与 GSMA 生态（如 MWC 上海）；GSMA 制定的移动行业 ESG 指标框架为国内运营商和铁塔/设备商对标国际同行提供了现成坐标。",
+    "points": [
+      {
+        "title": "精准提炼电信业最核心的“数字包容 + 数字诚信”议题",
+        "detail": "通用 ESG 模板往往难以体现通信行业独特的社会价值，GSMA 框架把网络覆盖、资费普惠、反诈安全与数据隐私固化为标准 KPI，极适合中国运营商展示“普遍服务”与安全治理优势。"
+      },
+      {
+        "title": "2026 年 2 月对标报告暴露行业三大共同短板",
+        "detail": "GSMA Intelligence 最新研究显示，全球运营商在碳排与能耗披露上已较成熟，但在网络设备循环利用、用户数字技能与供应链 ESG 审核上仍普遍薄弱，正是企业拉开差异化的发力点。"
+      },
+      {
+        "title": "上游通信设备与铁塔供应商同步面临范围三传导",
+        "detail": "随着全球主流运营商按 GSMA 框架披露供应链评估覆盖率与设备碳足迹，中国基站设备、光模块、光纤光缆及手机终端制造商将收到越来越多来自海外运营商的 ESG 指标问卷。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "电信运营商与通信产业链企业落地 GSMA ESG 指标的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "下载 GSMA ESG Metrics for Mobile 白皮书并映射现有指标",
+        "detail": "逐项比对环境、数字包容、数字诚信与供应链四大类别 KPI，识别公司年度 ESG 报告中已覆盖与尚缺失的电信行业专项指标。"
+      },
+      {
+        "step": 2,
+        "name": "完善基站能耗强度与设备循环经济底层台账",
+        "detail": "建立每 TB 流量能耗、绿电占比、废旧基站与终端回收翻新率等定量数据口径，弥补 2026 年行业对标报告指出的循环经济短板。"
+      },
+      {
+        "step": 3,
+        "name": "将隐私合规、防诈骗与供应链审核纳入年度披露",
+        "detail": "公开网络安全认证、数据泄露响应机制、反电信诈骗成效以及对上游核心设备商开展 ESG 现场/线上评估的占比。"
+      },
+      {
+        "step": 4,
+        "name": "参与 GSMA 年度基准对标并向投资者展示行业分位",
+        "detail": "在可持续发展报告附录中单列 GSMA 指标索引表，并与 GSMA Intelligence 发布的全球同业基准对比，向国际资本清晰传递行业竞争力。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GSMA 与通信/科技行业相关可持续标准对比",
+    "columns": [
+      "组织/标准",
+      "核心主体",
+      "核心聚焦",
+      "指标与标准形态",
+      "互补关系"
+    ],
+    "rows": [
+      [
+        "GSMA",
+        "全球移动通信运营商协会",
+        "运营商四大维度 ESG KPI（环境/包容/诚信/供应链）",
+        "行业统一 KPI 框架 + 年度基准报告",
+        "侧重运营商级 ESG 信息披露与同行对标"
+      ],
+      [
+        "ITU-T L 系列",
+        "联合国国际电信联盟",
+        "ICT 设备 LCA、5G 节能与净零轨迹工程算法",
+        "国际电信工程技术建议书（如 L.1410/L.1480）",
+        "为 GSMA 碳排放与节能指标提供底层工程算式"
+      ],
+      [
+        "GeSI",
+        "跨 ICT 行业可持续商业联盟",
+        "数字使能减排、绿色数据中心与 AI 算力基础设施",
+        "数据中心蓝图、ICT 碳核算报告与 DWP 倡议",
+        "覆盖云厂商、IT 与制冷生态，视野比纯移动更广"
+      ],
+      [
+        "ISSB / SASB 电信指南",
+        "IFRS 基金会（ISSB）",
+        "资本市场财务实质性电信披露指标",
+        "全球财务关联披露基准",
+        "GSMA 指标可直接映射支撑 SASB/IFRS S1 披露"
+      ]
+    ],
+    "takeaway": "做移动通信与运营商 ESG，GSMA 的《ESG Metrics for Mobile》是最贴合业务语言的专业指标集，直接补齐了通用 ESG 报告里最缺的“数字包容”与“数字诚信”两块拼图。"
+  },
+  "faqs": [
+    {
+      "q": "GSMA 的《ESG Metrics for Mobile》包含哪四大核心板块？",
+      "a": "该框架围绕移动通信行业最具实质性的四大支柱设计：环境（Environment，聚焦碳排、能耗与循环）、数字包容（Digital Inclusion）、数字诚信（Digital Integrity，聚焦数据隐私与网络安全）以及供应链（Supply Chain）。"
+    },
+    {
+      "q": "GSMA 框架会取代 GRI 或 ISSB 报告标准吗？",
+      "a": "不会取代，而是行业专项补充。GSMA 明确设计该套 KPI 与 GRI、SASB/ISSB 和 CDP 保持高度兼容，运营商只需在通用报告基础上补齐这组电信核心指标，即可实现跨运营商的可比披露。"
+    },
+    {
+      "q": "2026 年 2 月 GSMA Intelligence 发布的最新对标报告有什么核心发现？",
+      "a": "这份基于 23 家主流运营商（覆盖全球约四分之一移动连接）的报告指出，行业在温室气体与能源消耗披露上进步明显，但在终端与网络设备循环利用、用户数字技能培养以及供应链 ESG 评估三大领域仍存在较大缺口。"
+    }
+  ],
+  "relatedSlugs": [
+    "itu-t-l-series-2011",
+    "gesi-2001",
+    "ghg-protocol-93",
+    "wbcsd-95",
+    "wba-26"
+  ],
+  "sources": [
+    {
+      "title": "GSMA：ESG Metrics for Mobile 官方专题页",
+      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/esg-metrics-for-mobile/",
+      "type": "official-standard"
+    },
+    {
+      "title": "GSMA Intelligence：ESG Metrics for Mobile Benchmarking 2025（2026-02 发布）",
+      "url": "https://www.gsmaintelligence.com/research/esg-metrics-for-mobile-benchmarking-2025",
+      "type": "official-directory"
+    }
+  ]
+}

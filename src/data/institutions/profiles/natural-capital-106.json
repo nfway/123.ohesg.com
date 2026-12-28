@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "natural-capital-106",
+  "name": "Natural Capital",
+  "longName": "Natural Capital Coalition",
+  "longNameZh": "自然资本联盟（现资本联盟）",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Natural Capital（自然资本联盟（现资本联盟））是什么？自然资本议定书与四资本评估解读",
+  "metaDescription": "Natural Capital Coalition（自然资本联盟）制定了著名的《自然资本议定书》；2020 年与社会与人力资本联盟合并成立 Capitals Coalition（资本联盟），现已升级发布整合自然、社会、人力与生产四资本的《Capitals Protocol》。",
+  "tldr": "Natural Capital（自然资本联盟）是全球自然资本核算先驱组织，其制定的《自然资本议定书》开创了企业量化自然依赖与影响的方法学；2020 年该机构与社会与人力资本联盟（SHCC）合并升级为 Capitals Coalition（资本联盟），2025–2026 年持续推出《四资本议定书》综合评估框架。",
+  "wikidataOrSameAs": [
+    "https://capitalscoalition.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "识别并估值企业对森林、淡水、土壤、气候与生物多样性等“自然资本存量与流量”的依赖与影响",
+      "将生态退化外部性纳入企业资本预算、供应链选址与产品定价决策",
+      "为 TNFD 自然相关财务披露（LEAP 评估）提供底层估值方法论支撑"
+    ],
+    "s": [
+      "通过四资本综合方法衔接自然生态破坏与周边社区生计、人类健康的联动效应",
+      "兼顾不同利益相关方对自然资源公平利用的差异化价值视角",
+      "防止“只算碳账却伤及生态或社区”的单一指标决策失误"
+    ],
+    "g": [
+      "《Capitals Protocol》（2025 整合版）与综合资本评估原则（2026 更新版）",
+      "将自然资本与财务/生产资本并列纳入董事会综合决策治理",
+      "与 ISSB、TNFD、GRI 及影响力管理平台（IMP）保持底层概念协同"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "资本议定书（Capitals Protocol，整合升级原自然资本议定书）",
+      "version": "2025-07 发布整合版（传承 2016 自然资本议定书）",
+      "scope": "提出四阶段七步骤迭代流程，指导企业系统识别、衡量并货币化或定量估值其经营与供应链对自然、社会、人力与生产四大资本的依赖与影响，将不可见的生态外部性转化为可决策的商业信息。",
+      "mandatory": "全球企业与金融机构自愿采用的自然与综合资本核算通用方法学",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf"
+    },
+    {
+      "name": "综合资本评估原则（Principles of Integrated Capitals Assessments）",
+      "version": "2026-09 最新修订版",
+      "scope": "明确全资本纳入、系统关联与临界点考量、归因影响度匹配及利益相关方差异识别等核心原则，强调自然资本是一切社会、人力与生产资本的底层基石。",
+      "mandatory": "企业综合资本估值与 TNFD 进阶评估参考原则",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "随着“绿水青山就是金山银山”与生态系统生产总值（GEP）核算在国内广泛推进，以及 TNFD 自然相关财务披露在国际资本市场落地，原自然资本联盟（现 Capitals Coalition）的议定书已成为中国食品、矿业、能源、地产与金融机构做自然资本估值的国际通用参照。",
+    "points": [
+      {
+        "title": "品牌合并消歧：现已整合为 Capitals Coalition（资本联盟）",
+        "detail": "2020 年自然资本联盟（NCC）与社会与人力资本联盟（SHCC）正式合并为 Capitals Coalition，并在 2025 年发布了整合四大资本的统一版《Capitals Protocol》，查阅最新工具应直接检索 Capitals Coalition。"
+      },
+      {
+        "title": "为 TNFD 自然披露提供“把生态账算成钱”的方法论",
+        "detail": "TNFD 帮你识别自然风险和机遇（LEAP 流程），而自然资本议定书则进一步指导企业如何对水资源短缺、授粉服务下降或毁林成本进行定量与货币化估值，直接服务于财务模型与投资决策。"
+      },
+      {
+        "title": "与中国特色 GEP（生态系统生产总值）核算高度呼应",
+        "detail": "将生态存量与服务流量纳入综合价值核算的理念，与国内多地推行的 GEP 核算和生态产品价值实现机制底层相通，便于中国企业向国际投资者讲好生物多样性与自然向好故事。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业运用《资本议定书》（原自然资本议定书）开展评估的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确商业决策目标与评估边界（Frame）",
+        "detail": "先锁定本次评估要服务的具体决策（如新工厂选址、原料替代或供应链风险排查），界定组织自身运营及上下游价值链的纳入范围。"
+      },
+      {
+        "step": 2,
+        "name": "识别最重大的自然与多资本依赖及影响路径（Scope）",
+        "detail": "梳理业务对淡水、土地、原材料和气候调节的依赖，以及排污、土地利用变化对生态和周边社区的影响，筛选出高优先级评估议题。"
+      },
+      {
+        "step": 3,
+        "name": "量化物理变化并开展定性/定量或货币化估值（Measure & Value）",
+        "detail": "采集用水、占地、排放等物理基线数据，结合生态服务价值系数测算外部性对企业现金流及社会福祉的实际价值影响。"
+      },
+      {
+        "step": 4,
+        "name": "将估值结果嵌入资本预算并衔接 TNFD 披露（Apply）",
+        "detail": "把自然资本盈亏纳入内部投资审批与供应链改造方案，并将评估逻辑与关键发现写入年度 TNFD/ESG 报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Natural Capital（资本联盟）与 TNFD、SHCC、IMP 对比",
+    "columns": [
+      "机构/框架",
+      "当前归属（2026）",
+      "核心方法论",
+      "主要用途",
+      "相互关系"
+    ],
+    "rows": [
+      [
+        "Natural Capital（NCC）",
+        "已并入 Capitals Coalition（资本联盟）",
+        "《资本议定书》七步骤与自然/四资本估值",
+        "企业内部决策与自然外部性货币化估值",
+        "与 SHCC 合并升级，为 TNFD 提供估值底座"
+      ],
+      [
+        "SHCC（社会与人力资本联盟）",
+        "已并入 Capitals Coalition（资本联盟）",
+        "社会与人力资本价值评估议定书",
+        "评估培训、健康、社区与劳工投入产出价值",
+        "与自然资本联盟合并为同一组织"
+      ],
+      [
+        "TNFD",
+        "独立自然财务披露工作组",
+        "LEAP 四步自然风险识别与披露框架",
+        "面向资本市场对外披露自然相关财务风险",
+        "侧重信息披露，常调用资本联盟估值工具"
+      ],
+      [
+        "IMP / 影响力管理平台",
+        "由 OECD 与 UNEP FI 共同主持",
+        "影响力五维度与 ABC 分类法",
+        "影响力基金与企业影响管理通用语言",
+        "将资本联盟的四资本方法列为核心支撑之一"
+      ]
+    ],
+    "takeaway": "自然资本联盟（现 Capitals Coalition）解决的核心问题是“如何把看不见的自然与社会外部性算进企业财务和战略账本里”，是 TNFD 时代不可或缺的底层估值工具箱。"
+  },
+  "faqs": [
+    {
+      "q": "Natural Capital Coalition 现在为什么搜不到独立新标准，而是跳转到 Capitals Coalition？",
+      "a": "因为 2020 年自然资本联盟（Natural Capital Coalition）与社会与人力资本联盟（SHCC）正式合并组建了“资本联盟（Capitals Coalition）”，并于 2025 年 7 月推出了把自然、社会、人力与生产四大资本融为一体的新版《Capitals Protocol》。"
+    },
+    {
+      "q": "自然资本评估和传统的环境影响评价（EIA）有什么区别？",
+      "a": "传统环评（EIA）侧重审查单个新建项目是否符合法定排污红线；而自然资本评估不仅看企业对自然造成了什么破坏（Impact），还重点测算企业自身的营收和供应链有多依赖自然生态系统（Dependency），并将其折算为管理层能看懂的经济价值。"
+    },
+    {
+      "q": "企业做自然资本估值必须把所有生态价值都折算成人民币或美元吗？",
+      "a": "不必强求全部货币化。《Capitals Protocol》明确指出估值可以分为定性、定量（如物理量或生态健康指数）和货币化三个层级，企业应根据具体决策需求与数据可得性选择最合适、最稳健的表达方式。"
+    }
+  ],
+  "relatedSlugs": [
+    "shcc-74",
+    "imp-45",
+    "tnfd-2021",
+    "wbcsd-95",
+    "sbti-flag-2022"
+  ],
+  "sources": [
+    {
+      "title": "Capitals Coalition（原自然资本联盟）：2025 Capitals Protocol 完整指南（PDF）",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "Capitals Coalition：2026 综合资本评估原则（PDF）",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf",
+      "type": "official-standard"
+    }
+  ]
+}

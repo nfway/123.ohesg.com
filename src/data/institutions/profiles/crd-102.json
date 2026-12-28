@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "crd-102",
+  "name": "CRD",
+  "longName": "Corporate Reporting Dialogue",
+  "longNameZh": "企业报告对话机制",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CRD（企业报告对话机制）是什么？更好对齐项目与向 ISSB 历史整合脉络解读",
+  "metaDescription": "CRD（Corporate Reporting Dialogue，企业报告对话机制）由 IIRC 于 2014 年召集，曾汇聚 CDP、CDSB、GRI、IASB、ISO、SASB 等主流准则机构开展“更好对齐项目”；随着 ISSB 成立，其历史使命已于 2021 年完成。",
+  "tldr": "CRD（企业报告对话机制）是国际综合报告委员会（IIRC）于 2014 年发起的跨准则协调平台，曾聚集 CDP、CDSB、GRI、IASB、SASB、ISO 等机构推进“更好对齐项目（Better Alignment Project）”，为后来 2021 年 ISSB 成立与全球 ESG 披露准则大整合奠定了关键基础。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/news-and-events/news/2019/07/corporate-reporting-dialogue-publishes-paper-on-transparency-and-accountability/"
+  ],
+  "esgTopics": {
+    "e": [
+      "推动 CDP、CDSB、GRI、SASB 与 TCFD 气候信息披露指标映射对齐",
+      "减少跨国企业面对多套气候报告框架时的“字母汤”重复填报负担",
+      "气候财务风险与环境影响双重披露逻辑的早期对话"
+    ],
+    "s": [
+      "企业多资本（人力、社会与关系资本）价值创造报告协调",
+      "可持续信息透明性与利益相关方问责机制探讨",
+      "推动非财务社会信息向主流资本市场报告体系靠拢"
+    ],
+    "g": [
+      "财务会计准则（IASB/FASB）与可持续披露准则跨机构对话",
+      "发布《更好对齐项目》报告，系统比对全球五大可持续框架与 TCFD 兼容性",
+      "直接催生 2020 年“五家联合声明”及 2021 年 IFRS 基金会设立 ISSB"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "更好对齐项目（Better Alignment Project, 2018–2020）",
+      "version": "历史里程碑成果（2021 年完成历史使命）",
+      "scope": "由 CDP、CDSB、GRI、IIRC 与 SASB 五大主流框架参与，以 TCFD 建议为共同基准，系统映射了各家气候指标的异同，首次证明全球 ESG 准则具备整合为统一全球基准的可行性。",
+      "mandatory": "历史性跨机构协同研究成果（现由 IFRS/ISSB 体系承接）",
+      "url": "https://www.ifrs.org/news-and-events/news/2019/07/corporate-reporting-dialogue-publishes-paper-on-transparency-and-accountability/"
+    },
+    {
+      "name": "IFRS 基金会综合报告与可持续准则整合框架（后 CRD 时代）",
+      "version": "2021–2026 现行全球基准体系",
+      "scope": "原 CRD 成员中的 CDSB、IIRC 与 SASB 已全面并入 IFRS 基金会旗下的国际可持续准则理事会（ISSB），与 GRI 保持双支柱协作，彻底终结了 CRD 时代的碎片化协调阶段。",
+      "mandatory": "ISSB IFRS S1/S2 已成为多国法定或拟强制披露基准",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "企业如今在编制 ESG 报告时无须再“套用 CRD”，因为 CRD 本身并非报告标准而是历史协调机制；理解 CRD 的最大价值在于看懂“全球 ESG 字母汤如何一步步整合成今天的 ISSB + GRI 双支柱格局”。",
+    "points": [
+      {
+        "title": "CRD 是历史过渡桥梁，当前实务直接看 ISSB 与 GRI",
+        "detail": "2021 年 ISSB 成立并吸收 CDSB、IIRC、SASB 后，CRD 作为协调平台的使命已圆满结束；中国企业编制 2026 年及以后的可持续发展报告应直接对齐中国财政部准则、三大交易所指引、ISSB（IFRS S1/S2）与 GRI。"
+      },
+      {
+        "title": "“更好对齐项目”奠定了今天的多准则映射方法论",
+        "detail": "CRD 时代开创的“以 TCFD 四大支柱（治理、战略、风险管理、指标目标）为公约数”的映射思路，被完整继承到了 IFRS S1/S2 与中国企业可持续披露准则的底层结构中。"
+      },
+      {
+        "title": "警惕过时咨询资料把 CRD 误当成现行填报标准",
+        "detail": "部分早期 ESG 教材或旧版模板仍列出 CRD，实际操作中不存在“遵循 CRD 编制报告”的说法，避免在报告编制依据章节错误引用。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业在“后 CRD 时代”梳理多准则 ESG 披露体系的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认 CRD 历史定位，清理过时准则引用",
+        "detail": "在更新公司 ESG 报告编制说明时，识别已合并或收官的历史框架（如 CRD、CDSB、TCFD、IIRC），统一切换为现行承接标准（ISSB IFRS S1/S2）。"
+      },
+      {
+        "step": 2,
+        "name": "确立“法定底线 + ISSB + GRI”现行多准则架构",
+        "detail": "以国内交易所/财政部准则或欧盟 ESRS 为合规底线，面向资本市场采用 IFRS S1/S2，面向广泛利益相关方影响披露搭配 GRI 标准。"
+      },
+      {
+        "step": 3,
+        "name": "沿用 TCFD/IFRS 四支柱搭建内部指标映射表",
+        "detail": "将治理、战略、风险管理与指标目标四大模块作为统一底座，实现一套企业底层 ESG 台账同时输出多地监管与评级报告。"
+      },
+      {
+        "step": 4,
+        "name": "跟踪 ISSB 与 GRI 持续互操作映射更新",
+        "detail": "定期查阅 IFRS 基金会与 GRI 联合发布的互操作性指南，确保气候、生物多样性及人力资本等新准则上线时数据口径平滑过渡。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CRD 与全球 ESG 准则整合演进关键机构对比",
+    "columns": [
+      "机构/机制",
+      "存续状态（2026）",
+      "核心角色",
+      "与其他框架的关系",
+      "实务适用建议"
+    ],
+    "rows": [
+      [
+        "CRD（企业报告对话）",
+        "已完成历史使命（2014–2021）",
+        "跨准则机构协调对话平台",
+        "召集 CDP/CDSB/GRI/IIRC/SASB/IASB 对话",
+        "仅作历史背景理解，非现行填报标准"
+      ],
+      [
+        "CDSB",
+        "已于 2022 并入 IFRS 基金会",
+        "原气候与自然财务信息披露框架",
+        "技术遗产全面融入 ISSB IFRS S1/S2",
+        "直接适用 IFRS S1/S2"
+      ],
+      [
+        "ISSB（IFRS 基金会）",
+        "现行全球核心准则制定者",
+        "制定 IFRS S1/S2 全球可持续财务基准",
+        "吸收整合了 SASB、IIRC、CDSB 与 TCFD",
+        "港股、新加坡及全球资本市场首选基准"
+      ],
+      [
+        "GRI",
+        "现行全球影响披露龙头",
+        "制定通用与行业影响实质性披露标准",
+        "与 ISSB 保持“双支柱”协同互操作",
+        "与 ISSB 搭配使用，兼顾多方利益相关方"
+      ]
+    ],
+    "takeaway": "CRD 完成了“把大家拉到同一张谈判桌”的历史任务，随后 ISSB 接棒完成了真正的机构合并；今天看懂 CRD，就能彻底告别对 ESG 准则演变史的困惑。"
+  },
+  "faqs": [
+    {
+      "q": "CRD（企业报告对话机制）现在还在运作吗？",
+      "a": "已不再作为独立对话平台运作。CRD 自 2014 年运行至 2021 年，在完成《更好对齐项目》并促成 IFRS 基金会成立国际可持续准则理事会（ISSB）后，其主要参与方（CDSB、IIRC、SASB）已实质性并入 IFRS 体系，CRD 也随之完成历史使命。"
+    },
+    {
+      "q": "企业编制 ESG 报告时可以写“依据 CRD 标准编制”吗？",
+      "a": "不可以。CRD 从未发布过供企业直接套用的独立披露标准，它是一个由各大准则制定机构参与的跨机构协调对话机制；现行报告编制依据应准确标注 IFRS S1/S2、GRI、ESRS 或对应交易所指引。"
+    },
+    {
+      "q": "CRD 的“更好对齐项目（Better Alignment Project）”留下了什么核心遗产？",
+      "a": "该项目首次把 CDP、CDSB、GRI、IIRC 和 SASB 的气候指标逐条映射到 TCFD 四大支柱下，揭示了各家标准高达七八成以上的底层重叠，直接打破了“各立山头无法统一”的僵局，加速了 2021 年 ISSB 的诞生。"
+    }
+  ],
+  "relatedSlugs": [
+    "cdsb-4",
+    "tpt-2022",
+    "gri-11-2021",
+    "csrd-2022",
+    "sgx-103"
+  ],
+  "sources": [
+    {
+      "title": "IFRS 基金会档案：Corporate Reporting Dialogue 透明度与问责报告公告",
+      "url": "https://www.ifrs.org/news-and-events/news/2019/07/corporate-reporting-dialogue-publishes-paper-on-transparency-and-accountability/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IFRS Foundation：International Sustainability Standards Board (ISSB)",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "type": "official-directory"
+    }
+  ]
+}

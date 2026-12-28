@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "robecosam-15",
+  "name": "RobecoSAM",
+  "longName": "RobecoSAM",
+  "longNameZh": "瑞银荷宝（原 RobecoSAM ESG 评级）",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "RobecoSAM（原 RobecoSAM ESG 评级）是什么？CSA 问卷并入标普全球 S&P Global 解读",
+  "metaDescription": "RobecoSAM 原为瑞士苏黎世可持续投资先驱，因创立企业可持续发展评估（CSA）问卷与道琼斯可持续发展指数（DJSI）闻名全球；2019 年底其 ESG 评级业务出售给标普全球，现已全面整合为 S&P Global CSA。",
+  "tldr": "RobecoSAM 原为总部位于瑞士的可持续投资与 ESG 研究先驱，自 1999 年起创立著名的企业可持续发展评估（CSA）深度问卷并联合推出道琼斯可持续发展指数（DJSI）；2019 年 11 月标普全球（S&P Global）收购其 ESG 评级业务，原 RobecoSAM 评级现已全面演变为 S&P Global CSA。",
+  "wikidataOrSameAs": [
+    "https://www.spglobal.com/sustainable1/en"
+  ],
+  "esgTopics": {
+    "e": [
+      "分行业深度环境管理、气候战略、脱碳路径与产品生态效率问卷评估",
+      "生物多样性、水资源风险与循环包装量化绩效追踪",
+      "通过媒体与利益相关方分析（MSA）实时核验重大环境争议事件"
+    ],
+    "s": [
+      "人力资本发展、人才吸引留任与员工薪酬公平性深度指标",
+      "供应链可持续管理、人权尽调与职业健康安全考核",
+      "普惠金融、药品可及性等行业专属社会议题评分"
+    ],
+    "g": [
+      "公司治理结构、商业道德、税务战略、风险危机管理与信息安全",
+      "行业定制化 60 余个细分行业问卷（每年 100+ 道深度题项）",
+      "企业 ESG 评分直接决定道琼斯领先指数（原 DJSI）及标普可持续年鉴入选资格"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "S&P Global 企业可持续发展评估（CSA，源自 RobecoSAM）",
+      "version": "1999 创立；2019 标普收购整合（2026 现行版）",
+      "scope": "全球题量最细、颗粒度最深的企业主动填报型 ESG 评估体系，覆盖 60 多个细分行业，结合企业提交的公开/非公开佐证文件与外部媒体争议分析（MSA），生成 0–100 分的 S&P Global CSA 与 ESG 评分。",
+      "mandatory": "自愿受邀参评（全球头部上市公司角逐标普可持续年鉴与道琼斯可持续指数核心门票）",
+      "url": "https://www.spglobal.com/sustainable1/en"
+    },
+    {
+      "name": "原 RobecoSAM 品牌传承与 S&P Global Sustainable1 整合体系",
+      "version": "2019-11 收购交割后全面整合至标普全球",
+      "scope": "标普全球收购原 RobecoSAM 的 ESG 评级部门（含 CSA 方法学与苏黎世研究团队）后，将其与 Trucost 环境数据整合进 S&P Global Sustainable1（现进一步整合至 S&P Global Energy Horizons / Market Intelligence 生态）；Robeco 母公司则保留资管主业。",
+      "mandatory": "全球主流商业 ESG 评级与指数编制体系",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "众多中国行业龙头（如平安、腾讯、华为/海尔/联想/宁德时代等科技、金融与消费制造巨头）每年投入重兵填报的“标普全球 CSA 问卷”，其方法学正是由 RobecoSAM 一手缔造；理解其并购归属可避免把 RobecoSAM 与 S&P Global CSA 误当成两套独立评级。",
+    "points": [
+      {
+        "title": "品牌消歧：RobecoSAM ESG 评级 = 今天的 S&P Global CSA",
+        "detail": "2019 年底标普全球收购 RobecoSAM ESG 评级业务后，“RobecoSAM 评级”这一历史称呼已全面切换为“S&P Global CSA / S&P Global ESG Score”；企业在官网或年报披露荣誉时应使用标普全球现行名称。"
+      },
+      {
+        "title": "业界著名的“最难考、最精细”主动填报型 ESG 体检",
+        "detail": "沿袭自 RobecoSAM 的 CSA 问卷单份常达 100 多道细题，不仅查公开年报，还要求上传大量内控制度、培训覆盖率、供应商审核比例和薪酬比率证据，是对中国企业 ESG 管理体系的“全面体检”。"
+      },
+      {
+        "title": "高分直接锁定《标普可持续发展年鉴》与道琼斯指数荣誉",
+        "detail": "跻身同行业前 15% 且满足得分门槛的企业可入选年度《S&P Global Sustainability Yearbook》，是中资企业向全球大客户和外资机构展示 ESG 领跑地位的顶级名片。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国上市公司参评原 RobecoSAM（现 S&P Global CSA）问卷的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认受邀窗口并在标普 CSA 门户组建跨部门填报专班",
+        "detail": "每年春季关注标普全球发出的 CSA 参评邀请与行业问卷变更说明，牵头 ESG、董办、HR、法务、采购、信息安全与 EHS 部门明确分工。"
+      },
+      {
+        "step": 2,
+        "name": "对照去年失分项与本年新增题提前补齐公开披露",
+        "detail": "标普 CSA 近年大幅提高了“必须有公开文件佐证”的题目比例，建议在年度 ESG 报告定稿前即对照 CSA 评分标准补齐缺失政策与量化数据。"
+      },
+      {
+        "step": 3,
+        "name": "在官方填报期内严谨上传中英文佐证并反复校核",
+        "detail": "在约 2–3 个月的开放期内逐题作答并精准标注证据页码，避免表述模糊、口径前后打架或漏传关键内部流程文件。"
+      },
+      {
+        "step": 4,
+        "name": "解读 CSA 评分卡与同业分位并制定次年提分计划",
+        "detail": "每年底取得最新 CSA 分数和行业百分位后，将关键差距转化为下一年度企业 ESG 管理改进项目与董事会汇报重点。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "RobecoSAM（S&P Global CSA）与其他主流 ESG 评级对比",
+    "columns": [
+      "原/现机构名称",
+      "演进归属（2026）",
+      "数据采集模式",
+      "核心产出",
+      "对企业工作量"
+    ],
+    "rows": [
+      [
+        "RobecoSAM → S&P Global CSA",
+        "2019 并入标普全球",
+        "深度主动问卷 + 公开文件 + 争议监控（MSA）",
+        "0–100 CSA 评分、可持续发展年鉴、道琼斯指数",
+        "极高（100+ 细题，深度管理体检）"
+      ],
+      [
+        "ISS-oekom → ISS ESG",
+        "2018 并入 ISS（现 ISS STOXX）",
+        "公开文件研究 + 免费门户核对（不发长问卷）",
+        "A+ 至 D- 绝对评级与 Prime 徽章",
+        "中等（聚焦公开英文佐证核对）"
+      ],
+      [
+        "Trucost → S&P Sustainable1",
+        "2016 并入标普全球",
+        "环境外部性与碳/物理风险量化建模",
+        "企业碳强度、物理风险与自然资本数据",
+        "低（依托公开数据与标普生态整合）"
+      ],
+      [
+        "Thomson Reuters → LSEG ESG",
+        "2021 并入伦交所集团（LSEG）",
+        "纯公开披露数据抓取 + 争议叠加（ESGC）",
+        "0–100 / A+ 至 D- 相对分位评级",
+        "低（按公开报告自动更新，可核对数据）"
+      ]
+    ],
+    "takeaway": "RobecoSAM 的灵魂完整保留在了今天的 S&P Global CSA 问卷里——填起来最耗时，但也是最能帮中国企业把内部 ESG 管理短板一次摸透的“管理体检仪”。"
+  },
+  "faqs": [
+    {
+      "q": "RobecoSAM 现在还在做 ESG 评级吗？",
+      "a": "不再以 RobecoSAM 品牌出具 ESG 评级。2019 年 11 月，标普全球（S&P Global）正式收购了 RobecoSAM 的 ESG 评级业务（包括 CSA 问卷体系），如今全部统一以 S&P Global CSA / S&P Global ESG Score 品牌运营；而母公司 Robeco（荷宝）继续专注可持续资产管理业务。"
+    },
+    {
+      "q": "企业如果不主动填报 S&P Global CSA 问卷，还会有分数吗？",
+      "a": "对于大型指数成分股，即便企业不主动填写问卷，标普全球仍会仅依据其公开披露文件（年报、ESG 报告、官网）给出基于公开信息的建模评估分；但通常主动参评并提交完整佐证的企业得分会显著高于不参评企业。"
+    },
+    {
+      "q": "以前说的道琼斯可持续发展指数（DJSI）和原 RobecoSAM 是什么关系？",
+      "a": "1999 年正是 RobecoSAM 与道琼斯指数（后并入标普道琼斯指数）联合推出了全球首个追踪可持续领军企业的道琼斯可持续发展指数（DJSI，现标普指数系列进一步演进为 Dow Jones Best-in-Class 指数等），其选股打分核心正是 CSA 问卷。"
+    }
+  ],
+  "relatedSlugs": [
+    "s-p-24",
+    "trucost-82",
+    "iss-oekom-70",
+    "thomson-reuters-10",
+    "vigeo-eiris-20"
+  ],
+  "sources": [
+    {
+      "title": "S&P Global Sustainable1（整合原 RobecoSAM CSA 与 Trucost）官方主页",
+      "url": "https://www.spglobal.com/sustainable1/en",
+      "type": "official-directory"
+    },
+    {
+      "title": "S&P Global CSA：如何获取与解读 CSA 评估结果官方指南",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results",
+      "type": "official-standard"
+    }
+  ]
+}

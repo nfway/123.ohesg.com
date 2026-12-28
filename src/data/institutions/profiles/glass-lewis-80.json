@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "glass-lewis-80",
+  "name": "Glass Lewis",
+  "longName": "Glass Lewis",
+  "longNameZh": "Glass Lewis（代理投票顾问）",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Glass Lewis（代理投票顾问）是什么？股东大会投票政策、ESG Profile 与 Clarity AI 合作解读",
+  "metaDescription": "Glass Lewis 成立于 2003 年，是与 ISS 并列全球双寡头的独立代理投票与公司治理研究机构，每年 11 月发布覆盖中国与全球市场的次年投票政策指南，并携手 Clarity AI 深化 ESG 数据与气候投票分析。",
+  "tldr": "Glass Lewis 成立于 2003 年，是全球第二大、与 ISS 构成行业双寡头的独立代理投票与公司治理顾问机构。其每年 11 月更新次年分国别投票政策（含中国市场专章），并结合 ESG Profile 及与 Clarity AI 的合作，直接影响外资机构在上市公司股东大会上的表决结果。",
+  "wikidataOrSameAs": [
+    "https://www.glasslewis.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "董事会气候风险监督问责与高碳企业转型计划股东表决分析",
+      "气候相关股东提案（Shareholder Proposals）投票建议",
+      "结合 Clarity AI 等数据能力强化环境绩效与披露核验"
+    ],
+    "s": [
+      "董事会性别与专业背景多元化（Board Diversity）投票红线",
+      "员工权益、人权争议与重大社会风险引发的董事连任反对建议",
+      "企业 ESG Profile 社会维度风险摘要"
+    ],
+    "g": [
+      "董事会独立性、董事长与 CEO 两职分设及审计委员会独立性审核",
+      "高管薪酬与绩效挂钩（Say-on-Pay）及股权激励摊薄上限评估",
+      "关联交易、同股不同权架构与中小股东表决权保护"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Glass Lewis 年度国别代理投票政策指南（Proxy Voting Policies）",
+      "version": "每年 11 月发布，适用于次年 1 月起股东大会",
+      "scope": "涵盖美国、欧洲、英国、中国大陆、香港及全球数十个资本市场的独立公司治理与 ESG 投票基准，对董事选举、高管薪酬、审计师聘任、增发授权及 ESG 提案给出明确赞成或反对逻辑。",
+      "mandatory": "全球主流机构投资者股东大会投票核心决策参考",
+      "url": "https://www.glasslewis.com/investor-solutions/proxy-voting-policies"
+    },
+    {
+      "name": "Glass Lewis 发行人公司治理方案与 ESG Profile 研究体系",
+      "version": "2025–2026 现行版（携手 Clarity AI 强化 ESG 数据）",
+      "scope": "在传统代理投票研究报告（Proxy Paper）中嵌入 ESG Profile 与主题投票政策（Thematic Voting Policies），并为上市公司提供发行人反馈通道（Report Feedback Statement）以澄清事实。",
+      "mandatory": "商业代理投票研究与公司治理数据产品",
+      "url": "https://www.glasslewis.com/corporate-solutions/proxy-voting-policies"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "A 股沪深港通标的、港股主板公司及美股中概股在召开年度股东大会（AGM）时，几乎所有大型外资基金都会同时参考 ISS 与 Glass Lewis 的投票建议；Glass Lewis 针对中国市场发布的专项治理政策对独立董事比例、关联交易和董事会多元化有清晰标尺。",
+    "points": [
+      {
+        "title": "与 ISS 构成全球代理投票“双寡头”，缺一不可",
+        "detail": "很多上市公司只盯着 ISS 的报告，却忽略了同样掌握庞大外资投票份额的 Glass Lewis；在股权分散的港股或中概股中，Glass Lewis 的一张“反对（Against）”建议就可能让股权激励或董事重选议案陷入险境。"
+      },
+      {
+        "title": "每年 11 月发布的中国市场政策更新是次年 AGM 必读清单",
+        "detail": "Glass Lewis 每年 11 月公布次年适用政策，且持续追踪中国公司法修订、独董新规与港交所 ESG 治理要求，上市公司董秘办应在年底提前对照自查来年议案设计。"
+      },
+      {
+        "title": "善用 Report Feedback Statement（RFS）行使企业回应权",
+        "detail": "如果 Glass Lewis 报告对公司治理或 ESG 事项存在误解，上市公司可通过其官方 RFS 机制提交简明书面说明，该声明将直接随投票报告一并推送给机构股东阅读。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "上市公司在股东大会前应对 Glass Lewis 投票审查的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "每年 11–12 月研读 Glass Lewis 次年适用投票政策",
+        "detail": "下载适用于本公司上市地（中国大陆、香港或美国）的最新 Proxy Voting Policy，核对独董占比、兼职数量上限、董事会多元化及股权激励摊薄等硬红线。"
+      },
+      {
+        "step": 2,
+        "name": "在发股东大会通函前预审敏感议案与英文披露",
+        "detail": "针对高管薪酬方案、增发/回购授权、关联交易或重大 ESG 议题，确保英文版通函与年报充分解释商业合理性，避免因信息不足被机械给反对票。"
+      },
+      {
+        "step": 3,
+        "name": "审阅 Proxy Paper 并在必要时提交 RFS 书面澄清",
+        "detail": "在股东大会前 2–3 周获取 Glass Lewis 发布的投票研究报告，若发现数据错误或关键语境缺失，第一时间通过发行人门户提交纠偏或 RFS 回应声明。"
+      },
+      {
+        "step": 4,
+        "name": "同步与重仓外资机构开展一对一投票前沟通",
+        "detail": "针对出现反对建议的议案，主动约见持有较多股份的外资投研与尽责管理团队（Stewardship Team），结合公司治理实情争取机构行使自主投票权。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Glass Lewis 与 ISS、Hermes EOS 等投票与治理机构对比",
+    "columns": [
+      "机构",
+      "核心业务模式",
+      "市场地位",
+      "ESG 与投票结合方式",
+      "企业互动机制"
+    ],
+    "rows": [
+      [
+        "Glass Lewis",
+        "独立代理投票顾问与治理研究",
+        "全球第二大代理投票机构（双寡头之一）",
+        "Proxy Paper 嵌入 ESG Profile + 携手 Clarity AI",
+        "发行人纠错与 RFS 书面回应随报告分发"
+      ],
+      [
+        "ISS（ISS STOXX）",
+        "代理投票顾问 + 商业 ESG 评级",
+        "全球第一大代理投票机构（双寡头之一）",
+        "QualityScore（1–10）与 Corporate Rating 深度联动",
+        "免费核对门户，但无偿投票前草稿审阅受限"
+      ],
+      [
+        "Hermes EOS",
+        "机构投资者外包尽责管理与沟通服务",
+        "全球头部 Stewardship 服务商（2.3 万亿美元）",
+        "长期一对一董事会深度沟通 + 定制投票建议",
+        "强调多年期闭门建设性对话而非单次公开施压"
+      ],
+      [
+        "ICGN",
+        "国际公司治理投资者网络",
+        "成员管理超 100 万亿美元资产的行业标准组织",
+        "制定全球公司治理原则（2026 更新）",
+        "不卖个股投票报告，专注顶层治理准则制定"
+      ]
+    ],
+    "takeaway": "Glass Lewis 主打“纯独立代理投票研究（不向企业卖治理咨询以避嫌）”，与 ISS 并列为所有海外及互联互通上市公司董秘办每年 AGM 必须盯紧的两大风向标。"
+  },
+  "faqs": [
+    {
+      "q": "Glass Lewis 和 ISS 最大的区别是什么？",
+      "a": "两者都是全球顶级代理投票顾问，但商业模式有明显差异：ISS 同时开展面向企业的治理咨询与商业 ESG 评级业务，而 Glass Lewis 长期强调“不向被评上市公司出售公司治理咨询”，以此突出独立性；同时两家在董事兼职上限、薪酬测试和 ESG 问责红线上各有细微差别。"
+    },
+    {
+      "q": "Glass Lewis 为什么宣布与 Clarity AI 合作？",
+      "a": "Glass Lewis 与科技驱动的可持续数据平台 Clarity AI 强强联合，旨在把更全面、实时的 ESG 指标与欧盟监管数据直接整合进代理投票研究与尽责管理工作流，帮机构投资者更高效地完成气候与社会议题投票决策。"
+    },
+    {
+      "q": "如果 Glass Lewis 建议外资股东投反对票，上市公司还有挽回余地吗？",
+      "a": "有。首先，许多大型外资基金拥有独立的内部投票政策，并不会盲从顾问建议；其次，上市公司既可以通过 Glass Lewis 的 RFS 机制把反驳说明附在报告里，也可以直接联系重仓机构投资者的 Stewardship 团队沟通解释。"
+    }
+  ],
+  "relatedSlugs": [
+    "iss-13",
+    "hermes-eos-77",
+    "icgn-48",
+    "un-pri-36",
+    "reprisk-23"
+  ],
+  "sources": [
+    {
+      "title": "Glass Lewis：Investor Solutions Proxy Voting Policies 官方页面",
+      "url": "https://www.glasslewis.com/investor-solutions/proxy-voting-policies",
+      "type": "official-standard"
+    },
+    {
+      "title": "Glass Lewis：Corporate Solutions Proxy Voting Policies 官方页面",
+      "url": "https://www.glasslewis.com/corporate-solutions/proxy-voting-policies",
+      "type": "official-directory"
+    }
+  ]
+}

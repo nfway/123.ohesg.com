@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "future-fit-73",
+  "name": "Future-Fit",
+  "longName": "Future-Fit Business Benchmark",
+  "longNameZh": "面向未来的商业基准",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Future-Fit（面向未来的商业基准）是什么？23 项盈亏平衡目标与 SDG 对齐解读",
+  "metaDescription": "Future-Fit Business Benchmark（面向未来的商业基准）是由英国 Future-Fit 基金会推出的免费开源科学可持续基准，通过 23 项“盈亏平衡目标（Break-Even Goals）”与 24 项“正向追求”衡量企业真实可持续进度。",
+  "tldr": "Future-Fit（面向未来的商业基准）是一套免费开源、以系统科学为基础的企业可持续绩效标尺，用 23 项“零负面影响”的盈亏平衡目标（Break-Even Goals）和 24 项“正向追求（Positive Pursuits）”帮企业与投资者严防 SDG 漂绿、量化真实转型距离。",
+  "wikidataOrSameAs": [
+    "https://futurefitbusiness.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "100% 可再生能源、零温室气体排放、零有害废物与水资源可持续取用",
+      "产品全生命周期可回收再利用与自然生态系统零破坏",
+      "以地球生态承载边界（Planetary Boundaries）反推企业必须达到的环境底线"
+    ],
+    "s": [
+      "员工生活工资（Living Wage）、健康安全、公平雇佣条款与反歧视",
+      "社区健康福祉保护与供应链负责任采购",
+      "产品对客户与社会不造成持续负面损害"
+    ],
+    "g": [
+      "反游说阻挠可持续转型、负责任纳税与道德商业行为",
+      "将 23 项盈亏平衡目标与 24 项正向追求系统映射至联合国 17 项 SDGs",
+      "以 0%–100% 进度指标取代空泛定性口号，供管理层与影响力投资者决策"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Future-Fit 商业基准（Break-Even Goals 与 Positive Pursuits）",
+      "version": "Release 2.x 开源现行版",
+      "scope": "包含 23 项所有企业最终都应达到的“盈亏平衡目标”（即不对人类与地球造成系统性伤害的最低底线）及 24 项加速社会向好转型的“正向追求”，每项均配套严谨的 0%–100% 量化进度公式。",
+      "mandatory": "完全免费开源的企业战略与投资者评估基准",
+      "url": "https://futurefitbusiness.org/explore-the-benchmark/"
+    },
+    {
+      "name": "Future-Fit 联合国可持续发展目标（SDG）防漂绿压力测试框架",
+      "version": "现行公开方法学",
+      "scope": "把企业宣称的 SDG 贡献同时置于“是否消除自身负面外部性（Break-Even）”与“是否创造真实正向社会价值（Positive Pursuits）”双重检视下，杜绝只挑亮点贴标签的“彩虹洗（Rainbow-washing）”。",
+      "mandatory": "自愿开源工具（供企业、顾问与影响力投资者使用）",
+      "url": "https://futurefitbusiness.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "国内多数 ESG 报告停留在“比去年更好一点”的增量叙事，而 Future-Fit 提供的“以终局科学底线倒推当前完成百分比”思路，正被越来越多追求高阶 ESG 治理的龙头企业与影响力基金借鉴。",
+    "points": [
+      {
+        "title": "用“距离零伤害还有多远”替代“比去年进步 5%”",
+        "detail": "传统 ESG 指标常让企业陷入相对进步的幻觉；Future-Fit 坚持以 100% 绿电、100% 生活工资、零毁林等科学终局为满分，能帮企业管理层一眼看清真正卡脖子的结构性短板。"
+      },
+      {
+        "title": "精准防范联合国 SDG“贴标签”漂绿质疑",
+        "detail": "欧美监管与外资 LP 对企业随意在 ESG 报告里贴 SDG 图标日益反感；借助 Future-Fit 的 SDG 映射逻辑，中国企业可以有理有据地说明自身主营业务对 SDGs 的真实净贡献。"
+      },
+      {
+        "title": "全部技术手册免费开源，适合作为内部战略诊断工具",
+        "detail": "与动辄收取高额认证费的体系不同，Future-Fit 官网免费公开全部 23 项盈亏平衡目标行动指南，企业 ESG 团队可直接下载用于内部年度差距自检。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业运用 Future-Fit 商业基准开展内部战略自检的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "下载开源方法学并筛选适用的盈亏平衡目标",
+        "detail": "从 Future-Fit 官网获取行动指南，结合自身制造、服务或科技业务属性，确定 23 项盈亏平衡目标中直接相关的核心条目。"
+      },
+      {
+        "step": 2,
+        "name": "测算各项目标的当前 0%–100% 基线进度",
+        "detail": "收集能源结构、水耗、员工薪酬、采购与税务等内部数据，按标准公式算出每项底线目标当前的完成百分比，暴露最薄弱环节。"
+      },
+      {
+        "step": 3,
+        "name": "识别业务模式对应的正向追求（Positive Pursuits）",
+        "detail": "梳理公司清洁技术、普惠产品或循环服务在 24 项正向追求中的具体落点，量化营收中真正创造正向外部性的比例。"
+      },
+      {
+        "step": 4,
+        "name": "纳入战略规划并与 GRI/ISSB 报告协同披露",
+        "detail": "把高优先级缺口转化为年度部门 KPI 与资本开支计划，并将进度数据作为高可信度佐证写入年度可持续发展报告与 SDG 专章。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Future-Fit 与同类企业可持续基准及认证对比",
+    "columns": [
+      "基准/体系",
+      "核心定位",
+      "衡量逻辑",
+      "是否收费认证",
+      "适用场景"
+    ],
+    "rows": [
+      [
+        "Future-Fit 商业基准",
+        "科学终局导向的企业可持续标尺",
+        "23 项零伤害底线（0–100%）+ 24 项正向追求",
+        "全部开源免费（可选第三方鉴证）",
+        "企业中长期战略诊断、防 SDG 漂绿、影响力投资"
+      ],
+      [
+        "B Lab（B Corp）",
+        "共益企业商业认证与 BIA 评估",
+        "企业治理与全维度影响达标认证（2025 新七大主题）",
+        "须缴费接受 B Lab 官方审核认证",
+        "消费品/创新企业品牌背书与章程治理"
+      ],
+      [
+        "IMP（影响管理项目）",
+        "影响力投资与企业影响五维度框架",
+        "从 What/Who/How Much/Contribution/Risk 拆解影响",
+        "公开通用框架（现由 Impact Management Platform 承接）",
+        "影响力基金投前尽调与组合影响分类"
+      ],
+      [
+        "GRI 标准",
+        "全球最通用的可持续影响披露标准",
+        "按实质性议题披露年度绩效与管理方针",
+        "标准免费公开（聚焦信息披露）",
+        "对外发布合规、全面的年度 ESG 报告"
+      ]
+    ],
+    "takeaway": "GRI 告诉你“今年该披露什么”，B Corp 给你发一张“共益企业证书”，而 Future-Fit 直接拿科学终局的尺子量出你离“真正可持续的企业”还差百分之多少。"
+  },
+  "faqs": [
+    {
+      "q": "Future-Fit 商业基准中的“盈亏平衡目标（Break-Even Goals）”是什么意思？",
+      "a": "这里的“盈亏平衡”借用了财务概念，指企业在环境和社会维度上至少做到“不拖后腿、不对地球生态和人类福祉造成持续性伤害”的最低科学底线，例如 100% 使用可再生能源、零有害废物排放以及向所有员工支付体面生活工资。"
+    },
+    {
+      "q": "使用 Future-Fit 基准需要向基金会交年费或考证吗？",
+      "a": "不需要。Future-Fit Business Benchmark 采用知识共享开源协议，企业、投资者和顾问都可以直接在官网免费下载全套方法学和行动指南开展自评；仅当机构希望成为官方认证顾问或深度加入先锋社群时才涉及合作费用。"
+    },
+    {
+      "q": "Future-Fit 和联合国可持续发展目标（SDGs）之间怎么配合？",
+      "a": "联合国 SDGs 是面向国家层面的宏大目标，企业直接套用很容易流于表面；Future-Fit 把 17 项 SDGs 翻译成了企业日常经营可测算的 23 项底线目标与 24 项正向追求，帮企业避免只靠慈善捐款就宣称支持 SDGs 的漂绿质疑。"
+    }
+  ],
+  "relatedSlugs": [
+    "b-lab-100",
+    "imp-45",
+    "wba-26",
+    "wbcsd-95",
+    "ungc-1"
+  ],
+  "sources": [
+    {
+      "title": "Future-Fit Business Benchmark：基准探索与文档页面",
+      "url": "https://futurefitbusiness.org/explore-the-benchmark/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Future-Fit Business Benchmark 官方网站",
+      "url": "https://futurefitbusiness.org/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "iwbi-well-2013",
+  "name": "IWBI (WELL)",
+  "longName": "International WELL Building Institute / WELL",
+  "longNameZh": "国际 WELL 建筑研究院 / WELL 认证",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "IWBI (WELL)（国际 WELL 建筑研究院 / WELL 认证）是什么？WELL v2 指南",
+  "metaDescription": "IWBI（国际 WELL 建筑研究院）运营全球首个专注于“建筑如何影响人类健康与福祉”的 WELL 建筑标准；现行 WELL v2 涵盖空气、水、营养、光、运动、热舒适、声环境、材料、精神与社区十大概念，并配套健康安全（HSR）与公平评价。",
+  "tldr": "IWBI（国际 WELL 建筑研究院）创立于 2013 年，是全球健康建筑认证体系 WELL Building Standard 的运营机构。现行 WELL v2 通过空气、水、营养、光、运动、热舒适、声环境、材料、精神与社区十大概念，以现场实测验证建筑对人的健康福祉影响，常与 LEED、BREEAM 组合打造“绿色 + 健康”双认证。",
+  "wikidataOrSameAs": [
+    "https://v2.wellcertified.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "室内空气质量（PM2.5、VOCs、新风监测）与直饮水水质现场实测",
+      "无害低挥发环保建材筛选与声光热微气候节能优化",
+      "与 LEED/BREEAM 协同实现低碳环保与健康舒适双赢"
+    ],
+    "s": [
+      "WELL v2 十大健康概念全面守护员工与租户身心健康（S 维度核心落地载体）",
+      "WELL Equity Rating（健康公平评价）支持企业 DEI 多元包容与无障碍空间建设",
+      "WELL Health-Safety Rating（健康安全评价）强化突发公共卫生与应急运维韧性"
+    ],
+    "g": [
+      "由 GBCI 执行独立文件审查与第三方性能测试代理（PTA）现场实测验证",
+      "WELL Portfolio 组合级认证助力房企与跨国公司批量提升多项目 ESG 绩效",
+      "每三年复评机制确保建筑交付后的持续健康运营而非“一次性拿牌”"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "WELL v2 健康建筑标准（WELL Building Standard v2）",
+      "version": "WELL v2（现行统一标准，十大概念体系）",
+      "scope": "围绕空气、水、营养、光、运动、热舒适、声环境、材料、精神与社区十大概念设置先决条件（必选）与优化条款（加分项），按得分授予铜级（Core 40 分）、银级（50 分）、金级（60 分）与铂金级（80 分），须通过现场空气/水质/声光实测验证。",
+      "mandatory": "自愿健康建筑认证（全球头部写字楼、企业总部与高端住宅高频标配）",
+      "url": "https://v2.wellcertified.com/"
+    },
+    {
+      "name": "WELL 专项评价体系（HSR 健康安全、Performance 性能、Equity 公平）",
+      "version": "2020–2026 现行模块化评价产品",
+      "scope": "面向存量办公楼、商业综合体、酒店与工业园区的轻量化年度评价路径，允许业主快速聚焦空气水质实测（Performance）、应急安全运维（HSR）或多元无障碍文化（Equity），降低首次认证门槛。",
+      "mandatory": "自愿专项评价（深受企业总部与 ESG 报告 S 维度披露青睐）",
+      "url": "https://www.wellcertified.com/certification/v2-pilot/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国已成为全球除美国外 WELL 认证项目规模最大、增长最快的市场之一，从一线城市甲级写字楼、互联网/金融总部办公空间到健康住宅社区，WELL 认证已成为房企差异化招商与上市公司补强 ESG“S（社会）”维度量化成果的利器。",
+    "points": [
+      {
+        "title": "精准补齐商业地产与企业总部 ESG 报告的“S（社会）”短板",
+        "detail": "LEED 与 BREEAM 偏重节能减碳（E），而 WELL 直接以“员工健康、空气水质实测与心理福祉”为核心，可为上市公司 ESG 报告和 GRESB 评级提供极强说服力的社会维度硬指标。"
+      },
+      {
+        "title": "必须通过“现场性能检测（Performance Verification）”才能拿证",
+        "detail": "不同于只审图纸的认证，WELL v2 强制要求项目竣工入住后由独立性能测试代理（PTA）携带仪器到现场实测 PM2.5、甲醛、水质微生物、照度与噪声，倒逼设计施工真正落地。"
+      },
+      {
+        "title": "支持“LEED/BREEAM + WELL”双认证及轻量化 HSR 起步",
+        "detail": "IWBI 与 USGBC/BRE 均建立了条文互认 crosswalk，项目同时申报 LEED 与 WELL 可复用大量空气、材料与文档材料；预算有限的存量楼宇也可先从 WELL HSR 健康安全评价切入。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "写字楼或企业总部申请 WELL v2 金级/铂金级认证的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "在 WELL 平台注册项目并搭建定制化得分卡",
+        "detail": "结合空间类型（新建核心筒、室内装修或既有建筑）确定目标等级（如金级 60 分、铂金级 80 分），核对全部通用先决条件并勾选高性价比优化条款。"
+      },
+      {
+        "step": 2,
+        "name": "将健康环境指标写入机电、装修与企业 HR 政策",
+        "detail": "把高效新风过滤、直饮水净化、节律照明、低 VOC 建材及健康餐饮、心理支持与母婴/无障碍设施同步落实到工程图纸与公司行政/HR 制度中。"
+      },
+      {
+        "step": 3,
+        "name": "提交文件审查并接受独立现场性能实测（PV）",
+        "detail": "项目完工投用后，向 GBCI 提交设计/政策佐证文件，并预约第三方性能测试代理（PTA）现场抽测空气、水、光、声与热舒适关键参数。"
+      },
+      {
+        "step": 4,
+        "name": "获颁 WELL 证书并按三年周期持续运维复评",
+        "detail": "通过全部核验后获取对应等级认证与挂牌，随后按年提交空气水质监测数据并在三年期满完成再认证，持续支撑 GRESB 与公司 ESG 披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "WELL 与 LEED、BREEAM 国际建筑认证对比",
+    "columns": [
+      "认证体系",
+      "核心关注点",
+      "是否强制现场实测",
+      "ESG 维度侧重",
+      "典型组合策略"
+    ],
+    "rows": [
+      [
+        "WELL（IWBI）",
+        "建筑空间对人的健康、舒适与心理福祉影响",
+        "是（强制现场空气/水质/声光实测）",
+        "强 S（员工健康/安全/DEI）+ 室内环境",
+        "常与 LEED 或 BREEAM 组合打造双认证"
+      ],
+      [
+        "LEED（USGBC）",
+        "建筑脱碳、节能节水与生态修复（v5）",
+        "以设计/施工核查为主（O+M 查运行数据）",
+        "强 E（能耗、隐含碳与运行碳）",
+        "全球及中国商业地产最主流绿建底座"
+      ],
+      [
+        "BREEAM（BRE）",
+        "全生命周期碳排放、生态与气候韧性（V7.1）",
+        "须由 BRE 持证评估师审核与调试核验",
+        "强 E + 欧洲 EU Taxonomy 合规",
+        "欧洲投资人、外资物流园与高端写字楼首选"
+      ],
+      [
+        "GRESB",
+        "房企与不动产基金组合级 ESG 评级",
+        "企业/基金级年度基准评估",
+        "E + S + G 资本市场组合评级",
+        "持有 WELL/LEED/BREEAM 证书可直接大幅加分"
+      ]
+    ],
+    "takeaway": "LEED 和 BREEAM 衡量的是“建筑对地球好不好”，而 WELL 衡量的是“建筑对里面的人好不好”——在高端办公和跨国总部项目中，两者已是相辅相成的标配组合。"
+  },
+  "faqs": [
+    {
+      "q": "WELL 认证和 LEED 认证二选一怎么选，还是应该两个都做？",
+      "a": "两者侧重完全不同：LEED 主攻建筑节能减碳和环保（面向地球），WELL 主攻室内空气、水质、光声热环境和员工心理健康（面向人）。若预算允许，一线甲级写字楼和跨国企业总部通常会做“LEED + WELL”双认证，且两者间有官方条文互认机制可节省重复工作。"
+    },
+    {
+      "q": "WELL v2 认证是一次性永久有效吗？",
+      "a": "不是永久有效。WELL 认证有效期为 3 年，期间需要持续提交年度室内空气质量和水质等运营监测报告，并在第 3 年结束前完成再认证（Recertification），以保证健康标准在日常运营中真正持续兑现。"
+    },
+    {
+      "q": "普通租户只租了一两层写字楼办公，也能申请 WELL 认证吗？",
+      "a": "完全可以。WELL v2 天然支持单一室内装修空间（Interior）独立申报，即使整栋大楼没有做 WELL 认证，企业租户只要在自有办公区域落实新风、饮水、照明、环保建材及员工健康福利政策并通过现场实测，同样可以独立拿到 WELL 金级或铂金级认证。"
+    }
+  ],
+  "relatedSlugs": [
+    "usgbc-leed-1993",
+    "bre-breeam-1990",
+    "gresb-2009",
+    "b-lab-100",
+    "bureau-veritas-68"
+  ],
+  "sources": [
+    {
+      "title": "IWBI：WELL v2 Standard 官方标准门户",
+      "url": "https://v2.wellcertified.com/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IWBI：WELL v2 十大概念与认证等级说明",
+      "url": "https://www.wellcertified.com/certification/v2-pilot/",
+      "type": "official-directory"
+    }
+  ]
+}

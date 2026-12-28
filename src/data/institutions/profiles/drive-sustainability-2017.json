@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "drive-sustainability-2017",
+  "name": "Drive Sustainability",
+  "longName": "Drive Sustainability",
+  "longNameZh": "汽车供应链可持续发展倡议",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Drive Sustainability（汽车供应链可持续发展倡议）是什么？SAQ 5.0 问卷与 RSCI 审核指南",
+  "metaDescription": "Drive Sustainability 由欧洲主流整车厂（大众、宝马、奔驰、沃尔沃等）在 CSR Europe 协调下发起，核心成果包括汽车供应商 SAQ 5.0 自评问卷、RSCI 现场审核倡议与原材料尽职调查工具。",
+  "tldr": "Drive Sustainability 是由大众、宝马、奔驰、沃尔沃、福特、丰田等十余家国际整车巨头共建、由 CSR Europe 协调的汽车供应链可持续合作平台，其推出的汽车供应商自评问卷（SAQ 5.0）已成为中国汽车零部件出海欧洲的必考门槛。",
+  "wikidataOrSameAs": [
+    "https://www.drivesustainability.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "汽车供应链范围三（Scope 3）温室气体减排与碳中和要求（SAQ 5.0 强化模块）",
+      "水资源管理、废弃物循环、空气排放与化学品合规",
+      "动力电池关键矿产（锂、钴、镍、石墨）及铝、钢、橡胶原材料环境尽调"
+    ],
+    "s": [
+      "人权与工作条件、职业健康安全及负责任招聘",
+      "申诉升级平台（Grievance Escalation Platform）与供应链工人申诉机制",
+      "冲突矿产（3TG）与高风险原材料人权尽职调查"
+    ],
+    "g": [
+      "汽车供应链统一自评问卷 SAQ 5.0（通过 NQC/SupplierAssurance 平台共享）",
+      "联合发起负责任供应链倡议（RSCI）现场审核互认机制",
+      "商业道德、反腐败与对二级供应商的合规传导管理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "汽车行业供应商可持续发展自评问卷（SAQ 5.0）",
+      "version": "SAQ 5.0（现行模块化版本，2025 持续更新配套指南）",
+      "scope": "按工厂场地（对应独立 DUNS 编码）开展全面评估，覆盖公司管理、人权与工作条件、健康安全、商业道德、环境（含范围三碳排与能源管理）、负责任供应链管理与负责任原材料采购七大模块，得分在多家国际 OEM 间共享。",
+      "mandatory": "欧洲及国际主流整车厂（OEM）定点准入与年度审核刚性门槛",
+      "url": "https://www.drivesustainability.org/wp-content/uploads/2025/05/SAQ-5.0_Modularity_EN.pdf"
+    },
+    {
+      "name": "Drive Sustainability 环境尽调、申诉升级平台与 RSCI 协同体系",
+      "version": "2021–2026 持续演进",
+      "scope": "围绕欧盟电池法、德国供应链法（LkSG）及欧盟 CSDDD 要求，联合发起 RSCI 现场审核标准、原材料风险评估与申诉升级平台，推动整车厂与 Tier 1/Tier 2 供应商协同闭环整改。",
+      "mandatory": "跨国车企供应链尽调与现场审核互认规范",
+      "url": "https://www.drivesustainability.org/environmental-due-diligence/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球最大的汽车零部件、动力电池与新能源三电系统供应基地；只要进入大众、宝马、奔驰、沃尔沃、斯泰兰蒂斯等欧系/国际整车厂供应链，几乎都会收到通过 SupplierAssurance 平台填报 SAQ 5.0 的硬性通知。",
+    "points": [
+      {
+        "title": "按工厂 DUNS 编码打分，不达标直接影响新项目定点",
+        "detail": "SAQ 5.0 不是集团层面交一份 ESG 报告就能糊弄过关的，而是精确到每一个生产厂区（DUNS 编号），许多欧系主机厂明确设定了 70%–80% 以上的 SAQ 最低准入分数线。"
+      },
+      {
+        "title": "佐证文件必须真实规范，严防“只勾选不传附件”失分",
+        "detail": "SAQ 5.0 平台（NQC SupplierAssurance）由人工后台核验每一道勾选项对应的证明文件（ISO 14001/45001 证书、碳盘查报告、政策签字版、培训记录），缺少有效佐证直接判零分。"
+      },
+      {
+        "title": "一份高分 SAQ 5.0 问卷可在多家主机厂间一键共享",
+        "detail": "与 TfS 类似，零部件厂商只要在一个厂区把 SAQ 5.0 刷到高分，即可在平台上授权给所有合作的 Drive Sustainability 成员车企共享，大幅减少重复填表内耗。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国汽车零部件与电池供应商高分通过 SAQ 5.0 的实操流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认受评工厂 DUNS 编号并注册 SupplierAssurance 平台",
+        "detail": "根据客户邀请函核对具体生产基地的 DUNS 编码，下载最新 SAQ 5.0 题目清单与官方 SAQ Toolbox 指引，明确目标客户要求的最低及格分。"
+      },
+      {
+        "step": 2,
+        "name": "对照七大模块逐项补齐制度、证书与碳排台账",
+        "detail": "重点补齐 ISO 14001/45001/50001 有效证书、温室气体范围一二三盘查报告、商业道德与反腐败政策、人权与负责任矿产声明以及二级供应商管理制度。"
+      },
+      {
+        "step": 3,
+        "name": "规范上传佐证附件并提交后台审核",
+        "detail": "确保每份上传文件包含公司全称、厂址匹配、有效签章及近 1–3 年有效期（必要时附英文摘要），避免因文件过期或主体不符被平台驳回。"
+      },
+      {
+        "step": 4,
+        "name": "根据平台驳回意见快速补正并向多家 OEM 共享",
+        "detail": "审核反馈出具后及时补充缺失证据提升最终得分，随后授权给其他合作整车厂共享成绩，并按年更新证书与碳数据维持高分状态。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Drive Sustainability 与其他工业/供应链 ESG 倡议对比",
+    "columns": [
+      "倡议/标准",
+      "适用行业",
+      "核心评估工具",
+      "评估颗粒度",
+      "主要驱动方"
+    ],
+    "rows": [
+      [
+        "Drive Sustainability",
+        "全球汽车及动力电池供应链",
+        "SAQ 5.0 自评问卷 + RSCI 现场审核",
+        "单一工厂厂区（DUNS 编号）",
+        "大众、宝马、奔驰、沃尔沃等国际整车厂"
+      ],
+      [
+        "TfS（化工倡议）",
+        "全球化工及原材料供应链",
+        "EcoVadis 评估 + TfS 现场审核 + PCF v3",
+        "法人实体/化工厂区 + 单品碳足迹",
+        "巴斯夫、拜耳、科思创等跨国化工巨头"
+      ],
+      [
+        "ASI（铝业管理倡议）",
+        "铝业全产业链（含汽车用铝）",
+        "PS 绩效标准 + CoC 监管链认证",
+        "矿山、冶炼至加工认证实体",
+        "苹果、宝马、奔驰及 LME 交易所"
+      ],
+      [
+        "Cascale（原 SAC / Higg）",
+        "鞋服与纺织制造业供应链",
+        "Higg FEM / FSLM 工厂评估模块",
+        "单一成衣/面料生产工厂",
+        "全球头部鞋服与零售品牌"
+      ]
+    ],
+    "takeaway": "在汽车出海赛道，SAQ 5.0 就是进入欧洲主机厂供应商短名单的“硬核入场券”；把工厂 ISO 证书、碳盘查和二级供应链政策提前备齐，就能一次高分通吃多家 OEM。"
+  },
+  "faqs": [
+    {
+      "q": "SAQ 5.0 和 EcoVadis 评级是一样的吗？做了 EcoVadis 还要做 SAQ 5.0 吗？",
+      "a": "不一样，且通常不能直接互相替代。EcoVadis 是跨行业的通用企业 ESG 评级，而 SAQ 5.0 是 Drive Sustainability 专为汽车行业定制、按具体工厂 DUNS 编码填报并托管在 NQC SupplierAssurance 平台的专项问卷；许多欧系车企明确强制要求提交 SAQ 5.0。"
+    },
+    {
+      "q": "SAQ 5.0 通常需要考到多少分才算安全过关？",
+      "a": "Drive Sustainability 联盟本身不设统一红线，具体分数门槛由各家主机厂自行规定，但实务中主流欧洲整车厂通常将 70%–80% 作为合格准入线，部分高端品牌或核心电池/关键件供应商甚至要求达到 85% 以上。"
+    },
+    {
+      "q": "如果集团有多个生产基地给车企供货，可以只填一份集团 SAQ 5.0 吗？",
+      "a": "不可以。SAQ 5.0 要求按实际供货的每一个制造工厂（对应各自的 DUNS 编码）分别填报和上传对应厂区的体系证书与能耗环保数据；集团通用政策文件可以复用，但工厂证书与现场绩效必须一一对应。"
+    }
+  ],
+  "relatedSlugs": [
+    "tfs-2011",
+    "asi-2012",
+    "wbcsd-95",
+    "iso-86",
+    "lrqa-69"
+  ],
+  "sources": [
+    {
+      "title": "Drive Sustainability：SAQ 5.0 模块化官方问卷文本（PDF）",
+      "url": "https://www.drivesustainability.org/wp-content/uploads/2025/05/SAQ-5.0_Modularity_EN.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "Drive Sustainability：环境尽职调查与 RSCI / 申诉平台主页",
+      "url": "https://www.drivesustainability.org/environmental-due-diligence/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "sai-platform-2002",
+  "name": "SAI Platform",
+  "longName": "Sustainable Agriculture Initiative Platform",
+  "longNameZh": "可持续农业倡议平台",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "SAI Platform（可持续农业倡议平台）是什么？FSA 农场评估与再生农业框架解读",
+  "metaDescription": "SAI Platform（可持续农业倡议平台）成立于 2002 年，由雀巢、达能、联合利华等全球食品饮料巨头共建，免费向全行业开放农场可持续性评估工具（FSA）与“共同再生（Regenerating Together）”再生农业框架。",
+  "tldr": "SAI Platform（可持续农业倡议平台）是全球食品与饮料行业非营利农业可持续协作组织，汇聚百余家跨国食品巨头，核心产品为免费开放的农场可持续性评估工具（FSA，金/银/铜分级）以及 2024 年起与 FSA 深度整合的“共同再生（Regenerating Together）”再生农业框架。",
+  "wikidataOrSameAs": [
+    "https://saiplatform.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "土壤健康、养分管理、节水灌溉、综合病虫害管理（IPM）与农田生物多样性",
+      "Regenerating Together 再生农业全球框架：量化农田固碳与农业温室气体减排",
+      "减少农业面源污染与生态退化风险"
+    ],
+    "s": [
+      "农场工人职业健康安全、体面劳动与无强迫劳动合规",
+      "赋能中小农户与农场合作社提升可持续种植能力及增收韧性",
+      "推动社区和谐与农产品质量安全溯源"
+    ],
+    "g": [
+      "FSA 标准化农场评估问卷（金/银/铜三级验证）及 100+ 既有农业标准对标互认（Benchmarking）",
+      "2024 年起将再生农业框架与 FSA 深度融合，提供一体化行业验证方案",
+      "由 SAI Platform 认可第三方验证机构（Verification Bodies）执行农场群组审核"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "农场可持续性评估工具（Farm Sustainability Assessment, FSA）",
+      "version": "FSA 3.0 现行版（2024 起整合再生农业模块）",
+      "scope": "面向全球农作物种植基地与食品原料供应链的免费标准化自评与验证工具，覆盖土壤、水、气候、生物多样性、植保及劳工权益，经认可第三方核验后授予金/银/铜牌，并支持与全球上百种本地农业认证对标互认，避免农户重复验厂。",
+      "mandatory": "完全免费开放使用（跨国食品饮料巨头农业原料采购高频认可基准）",
+      "url": "https://saiplatform.org/schemes-and-frameworks/fsa/"
+    },
+    {
+      "name": "Regenerating Together 再生农业框架与 FSA 联合行业方案",
+      "version": "2024-02 正式宣布与 FSA 深度整合",
+      "scope": "由跨国食品与农业巨头协同制定，围绕土壤健康、水资源、生物多样性与气候四大结果维度，为食品企业落实范围三农业减排（SBTi FLAG）与再生农业采购声明提供统一、可验证的农场级实施路径。",
+      "mandatory": "全球食品饮料行业再生农业自愿协同标准",
+      "url": "https://saiplatform.org/news/fsa-and-regenerating-together-forge-joint-industry-solution/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球重要的果蔬、茶叶、谷物、糖类及乳品加工出口基地；国内大型农业龙头、食品配料供应商及出口欧美日跨国食品巨头的农场合作社，常需通过 FSA 银牌/金牌验证或证明本土良好农业规范（GAP）与 FSA 等效互认。",
+    "points": [
+      {
+        "title": "工具完全免费，且支持“已有认证对标互认（Benchmarking）”",
+        "detail": "不同于部分强制重头审一遍的商业认证，SAI Platform 允许中国农场先核查已持有的 GlobalG.A.P.、雨林联盟或本土认证在 FSA 对标库中是否已等效于铜/银/金牌，极大降低合规成本。"
+      },
+      {
+        "title": "跨国食品巨头落实 SBTi FLAG 与再生农业的“田间抓手”",
+        "detail": "雀巢、百事、联合利华、可口可乐等巨头承诺的 2030 再生农业和 FLAG 范围三减排目标，最终都要落到上游农场；SAI Platform 将 Regenerating Together 与 FSA 融合后，直接为中国农业供应商提供了现成达标模板。"
+      },
+      {
+        "title": "支持“农场管理群组（FMG）”打包验证，适配中国小农结构",
+        "detail": "针对中国“公司 + 合作社 + 农户”的分散种植格局，FSA 允许由食品加工厂或合作社作为管理群组统一组织培训、自评与抽样第三方核验，不必每个散户单独花钱认证。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "农业合作社与食品原料供应商完成 FSA 验证的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核查客户目标等级及既有认证是否已等效互认",
+        "detail": "确认下游食品买家要求 FSA 铜牌、银牌还是金牌，并登录 SAI Platform 官网比对基地现有的 GlobalG.A.P. 或其他证书是否可直接等效折算。"
+      },
+      {
+        "step": 2,
+        "name": "免费注册 My SAI Platform 并组建农场管理群组",
+        "detail": "下载 FSA 3.0 问卷与再生农业指南，按“龙头企业 + 种植基地/合作社”模式建立农场管理群组（FMG），开展土壤、农残与劳工合规基线自评。"
+      },
+      {
+        "step": 3,
+        "name": "整改关键必选条款（Essential Questions）并补齐农事记录",
+        "detail": "重点补齐合规用药施肥记录、水资源管理、生物多样性保护及工人安全防护等必选项，确保满足对应金/银/铜牌的得分比例门槛。"
+      },
+      {
+        "step": 4,
+        "name": "预约认可验证机构现场抽样核验并共享 FSA 声明",
+        "detail": "从 SAI Platform 官网批准名录中选定第三方验证机构执行审核，获颁 FSA 验证声明后可用于向多家跨国食品饮料客户交付。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SAI Platform（FSA）与农业/食品供应链其他核心标准对比",
+    "columns": [
+      "标准/组织",
+      "适用作物/范围",
+      "核心机制",
+      "是否支持其他标准互认",
+      "与再生农业/气候关系"
+    ],
+    "rows": [
+      [
+        "SAI Platform（FSA）",
+        "全品类农作物与食品饮料上游农场",
+        "免费 FSA 问卷 + 金/银/铜分级验证",
+        "是（内置上百套农业标准等效对标库）",
+        "2024 已深度整合 Regenerating Together 再生框架"
+      ],
+      [
+        "RSPO",
+        "油棕种植园与棕榈油供应链",
+        "2024 P&C 原则准则 + PRISMA 平台",
+        "专攻棕榈油单一品类强制体系",
+        "强零毁林与泥炭地保护，对接欧盟 EUDR"
+      ],
+      [
+        "BCI（良好棉花）",
+        "棉花种植与棉纺织产业链",
+        "2025 独立认证 + 物理可追溯 CoC",
+        "与部分国家棉花项目对标",
+        "2026-10 已升级为再生农业标准体系"
+      ],
+      [
+        "SBTi FLAG",
+        "企业级农林土地温室气体科学目标",
+        "要求涉农排放超 20% 企业单设 FLAG 目标",
+        "企业级碳目标验证，非农场级验厂",
+        "FSA + 再生农业是企业兑现 FLAG 目标的田间工具"
+      ]
+    ],
+    "takeaway": "在食品饮料行业的上游农业端，SAI Platform 最大的杀手锏是“免费开放 + 标准互认 + 融合再生农业”——帮供应商把五花八门的国际食品买家农场审核归一成一套通用语言。"
+  },
+  "faqs": [
+    {
+      "q": "使用 SAI Platform 的 FSA（农场可持续性评估）需要向 SAI 交年费吗？",
+      "a": "不需要。SAI Platform 明确将 FSA 工具免费向全球所有农民、农场群组和食品原料采购商开放，只需注册免费的 My SAI Platform 账号即可使用全套指南和学习中心；企业仅在需要第三方现场验证时向审核机构支付审核费。"
+    },
+    {
+      "q": "如果农场已经拿到了 GlobalG.A.P. 或雨林联盟认证，还要重做一遍 FSA 吗？",
+      "a": "通常不必从零重做。SAI Platform 建立了全球庞大的“标准对标库（Benchmarking）”，许多主流农业认证已经过官方比对并直接对应 FSA 铜牌、银牌或金牌等效级别，企业只需补齐少数差异项即可获得认可。"
+    },
+    {
+      "q": "SAI Platform 的“Regenerating Together”和 FSA 是什么关系？",
+      "a": "Regenerating Together 是 SAI Platform 联合跨国食品巨头开发的全球再生农业成果框架；2024 年 2 月起，SAI Platform 正式将其与成熟的 FSA 工具融为一体，让农场在一次评估中即可同时证明常规可持续合规与再生农业转型进展。"
+    }
+  ],
+  "relatedSlugs": [
+    "sbti-flag-2022",
+    "gri-13-2022",
+    "rspo-2004",
+    "bci-2009",
+    "wbcsd-95"
+  ],
+  "sources": [
+    {
+      "title": "SAI Platform：Farm Sustainability Assessment (FSA) 官方主页",
+      "url": "https://saiplatform.org/schemes-and-frameworks/fsa/",
+      "type": "official-standard"
+    },
+    {
+      "title": "SAI Platform：FSA 与 Regenerating Together 再生农业整合官方公告",
+      "url": "https://saiplatform.org/news/fsa-and-regenerating-together-forge-joint-industry-solution/",
+      "type": "official-standard"
+    }
+  ]
+}

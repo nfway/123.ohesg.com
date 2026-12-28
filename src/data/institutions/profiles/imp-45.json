@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "imp-45",
+  "name": "IMP",
+  "longName": "Impact Management Project",
+  "longNameZh": "影响力管理项目",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "IMP（影响力管理项目）是什么？影响五维度、ABC 分类法与影响力管理平台解读",
+  "metaDescription": "IMP（Impact Management Project，影响力管理项目）运行于 2016–2022 年，凝聚全球 2,000 余家机构共识建立了影响五维度与 ABC 分类法；现已演变为由 OECD 与 UNEP FI 共同主持的 Impact Management Platform（影响力管理平台）。",
+  "tldr": "IMP（影响力管理项目）曾于 2016–2022 年间凝聚全球 2,000 余家企业与投资机构共识，开创了“影响力五维度”与“ABC 影响力分类法”；项目收官后，其核心公共资产由 OECD 与 UNEP FI 共同主持、IFC/UNDP/UNGC 监督的 Impact Management Platform 持续承接。",
+  "wikidataOrSameAs": [
+    "https://impactmanagementplatform.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "区分企业与资产对自然环境的“避免伤害（Act to avoid harm）”与“积极贡献方案（Contribute to solutions）”",
+      "将自然资本依赖与生态影响路径（Impact Pathway）纳入战略决策",
+      "协调环境影响实质性与财务实质性之间的动态传导关系"
+    ],
+    "s": [
+      "界定社会影响的受众群体（Who）与服务不足人群的真实福祉改善结果（Outcome）",
+      "识别影响力实现过程中的五大风险（如证据风险、外部风险、溢出风险）",
+      "支持社会企业、普惠金融与影响力基金量化社会净产出"
+    ],
+    "g": [
+      "影响力五维度：What（什么影响）、Who（谁受影响）、How Much（程度）、Contribution（额外贡献）、Risk（风险）",
+      "ABC 影响力分类法与投资者贡献矩阵，统一全球影响力投资评估语言",
+      "由 OECD、UNEP FI、IFC、UNDP、UNGC、GRI、ISSB 等国际权威机构协同治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IMP 影响力五维度与 ABC 分类共识框架（由 Impact Management Platform 承接）",
+      "version": "2016–2022 IMP 奠基；2021 起由 Impact Management Platform 持续维护",
+      "scope": "用五个核心问题（What、Who、How Much、Contribution、Risk）结构化衡量任何组织或资产对人与自然的正负影响，并将资产按影响目标划分为 A（避免伤害）、B（惠及利益相关方）、C（提供解决方案）三大类。",
+      "mandatory": "全球影响力投资、开发性金融与企业影响管理通用共识框架",
+      "url": "https://impactmanagementplatform.org/impact-management/"
+    },
+    {
+      "name": "Impact Management Platform 术语词典与跨准则协同指引",
+      "version": "2021–2026 持续更新",
+      "scope": "由 OECD 与 UNEP FI 联合主持、IFC/UNDP/UNGC 共同监督，统一界定影响路径、影响实质性、财务实质性、基准线、货币化估值与变革理论（Theory of Change）等核心术语，衔接 GRI、ISSB 与 GIIN IRIS+。",
+      "mandatory": "跨机构公共标准术语与实务参考平台",
+      "url": "https://impactmanagementplatform.org/terms-and-concepts/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "国内影响力投资基金、社会企业、引导基金、ESG 主题私募股权（PE/VC）及大型企业基金会开展“社会价值与影响力评估”时，IMP 的五维度模型和 ABC 分类法几乎是行业默认标准语言。",
+    "points": [
+      {
+        "title": "用五维度快速拆解项目究竟是“真有影响”还是“讲故事”",
+        "detail": "很多项目只会汇报“投入了多少钱、服务了多少人（Output）”；IMP 五维度强迫团队追问受众原本是不是弱势群体（Who）、结果改善了多少（How Much）以及没有你这笔钱会不会自然发生（Contribution）。"
+      },
+      {
+        "title": "ABC 分类法打通 ESG 风控与纯影响力投资的边界",
+        "detail": "IMP 清晰区分 A 类（避免伤害，如常规 ESG 风控）、B 类（惠及利益相关方）和 C 类（针对重大社会/环境痛点提供解决方案），帮资管机构与 LP 精准定位不同基金产品的真实属性。"
+      },
+      {
+        "title": "识别最新承接主体：Impact Management Platform 与 Impact Frontiers",
+        "detail": "原 IMP 项目已按计划于 2022 年收官，其公共标准资源现托管于 Impact Management Platform（impactmanagementplatform.org），投资实务社群则由 Impact Frontiers 延续。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "影响力基金与企业应用 IMP 五维度开展项目影响评估的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "用 ABC 分类法界定资产或业务的影响定位",
+        "detail": "先判断拟投项目或业务线属于 A（消除重大负面外部性）、B（在营利同时改善员工/环境福祉）还是 C（直接解决医疗、教育、清洁能源等紧迫痛点）。"
+      },
+      {
+        "step": 2,
+        "name": "围绕 IMP 五维度搭建项目变革理论与指标体系",
+        "detail": "逐项填报 What（目标结果）、Who（目标群体）、How Much（广度/深度/持续期）、Contribution（相对基准的额外贡献）和 Risk（执行与外溢风险），可配套调用 GIIN IRIS+ 指标库。"
+      },
+      {
+        "step": 3,
+        "name": "将影响评分嵌入投委会决策与投后管理",
+        "detail": "把五维度尽调结论与财务回报测算并列呈现给投委会，避免财务与影响“两张皮”，并在投后按年追踪真实结果数据（Outcome）而非仅看投入额。"
+      },
+      {
+        "step": 4,
+        "name": "按 Impact Management Platform 统一术语对外披露",
+        "detail": "在年度影响力报告或 ESG 报告中如实披露正面产出与潜在负面外溢风险，采用平台标准术语提升与国际 LP 及开发性金融机构的沟通效率。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IMP（影响力管理平台）与相关影响力及资本核算框架对比",
+    "columns": [
+      "框架/平台",
+      "当前状态（2026）",
+      "核心方法论",
+      "主要适用场景",
+      "与其他框架的关系"
+    ],
+    "rows": [
+      [
+        "IMP / Impact Management Platform",
+        "由 OECD 与 UNEP FI 共同主持运行",
+        "影响力五维度 + ABC 分类法 + 统一术语库",
+        "影响力投资尽调、PE/VC 与企业影响管理",
+        "顶层共识框架，兼容 GRI、ISSB 与 GIIN IRIS+"
+      ],
+      [
+        "Future-Fit 商业基准",
+        "英国基金会开源运行",
+        "23 项零伤害盈亏平衡目标 + 24 项正向追求",
+        "企业战略科学终局诊断与防 SDG 漂绿",
+        "具体量化标尺，与 IMP 影响理念高度互补"
+      ],
+      [
+        "Capitals Coalition（原 NCC/SHCC）",
+        "全球四资本联盟运行",
+        "自然、社会、人力与生产四资本货币化/综合估值",
+        "企业重大投资与供应链外部性综合估值",
+        "IMP 平台明确将资本方法列为影响管理重要支柱"
+      ],
+      [
+        "IFC 绩效标准",
+        "世界银行 IFC 现行硬标准",
+        "PS1–PS8 项目级环境与社会风险底线管理",
+        "新兴市场大型项目融资前置尽调",
+        "IFC 同为 Impact Management Platform 监督方"
+      ]
+    ],
+    "takeaway": "IMP 最大的贡献是结束了影响力投资界“各说各话”的混乱时代——只要记住“五维度 + ABC 分类”，就能看懂全球绝大多数影响力基金的尽调报告。"
+  },
+  "faqs": [
+    {
+      "q": "IMP（Impact Management Project）还在运作吗？和 Impact Management Platform 是什么关系？",
+      "a": "IMP 本身是一个限时共识项目（2016–2022），在圆满完成五维度与 ABC 分类共识后已按计划收官；2021 年起，其公共知识与跨准则协调职能正式移交给由 OECD 和 UNEP FI 共同主持、IFC/UNDP/UNGC 联合监督的 Impact Management Platform（影响力管理平台）长期运营。"
+    },
+    {
+      "q": "IMP 的“影响力五维度”具体是哪五个？",
+      "a": "分别是：What（带来了什么结果以及其重要程度）、Who（谁经历了这些结果以及他们原本有多缺乏服务）、How Much（影响覆盖多少人、改善有多深、持续多久）、Contribution（相比没有该项目会发生的自然结果，额外贡献了多少）以及 Risk（影响未达预期或产生副作用的风险）。"
+    },
+    {
+      "q": "常规上市公司（不是纯公益或影响力基金）能用 IMP 框架吗？",
+      "a": "完全可以。Impact Management Platform 明确强调影响管理适用于任何营利性企业：即使是传统制造或消费公司，也可以用 IMP 框架系统排查自身的 A 类负面风险（防污染、防劳工违规），并量化绿色产品或普惠业务带来的 B/C 类正向社会价值。"
+    }
+  ],
+  "relatedSlugs": [
+    "ifc-91",
+    "future-fit-73",
+    "natural-capital-106",
+    "shcc-74",
+    "unep-fi-75",
+    "gsia-92"
+  ],
+  "sources": [
+    {
+      "title": "Impact Management Platform（原 IMP 承接平台）：影响管理定义与框架",
+      "url": "https://impactmanagementplatform.org/impact-management/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Impact Management Platform：核心术语与概念词典",
+      "url": "https://impactmanagementplatform.org/terms-and-concepts/",
+      "type": "official-directory"
+    }
+  ]
+}

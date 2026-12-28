@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "trucost-82",
+  "name": "trucost",
+  "longName": "trucost",
+  "longNameZh": "Trucost（现标普全球 Sustainable1 环境数据）",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "trucost（现标普全球 Sustainable1）是什么？环境外部性估值与碳/物理风险数据解读",
+  "metaDescription": "Trucost 原为英国领先的环境数据与自然资本估值先驱，2016 年被标普全球收购并深度整合进 S&P Global Sustainable1 平台，为全球碳核算、物理气候风险评估、自然资本成本测算与标普碳效率指数提供底层数据。",
+  "tldr": "Trucost 原为创立于伦敦的全球环境风险与自然资本数据先驱，以“把企业碳排、耗水与污染折算为环境外部性财务成本”闻名；2016 年被标普全球（S&P Global）收购后，已全面整合进 S&P Global Sustainable1 生态，支撑标普气候指数、碳数据与物理风险评估。",
+  "wikidataOrSameAs": [
+    "https://www.spglobal.com/sustainable1/en"
+  ],
+  "esgTopics": {
+    "e": [
+      "全球超万家上市公司温室气体范围一、二及全行业投入产出模型（EEIO）范围三估算数据库",
+      "物理气候风险（Physical Climate Risk）：厂址级极端热浪、干旱、洪水与海平面上升敞口",
+      "自然资本外部性成本（环境损益表 EP&L）：水资源压力、土地利用、大气与水污染估值"
+    ],
+    "s": [
+      "环境污染与极端气候灾害对区域供应链稳定与社区健康的外溢财务成本",
+      "能源转型过程中高碳行业资产重估对长期养老金投资人的传导影响",
+      "支持监管披露（如加州 SB 253、欧盟 CSRD/SFDR）所需的环境数据透明度"
+    ],
+    "g": [
+      "与原 RobecoSAM CSA 共同构成 S&P Global Sustainable1 双轮驱动数据底座",
+      "为 S&P 500 PAB/CTB 巴黎协定气候指数与碳效率指数提供底层碳权重",
+      "企业环境数据核验与跨资产（股票、固收、私募）气候风险建模"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "S&P Global Sustainable1（整合原 Trucost 碳与物理气候风险数据集）",
+      "version": "2016 标普收购整合（2026 现行 Sustainable1 / Energy Horizons 生态）",
+      "scope": "整合原 Trucost 的全球企业环境数据库、EEIO 环境扩展投入产出模型与资产级物理气候风险模型，覆盖碳排放、能源转型风险、水压力、生物多样性与欧盟分类法对齐，广泛应用于标普指数与机构风控。",
+      "mandatory": "商业气候与环境金融数据底座（标普气候指数核心数据源）",
+      "url": "https://www.spglobal.com/sustainable1/en"
+    },
+    {
+      "name": "Trucost 环境外部性成本与企业碳强度评估方法学（并入标普生态）",
+      "version": "持续迭代（配套标普 CSA 与气候指数方法学）",
+      "scope": "结合企业自报核查数据与行业投入产出估算模型，量化企业直接运营与全供应链的环境成本及每百万美元营收碳排放强度，帮助机构投资人快速填补未披露企业的范围三数据空白。",
+      "mandatory": "机构投资组合碳足迹分析与气候情景测试商业标准",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "虽然“Trucost”独立商标已逐步隐身于标普全球（S&P Global Sustainable1）品牌之后，但其庞大的全球企业碳数据库和 EEIO 估算模型仍在默默决定着中国上市公司在标普气候指数、巴黎协定基准（PAB）指数以及外资组合碳足迹报告中的排放数字。",
+    "points": [
+      {
+        "title": "品牌演进消歧：Trucost 已于 2016 年并入标普全球",
+        "detail": "标普全球先后收购了 Trucost（2016，偏重碳排、水与物理气候定量数据）和 RobecoSAM ESG（2019，偏重 CSA 问卷），并将两者整合为 S&P Global Sustainable1（现亦衔接 S&P Global Energy Horizons）。"
+      },
+      {
+        "title": "不公开披露碳数据，就会被 EEIO 模型按行业均值“估算打高”",
+        "detail": "Trucost 最核心的技术之一是通过企业分部营收套用环境投入产出模型（EEIO）估算未披露企业的碳排放；如果中国低碳领先企业不主动在英文报告中披露实测碳排，往往会被模型按传统高碳同行均值估算而吃闷亏。"
+      },
+      {
+        "title": "直接影响能否入选标普碳效率与巴黎协定对齐指数",
+        "detail": "S&P Global Carbon Efficient Index、PAB/CTB 等跟踪数百亿美元被动资金的气候指数，均高度依赖源自 Trucost 的碳强度与转型风险数据调整成分股权重。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国上市公司优化在原 Trucost（现标普 Sustainable1）碳与气候数据表现的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "主动公开经第三方核查的范围一、二及关键范围三碳排",
+        "detail": "在年度英文 ESG 报告与标普 CSA 问卷中完整披露按 GHG Protocol 核算的实测碳排放数据，替代模型基于营收的行业粗略估算。"
+      },
+      {
+        "step": 2,
+        "name": "清晰拆分绿色业务与传统高碳业务营收占比",
+        "detail": "由于 EEIO 模型高度依赖各业务板块的营收细分，在年报附注中把新能源、节能环保与低碳产品营收单独列示，能显著降低模型测算的综合碳强度。"
+      },
+      {
+        "step": 3,
+        "name": "同步披露核心厂区用水、水压力与物理气候防灾措施",
+        "detail": "围绕缺水地区取水占比、洪水/台风高风险生产基地防灾韧性及情景压力测试公开信息，提升在标普物理气候风险与自然数据集中的准确度。"
+      },
+      {
+        "step": 4,
+        "name": "通过标普全球 CSA 与发行人渠道年度核验环境字段",
+        "detail": "在每年 S&P Global CSA 参评窗口或标普数据核对阶段，复核本公司环境排放与碳强度数值是否已采纳最新实测报告，及时纠偏过期数据。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Trucost（标普 Sustainable1）与同类气候与环境数据提供商对比",
+    "columns": [
+      "原/现机构名称",
+      "当前归属（2026）",
+      "核心数据强项",
+      "估算与建模特色",
+      "主要应用"
+    ],
+    "rows": [
+      [
+        "Trucost → S&P Sustainable1",
+        "2016 并入标普全球",
+        "全球碳排、水耗、自然资本外部性与物理气候风险",
+        "EEIO 投入产出模型填补范围三与未披露缺口",
+        "标普碳效率/PAB 气候指数与跨资产风控"
+      ],
+      [
+        "Carbon Delta → MSCI Climate VaR",
+        "2019 并入 MSCI",
+        "政策转型、低碳专利与物理风险对估值 % 冲击",
+        "自下而上专利估值与证券级折现模型",
+        "MSCI 气候估值定价与隐含温升分析"
+      ],
+      [
+        "RobecoSAM → S&P Global CSA",
+        "2019 并入标普全球",
+        "企业全维度 ESG 管理与深度问卷打分",
+        "60+ 行业深度主动问卷 + 媒体争议监控",
+        "与 Trucost 互补，同属标普可持续双引擎"
+      ],
+      [
+        "PCAF",
+        "独立金融业碳核算标准",
+        "银行与资管投融资碳排放归因核算规则",
+        "1–5 级数据质量分标准（非商业终端）",
+        "金融机构常采购 Trucost 等数据跑 PCAF 核算"
+      ]
+    ],
+    "takeaway": "Trucost 是全球环境金融定量数据的“隐形幕后引擎”——它与 RobecoSAM 一前一后并入标普全球，一个负责把企业的碳、水、生态账算清楚，一个负责把 ESG 治理问清楚。"
+  },
+  "faqs": [
+    {
+      "q": "Trucost 现在还是独立公司吗？为什么官网跳到了 S&P Global？",
+      "a": "不再是独立公司。Trucost 于 2016 年被标普全球（S&P Global）全资收购，其环境数据、碳足迹估算与物理气候风险模型已全面整合入 S&P Global Sustainable1 平台（现亦与 S&P Global Energy Horizons 协同），为标普全系气候与指数产品供数。"
+    },
+    {
+      "q": "Trucost 和原 RobecoSAM 都被标普全球收购了，两者分工有什么不同？",
+      "a": "分工非常互补：原 RobecoSAM 擅长通过年度深度企业问卷（CSA）评估公司全维度 E/S/G 管理体系与治理成熟度；而原 Trucost 则擅长环境定量建模，专注于企业碳排放（含范围三估算）、水资源、生物多样性与物理气候风险数据。"
+    },
+    {
+      "q": "如果公司没披露碳排放，Trucost（标普）的数据是从哪来的？",
+      "a": "当企业未公开披露碳排放时，Trucost 体系会依据企业年报中的分行业营收结构，套用其专有的环境扩展投入产出模型（EEIO）来估算企业的直接和供应链碳排放。因此，主动披露实测核查数据通常是摆脱保守高估的最有效办法。"
+    }
+  ],
+  "relatedSlugs": [
+    "s-p-24",
+    "robecosam-15",
+    "carbon-delta-71",
+    "pcaf-2015",
+    "natural-capital-106"
+  ],
+  "sources": [
+    {
+      "title": "S&P Global Sustainable1（整合原 Trucost 环境与物理气候风险数据）官方主页",
+      "url": "https://www.spglobal.com/sustainable1/en",
+      "type": "official-directory"
+    },
+    {
+      "title": "S&P Global Sustainable1：CSA 与可持续数据解读官方指南",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results",
+      "type": "official-standard"
+    }
+  ]
+}

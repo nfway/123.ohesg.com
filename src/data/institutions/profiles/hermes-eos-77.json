@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "hermes-eos-77",
+  "name": "Hermes EOS",
+  "longName": "Hermes Equity Ownership Services",
+  "longNameZh": "Federated Hermes EOS 尽责管理",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Hermes EOS（Federated Hermes EOS 尽责管理）是什么？2.3 万亿美元积极所有权解读",
+  "metaDescription": "Hermes EOS（现称 EOS at Federated Hermes）是全球规模最大的机构投资者尽责管理（Stewardship）服务商之一，截至 2026 年 6 月受托提供建议的资产规模达 2.3 万亿美元，年均与全球数百家上市公司董事会开展深度 ESG 沟通与投票建议。",
+  "tldr": "Hermes EOS（现称 EOS at Federated Hermes）是创立于 2004 年（渊源可追溯至 1983 年）的全球顶级机构投资者尽责管理（Stewardship）外包服务商。截至 2026 年 6 月底，其受托建议资产规模达 2.3 万亿美元，2025 年全年与全球 859 家企业深度沟通并为 13,516 场股东大会出具投票建议。",
+  "wikidataOrSameAs": [
+    "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship"
+  ],
+  "esgTopics": {
+    "e": [
+      "系统性气候风险治理、甲烷减排与高碳行业可信转型计划沟通",
+      "自然资本、生物多样性与毁林供应链风险董事会对话",
+      "循环经济与水资源管理中长期目标追踪"
+    ],
+    "s": [
+      "人权尽职调查、供应链劳工安全与体面工作条件",
+      "企业人力资本管理、薪酬公平与多元包容文化",
+      "数字权利、AI 伦理治理与消费者安全保护"
+    ],
+    "g": [
+      "董事会独立性、技能矩阵、继任规划与董事长问责机制",
+      "高管薪酬与长期可持续价值创造挂钩（受托责任视角）",
+      "通过系统级尽责管理（System-level Stewardship）向全球监管机构建言"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "EOS at Federated Hermes 全球系统性尽责管理与企业沟通体系",
+      "version": "2026 现行服务架构（受托建议规模 2.3 万亿美元）",
+      "scope": "代表全球大型养老金、主权基金与机构资产所有者，对持仓上市公司开展多年期、以里程碑（Milestones）为导向的闭门董事会与高管深度沟通，2025 年覆盖 859 家企业及 181 场监管与利益相关方政策对话。",
+      "mandatory": "机构投资者委托的外包尽责管理与投票咨询服务",
+      "url": "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship"
+    },
+    {
+      "name": "EOS 全球代理投票政策与受托责任评估框架",
+      "version": "年度更新（2025 年覆盖 13,516 场股东大会）",
+      "scope": "立足长期股东价值保护与系统性风险缓释，为全球机构客户提供兼顾本土市场特色的定制化股东大会投票建议、争议筛查以及年度尽责管理影响报告。",
+      "mandatory": "买方机构委托投票与尽责管理操作依据",
+      "url": "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "众多欧洲、北美与亚太大型养老金和主权基金将中国 A 股与港股持仓的“企业沟通与投票建议”外包给 EOS at Federated Hermes；因此中国大型上市公司董秘办与 ESG 团队经常会收到 EOS 分析师的正式约谈邀请。",
+    "points": [
+      {
+        "title": "别把它当成普通小基金——背后站着 2.3 万亿美元国际长钱",
+        "detail": "虽然 EOS 本身不直接用自有资金买股票，但它代表背后数十家全球顶级养老金和主权基金发声；认真对待 EOS 的沟通请求，等于一次高效回应了一批长线外资大股东的共同关切。"
+      },
+      {
+        "title": "偏好“闭门建设性对话”而非媒体公开指责",
+        "detail": "与激进维权基金不同，EOS 以私下与公司董事长、独董或高管开展 2–3 年周期的里程碑式建设性沟通著称，重点看公司是否在气候转型、安全治理或董事会独立性上取得实质进展。"
+      },
+      {
+        "title": "沟通停滞时同样会动用“投票反对”工具",
+        "detail": "若上市公司长期回避 EOS 沟通或在重大治理/气候风险上毫无改进，EOS 会在年度股东大会上建议其服务的机构客户对相关董事连任或薪酬议案投出反对票。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国上市公司收到 EOS at Federated Hermes 沟通邀请后的应对步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核实沟通议题清单并识别其代表的客户背景",
+        "detail": "收到 EOS 发来的年度沟通函后，仔细梳理其列出的 2–4 项核心里程碑议题（如范围三排放、高管薪酬或董事会独立性），并与现有外资股东名册交叉比对。"
+      },
+      {
+        "step": 2,
+        "name": "安排具备决策权的高管或董事会代表参会",
+        "detail": "EOS 高度看重管理层与董事会层面的实质对话，建议由董秘、可持续发展负责人或独立董事共同出席，而非仅派基层 IR 人员念公关通稿。"
+      },
+      {
+        "step": 3,
+        "name": "结合中国本土监管与业务实情坦诚说明转型节奏",
+        "detail": "用可验证的定量数据、资本开支预算和阶段性时间表回应 EOS 关切，对于短期受限于行业客观条件难以一步到位的事项，清晰给出分步路线图。"
+      },
+      {
+        "step": 4,
+        "name": "建立年度回访机制并把沟通进展沉淀为公开披露",
+        "detail": "在会后按约定节点向 EOS 反馈改进进展，并将关键治理与脱碳成果同步写入次年年报与 ESG 报告，推动其在内部里程碑追踪中予以正向销项。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Hermes EOS 与 ISS、Glass Lewis 及 UN PRI 对比",
+    "columns": [
+      "机构",
+      "核心定位",
+      "代表资产/影响力",
+      "互动风格",
+      "对上市公司的作用"
+    ],
+    "rows": [
+      [
+        "Hermes EOS",
+        "机构投资者外包尽责管理（Stewardship）服务商",
+        "受托建议资产 2.3 万亿美元（2026-06）",
+        "多年期闭门董事会深度沟通 + 定制投票建议",
+        "代表长线外资大股东推动实质治理与脱碳改进"
+      ],
+      [
+        "ISS（ISS STOXX）",
+        "代理投票顾问 + 商业 ESG 评级",
+        "全球第一大代理投票研究商",
+        "标准化政策打分与年度公开投票建议",
+        "直接主导大量机构标准化 AGM 投票"
+      ],
+      [
+        "Glass Lewis",
+        "独立代理投票研究机构",
+        "全球第二大代理投票研究商",
+        "独立政策评估 + 发行人 RFS 回应机制",
+        "与 ISS 共同构成全球 AGM 投票双寡头"
+      ],
+      [
+        "Climate Action 100+",
+        "全球高碳企业气候集体沟通倡议",
+        "汇聚全球数百家机构投资者",
+        "聚焦百余家高碳巨头并公开发布红黄绿灯体检",
+        "专注气候净零单维度的公开集体施压"
+      ]
+    ],
+    "takeaway": "ISS 和 Glass Lewis 像“年度股东大会考官”，而 Hermes EOS 更像“代表 2.3 万亿美元外资长钱的常年私人顾问与对话代表”——沟通得好，它是帮公司赢得长线外资信任的绝佳桥梁。"
+  },
+  "faqs": [
+    {
+      "q": "Hermes EOS 和法国奢侈品牌爱马仕（Hermès）有关系吗？",
+      "a": "完全没有关系。Hermes EOS 源于英国老牌资产管理机构 Hermes Investment Management（现与美国 Federated 合并更名为 Federated Hermes），其尽责管理部门全称为 EOS at Federated Hermes，与法国奢侈品公司爱马仕仅英文拼写巧合。"
+    },
+    {
+      "q": "EOS 自己不买公司股票，为什么上市公司要花时间接待他们？",
+      "a": "因为全球大量主权财富基金、欧美养老金和银行资管机构将名下高达 2.3 万亿美元股票的“企业沟通权与投票研究”委托给了 EOS。接待 EOS 一次沟通，实质上是在向背后一大批重仓外资长线股东集中展示公司治理诚意。"
+    },
+    {
+      "q": "Hermes EOS 和普通 ESG 评级机构有什么区别？",
+      "a": "EOS 不对外售卖公开的“A/B/C 企业 ESG 评级排行榜”，也不靠发问卷打分；它的核心业务是受托代表机构股东与企业开展一对一深度对话（Engagement）、提出改进里程碑并出具股东大会投票建议。"
+    }
+  ],
+  "relatedSlugs": [
+    "glass-lewis-80",
+    "iss-13",
+    "climate-action-100-38",
+    "icgn-48",
+    "un-pri-36"
+  ],
+  "sources": [
+    {
+      "title": "Federated Hermes：EOS Stewardship Service 官方主页与 2026 数据",
+      "url": "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship",
+      "type": "official-standard"
+    },
+    {
+      "title": "Federated Hermes 官方网站",
+      "url": "https://www.federatedhermes.com/",
+      "type": "official-directory"
+    }
+  ]
+}

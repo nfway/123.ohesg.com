@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "truvalue-labs-101",
+  "name": "Truvalue Labs",
+  "longName": "Truvalue Labs",
+  "longNameZh": "Truvalue Labs（现 FactSet Truvalue ESG 数据）",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Truvalue Labs（FactSet 旗下 AI ESG 数据）与 SASB 映射指南",
+  "metaDescription": "解析 Truvalue Labs（2020 年被 FactSet 收购）基于自然语言处理与 SASB 26 项实质性议题的实时 ESG 舆情评分体系，说明 Insight、Pulse 与 Momentum 指标及企业监测要点。",
+  "tldr": "Truvalue Labs 创立于 2013 年，2020 年 10 月被 FactSet 收购并整合为 FactSet Truvalue SASB ESG 数据。它利用自然语言处理每日抓取全球新闻、NGO 报告与监管文件，映射到 SASB 26 项财务实质性议题，生成实时 Insight、Pulse 与 Momentum 得分。",
+  "wikidataOrSameAs": [
+    "https://www.factset.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "基于 SASB 气候、排放、能源与生态影响议题自动抽取外部正面/负面信号",
+      "实时追踪环保监管罚单、供应链污染争议与低碳转型重大新闻",
+      "过滤公关通稿噪音，捕捉具有财务实质性的环境表现波动"
+    ],
+    "s": [
+      "覆盖劳工权益、数据隐私、产品安全与社区影响等 SASB 社会议题",
+      "识别 NGO 调查报告与媒体曝光引发的短期声誉冲击（Pulse）",
+      "通过长期平滑指标（Insight）反映企业人力资本与消费者信任趋势"
+    ],
+    "g": [
+      "实时监测商业道德、反竞争调查、治理丑闻与监管合规风险",
+      "采用“由外而内（Outside-In）”独立信源机制，避免企业自填问卷偏差",
+      "支持机构投资者与量化团队将 ESG 动量（Momentum）嵌入基本面与风控模型"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "FactSet Truvalue SASB Scores（Insight / Pulse / Momentum）",
+      "version": "2020 年并入 FactSet 后持续迭代现行版",
+      "scope": "利用自然语言处理每日分析十万余个全球独立信源的非结构化文本，精准映射到 SASB 26 项实质性议题，输出长期结构得分（Insight）、短期事件得分（Pulse）与趋势动量（Momentum）。",
+      "mandatory": "自愿订阅（机构投资者与量化基金采购数据，非企业主动填报问卷）",
+      "url": "https://investor.factset.com/news-releases/news-release-details/factset-enters-agreement-acquire-truvalue-labs"
+    },
+    {
+      "name": "Truvalue Volume & Spotlight Events（信息量与聚焦事件监测）",
+      "version": "FactSet Workstation / Open:FactSet 现行模块",
+      "scope": "量化追踪特定企业或议题的外部讨论热度（Volume）及重大争议/正面里程碑事件（Spotlight），辅助投资者识别漂绿与突发声誉风险。",
+      "mandatory": "非强制（买方机构尽职调查与争议预警工具）",
+      "url": "https://www.factset.com/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中资港股、美股及出海制造业龙头虽不直接向 Truvalue Labs 填报问卷，但海外主流资管与量化基金广泛通过 FactSet 终端调用其得分；英文财经媒体与国际 NGO 报道会直接左右中企的实时 ESG 动量表现。",
+    "points": [
+      {
+        "title": "“不填问卷也会被打分”，纯靠外部公开信源驱动",
+        "detail": "Truvalue 刻意排除企业自发公关稿，重点抓取权威财经媒体、行业期刊、监管公告与 NGO 报告。中资企业若只做中文宣传而缺乏国际权威信源回应，容易在负面事件后长期失分。"
+      },
+      {
+        "title": "深度绑定 SASB 26 项财务实质性议题",
+        "detail": "随着 SASB 并入 ISSB 准则，企业按 ISSB/SASB 行业维度披露并对外沟通实质性议题改进，更能被权威第三方分析引用，从而正向拉动 Insight 与 Momentum 得分。"
+      },
+      {
+        "title": "突发舆情须快响应，防止 Pulse 下滑固化为长期低分",
+        "detail": "一旦发生海外合规罚单、供应链劳工争议或数据安全事件，Pulse 会在数日内骤降；及时发布可核查的英文整改声明与第三方审计进展，有助于缩短负面拖尾周期。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "上市公司应对 Truvalue（FactSet）实时舆情评分的 4 步实务",
+    "steps": [
+      {
+        "step": 1,
+        "name": "定位本行业对应的 SASB 实质性议题矩阵",
+        "detail": "对照 SASB 行业标准（现并入 ISSB IFRS S1/S2 体系）明确本行业高权重议题，因为 Truvalue 综合得分高度聚焦财务实质性议题而非泛泛的公益报道。"
+      },
+      {
+        "step": 2,
+        "name": "建立跨语种权威第三方舆情与监管罚单监测",
+        "detail": "围绕主流国际财经媒体、行业研究机构、监管执法库与国际 NGO 报告建立预警清单，提前识别可能进入 Truvalue 算法抓取池的风险事件。"
+      },
+      {
+        "step": 3,
+        "name": "紧盯 Pulse 突降并发布可核查的英文正式回应",
+        "detail": "当环保处罚、劳工纠纷或产品召回引发短期 Pulse 骤降时，应第一时间披露量化整改措施与时间表，防止负面信号沉淀为长期 Insight 下滑。"
+      },
+      {
+        "step": 4,
+        "name": "推动实质改进成果进入权威媒体与年报闭环",
+        "detail": "在年度 ESG 报告、投资者日与第三方认证发布中主动回应历史争议的闭环结果，提升独立媒体正面引述比例，持续改善 Momentum 趋势。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Truvalue Labs（FactSet）与主流 ESG 评分及舆情工具对比",
+    "columns": [
+      "机构/工具",
+      "数据来源机制",
+      "核心框架映射",
+      "更新频率",
+      "企业能否填报"
+    ],
+    "rows": [
+      [
+        "Truvalue Labs (FactSet)",
+        "AI 抓取全球新闻/NGO/监管非结构化文本",
+        "SASB 26 项实质性议题",
+        "每日实时更新",
+        "否（纯外部客观信号）"
+      ],
+      [
+        "RepRisk",
+        "AI + 人工分析师筛查全球风险事件",
+        "100+ 风险议题与 UNGC 原则",
+        "每日更新",
+        "否（仅风险争议视角）"
+      ],
+      [
+        "MSCI ESG Ratings",
+        "年报/监管披露 + 另类数据 + 人工分析",
+        "MSCI 行业关键议题模型",
+        "年度重评 + 重大事件调整",
+        "可核对数据反馈"
+      ],
+      [
+        "S&P Global CSA",
+        "企业填报在线问卷 + 公开文件核验",
+        "行业定制化 ESG 问卷",
+        "年度更新",
+        "是（深度问卷参与）"
+      ]
+    ],
+    "takeaway": "Truvalue Labs 与 RepRisk 同属外部实时数据，但 Truvalue 同时捕捉正负面进展并严格映射到 SASB 实质性议题，直接反映投资者眼中的“实时基本面口碑”。"
+  },
+  "faqs": [
+    {
+      "q": "Truvalue Labs 现在还独立存在吗？和 FactSet 是什么关系？",
+      "a": "Truvalue Labs 已于 2020 年 10 月被金融数据巨头 FactSet 正式收购，不再作为独立公司运营。其原有的 Truvalue Platform 与数据库已整合进 FactSet 生态，现常称为 FactSet Truvalue ESG 数据或 Truvalue SASB 评分，供全球资产管理机构与量化团队调用。"
+    },
+    {
+      "q": "企业可以向 Truvalue Labs 提交 ESG 问卷或申请修改评分吗？",
+      "a": "不能。Truvalue Labs 的核心方法论是“由外而内（Outside-In）”，通过自然语言处理算法自动分析独立第三方媒体、监管机构、行业研究与 NGO 发布的公开信息，刻意不采纳企业自填问卷或公关稿，以避免自报偏差。企业只能通过实质改进并经权威第三方报道来影响得分。"
+    },
+    {
+      "q": "Truvalue 的 Insight、Pulse 和 Momentum 三个分数分别代表什么？",
+      "a": "Pulse 反映短期内最新新闻与事件对公司 ESG 表现的即时冲击，波动较快；Insight 是对 Pulse 进行指数加权平滑后的长期结构性表现，更能体现企业持续治理水平；Momentum 则衡量 Insight 得分在过去一段时期的变化斜率，帮助投资者捕捉改善或恶化趋势。"
+    },
+    {
+      "q": "为什么 Truvalue Labs 特别强调与 SASB 标准的映射？",
+      "a": "非结构化新闻数据往往噪音极大。Truvalue 将算法识别出的每条正面或负面事件精准归类到 SASB 的 26 项一般可持续议题及 77 个行业实质性矩阵中，过滤掉对企业财务影响较小的边缘噪音，使实时舆情得分能够直接对接机构投资者的基本面估值模型。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "reprisk-23",
+    "msci-9",
+    "bloomberg-8",
+    "s-p-24"
+  ],
+  "sources": [
+    {
+      "title": "FactSet Enters Into Agreement to Acquire Truvalue Labs (Oct 20, 2020)",
+      "url": "https://investor.factset.com/news-releases/news-release-details/factset-enters-agreement-acquire-truvalue-labs",
+      "type": "official-standard"
+    },
+    {
+      "title": "FactSet Official Website",
+      "url": "https://www.factset.com/",
+      "type": "official-directory"
+    }
+  ]
+}

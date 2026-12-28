@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "ceres-94",
+  "name": "CERES",
+  "longName": "Coalition for Environmentally Responsible EconomieS",
+  "longNameZh": "谷神星（环保经济联盟）",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CERES（谷神星（环保经济联盟））是什么？北美气候投资者网络与企业转型倡导解读",
+  "metaDescription": "Ceres 成立于 1989 年，是北美最具影响力的可持续发展非营利组织，联合机构投资者、大型企业与政策制定者推动气候转型、水资源保护与清洁能源政策，也是 GRI 与 Climate Action 100+ 的联合发起方。",
+  "tldr": "Ceres（谷神星）创立于 1989 年，是总部位于美国波士顿的资深可持续发展非营利组织，运营北美核心气候投资者网络（INCR）与企业联盟，历史上曾联合发起 GRI（全球报告倡议组织）与 Climate Action 100+，长期在资本市场推动气候风险治理与水资源可持续。",
+  "wikidataOrSameAs": [
+    "https://www.ceres.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "高碳行业（电力、油气、交通、钢铁、食品）气候转型路径与政策倡导",
+      "企业水资源风险评估（Valuing Water Finance Initiative）与毁林防治",
+      "清洁能源转型资本动员与碳定价政策研究"
+    ],
+    "s": [
+      "公正转型与受气候冲击社区的长期韧性",
+      "食品与农业供应链中的水安全与社区生计保护",
+      "企业可持续承诺与商业游说行为一致性审查"
+    ],
+    "g": [
+      "投资者气候风险网络（Ceres Investor Network）集体沟通与股东提案协作",
+      "董事会气候与可持续发展治理监督（Ceres Roadmap 2030）",
+      "气候财务风险监管政策（如加州气候法案与金融监管）建言"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Ceres 2030 路线图（Ceres Roadmap 2030）与企业转型框架",
+      "version": "2020–2030 十年战略路线图",
+      "scope": "面向大型跨国企业的可持续治理与战略行动蓝图，围绕治理问责、气候与水资源科学目标、价值链脱碳、公平转型及公开政策游说透明度五大维度设定 2030 标杆期望。",
+      "mandatory": "自愿企业治理与投资者沟通参考框架",
+      "url": "https://www.ceres.org/about"
+    },
+    {
+      "name": "Ceres 投资者气候风险与水金融倡议网络（INCR / VWFI）",
+      "version": "持续运作（北美核心气候投资者网络）",
+      "scope": "汇聚北美大型养老金、资管公司与主权基金，通过集体企业沟通（如联合发起 Climate Action 100+ 与 Valuing Water Finance Initiative）推动高排放和高耗水上市公司完善气候与水安全治理。",
+      "mandatory": "投资者集体沟通与倡导平台",
+      "url": "https://www.ceres.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Ceres 是欧美机构投资者协调北美气候行动与股东提案的中枢，同时是 GRI 和 Climate Action 100+ 的联合缔造者；在美上市中概股、跨国供应链巨头及北美业务敞口大的中国企业，经常通过 Climate Action 100+ 或股东沟通间接接触 Ceres 设定的治理标尺。",
+    "points": [
+      {
+        "title": "推动国际 ESG 基础设施诞生的“幕后推手”",
+        "detail": "Ceres 于 1997 年联合发起 GRI，2017 年联合发起 Climate Action 100+，并作为北美代表与欧洲 IIGCC、亚洲 AIGCC、澳新 IGCC 共同构成全球气候投资者联盟（GIC），深刻塑造了国际 ESG 议程。"
+      },
+      {
+        "title": "水金融倡议（Valuing Water）正成为新焦点",
+        "detail": "除碳排放外，Ceres 牵头的水价值金融倡议重点盯防食品饮料、半导体、服装、矿业等高耗水与高水污染风险行业的上市公司，中国科技制造与消费品企业出海须提前布局水安全披露。"
+      },
+      {
+        "title": "高度关注企业游说立场与气候承诺的一致性",
+        "detail": "Ceres 长期推动投资者核查企业通过行业协会进行的政策游说是否与其公开宣称的净零目标自相矛盾，这也是国际机构评估 G 维度治理诚信的新维度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业对照 Ceres 治理预期准备投资者气候与水安全沟通的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "排查是否被纳入 Ceres 关联集体沟通清单",
+        "detail": "确认公司是否属于 Climate Action 100+ 重点关注名单或 Valuing Water 水金融倡议覆盖的高耗水行业，提前了解欧美投资人关注焦点。"
+      },
+      {
+        "step": 2,
+        "name": "对照 Ceres Roadmap 2030 完善董事会气候治理",
+        "detail": "在董事会层面明确气候与水资源风险监督职责，建立高管绩效考核与减排目标挂钩机制，并在年报中清晰披露治理架构。"
+      },
+      {
+        "step": 3,
+        "name": "补齐碳排放、水压力产区与气候转型计划定量披露",
+        "detail": "结合 IFRS S2 与 CDP 气候/水安全问卷，系统公开范围一二三排放、缺水地区取排水数据及未来 3–5 年脱碳资本开支安排。"
+      },
+      {
+        "step": 4,
+        "name": "审查行业协会立场并主动回应机构股东问询",
+        "detail": "梳理公司参与的主要行业协会在气候政策上的公开立场，确保与企业对外可持续发展声明一致，并在股东大会前与主要外资机构保持透明沟通。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Ceres 与主要国际投资者气候倡导组织对比",
+    "columns": [
+      "组织",
+      "地理重心",
+      "核心定位",
+      "代表性项目/网络",
+      "与企业互动方式"
+    ],
+    "rows": [
+      [
+        "Ceres",
+        "北美（美国波士顿总部）",
+        "可持续发展倡导智库与投资者/企业联盟",
+        "INCR、Ceres Roadmap 2030、水金融倡议",
+        "政策倡导、研究报告与联合投资者沟通"
+      ],
+      [
+        "Climate Action 100+",
+        "全球（五大网络联合发起）",
+        "全球最大高碳企业气候沟通集体行动",
+        "Net Zero Company Benchmark 年度评估",
+        "由牵头投资人直接向 160+ 高碳巨头施压"
+      ],
+      [
+        "GIC（全球气候投资者联盟）",
+        "跨大洲（欧/美/亚/澳新）",
+        "四大区域气候投资者网络协同平台",
+        "联结 Ceres、IIGCC、AIGCC、IGCC",
+        "协调全球气候政策建言与跨区投资者调研"
+      ],
+      [
+        "UN PRI",
+        "全球买方投资界",
+        "负责任投资原则签署与年度评级网络",
+        "六大原则、年度透明报告与星级评估",
+        "面向资管机构自身设标评估而非单向施压企业"
+      ]
+    ],
+    "takeaway": "如果把全球气候投资界看作一张协作网，Ceres 就是北美板块的总枢纽——它本身不发法定准则，却孵化了 GRI、联合发起了 Climate Action 100+，持续定义北美机构投资者的 ESG 期望。"
+  },
+  "faqs": [
+    {
+      "q": "Ceres 和 GRI（全球报告倡议组织）是什么关系？",
+      "a": "Ceres 是 GRI 的联合发起方。1997 年，Ceres 联合泰勒斯研究所（Tellus Institute）并在联合国环境规划署（UNEP）支持下共同创立了 GRI，奠定了如今全球企业可持续发展报告披露标准的基础。"
+    },
+    {
+      "q": "Ceres 是官方监管机构还是民间组织？",
+      "a": "Ceres 是成立于 1989 年（埃克森·瓦尔迪兹号漏油事件之后）的美国非营利可持续发展倡导组织，并非政府监管部门；但它联合了管理数万亿美元资产的北美机构投资者，通过市场资本力量和政策建言产生深远影响。"
+    },
+    {
+      "q": "Ceres 在美国联邦气候政策退潮后还有影响力吗？",
+      "a": "仍有很强影响力。即便美国联邦 SEC 气候规则走向废止，Ceres 依然深度活跃在加利福尼亚州等州级气候立法（如 SB 253/SB 261）、全球投资者集体沟通（Climate Action 100+）以及大型跨国企业水安全与清洁能源转型项目中。"
+    }
+  ],
+  "relatedSlugs": [
+    "climate-action-100-38",
+    "gic-50",
+    "un-pri-36",
+    "sec-climate-rule-2024",
+    "wba-26"
+  ],
+  "sources": [
+    {
+      "title": "Ceres 官方关于页面（About Ceres）",
+      "url": "https://www.ceres.org/about",
+      "type": "official-directory"
+    },
+    {
+      "title": "Ceres 官方网站",
+      "url": "https://www.ceres.org/",
+      "type": "official-standard"
+    }
+  ]
+}

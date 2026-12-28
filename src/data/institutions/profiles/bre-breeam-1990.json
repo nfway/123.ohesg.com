@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "bre-breeam-1990",
+  "name": "BRE (BREEAM)",
+  "longName": "Building Research Establishment / BREEAM",
+  "longNameZh": "英国建筑研究院 / BREEAM 认证",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "BRE (BREEAM)（英国建筑研究院 / BREEAM 认证）是什么？V7.1 全生命周期碳评与绿建认证指南",
+  "metaDescription": "BREEAM 由英国建筑研究院（BRE）于 1990 年创立，是全球历史最悠久的绿色建筑评估与认证体系，覆盖新建建筑（现行 V7.1）、运营建筑（In-Use）、翻新与基础设施，深度整合全生命周期碳排放与气候韧性。",
+  "tldr": "BREEAM 由英国建筑研究院（BRE）于 1990 年推出，是全球最早建立的科学绿色建筑评估认证体系，涵盖新建建筑（已升级至 V7.1 版）、既有建筑运营（In-Use）、翻新改造与基础设施，以全生命周期隐含碳/运营碳评估和欧洲资本市场高认可度著称。",
+  "wikidataOrSameAs": [
+    "https://breeam.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "全生命周期碳排放（Whole-Life Carbon）：隐含碳与运行碳并重（V7.1 核心升级）",
+      "建筑能源效率、可再生能源利用、节水与废弃物循环管理",
+      "土地利用、生态生物多样性保护与建筑气候物理韧性评估"
+    ],
+    "s": [
+      "室内空气质量、采光、声学与热舒适度等人员健康福祉（Health & Wellbeing）",
+      "绿色交通可达性与社区配套包容性",
+      "施工过程安全与负责任建材采购（溯源认证）"
+    ],
+    "g": [
+      "项目全阶段可持续管理（Management）与调试交付验证",
+      "对接欧盟分类法（EU Taxonomy）、GRESB 评级与绿色商业地产融资",
+      "由 BRE 授权评估师（BREEAM Assessor）独立审核发证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "BREEAM 新建建筑国际标准（BREEAM New Construction V7.1）",
+      "version": "V7.1（2025–2026 现行最新版）",
+      "scope": "面向全球商业、住宅、工业及综合体新建项目的最新版绿色建筑标准，全面整合全生命周期碳核算（隐含碳 + 运行碳）、能源基准对标、气候韧性与资源循环指标，支持混合用途项目“一证通评”并与欧盟可持续金融规则衔接。",
+      "mandatory": "自愿认证（英国及欧洲大量商业地产开发、政府招标与绿色贷款事实门槛）",
+      "url": "https://breeam.com/breeam-newconstructionv7"
+    },
+    {
+      "name": "BREEAM 既有建筑运营（In-Use）、翻新（RFO V7）与基础设施体系",
+      "version": "In-Use V6 / RFO V7 现行体系",
+      "scope": "覆盖存量商业楼宇、物流仓储、数据中心运营评估以及城市基础设施与社区级可持续评价，按得分授予 Pass、Good、Very Good、Excellent、Outstanding 五个等级。",
+      "mandatory": "自愿认证（深受欧洲 REITs 与 GRESB 参评机构采信）",
+      "url": "https://breeam.com/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在中国商业地产、外资仓储物流园、高端写字楼及出海欧洲的工业厂房与数据中心项目中，BREEAM 与 LEED、WELL 并称三大国际主流绿建认证，尤其受到欧洲养老金、主权基金和绿色银团贷款的青睐。",
+    "points": [
+      {
+        "title": "对接欧洲资本与 GRESB 评级的“硬通货”",
+        "detail": "拥有 BREEAM Very Good 及以上认证的商业地产、物流园和数据中心，在 GRESB 房地产 ESG 评级、欧盟分类法合规论证以及境外绿色债券/绿色贷款（如欧盟 GBS、香港绿债）发行中极具加分优势。"
+      },
+      {
+        "title": "V7.1 把“全生命周期碳排”推向绝对核心",
+        "detail": "BREEAM V7.1 不仅看建筑交付后的电表能耗，更硬性考核建材生产与施工阶段的隐含碳（Embodied Carbon）及气候韧性，与 LEED v5 形成全球绿建“双碳”同步升级格局。"
+      },
+      {
+        "title": "适配存量楼宇与工业厂房的 BREEAM In-Use 路径",
+        "detail": "对于已建成投入运营的中国写字楼、商场、物流仓或出海欧洲工厂，无须大拆大建即可通过 BREEAM In-Use 评估资产性能与物业管理水平，快速获取国际绿色标签。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "地产与工业项目申请 BREEAM V7.1 认证的标准流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "委任 BRE 授权评估师并开展预评估定级",
+        "detail": "在概念设计早期即引入持证 BREEAM Assessor，结合项目定位确定目标等级（通常瞄准 Very Good 或 Excellent）并完成全生命周期碳与得分差距预评估。"
+      },
+      {
+        "step": 2,
+        "name": "在 BREEAM 官方平台完成项目注册与设计整合",
+        "detail": "将节能、低碳建材 LCA、节水器具、生态保护与健康舒适要求写入建筑、机电和景观施工图设计任务书，避免后期高成本返工。"
+      },
+      {
+        "step": 3,
+        "name": "完成设计阶段审核并留存施工与采购佐证",
+        "detail": "提交设计阶段证明文件获取中期认证；施工期间严格收集环保建材证书（如 FSC、EPD）、施工能耗废弃物台账及调试报告。"
+      },
+      {
+        "step": 4,
+        "name": "通过竣工后独立审核获颁最终 BREEAM 证书",
+        "detail": "由评估师汇总全部竣工佐证提交 BRE 质量审核（QA），核验通过后签发正式 BREEAM 等级证书，用于资产招商、绿色融资及 GRESB 申报。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "BREEAM 与全球主流绿色/健康建筑认证体系对比",
+    "columns": [
+      "认证体系",
+      "发布机构",
+      "最新版本（2026）",
+      "核心评估侧重",
+      "资本与区域优势"
+    ],
+    "rows": [
+      [
+        "BREEAM",
+        "英国建筑研究院（BRE）",
+        "New Construction V7.1 / RFO V7",
+        "全生命周期碳排、生态韧性与科学定量指标",
+        "英国与欧洲市场绝对龙头，深度衔接 EU Taxonomy"
+      ],
+      [
+        "LEED",
+        "美国绿色建筑委员会（USGBC）",
+        "LEED v5（2025-05 发布）",
+        "脱碳、生活品质与生态修复三大目标",
+        "全球及中国市场项目总量最大，北美与国际通用性强"
+      ],
+      [
+        "WELL",
+        "国际 WELL 建筑研究院（IWBI）",
+        "WELL v2（十大健康概念）",
+        "空气、水质、光照、心理等人的健康福祉",
+        "聚焦写字楼与企业总部健康体验，常与 LEED/BREEAM 双认证"
+      ],
+      [
+        "中国绿色建筑评价标准",
+        "中国住建部（GB/T 50378）",
+        "一星/二星/三星现行版",
+        "安全耐久、健康舒适、资源节约与环境宜居",
+        "中国境内土地出让与政策补贴法定依据"
+      ]
+    ],
+    "takeaway": "面向欧洲投资人、跨境绿色银团或追求严谨全生命周期碳评估的项目优先选 BREEAM V7.1；面向全球通用认知选 LEED v5；注重员工健康体验则叠加 WELL v2。"
+  },
+  "faqs": [
+    {
+      "q": "BREEAM 和 LEED 最大的区别是什么？中国项目该选哪一个？",
+      "a": "两者都是国际顶级绿建认证，且最新版本（BREEAM V7.1 与 LEED v5）都把脱碳放在核心。区别在于 BREEAM 源于英国，科学定量门槛更细且必须通过持证评估师提交审核，在欧洲资本、欧资租户和欧盟分类法对接上更占优；LEED 源于美国，在全球特别是中国商业地产中的品牌知名度更高。"
+    },
+    {
+      "q": "BREEAM 认证有哪些等级？拿哪一档最受资本市场认可？",
+      "a": "BREEAM 从低到高分为 Pass（≥30%）、Good（≥45%）、Very Good（≥55%）、Excellent（≥70%）和 Outstanding（≥85%）五个等级。欧洲主流商业银行绿色贷款和机构投资人通常将 Very Good 或 Excellent 设为基本门槛。"
+    },
+    {
+      "q": "已经建成运营多年的老旧写字楼或物流仓库，还能申请 BREEAM 吗？",
+      "a": "完全可以。BRE 专门针对存量既有建筑推出了 BREEAM In-Use 认证，从“资产本体性能（Asset Performance）”和“物业运营管理（Management Performance）”两个维度打分，非常适合老旧资产绿色焕新与 ESG 估值提升。"
+    }
+  ],
+  "relatedSlugs": [
+    "usgbc-leed-1993",
+    "iwbi-well-2013",
+    "gresb-2009",
+    "eu-gbs-2024",
+    "bureau-veritas-68"
+  ],
+  "sources": [
+    {
+      "title": "BRE：BREEAM New Construction Version 7.1 官方标准页面",
+      "url": "https://breeam.com/breeam-newconstructionv7",
+      "type": "official-standard"
+    },
+    {
+      "title": "BREEAM 官方网站",
+      "url": "https://breeam.com/",
+      "type": "official-directory"
+    }
+  ]
+}

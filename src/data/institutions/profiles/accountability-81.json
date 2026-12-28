@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "accountability-81",
+  "name": "AccountAbility",
+  "longName": "AccountAbility",
+  "longNameZh": "英国社会与伦理责任研究所",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "AccountAbility（英国社会与伦理责任研究所）是什么？AA1000AS v3 审验与 AA1000AP 原则解读",
+  "metaDescription": "AccountAbility 制定全球知名的 AA1000 系列可持续标准，包括 AA1000AP 原则（包容性、实质性、回应性、影响性）、AA1000AS v3 可持续审验标准及 AA1000SES 利益相关方参与标准，提供官方简体中文版。",
+  "tldr": "AccountAbility 是创立于 1995 年的国际可持续标准与咨询机构，核心产品为 AA1000 系列标准——涵盖 AA1000AP 四大原则、AA1000AS v3 可持续报告审验标准与 AA1000SES 利益相关方参与标准，是全球除 ISAE 3000/ISSA 5000 外最主流的 ESG 报告审验依据。",
+  "wikidataOrSameAs": [
+    "https://www.accountability.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候与环境实质性议题识别及环境绩效信息第三方审验",
+      "企业环境目标进展与实际生态影响（Impact）一致性核验",
+      "价值链环境管理体系有效性与披露真实性评估"
+    ],
+    "s": [
+      "利益相关方实质性沟通与包容性治理（AA1000SES）",
+      "员工、社区与供应链社会绩效指标独立审验",
+      "企业对社会诉求的回应机制（Responsiveness）审核"
+    ],
+    "g": [
+      "AA1000AP 四大原则：包容性、实质性、回应性与影响性",
+      "AA1000AS v3 类型 1（原则遵循）与类型 2（原则 + 数据可靠性）分级审验",
+      "中度保证（Moderate）与高度保证（High）审验声明与授权机构管理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "AA1000 审验标准（AA1000 Assurance Standard, AA1000AS v3）",
+      "version": "v3（2020 发布，2026 现行，含简体中文版）",
+      "scope": "面向全球企业与审验机构的可持续报告审验标准，独创类型 1（仅审验对 AA1000 四大原则的遵循）与类型 2（同时审验四大原则遵循与指定 ESG 绩效数据可靠性）双轨设计，区分中度保证与高度保证。",
+      "mandatory": "自愿审验标准（由 AccountAbility 持证审验机构签发）",
+      "url": "https://www.accountability.org/standards/aa1000-assurance-standard"
+    },
+    {
+      "name": "AA1000 原则标准（AA1000AP）与利益相关方参与标准（AA1000SES）",
+      "version": "AA1000AP (2018) / AA1000SES (2015) 现行体系",
+      "scope": "AA1000AP 定义企业可持续管理的四项基础原则（包容性、实质性、回应性、影响性）；AA1000SES 规范利益相关方识别、沟通与反馈闭环流程，官网同时提供 AA1000AS 与 ISAE 3000/ISSA 5000 对比指引。",
+      "mandatory": "自愿管理与披露参考标准",
+      "url": "https://www.accountability.org/standards"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在中国大陆及香港 ESG 报告审验市场，AA1000AS v3 与 ISAE 3000/ISSA 5000 并列为两大主流审验标准；由于官方提供简体/繁体中文文本且众多 TIC 机构（SGS、BSI、BV、TÜV 等）持证，AA1000 在制造业和大型民企/国企中普及率极高。",
+    "points": [
+      {
+        "title": "不仅查“数字准不准”，更查“治理到不到位”",
+        "detail": "与偏重财务审计逻辑的 ISAE 3000 不同，AA1000AS v3 强制先审验企业是否真正落实了包容性、实质性、回应性和影响性四大原则，能帮企业同步优化实质性议题矩阵与利益相关方沟通机制。"
+      },
+      {
+        "title": "选择审验机构须核验 AA1000AS 有效授权牌照",
+        "detail": "并非所有咨询公司都能出具 AA1000 审验声明；企业委托前应到 AccountAbility 官网核对服务商是否列于“Licensed Assurance Providers（授权审验机构名单）”并具备有效编号。"
+      },
+      {
+        "title": "明确与 ISSA 5000 的适用边界",
+        "detail": "对于面向全球利益相关方和提升 CDP/ESG 评级的自愿审验，AA1000AS v3 性价比高、落地快；但若涉及欧盟 CSRD 法定鉴证，则须以欧盟认可的法定鉴证准则（如 ISSA 5000）为准。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业采用 AA1000AS v3 开展 ESG 报告第三方审验的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定审验类型（Type 1 / Type 2）与保证等级",
+        "detail": "首次审验企业可按需选择类型 1（原则遵循）或类型 2（原则 + 选定碳排/能耗/安全 KPI 可靠性），通常从“中度保证（Moderate）”起步，并挑选持证授权机构。"
+      },
+      {
+        "step": 2,
+        "name": "梳理四大原则证据与选定指标原始台账",
+        "detail": "整理利益相关方问卷与访谈纪要、实质性议题评估过程、管理层回应记录以及纳入类型 2 审验指标的原始单据与汇总公式。"
+      },
+      {
+        "step": 3,
+        "name": "配合审验团队开展高层访谈与现场抽查",
+        "detail": "审验师访谈可持续发展委员会、业务部门负责人并抽查工厂/子公司台账，验证报告披露内容是否存在重大遗漏或口径偏差。"
+      },
+      {
+        "step": 4,
+        "name": "获取带授权编号的 AA1000 审验声明并附于报告",
+        "detail": "完成建议项修订后，获取由持证机构签发、带有 AccountAbility 官方标识与编号的审验声明书，嵌入年度 ESG 报告公开发布。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AA1000AS v3 与 ISSA 5000 / ISAE 3000 / ISO 14064-3 对比",
+    "columns": [
+      "审验标准",
+      "制定机构",
+      "核心审验重点",
+      "保证等级表述",
+      "典型适用场景"
+    ],
+    "rows": [
+      [
+        "AA1000AS v3",
+        "AccountAbility",
+        "四大管理原则遵循 + 选定 ESG 数据可靠性",
+        "中度保证（Moderate）/ 高度保证（High）",
+        "企业 ESG 报告综合审验、提升管理与披露可信度"
+      ],
+      [
+        "ISSA 5000",
+        "IAASB（国际审计准则理事会）",
+        "全口径可持续信息（含定性与定量）独立鉴证",
+        "有限鉴证（Limited）/ 合理鉴证（Reasonable）",
+        "2026-12 起生效的全球法定 ESG 鉴证主流基准"
+      ],
+      [
+        "ISAE 3000",
+        "IAASB",
+        "非历史财务信息鉴证（财务审计师体系）",
+        "有限鉴证 / 合理鉴证",
+        "传统上市公司 ESG 报告鉴证（正过渡至 ISSA 5000）"
+      ],
+      [
+        "ISO 14064-3",
+        "ISO",
+        "温室气体声明与减排项目审定核查",
+        "有限保证 / 合理保证",
+        "专项组织碳盘查与供应链碳核查"
+      ]
+    ],
+    "takeaway": "如果企业既想给 ESG 报告数据“盖章”，又想借外部专家把实质性议题和利益相关方沟通理顺，AA1000AS v3（Type 2）是非常务实的选择；涉及欧美法定强制鉴证时则需对接 ISSA 5000。"
+  },
+  "faqs": [
+    {
+      "q": "AA1000AS v3 的 Type 1 和 Type 2 审验有什么区别？",
+      "a": "Type 1 仅评估企业是否遵循了包容性、实质性、回应性和影响性四大原则，不对报告中具体碳排或员工数字的准确性发表意见；Type 2 则在审验四大原则的同时，进一步核查指定核心 ESG 绩效数据的可靠性，在资本市场和评级机构眼中含金量更高。"
+    },
+    {
+      "q": "AA1000AS 的“中度保证”和 ISAE 3000 的“有限鉴证”是一回事吗？",
+      "a": "两者在保证深度上大致相当（都属于非绝对保证的有限核查级别），但属于不同标准体系的规范术语；AccountAbility 官网专门发布了术语立场声明，提醒企业与审验机构不要在报告里混用两套体系的保证措辞。"
+    },
+    {
+      "q": "中国企业可以免费下载 AA1000AS v3 中文版吗？",
+      "a": "可以。AccountAbility 官方网站直接提供 AA1000AS v3、AA1000AP 等核心标准的官方简体中文与繁体中文版本，填表登记即可免费下载，方便企业内部法务与 ESG 团队自查对照。"
+    }
+  ],
+  "relatedSlugs": [
+    "kpmg-30",
+    "pwc-31",
+    "ey-32",
+    "lrqa-69",
+    "bureau-veritas-68",
+    "iso-86"
+  ],
+  "sources": [
+    {
+      "title": "AccountAbility：AA1000 Assurance Standard (AA1000AS v3) 官方页面",
+      "url": "https://www.accountability.org/standards/aa1000-assurance-standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "AccountAbility 标准体系与授权审验目录主页",
+      "url": "https://www.accountability.org/standards",
+      "type": "official-directory"
+    }
+  ]
+}

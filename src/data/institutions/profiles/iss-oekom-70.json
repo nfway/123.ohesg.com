@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "iss-oekom-70",
+  "name": "ISS-oekom",
+  "longName": "Instit. Shareholder Service-oekom",
+  "longNameZh": "ISS-oekom（现 ISS ESG 企业评级）",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ISS-oekom（现 ISS ESG 企业评级）是什么？德国 oekom 演进与 Prime 评级解读",
+  "metaDescription": "ISS-oekom 源于德国慕尼黑老牌可持续评级机构 oekom research，2018 年被 ISS 收购后更名为 ISS-oekom，现已全面整合为 ISS STOXX 旗下的核心产品 ISS ESG Corporate Rating（A+ 至 D- 及 Prime 身份）。",
+  "tldr": "ISS-oekom 是德国老牌可持续评级机构 oekom research 于 2018 年被 ISS 收购后的过渡品牌名称，以严苛的行业绝对表现评级（A+ 至 D-）与 Prime 身份认证闻名欧洲；目前该品牌已全面整合入 ISS STOXX 旗下的 ISS ESG Corporate Rating 体系。",
+  "wikidataOrSameAs": [
+    "https://www.issgovernance.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "产品全生命周期生态效益与气候转型表现绝对门槛评估",
+      "高排放行业脱碳路径与环境管理体系成熟度核查",
+      "核能、化石能源与争议性环境业务营收暴露筛查"
+    ],
+    "s": [
+      "员工权益、供应链劳工标准与产品安全责任评估",
+      "原 oekom 擅长的欧洲伦理投资负面剔除（如争议性武器、烟草）",
+      "企业对联合国可持续发展目标（SDG）的产品与运营双重影响"
+    ],
+    "g": [
+      "商业道德、反腐败、合规管理与企业透明度评级",
+      "A+ 至 D- 十二档绝对评分与所属行业 Prime 领先身份授予",
+      "并入 ISS STOXX 后受 2026 年欧盟 ESG 评级条例 (EU) 2024/3005 监管"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ISS ESG Corporate Rating（原 oekom Corporate Rating）",
+      "version": "2018 收购整合；2026 现行 ISS STOXX 评级体系",
+      "scope": "沿袭德国 oekom research 开创的 100 余项行业定制化指标与 12 档绝对评级（A+ 至 D-），区分于纯同业相对排名，明确设定各行业 Prime 绝对门槛，广泛应用于欧洲绿色债券、主权基金与伦理投资筛选。",
+      "mandatory": "欧洲可持续投资与主权/养老金债券白名单核心参考评级",
+      "url": "https://www.issgovernance.com/"
+    },
+    {
+      "name": "ISS STOXX ESG 评级与企业免费反馈核对机制",
+      "version": "2025–2026 现行合规版",
+      "scope": "原 ISS-oekom 现已统一归口 ISS STOXX 品牌运营，保留公开信息核验与企业反馈门户，并允许获评企业按规定免费引用主评级、分项分及 Prime 徽章。",
+      "mandatory": "商业 ESG 评级服务（受欧盟 ESG 评级新规监管）",
+      "url": "https://www.iss-stoxx.com/press-releases/iss-esg-2025-global-outlook-report-identifies-key-esg-risks-and-opportunities-for-investors/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "许多中国企业和发债主体在欧洲路演或阅读旧版 ESG 资料时仍会看到“ISS-oekom”这一称呼；实际上它就是如今 ISS ESG Corporate Rating 的前身与核心基因，拿到其 Prime 身份对发行欧元绿债和吸引德语区/北欧机构资金帮助很大。",
+    "points": [
+      {
+        "title": "品牌演进消歧：oekom research → ISS-oekom → ISS ESG（ISS STOXX）",
+        "detail": "2018 年 ISS 收购德国 oekom research 后曾短暂使用 ISS-oekom 品牌，此后统一收归 ISS ESG（现隶属德意志交易所控股的 ISS STOXX 平台）；企业维护评级时直接对接 ISS ESG 门户即可。"
+      },
+      {
+        "title": "深植欧洲“绝对标准”基因，高碳行业门槛极严",
+        "detail": "相比 MSCI 按同行业相对打分，源自 oekom 的 Corporate Rating 坚持绝对可持续标尺——即便你是煤炭或油气行业里的“相对好学生”，也极难拿到高档位或 Prime 身份。"
+      },
+      {
+        "title": "欧洲绿债与 ESG 挂钩债券（SLB）高频认可的 Prime 标签",
+        "detail": "在德国、奥地利、瑞士及北欧市场，不少机构投资者将“ISS ESG Prime 身份”设为企业债入池条件，中国赴欧发债的银行、新能源和科技企业尤为看重这一评级。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国企业核对与提升原 ISS-oekom（现 ISS ESG Corporate Rating）的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "统一对接 ISS ESG 官方发行人反馈门户",
+        "detail": "确认原 ISS-oekom 评级档案现已归入 ISS ESG（ISS STOXX）系统，注册企业联系人账号并下载本公司最新评级报告摘要与行业五项核心指标权重。"
+      },
+      {
+        "step": 2,
+        "name": "对照所属行业 Prime 门槛定位绝对差距",
+        "detail": "查看公司当前 A+ 至 D- 档位与行业 Prime 分数线的距离，重点排查产品可持续属性、气候减排目标、供应链审核及反腐败制度中的失分项。"
+      },
+      {
+        "step": 3,
+        "name": "以英文公开文件补齐佐证并在复核窗口提交",
+        "detail": "因为该方法学高度依赖可公开验证的资料，务必把碳核查声明、供应商审计覆盖率与政策文件发布在官网或英文 ESG 报告中，并在复核期内提交链接。"
+      },
+      {
+        "step": 4,
+        "name": "获评更新后按 ISS STOXX 条款规范对外展示",
+        "detail": "若成功获评 Prime 徽章或评级上调，在官网或债券路演材料引用时须如实注明评分日期与官方方法学链接。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ISS-oekom（ISS ESG）与同类历史并购演进 ESG 评级机构对比",
+    "columns": [
+      "原机构名称",
+      "并购方与现行品牌（2026）",
+      "方法学核心特色",
+      "传统优势市场",
+      "对企业的影响"
+    ],
+    "rows": [
+      [
+        "ISS-oekom（oekom research）",
+        "ISS / 德交所 → ISS STOXX（ISS ESG Corporate Rating）",
+        "A+ 至 D- 绝对评级 + 行业 Prime 身份门槛",
+        "德国、北欧及欧洲大陆机构与债市",
+        "欧洲债市与可持续基金高频准入标签"
+      ],
+      [
+        "RobecoSAM",
+        "标普全球 → S&P Global CSA",
+        "年度深度企业问卷（CSA）+ 标普 ESG 评分",
+        "全球上市公司与道琼斯可持续指数",
+        "主动填报长问卷，直接决定指数入选"
+      ],
+      [
+        "Vigeo Eiris",
+        "穆迪收购 → Moody’s ESG（2024 起转向合作 MSCI）",
+        "原聚焦欧洲社会对话与第二方意见（SPO）",
+        "法国、欧洲与绿债 SPO 市场",
+        "评级业务已转向与 MSCI 数据合作过渡"
+      ],
+      [
+        "Trucost",
+        "标普全球 → S&P Global Sustainable1",
+        "环境外部性成本、碳足迹与物理气候风险模型",
+        "全球资产管理与标普气候指数",
+        "隐身标普生态提供底层碳与自然数据"
+      ]
+    ],
+    "takeaway": "记住 ISS-oekom 的一句话档案：它就是德国 oekom research 并入 ISS 后的过渡名字，今天你在市场上看到的 ISS ESG Corporate Rating 和 Prime 徽章，骨子里仍是 oekom 的绝对评级体系。"
+  },
+  "faqs": [
+    {
+      "q": "ISS-oekom 和 ISS 是两家不同的评级机构吗？",
+      "a": "现在是同一家体系。oekom research 原是德国慕尼黑老牌 ESG 评级机构，2018 年被代理投票巨头 ISS 收购后曾命名为 ISS-oekom，如今已彻底整合进 ISS STOXX 旗下的 ISS ESG，核心产品即 ISS ESG Corporate Rating。"
+    },
+    {
+      "q": "为什么中国企业拿到 ISS-oekom（ISS ESG）的 Prime 评级通常比拿高分 MSCI 更难？",
+      "a": "因为 MSCI 采取的是“行业内相对最优（Best-in-Class）”逻辑，每个行业都有 AAA；而承袭自 oekom 的 ISS ESG Corporate Rating 强调绝对可持续门槛，高环境或高社会风险行业的基准线更高，对产品本身的可持续贡献和公开佐证要求也更严苛。"
+    },
+    {
+      "q": "以前拿到的 oekom 或 ISS-oekom 评级报告现在还有效吗？",
+      "a": "评级本身会随 ISS ESG 的定期复核持续更新，旧品牌名称已不再使用；企业对外宣传或投资者尽调时，应使用最新日期的 ISS ESG Corporate Rating（ISS STOXX）结果而非多年前的 ISS-oekom 旧报告。"
+    }
+  ],
+  "relatedSlugs": [
+    "iss-13",
+    "robecosam-15",
+    "vigeo-eiris-20",
+    "trucost-82",
+    "s-p-24"
+  ],
+  "sources": [
+    {
+      "title": "ISS ESG：Corporate Rating（原 ISS-oekom 评级体系）官方页面",
+      "url": "https://www.issgovernance.com/",
+      "type": "official-standard"
+    },
+    {
+      "title": "ISS STOXX：ISS ESG 2025 全球展望报告官方新闻稿",
+      "url": "https://www.iss-stoxx.com/press-releases/iss-esg-2025-global-outlook-report-identifies-key-esg-risks-and-opportunities-for-investors/",
+      "type": "official-directory"
+    }
+  ]
+}

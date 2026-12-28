@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "shcc-74",
+  "name": "SHCC",
+  "longName": "Social and Human Capital Coalition",
+  "longNameZh": "社会与人力资本联盟（现资本联盟）",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "SHCC（社会与人力资本联盟（现资本联盟））是什么？社会与人力资本议定书解读",
+  "metaDescription": "SHCC（Social and Human Capital Coalition，社会与人力资本联盟）发布了全球首套《社会与人力资本议定书》；2020 年与自然资本联盟合并组建 Capitals Coalition（资本联盟），现已升级整合为《Capitals Protocol》。",
+  "tldr": "SHCC（社会与人力资本联盟）是推动企业将员工技能、健康福祉与社区信任纳入商业决策核算的国际联盟，曾于 2019 年发布《社会与人力资本议定书》；2020 年该联盟与自然资本联盟合并升级为 Capitals Coalition（资本联盟），并持续纳入 2025–2026 年新版《四资本议定书》。",
+  "wikidataOrSameAs": [
+    "https://capitalscoalition.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "将自然生态退化引发的社区健康与生计连锁影响纳入综合价值评估",
+      "支持企业在绿色脱碳转型中同步量化对员工与地方社区的社会外溢效应",
+      "推动自然资本与社会/人力资本一体化评估（Four Capitals Approach）"
+    ],
+    "s": [
+      "人力资本（Human Capital）：量化员工知识技能、职业培训、身心健康与安全投入的长期价值",
+      "社会资本（Social Capital）：衡量社区信任、合作网络、供应链公平与社会凝聚力价值",
+      "将医疗保健、普惠服务与体面薪酬从单纯“成本项”转化为可衡量的“价值创造项”"
+    ],
+    "g": [
+      "与自然资本联盟合并为 Capitals Coalition，统一四资本综合决策框架（2025 整合版）",
+      "四阶段七步骤迭代评估流程，助力管理层权衡财务回报与社会人力影响",
+      "衔接欧盟 ESRS S1–S4 社会披露、ISSB 人力资本研究与影响力管理平台（IMP）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "资本议定书（Capitals Protocol，整合原社会与人力资本议定书）",
+      "version": "2025-07 四资本整合版（传承 2019 社会与人力资本议定书）",
+      "scope": "将原《社会与人力资本议定书》与《自然资本议定书》合二为一，界定自然、社会、人力与生产四大资本的存量与流量，指导企业通过四阶段七步骤识别并评估员工培训、健康安全、供应链劳工与社区关系对企业及社会的真实价值。",
+      "mandatory": "全球企业与机构自愿采用的社会与人力资本估值方法学",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf"
+    },
+    {
+      "name": "综合资本评估原则（Principles of Integrated Capitals Assessments）",
+      "version": "2026-09 最新修订版",
+      "scope": "提出将人力资本（个人技能与健康）和社会资本（群体规范、信任与协作网络）与自然及生产资本协同纳入决策的原则，明确归因边界与多方利益相关者价值视角差异。",
+      "mandatory": "企业 S 维度量化估值与综合价值决策参考标准",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国企业在 ESG 报告中普遍擅长算碳账（E），但在员工健康、技能培训、医药可及性与社区投入（S）上往往只会写“花了多少钱、办了几场活动”；原 SHCC（现 Capitals Coalition）的方法学正好提供了把 S 维度“算清长期回报价值”的国际工具。",
+    "points": [
+      {
+        "title": "品牌合并消歧：SHCC 与自然资本联盟已合体为 Capitals Coalition",
+        "detail": "2020 年起 SHCC 与 Natural Capital Coalition 合并为 Capitals Coalition（资本联盟），并在 2025 年推出了统一版《Capitals Protocol》，避免企业在自然与社会两套框架间割裂评估。"
+      },
+      {
+        "title": "特别契合医疗保健、消费与科技企业的“人力与社会价值”量化",
+        "detail": "对医药医疗、连锁服务与研发密集型科技企业而言，员工研发能力、患者健康改善与社区信任才是最大资产；社会与人力资本估值能帮 CFO 和董事会看清相关投入的真实商业与社会净回报。"
+      },
+      {
+        "title": "提前对接 ISSB 人力资本新准则与欧盟 ESRS S 系列披露",
+        "detail": "随着 ISSB 推进人力资本披露研究以及欧盟 ESRS S1–S4 对自身员工与价值链工人提出深度要求，掌握 SHCC 的影响与依赖路径拆解逻辑有助于提升 S 维度披露深度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业运用原 SHCC（现 Capitals Protocol）量化社会与人力资本的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "锁定待评估的 HR、供应链或社区商业决策场景",
+        "detail": "明确本次评估针对的具体议题（如高技能员工培训计划、工厂职业健康升级或普惠医疗产品投放），确定覆盖员工、供应商还是社区群体。"
+      },
+      {
+        "step": 2,
+        "name": "梳理社会与人力资本的“依赖”与“影响”路径",
+        "detail": "拆解业务正常运转如何依赖高素质劳动力与社区稳定（依赖），以及薪酬、工时、安全与产品可及性如何改变相关群体的健康、收入与福祉（影响）。"
+      },
+      {
+        "step": 3,
+        "name": "采集基线数据并执行定性、定量或货币化估值",
+        "detail": "收集员工留存率、工伤下降率、健康改善指标或生活工资缺口数据，按需换算为效率提升、离职成本节约及社会福利增量价值。"
+      },
+      {
+        "step": 4,
+        "name": "将四资本权衡结果纳入管理层预算与 ESG 报告",
+        "detail": "结合财务投入产出呈现综合价值评估结论，支撑 HR 与可持续预算审批，并在年报 S 维度中清晰展示从“投入（Input）”到“结果（Outcome）”的价值链。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SHCC（资本联盟）与自然资本、IMP、WELL 对比",
+    "columns": [
+      "机构/框架",
+      "当前归属（2026）",
+      "核心聚焦资本/维度",
+      "核心产出",
+      "主要适用场景"
+    ],
+    "rows": [
+      [
+        "SHCC（社会与人力资本联盟）",
+        "已并入 Capitals Coalition",
+        "社会资本（信任/网络）+ 人力资本（技能/健康）",
+        "2025 整合版《Capitals Protocol》",
+        "企业内部 HR/社区/医疗 S 维度价值量化决策"
+      ],
+      [
+        "Natural Capital（自然资本联盟）",
+        "已并入 Capitals Coalition",
+        "自然资本（水/森林/土壤/气候生态服务）",
+        "与 SHCC 共用《Capitals Protocol》",
+        "生态外部性估值与 TNFD 进阶分析"
+      ],
+      [
+        "IMP / 影响力管理平台",
+        "由 OECD 与 UNEP FI 主持",
+        "影响力五维度 + ABC 分类法",
+        "影响力评估通用语言与术语库",
+        "影响力基金投前尽调与项目影响分类"
+      ],
+      [
+        "IWBI (WELL)",
+        "独立健康建筑认证机构",
+        "物理建筑空间对人的健康与福祉影响",
+        "WELL v2 现场实测建筑认证",
+        "写字楼与企业总部健康环境落地与挂牌"
+      ]
+    ],
+    "takeaway": "SHCC 的核心洞见是“别把员工健康、技能和社区信任只当成利润表里的费用项”——并入 Capitals Coalition 后，它让企业能把人与自然的价值放在同一张账本里综合权衡。"
+  },
+  "faqs": [
+    {
+      "q": "SHCC（社会与人力资本联盟）现在还存在吗？",
+      "a": "SHCC 已于 2020 年与自然资本联盟（Natural Capital Coalition）正式合并，共同升级为“资本联盟（Capitals Coalition）”；原《社会与人力资本议定书》的方法学已全面融入 2025 年发布的统一版《Capitals Protocol》。"
+    },
+    {
+      "q": "“社会资本（Social Capital）”和“人力资本（Human Capital）”有什么区别？",
+      "a": "按 Capitals Coalition 的定义，人力资本附着在“个人”身上，指员工拥有的知识、技能、经验与身心健康；社会资本则存在于“群体关系”之中，指促进企业内部及与社区、供应链高效协作的信任、共同规范和合作网络。"
+    },
+    {
+      "q": "企业做社会与人力资本估值，和普通 ESG 报告披露员工培训时长有什么不同？",
+      "a": "普通 ESG 报告只统计“人均培训 20 小时”这类过程投入（Input）；社会与人力资本评估则进一步追踪这 20 小时培训是否提升了员工技能与收入、降低了安全事故和离职率，并将其转化为管理层可比较的综合价值。"
+    }
+  ],
+  "relatedSlugs": [
+    "natural-capital-106",
+    "imp-45",
+    "iwbi-well-2013",
+    "iahr-67",
+    "wba-26"
+  ],
+  "sources": [
+    {
+      "title": "Capitals Coalition（原 SHCC 合并承接机构）：2025 Capitals Protocol（PDF）",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "Capitals Coalition：2026 综合资本评估原则（PDF）",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf",
+      "type": "official-standard"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "gic-50",
+  "name": "GIC",
+  "longName": "Global Investor Coalition on Climate Change",
+  "longNameZh": "全球气候变化投资者联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "GIC（全球气候变化投资者联盟）是什么？四大区域气候投资者网络协同机制解读",
+  "metaDescription": "GIC（Global Investor Coalition on Climate Change，全球气候变化投资者联盟）是由欧洲 IIGCC、北美 Ceres、亚洲 AIGCC 与澳新 IGCC 四大区域气候投资者网络组成的跨洲联合平台，注意与新加坡政府投资公司（GIC）区分。",
+  "tldr": "GIC（全球气候变化投资者联盟）是连接欧洲 IIGCC、北美 Ceres（INCR）、亚洲 AIGCC 与澳新 IGCC 四大区域气候投资者网络的联合平台，负责协调全球机构投资者的气候政策建言、年度气候投资调研以及 Climate Action 100+ 等跨洲集体行动。",
+  "wikidataOrSameAs": [
+    "https://www.ceres.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "协调全球机构投资者围绕《巴黎协定》与各国国家自主贡献（NDC）发声",
+      "推动全球化石燃料补贴退出、清洁能源投资政策与国家气候适应战略",
+      "追踪全球资产所有者与资管机构的气候风险评估与低碳配置进展"
+    ],
+    "s": [
+      "跨区域新兴市场气候转型融资需求与政策对话",
+      "通过大型养老金与保险资产所有者维护受益人长期气候金融安全",
+      "协调亚洲、欧美与澳新投资界在公正转型议题上的共识"
+    ],
+    "g": [
+      "四大区域投资者网络（IIGCC/Ceres/AIGCC/IGCC）跨洲治理协同",
+      "联合发表《全球投资者气候变化声明》与 UNFCCC 气候大会政策提案",
+      "为 Climate Action 100+ 等后续全球投资者集体行动奠定组织网络基础"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "GIC 四大区域气候投资者网络联合政策声明与全球调研机制",
+      "version": "2012 起协同运作（现依托四大区域网络及 The Investor Agenda 延续）",
+      "scope": "整合欧洲 IIGCC、北美 Ceres、亚洲 AIGCC 与澳新 IGCC 成员力量，代表数百家管理数十万亿美元资产的机构投资者向各国政府与联合国气候大会（COP）提交气候政策建言，并开展全球投资者气候行动调研。",
+      "mandatory": "跨洲机构投资者自愿政策倡导与协同平台",
+      "url": "https://unfccc.int/files/parties_observers/submissions_from_observers/application/pdf/621.pdf"
+    },
+    {
+      "name": "GIC 全球投资者气候变化调研报告（Global Investor Survey on Climate Change）",
+      "version": "系列年度调研（联合 Mercer 等机构发布）",
+      "scope": "系统跟踪全球养老金、主权基金、保险与资管公司在气候风险评估、不动产与权益气候敞口分析、积极所有权沟通及化石资产配置策略上的实务演进。",
+      "mandatory": "国际机构投资者气候实践基准参考",
+      "url": "https://www.ceres.org/download/fecd0cbc-df1a-4204-a0a1-23258390b40a"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在中国与亚太市场，GIC 对应的区域落点是亚洲气候变化投资者联盟（AIGCC）；同时须特别注意消歧——这里的 GIC 指“全球气候变化投资者联盟”，切勿与同缩写的新加坡政府投资公司（GIC Private Limited）混淆。",
+    "points": [
+      {
+        "title": "先做名称消歧：不是新加坡主权基金 GIC",
+        "detail": "金融界提到 GIC 时最常想到新加坡政府投资公司（gic.com.sg），但 ESG 机构目录中的 GIC（Global Investor Coalition on Climate Change）是指由欧洲 IIGCC、北美 Ceres、亚洲 AIGCC 与澳新 IGCC 组成的气候投资者联合体。"
+      },
+      {
+        "title": "中资资管与保险机构主要通过其亚洲分支 AIGCC 参与",
+        "detail": "由于 GIC 本身是四个区域网络的“联盟的联盟”，中资公募基金、保险资管与主权机构若想接入这一全球气候投资政策网络，实际对接和入会入口是其亚洲板块 AIGCC。"
+      },
+      {
+        "title": "其跨洲协同机制已演进并支撑 The Investor Agenda 与 CA100+",
+        "detail": "如今四大区域网络联合 CDP、UN PRI 和 UNEP FI，共同通过 The Investor Agenda（投资者议程）发表每年 COP 全球投资者气候声明，并联合运营 Climate Action 100+。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "亚太金融机构对接 GIC 体系（经由 AIGCC）参与国际气候协同的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "厘清组织架构并锁定亚洲对口网络 AIGCC",
+        "detail": "确认 GIC 作为四大区域网络顶层联盟的定位，中资及亚太金融机构直接对接亚洲气候变化投资者联盟（AIGCC）获取会员服务与工作组入口。"
+      },
+      {
+        "step": 2,
+        "name": "跟踪 GIC / The Investor Agenda 全球政策声明与调研",
+        "detail": "定期研读四大区域网络联合发布的年度气候政策建言和《净零投资框架》（NZIF），预判欧美与亚太主流买方机构的气候尽调动向。"
+      },
+      {
+        "step": 3,
+        "name": "将跨洲气候投资工具导入组合管理与企业沟通",
+        "detail": "借鉴 IIGCC/AIGCC 推出的净零投资框架与公用事业/钢铁转型评估指南，升级本机构权益与固收投研的气候分析能力。"
+      },
+      {
+        "step": 4,
+        "name": "视战略需要参与联合气候声明或集体企业沟通",
+        "detail": "在符合内部受托责任与合规前提下，选择性参与亚洲区域转型金融政策对话或高碳被投企业沟通工作组，提升国际机构影响力。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GIC 与相关国际气候投资者网络对比",
+    "columns": [
+      "组织/网络",
+      "组织层级",
+      "核心成员构成",
+      "主要职能",
+      "亚太/中国对接入口"
+    ],
+    "rows": [
+      [
+        "GIC（全球气候变化投资者联盟）",
+        "四大区域网络顶层联合平台",
+        "欧洲 IIGCC + 北美 Ceres + 亚洲 AIGCC + 澳新 IGCC",
+        "跨洲气候政策倡导、全球调研与行动协调",
+        "通过亚洲分支 AIGCC 接入"
+      ],
+      [
+        "Ceres（INCR）",
+        "北美区域气候投资者网络",
+        "北美养老金、资管与捐赠基金",
+        "北美气候/水安全倡导与企业路线图",
+        "面向北美市场及在美上市公司"
+      ],
+      [
+        "Climate Action 100+",
+        "全球高碳企业集体沟通倡议",
+        "由上述区域网络联合 PRI 等共同发起",
+        "聚焦百余家最高排放上市公司年度体检",
+        "多家中国高碳龙头位列焦点名单"
+      ],
+      [
+        "GSIA（全球可持续投资联盟）",
+        "全球可持续投资论坛（SIF）联盟",
+        "美/欧/日/加/澳新等区域 SIF 组织",
+        "发布全球可持续投资规模回顾与术语统一",
+        "参考其双年度全球可持续投资报告"
+      ]
+    ],
+    "takeaway": "记住两件事就彻底搞懂 GIC：第一，它不是新加坡主权基金；第二，它是把欧洲 IIGCC、北美 Ceres、亚洲 AIGCC 和澳新 IGCC 串在一起的全球气候投资者顶层联合体。"
+  },
+  "faqs": [
+    {
+      "q": "这里的 GIC 是新加坡政府投资公司（GIC）吗？",
+      "a": "不是。新加坡政府投资公司是新加坡主权财富基金（官网 gic.com.sg）；而本档案介绍的 GIC 全称是 Global Investor Coalition on Climate Change（全球气候变化投资者联盟），是由欧洲、北美、亚洲、澳新四大区域气候投资者协会组成的跨洲政策与行动联合平台。"
+    },
+    {
+      "q": "GIC 由哪四个区域气候投资者组织组成？",
+      "a": "GIC 由四大区域网络共同组成：欧洲机构投资者气候变化组织（IIGCC）、北美 Ceres 气候风险投资者网络（INCR）、亚洲气候变化投资者联盟（AIGCC）以及澳大利亚/新西兰气候变化投资者组织（IGCC）。"
+    },
+    {
+      "q": "现在想了解 GIC 的最新动态，为什么经常看到 The Investor Agenda？",
+      "a": "随着全球气候投资合作深化，GIC 旗下的四大区域网络联合 CDP、UN PRI 和 UNEP FI 共同搭建了更广覆盖的协作平台“投资者议程（The Investor Agenda）”，延续了原 GIC 发布全球投资者气候声明与协调 COP 政策倡导的核心职能。"
+    }
+  ],
+  "relatedSlugs": [
+    "ceres-94",
+    "climate-action-100-38",
+    "gsia-92",
+    "un-pri-36",
+    "unep-fi-75"
+  ],
+  "sources": [
+    {
+      "title": "UNFCCC 档案：Global Investor Coalition on Climate Change (GIC) 联合政策意见书",
+      "url": "https://unfccc.int/files/parties_observers/submissions_from_observers/application/pdf/621.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "Ceres / GIC：Global Investor Survey on Climate Change 联合调研报告",
+      "url": "https://www.ceres.org/download/fecd0cbc-df1a-4204-a0a1-23258390b40a",
+      "type": "official-directory"
+    }
+  ]
+}

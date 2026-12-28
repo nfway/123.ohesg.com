@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "climate-action-100-38",
+  "name": "Climate Action 100+",
+  "longName": "Climate Action 100+",
+  "longNameZh": "气候行动100+",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Climate Action 100+（气候行动100+）是什么？2026 精简版净零基准与第二阶段解读",
+  "metaDescription": "Climate Action 100+（气候行动100+）是全球最大的投资者气候集体沟通倡议，聚焦全球百余家最高排放上市公司；2026 年 4 月推出精简版净零企业基准，并携手世界基准联盟（WBA）强化绝对减排与治理评估。",
+  "tldr": "Climate Action 100+（气候行动100+）是由全球五大投资者网络于 2017 年联合发起的气候集体沟通倡议，聚焦全球约 170 家最高温室气体排放上市公司；2026 年 4 月发布精简版《净零企业基准》（Net Zero Company Benchmark），并引入 WBA 共同评估气候治理与绝对减排。",
+  "wikidataOrSameAs": [
+    "https://www.climateaction100.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "高碳焦点企业 2050 净零雄心及短中长期温室气体减排目标",
+      "资本配置（CapEx）与《巴黎协定》1.5°C 路径对齐度评估",
+      "企业气候转型行动计划的实质执行与绝对排放下降追踪"
+    ],
+    "s": [
+      "高碳行业（电力、油气、矿业、交通）转型中的公正转型（Just Transition）考量",
+      "企业气候政策游说立场与公开减排承诺的一致性审查（由 InfluenceMap 评估）",
+      "气候转型对供应链与地方社区的长期影响"
+    ],
+    "g": [
+      "董事会气候风险治理架构与高管薪酬脱碳指标挂钩",
+      "气候相关财务会计与审计披露对齐（由 Carbon Tracker 等伙伴评估）",
+      "投资者第二阶段（Phase 2，2023–2030）从“推动披露”转向“督促落实转型计划”"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "净零企业基准（Net Zero Company Benchmark）2026 精简版",
+      "version": "2026-04 发布精简框架；2026-10 发布年度评估",
+      "scope": "从披露框架（净零雄心、短中长期目标、脱碳战略、资本配置、政策沟通、公正转型、气候会计与治理）与路径对齐两大维度逐项体检全球百余家高碳巨头；2026 年起携手世界基准联盟（WBA）深化治理与绝对减排指标，并联合 InfluenceMap 与 Carbon Tracker 评估游说与油气资本配置。",
+      "mandatory": "投资者集体沟通公开体检标尺（非商业排名，但高度透明公开）",
+      "url": "https://www.climateaction100.org/net-zero-company-benchmark/"
+    },
+    {
+      "name": "Climate Action 100+ 2026 精简基准框架更新规范",
+      "version": "2026-04-30 正式公布",
+      "scope": "回应投资者与企业反馈，理顺各第三方评估伙伴分工，聚焦真实世界脱碳产出（Real-world Decarbonisation），明确企业复核与申诉（Review and Redress）流程。",
+      "mandatory": "全球高碳焦点企业投资者沟通核心参照",
+      "url": "https://www.climateaction100.org/news/climate-action-100-unveils-streamlined-net-zero-company-benchmark-framework-for-2026/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "多家中国能源、石油石化、煤炭、电力、钢铁、水泥及航空央国企与大型上市公司位列 Climate Action 100+ 全球焦点企业名单，每年 10 月发布的公开评估卡直接影响欧洲和亚太长线主权基金、养老金的投资与投票决策。",
+    "points": [
+      {
+        "title": "中国多家高碳行业龙头已被纳入公开年度“体检”",
+        "detail": "中石油、中石化、中国神华、华能国际、宝钢股份、海螺水泥、中国国航等中国重点排放上市公司均曾或正处于焦点名单中，评估结果按红黄绿灯公开挂网，外资尽调必看。"
+      },
+      {
+        "title": "2026 年基准重塑：从“有没有喊口号”转向“真金白银投了多少”",
+        "detail": "第二阶段与 2026 年精简版基准不再满足于企业喊出 2050/2060 碳中和目标，而是联合 WBA 与 Carbon Tracker 紧盯绝对排放有没有真正下降、资本开支（CapEx）是否投向低碳转型。"
+      },
+      {
+        "title": "善用官方企业复核窗口，避免“做了没写进英文报告”被判红灯",
+        "detail": "Benchmark 高度依赖公开可查信息（特别是英文披露）；中国焦点企业若在每年评估复核期主动提交英文版转型计划、审计附注与脱碳资本开支佐证，往往能显著改善绿灯与黄灯比例。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "被纳入 Climate Action 100+ 焦点名单企业的应对流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "下载本公司 2026 最新基准评估卡与指标方法学",
+        "detail": "登陆 Climate Action 100+ 官网核对本公司在净零目标、资本配置、治理、气候会计与政策沟通各子项的红/黄/绿灯状态及失分原因。"
+      },
+      {
+        "step": 2,
+        "name": "补齐“气候转型行动计划 + CapEx 对齐”核心硬指标",
+        "detail": "对照 TPT/IFRS S2 框架在年报与 ESG 报告中量化未来 3–5 年绿色资本开支占比、关键减排技术贡献及财务报表气候假设。"
+      },
+      {
+        "step": 3,
+        "name": "建立与牵头投资人（Lead Investors）的常态化沟通",
+        "detail": "与代表倡议对接的亚太或欧洲牵头机构投资人（如 AIGCC/IIGCC 成员）保持年度一对一交流，清晰解释中国“3060”国情下的阶段性减排节奏。"
+      },
+      {
+        "step": 4,
+        "name": "把握年度数据复核与申诉窗口提交公开佐证",
+        "detail": "在每年 Benchmark 正式发布前的企业审阅期内，逐项核实 WBA、InfluenceMap 等评估伙伴引用的公开文件链接，及时修正信息遗漏或误读。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Climate Action 100+ 与同类气候评估及投资者倡议对比",
+    "columns": [
+      "倡议/机构",
+      "覆盖范围",
+      "核心机制",
+      "2026 关键特征",
+      "对企业的约束路径"
+    ],
+    "rows": [
+      [
+        "Climate Action 100+",
+        "全球约 170 家最高碳排放上市公司",
+        "机构投资者集体沟通 + 净零基准公开体检",
+        "2026 精简基准，携手 WBA 查绝对减排与治理",
+        "外资牵头投资人面对面沟通与股东投票施压"
+      ],
+      [
+        "WBA（世界基准联盟）",
+        "全球 2,000 家关键影响力企业（SDG2000）",
+        "免费公开多维度 SDG 行业基准排名",
+        "2026 起成为 CA100+ 治理与减排核心评估伙伴",
+        "公开排行榜带来声誉与监管/买家压力"
+      ],
+      [
+        "SBTi",
+        "全球自愿申报科学碳目标企业",
+        "企业主动提交减排目标接受技术验证",
+        "须通过严格 1.5°C 数学模型校验并付费验证",
+        "获得官方验证徽章，满足跨国供应链与资本要求"
+      ],
+      [
+        "Ceres",
+        "北美机构投资者与大型企业",
+        "气候与水安全政策倡导及企业治理路线图",
+        "CA100+ 联合发起方之一，深耕北美市场",
+        "通过政策建言、股东提案与研究报告施加影响"
+      ]
+    ],
+    "takeaway": "SBTi 是企业主动去考的“减排认证”，而 Climate Action 100+ 是全球机构投资者直接把高碳巨头拉进考场的“公开年度体检”，不报名也会被逐项打红黄绿灯。"
+  },
+  "faqs": [
+    {
+      "q": "几家美国大资管退出后，Climate Action 100+ 还有影响力吗？",
+      "a": "依然具备强大影响力。尽管 2024 年前后部分美国头部资管机构因本土政治与法律考量退出或调整参与方式，但欧洲、英国、亚太及加拿大等数百家具备长线视野的养老金、主权基金和资管机构仍是核心主力，2026 年更通过精简基准和携手 WBA 强化了对实体脱碳的追踪。"
+    },
+    {
+      "q": "Climate Action 100+ 的 Net Zero Company Benchmark 是给企业排名的吗？",
+      "a": "官方明确表示它不是“商业排行榜”，而是供投资者开展股东沟通的“公开体检表”，按各项指标达成程度标注完全达标、部分达标或未达标，帮助投资人快速定位该在股东大会或高管会议上追问哪些具体问题。"
+    },
+    {
+      "q": "如果中国焦点企业不参加 Climate Action 100+ 沟通，还会被评估吗？",
+      "a": "会。Climate Action 100+ 的焦点企业名单基于全球温室气体排放规模划定，所有评估均基于企业公开披露文件开展；即便企业不主动对接牵头投资人，仍会每年被公开打分，因此主动核对英文公开信息远比被动沉默更有利。"
+    }
+  ],
+  "relatedSlugs": [
+    "ceres-94",
+    "wba-26",
+    "gic-50",
+    "tpt-2022",
+    "hermes-eos-77",
+    "un-pri-36"
+  ],
+  "sources": [
+    {
+      "title": "Climate Action 100+：Net Zero Company Benchmark 官方主页",
+      "url": "https://www.climateaction100.org/net-zero-company-benchmark/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Climate Action 100+：2026 精简版净零企业基准框架发布公告",
+      "url": "https://www.climateaction100.org/news/climate-action-100-unveils-streamlined-net-zero-company-benchmark-framework-for-2026/",
+      "type": "official-standard"
+    }
+  ]
+}

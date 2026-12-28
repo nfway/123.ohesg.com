@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "arabesque-14",
+  "name": "Arabesque",
+  "longName": "Arabesque",
+  "longNameZh": "Arabesque 量化 ESG",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Arabesque 量化 ESG 是什么？S-Ray 与 ESG Book 并入 EthiFinance 解读",
+  "metaDescription": "Arabesque 是创立于伦敦与法兰克福的量化 ESG 金融科技集团，其核心数据产品 Arabesque S-Ray 演变为 ESG Book，覆盖超 76,000 家上市公司，并于 2026 年 7 月与欧洲评级机构 EthiFinance 合并运营。",
+  "tldr": "Arabesque 是以量化算法与 AI 驱动 ESG 评分闻名的金融科技集团，旗下核心评级工具 Arabesque S-Ray 后独立运营为 ESG Book，覆盖全球超 7.6 万家上市公司、每日更新；2026 年 7 月 ESG Book 已与欧洲可持续评级机构 EthiFinance 合并。",
+  "wikidataOrSameAs": [
+    "https://arabesque.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "企业温室气体排放强度、气候温升得分（Temperature Score）与脱碳轨迹",
+      "欧盟分类法（EU Taxonomy）营收对齐度与 SFDR 负面影响指标数据",
+      "行业财务实质性环境风险（对接 SASB 框架）每日动态评分"
+    ],
+    "s": [
+      "联合国全球契约（UNGC）劳工与人权原则合规度量化追踪",
+      "新闻舆情与 NGO 公开数据实时情绪捕捉",
+      "供应链社会风险与员工多元指标覆盖"
+    ],
+    "g": [
+      "公司治理结构、商业道德与反腐败量化因子",
+      "基于财务实质性权重的 ESG 综合得分与行业分位",
+      "企业自主披露数据核验与云端 ESG 数据交换平台"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Arabesque S-Ray / ESG Book 量化 ESG 评分体系",
+      "version": "2026-07 与 EthiFinance 合并整合版",
+      "scope": "融合企业公开财报、可持续报告与全球新闻舆情信号，按财务实质性（SASB 映射）与规范性（UNGC 原则）每日计算 500 余项 ESG 指标，覆盖全球 170 个国家超 76,000 家上市公司（含 9,000+ 深度覆盖）。",
+      "mandatory": "商业量化 ESG 数据与 API 订阅产品",
+      "url": "https://bigdata.com/sources/esg-book-esg-scores"
+    },
+    {
+      "name": "Arabesque 量化可持续资产管理与 AI 技术平台",
+      "version": "持续演进（2026 现行）",
+      "scope": "将量化 ESG 因子、气候风险模型与人工智能平台（如 Aether）结合，为机构投资者提供定制化可持续股票策略、合规筛选与投资组合碳排放管理服务。",
+      "mandatory": "资管与金融科技商业服务",
+      "url": "https://arabesque.com/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "A 股与港股大中盘上市公司均被纳入原 Arabesque S-Ray / ESG Book 全球股票池；2026 年 7 月 ESG Book 并入 EthiFinance 后，其在欧洲买方机构与欧盟监管合规（SFDR/CSRD）中的整合度进一步提高。",
+    "points": [
+      {
+        "title": "每日高频更新，兼具披露与舆情双重敏感度",
+        "detail": "不同于一年一评的传统机构，S-Ray / ESG Book 采用每日计算机制，既看企业结构化披露数据，也实时抓取全球财经媒体与争议信号，突发负面新闻会快速拉低短期得分。"
+      },
+      {
+        "title": "2026 年 7 月并入 EthiFinance 后的品牌识别",
+        "detail": "企业 IR 或 ESG 团队若收到 ESG Book 或 EthiFinance 的数据核对邮件，本质上对应的是原 Arabesque S-Ray 衍生出来的同一套数据底座，应统一纳入外资数据维护清单。"
+      },
+      {
+        "title": "紧扣 SASB 财务实质性与欧盟监管数据字段",
+        "detail": "其评分逻辑高度依赖定量财务实质性指标与欧盟 SFDR PAI 字段，中国企业按 ISSB/SASB 口径在英文年报中提供清晰可抓取的定量数据表，最容易提升数据完整度得分。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "上市公司应对 Arabesque / ESG Book（现 EthiFinance）数据覆盖的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认公司在 ESG Book / EthiFinance 数据库中的覆盖状态",
+        "detail": "核查本公司是否属于 9,000 余家深度覆盖标的，确认基础行业分类、ISIN 代码及最新 ESG 综合分与 UNGC 规范得分。"
+      },
+      {
+        "step": 2,
+        "name": "补齐 SASB 实质性指标与欧盟 SFDR 关键定量字段",
+        "detail": "对照所属行业的财务实质性清单，在公开年报与 ESG 报告中用机器可读的规范表格披露碳排放、能耗、水耗与治理关键数据。"
+      },
+      {
+        "step": 3,
+        "name": "建立全球中英文负面舆情快速核实与披露机制",
+        "detail": "由于量化引擎每日扫描外部新闻，对环保处罚、安全事故或劳工争议应及时通过公告说明整改进展，避免算法持续给出极端负面权重。"
+      },
+      {
+        "step": 4,
+        "name": "年度更新期主动核验企业自报数据通道",
+        "detail": "在年报和可持续发展报告发布后，检查各主流终端与数据交换平台上本公司指标是否已同步刷新，纠正抓取偏差。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Arabesque（ESG Book）与主流科技驱动 ESG 数据机构对比",
+    "columns": [
+      "机构/产品",
+      "演进与归属（2026）",
+      "更新频率",
+      "核心方法学特征",
+      "主要客户群"
+    ],
+    "rows": [
+      [
+        "Arabesque S-Ray / ESG Book",
+        "2026-07 并入 EthiFinance 运营",
+        "每日更新",
+        "SASB 实质性 + UNGC 规范 + 新闻情绪量化",
+        "欧洲资管、量化基金与银行"
+      ],
+      [
+        "RepRisk",
+        "独立瑞士机构",
+        "每日更新",
+        "纯由外向内 100 种语言负面事件风控，不采信自报",
+        "银行风控、供应链尽调与剔除筛选"
+      ],
+      [
+        "Truvalue Labs",
+        "FactSet 旗下产品",
+        "实时/每日更新",
+        "AI 抓取外部公开舆论映射 SASB 26 项议题",
+        "买方投研与动态阿尔法因子挖掘"
+      ],
+      [
+        "Bloomberg ESG",
+        "彭博终端内置体系",
+        "随财报/报告滚动更新",
+        "披露完整分（0–100）与行业表现分（0–10）",
+        "全球二级市场分析师与机构投资者"
+      ]
+    ],
+    "takeaway": "Arabesque 是早期“量化科技派 ESG”的代表，其数据业务历经 S-Ray → ESG Book → 并入 EthiFinance 的演进，说明欧洲 ESG 数据市场正加速向合规一体化龙头集中。"
+  },
+  "faqs": [
+    {
+      "q": "Arabesque、Arabesque S-Ray、ESG Book 和 EthiFinance 之间是什么关系？",
+      "a": "Arabesque 最初推出量化 ESG 评分工具 Arabesque S-Ray；随后该数据科技业务独立品牌为 ESG Book，主打全球 ESG 数据云平台；2026 年 7 月，ESG Book 与欧洲可持续发展评级与研究机构 EthiFinance 完成合并，现统一在 EthiFinance 品牌下运营数据业务。"
+    },
+    {
+      "q": "Arabesque S-Ray / ESG Book 的评分和 MSCI、S&P CSA 相比有什么不同？",
+      "a": "传统评级机构以人工分析师年度复核或长问卷为主，更新周期多为一年；而 Arabesque S-Ray / ESG Book 侧重用算法结合结构化财报数据与外部新闻情绪实现每日动态打分，更受量化基金与高频风控团队青睐。"
+    },
+    {
+      "q": "企业如何提高在 ESG Book / EthiFinance 中的数据覆盖质量？",
+      "a": "最有效的方式是在英文可持续发展报告或年报中提供完整、连续、口径清晰的定量 ESG 绩效表（尤其是范围一二三排放、能源结构、员工与董事会数据），直接映射 ISSB/SASB 与欧盟 SFDR 指标，减少算法估算带来的折价。"
+    }
+  ],
+  "relatedSlugs": [
+    "reprisk-23",
+    "truvalue-labs-101",
+    "bloomberg-8",
+    "iss-13",
+    "csrhub-17"
+  ],
+  "sources": [
+    {
+      "title": "Arabesque 官方网站",
+      "url": "https://arabesque.com/",
+      "type": "official-directory"
+    },
+    {
+      "title": "ESG Book（原 Arabesque S-Ray，现与 EthiFinance 合并）数据说明",
+      "url": "https://bigdata.com/sources/esg-book-esg-scores",
+      "type": "official-standard"
+    }
+  ]
+}

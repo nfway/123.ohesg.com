@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "carbon-delta-71",
+  "name": "Carbon Delta",
+  "longName": "Carbon Delta",
+  "longNameZh": "Carbon Delta（现 MSCI 气候风险估值）",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Carbon Delta（现 MSCI 气候风险估值）是什么？Climate VaR 模型解读",
+  "metaDescription": "Carbon Delta 原为瑞士苏黎世气候金融科技公司，以气候风险价值（Climate VaR）模型闻名；2019 年被 MSCI 收购并整合为核心产品 MSCI Climate VaR，用于量化政策转型、低碳技术专利与物理气候风险对企业估值的影响。",
+  "tldr": "Carbon Delta 原为瑞士苏黎世环境金融科技公司，于 2019 年被 MSCI 收购并演变为 MSCI 苏黎世气候风险中心，其开创的气候风险价值（Climate VaR）模型现已深度整合进 MSCI ESG 气候分析体系，用于测算转型政策与极端天气对证券估值的财务冲击。",
+  "wikidataOrSameAs": [
+    "https://ir.msci.com/news-releases/news-release-details/msci-strengthen-climate-risk-capability-acquisition-carbon-delta"
+  ],
+  "esgTopics": {
+    "e": [
+      "政策转型情景分析：全球碳价与减排政策对企业未来现金流的折现冲击",
+      "低碳技术创新机遇：基于企业绿色专利组合量化低碳转型增值潜力",
+      "物理气候风险评估：极端高温、洪水、台风对全球厂址与营收的财务风险"
+    ],
+    "s": [
+      "极端天气对供应链设施中断与员工运营安全的影响评估",
+      "物理气候风险在区域资产配置中的韧性考量",
+      "帮助养老金与资管履行对受益人的长期气候风险受托责任"
+    ],
+    "g": [
+      "将气候变化转化为百分比估值指标（Climate VaR）供投委会直接决策",
+      "支撑金融机构应对 TCFD / ISSB IFRS S2 气候财务情景分析披露",
+      "融合资产地理坐标定位与证券级财务估值模型的数据治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "MSCI Climate Value-at-Risk (Climate VaR，源自 Carbon Delta)",
+      "version": "2020 整合发布并持续迭代（2026 现行）",
+      "scope": "将政策转型成本、低碳技术专利收益与极端天气物理风险统一量化为对上市公司股权与债券估值的百分比冲击，并支持计算投资组合隐含温升潜力（Warming Potential）。",
+      "mandatory": "商业机构投资者气候估值风控工具",
+      "url": "https://www.msci.com/documents/10199/670b7bbb-0ce9-f20b-de43-9d4ab8e839dd"
+    },
+    {
+      "name": "MSCI 收购 Carbon Delta 及苏黎世气候风险中心整合架构",
+      "version": "2019-09/10 完成收购整合",
+      "scope": "原 Carbon Delta 团队与学术合作网络并入 MSCI 气候风险中心（Zurich），把原独立气候金融科技模型与 MSCI 全球股票/固收指数及 ESG 评级体系无缝打通。",
+      "mandatory": "商业数据服务与机构气候情景分析底座",
+      "url": "https://ir.msci.com/news-releases/news-release-details/msci-strengthen-climate-risk-capability-acquisition-carbon-delta"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Carbon Delta 品牌虽已并入 MSCI，但其底层 Climate VaR 算法正在直接影响外资机构对中国能源、制造、沿海基础设施与新能源科技企业的估值定价和隐含温升（ITR）评估。",
+    "points": [
+      {
+        "title": "新能源与绿色专利成为气候估值加分项",
+        "detail": "不同于只惩罚高碳排放的静态工具，源自 Carbon Delta 的 Climate VaR 专门通过专利数据评估“低碳技术创新机遇”，中国光伏、动力电池、电动车与电网设备企业往往能获得正向气候估值加分。"
+      },
+      {
+        "title": "资产级物理风险暴露直接影响沿海与制造企业",
+        "detail": "模型将企业营收映射至全球生产基地的地理坐标，评估洪水、热浪、台风等物理灾害风险；中国企业若未披露各厂区减灾韧性与保险覆盖，容易被算法套用行业偏保守的损失假设。"
+      },
+      {
+        "title": "已全面归入 MSCI 气候解决方案，无须单独对接原品牌",
+        "detail": "2019 年收购完成后，Carbon Delta 不再作为独立评级机构运营；企业维护或申诉气候数据时，直接通过 MSCI ESG / 气候发行人门户核对排放与厂址信息即可。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业与投资者理解并应对原 Carbon Delta（现 MSCI Climate VaR）评估的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "识别 MSCI 气候估值报告中的三大核心拆解项",
+        "detail": "区分政策风险（Policy Risk）、技术机遇（Technology Opportunity）和物理风险（Physical Risk）三项子指标对公司综合 Climate VaR 的正负贡献。"
+      },
+      {
+        "step": 2,
+        "name": "核对企业碳排放基准、减排目标与绿色专利披露",
+        "detail": "确保年报和可持续发展报告中完整披露范围一二三排放、科学减排路径以及低碳技术研发投入与绿色营收占比，避免因数据缺失被模型按行业高值估算。"
+      },
+      {
+        "step": 3,
+        "name": "补充核心工厂物理气候风险与韧性应对信息",
+        "detail": "针对位于沿海、洪涝或高温高风险区的生产基地，公开披露防灾工程投入、业务连续性计划（BCP）与情景压力测试结果。"
+      },
+      {
+        "step": 4,
+        "name": "将前瞻气候财务量化融入 IFRS S2 披露与投关沟通",
+        "detail": "在面对欧美主权基金与大型资管路演时，主动结合 1.5°C/2°C 情景说明碳价传导能力与转型资本开支回报，对冲模型静态假设偏差。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Carbon Delta（MSCI Climate VaR）与同类气候风险量化工具对比",
+    "columns": [
+      "机构/工具",
+      "当前归属（2026）",
+      "核心量化指标",
+      "覆盖物理风险",
+      "典型使用场景"
+    ],
+    "rows": [
+      [
+        "Carbon Delta（Climate VaR）",
+        "已并入 MSCI（2019 收购）",
+        "证券级气候风险价值（估值 % 冲击）",
+        "是（厂址级极端天气损失）",
+        "机构股债估值定价、IFRS S2 情景分析"
+      ],
+      [
+        "Trucost",
+        "已并入 S&P Global Sustainable1",
+        "环境外部性成本、碳强度与物理风险分",
+        "是（资产级物理气候风险）",
+        "标普指数、跨资产气候与自然风险分析"
+      ],
+      [
+        "2°ii / PACTA",
+        "工具已移交 RMI（开源）",
+        "未来 5 年物理产能与气候情景对齐度",
+        "否（侧重转型产能对齐）",
+        "央行压力测试与银行信贷组合转型评估"
+      ],
+      [
+        "PCAF",
+        "独立金融机构碳核算标准",
+        "历史年度投融资排放量与 1–5 级数据质量分",
+        "否（历史碳排放核算）",
+        "银行与资管法定 Scope 3 Cat 15 披露"
+      ]
+    ],
+    "takeaway": "Carbon Delta 虽然已隐身于 MSCI 品牌之下，但它开创的“把气候情景折现成股票/债券估值百分比”的思路，已成为全球买方机构气候风险量化的标配语言。"
+  },
+  "faqs": [
+    {
+      "q": "Carbon Delta 现在还独立存在吗？",
+      "a": "不再独立运营。瑞士环境金融科技公司 Carbon Delta 已于 2019 年被 MSCI 收购，其团队和苏黎世研发中心整体并入 MSCI 气候风险中心，核心模型演变为 MSCI 旗下的旗舰产品 MSCI Climate Value-at-Risk（Climate VaR）。"
+    },
+    {
+      "q": "什么是 Climate VaR（气候风险价值）？数字是正的好还是负的好？",
+      "a": "Climate VaR 衡量在不同全球温升情景（如 1.5°C 或 2°C）下，气候政策成本、低碳技术机遇与极端天气物理风险对企业当前市场估值可能造成的百分比影响。负值代表净估值下跌风险，正值则意味着企业在低碳转型中具备净估值增值机遇。"
+    },
+    {
+      "q": "企业怎样才能改善自己在 MSCI Climate VaR 中的表现？",
+      "a": "核心在于三点：一是设定并兑现可信的碳减排目标以压低未来政策碳价敞口；二是加大低碳技术研发、绿色专利布局与清洁产品营收；三是公开披露高风险产地的气候物理防灾韧性措施，并通过 MSCI 发行人渠道核实基础排放与资产数据。"
+    }
+  ],
+  "relatedSlugs": [
+    "2-ii-90",
+    "trucost-82",
+    "pcaf-2015",
+    "bloomberg-8",
+    "iss-13"
+  ],
+  "sources": [
+    {
+      "title": "MSCI 投资者关系公告：收购 Carbon Delta 强化气候风险能力",
+      "url": "https://ir.msci.com/news-releases/news-release-details/msci-strengthen-climate-risk-capability-acquisition-carbon-delta",
+      "type": "official-directory"
+    },
+    {
+      "title": "MSCI 官方发布文件：基于 Carbon Delta 推出 MSCI Climate VaR",
+      "url": "https://www.msci.com/documents/10199/670b7bbb-0ce9-f20b-de43-9d4ab8e839dd",
+      "type": "official-standard"
+    }
+  ]
+}
