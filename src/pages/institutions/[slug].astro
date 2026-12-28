@@ -5,6 +5,8 @@ import {
   formatInstitutionCnLink,
   formatInstitutionNewsLink,
   getDistinctSubtitle,
+  getEntityKind,
+  getEntityKindLabel,
   getInstitutionBySlug,
   getInstitutionCategory,
   getInstitutionProfile,
@@ -16,7 +18,7 @@ import {
   resolveRelationNodeSlug,
   type Institution,
 } from '../../lib/institutions';
-import { BASE_PATH, absUrl, u } from '../../lib/site';
+import { BASE_PATH, SITE_ORG_ID, TITLE_SUFFIX, absUrl, u } from '../../lib/site';
 
 export function getStaticPaths() {
   return institutions.map((institution) => ({
@@ -135,15 +137,40 @@ if (relatedItems.length === 0) {
 }
 
 const pageTitle = profile?.seoTitle
-  ? `${profile.seoTitle} | ohESG 123`
-  : `${institution.name} · 机构档案 | ohESG 123`;
+  ? `${profile.seoTitle}${TITLE_SUFFIX}`
+  : `${institution.name}档案${TITLE_SUFFIX}`;
+const kind = getEntityKind(institution);
+const kindLabel = getEntityKindLabel(kind);
+const isOrg = kind === 'organization';
 const pageDesc =
   profile?.metaDescription ||
   institution.aboutZh ||
-  `${institution.name} 国际 ESG 机构档案：生态角色、成立年份、存续状态与官方入口。`;
+  `${institution.name} ${kindLabel}档案：核心内容、版本与实施状态、适用范围与官方入口。`;
 
 const canonicalPath = `/institutions/${institution.slug}/`;
 const pageUrl = absUrl(canonicalPath);
+const entityId = `${pageUrl}#entity`;
+const breadcrumbId = `${pageUrl}#breadcrumb`;
+
+const ENTITY_PUBLISHERS: Record<string, { name: string; url: string }> = {
+  'gri-11-2021': { name: 'Global Reporting Initiative (GRI)', url: 'https://www.globalreporting.org/' },
+  'gri-12-2022': { name: 'Global Reporting Initiative (GRI)', url: 'https://www.globalreporting.org/' },
+  'gri-13-2022': { name: 'Global Reporting Initiative (GRI)', url: 'https://www.globalreporting.org/' },
+  'ifrs-s1-2023': { name: 'IFRS Foundation（ISSB）', url: 'https://www.ifrs.org/' },
+  'ifrs-s2-2023': { name: 'IFRS Foundation（ISSB）', url: 'https://www.ifrs.org/' },
+  'sbti-flag-2022': { name: 'Science Based Targets initiative (SBTi)', url: 'https://sciencebasedtargets.org/' },
+  'icma-ctb-2025': { name: 'International Capital Market Association (ICMA)', url: 'https://www.icmagroup.org/' },
+  'icma-slbp-2020': { name: 'International Capital Market Association (ICMA)', url: 'https://www.icmagroup.org/' },
+  'cbs-v43-2025': { name: 'Climate Bonds Initiative', url: 'https://www.climatebonds.net/' },
+  'cbi-resilience-2025': { name: 'Climate Bonds Initiative', url: 'https://www.climatebonds.net/' },
+  'csrd-2022': { name: 'European Parliament and Council of the EU', url: 'https://eur-lex.europa.eu/' },
+  'csddd-2024': { name: 'European Parliament and Council of the EU', url: 'https://eur-lex.europa.eu/' },
+  'eu-gbs-2024': { name: 'European Parliament and Council of the EU', url: 'https://eur-lex.europa.eu/' },
+  'esrs-2026': { name: 'European Commission（EFRAG 技术起草）', url: 'https://finance.ec.europa.eu/' },
+  'sec-climate-rule-2024': { name: 'U.S. Securities and Exchange Commission (SEC)', url: 'https://www.sec.gov/' },
+  'itu-t-l-series-2011': { name: 'International Telecommunication Union (ITU)', url: 'https://www.itu.int/' },
+};
+const entityIssuer = ENTITY_PUBLISHERS[institution.slug];
 const orgSameAs = Array.from(
   new Set(
     [...(profile?.wikidataOrSameAs || []), institution.website].filter(
@@ -159,17 +186,41 @@ const altNames = Array.from(
   )
 );
 
+const entityNode: Record<string, unknown> = isOrg
+  ? {
+      '@type': 'Organization',
+      '@id': entityId,
+      name: institution.name,
+      ...(altNames.length ? { alternateName: altNames } : {}),
+      url: institution.website || pageUrl,
+      ...(orgSameAs.length ? { sameAs: orgSameAs } : {}),
+      ...(institution.established ? { foundingDate: institution.established } : {}),
+      description: profile?.tldr || pageDesc,
+    }
+  : {
+      '@type': kind === 'regulation' ? 'Legislation' : 'TechArticle',
+      '@id': entityId,
+      name: institution.name,
+      ...(altNames.length ? { alternateName: altNames } : {}),
+      ...(kind === 'regulation' && institution.established
+        ? { legislationDate: institution.established }
+        : {}),
+      url: institution.website || pageUrl,
+      description: profile?.tldr || pageDesc,
+      ...(entityIssuer
+        ? { publisher: { '@type': 'Organization', name: entityIssuer.name, url: entityIssuer.url } }
+        : {}),
+    };
+
 const jsonLdGraph: Record<string, unknown>[] = [
   {
     '@type': 'Organization',
-    '@id': `${pageUrl}#organization`,
-    name: institution.name,
-    ...(altNames.length ? { alternateName: altNames } : {}),
-    url: institution.website || pageUrl,
-    ...(orgSameAs.length ? { sameAs: orgSameAs } : {}),
-    ...(institution.established ? { foundingDate: institution.established } : {}),
-    description: profile?.tldr || pageDesc,
+    '@id': SITE_ORG_ID,
+    name: 'ohESG',
+    alternateName: ['ohESG 团队'],
+    url: 'https://ohesg.com/',
   },
+  entityNode,
   {
     '@type': 'WebPage',
     '@id': pageUrl,
@@ -178,15 +229,20 @@ const jsonLdGraph: Record<string, unknown>[] = [
     description: pageDesc,
     inLanguage: 'zh-CN',
     ...(profile?.lastVerified ? { dateModified: profile.lastVerified } : {}),
-    about: { '@id': `${pageUrl}#organization` },
+    isPartOf: { '@id': absUrl('/#website') },
+    author: { '@id': SITE_ORG_ID },
+    publisher: { '@id': SITE_ORG_ID },
+    about: { '@id': entityId },
+    breadcrumb: { '@id': breadcrumbId },
   },
   {
     '@type': 'BreadcrumbList',
+    '@id': breadcrumbId,
     itemListElement: [
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'ohESG 123 首页',
+        name: 'ESG网址导航与国际机构百科',
         item: absUrl('/'),
       },
       {
@@ -208,6 +264,8 @@ const jsonLdGraph: Record<string, unknown>[] = [
 if (profile?.faqs?.length) {
   jsonLdGraph.push({
     '@type': 'FAQPage',
+    isPartOf: { '@id': pageUrl },
+    inLanguage: 'zh-CN',
     mainEntity: profile.faqs.map((faq) => ({
       '@type': 'Question',
       name: faq.q,
@@ -224,14 +282,19 @@ const jsonLd = {
   '@graph': jsonLdGraph,
 };
 
+const nameFieldLabel = `${kindLabel}简称`;
+const statusFieldLabel = isOrg ? '存续状态' : '当前状态';
+const estFieldLabel = isOrg ? '创立年份' : '发布年份';
+const foundersFieldLabel = isOrg ? '发起 / 创始方' : '制定 / 发布方';
+
 const facts: Array<{ label: string; value?: string; href?: string; extLabel?: string }> = [
-  { label: '机构简称', value: institution.name },
+  { label: nameFieldLabel, value: institution.name },
   { label: '英文全称', value: resolvedLongName },
   { label: '中文全称', value: resolvedLongNameZh },
   { label: '生态角色', value: `${category.name}${category.nameEn ? `（${category.nameEn}）` : ''}` },
-  { label: '存续状态', value: status.label },
-  { label: '创立年份', value: institution.established || '' },
-  { label: '发起 / 创始方', value: institution.founders || '' },
+  { label: statusFieldLabel, value: status.label },
+  { label: estFieldLabel, value: institution.established || '' },
+  { label: foundersFieldLabel, value: institution.founders || '' },
   { label: '报告主体', value: institution.targetReporter || '' },
   { label: '主要受众', value: institution.targetAudience || '' },
   { label: '行业范围', value: institution.industries?.length ? institution.industries.join('、') : '通用' },
@@ -257,6 +320,28 @@ const facts: Array<{ label: string; value?: string; href?: string; extLabel?: st
   { label: '数据供给类型', value: institution.dataProvisionType || '' },
   { label: '资料核验日期', value: profile?.lastVerified || '' },
 ].filter((row) => Boolean(row.value));
+
+let lineageTitle = '';
+if (institution.status === 'merged-into') {
+  lineageTitle = `${isOrg ? '机构' : '制定方'}整合提示：${institution.name}${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}并入 ${institution.mergedInto || '上级机构'}`;
+} else if (institution.status === 'ceased') {
+  lineageTitle = isOrg
+    ? `停止运作提示：${institution.name} 的独立组织/联盟运作${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}停止`
+    : `规则状态提示：${institution.name} 已被暂缓适用并进入废止程序`;
+} else {
+  lineageTitle = `职能移交提示：${institution.name} 的相关职能${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}移交${institution.mergedInto ? `至 ${institution.mergedInto}` : ''}`;
+}
+const lineageFallbackBody =
+  institution.status === 'ceased'
+    ? isOrg
+      ? '该机构的独立运作已终止，历史文件与技术成果已由相关机构托管存档。开展当前工作时请以现行有效框架为准。'
+      : '该规则自通过后未实际执行，主管机关已提出废止方案。请以官方公报最新进展为准。'
+    : isOrg
+      ? '该机构的历史框架与技术资产已承接至现行体系中。开展当前年度披露或引用标准时，请以承接方最新生效准则为准。'
+      : '本条目所述规则/准则的后续维护与实施衔接至承接体系，引用条款与合规判断请以现行官方文本为准。';
+const estTagPrefix = isOrg ? '创立于' : '发布于';
+const relatedHeadingAdjusted =
+  relatedHeading === '同体系关联机构' ? '同体系关联条目' : relatedHeading === '同分类代表机构' ? '同分类相关条目' : relatedHeading;
 
 if (institution.website) {
   facts.push({
@@ -353,22 +438,15 @@ const esgDimensions = [
             )}
           </span>
           <div class="lineage-banner-copy">
-            <strong>
-              {institution.status === 'merged-into'
-                ? `机构整合提示：${institution.name}${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}并入 ${institution.mergedInto || '上级机构'}`
-                : `职能移交提示：${institution.name} 的相关职能${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}移交${institution.mergedInto ? `至 ${institution.mergedInto}` : ''}`}
-            </strong>
-            <p>
-              {profile?.lineageSummary ||
-                '该机构的历史框架与技术资产已承接至现行体系中。开展当前年度披露或引用标准时，请以承接方最新生效准则为准。'}
-            </p>
+            <strong>{lineageTitle}</strong>
+            <p>{profile?.lineageSummary || lineageFallbackBody}</p>
           </div>
         </div>
         {(targetSlug || group) && (
           <div class="lineage-banner-actions">
             {targetSlug && (
               <a class="btn btn--primary" href={u(`/institutions/${targetSlug}/`)}>
-                查看承接方 {targetLabel} 档案
+                {institution.status === 'ceased' ? `查看相关档案：${targetLabel}` : `查看承接方 ${targetLabel} 档案`}
               </a>
             )}
             {group && (
@@ -385,13 +463,20 @@ const esgDimensions = [
           {category.name}
         </span>
         <span class={`status-badge ${status.cls}`}>{status.label}</span>
-        {institution.established && <span class="tag-pill">创立于 {institution.established}</span>}
+        {!isOrg && <span class="kind-pill">{kindLabel}条目</span>}
+        {institution.established && <span class="tag-pill">{estTagPrefix} {institution.established}</span>}
         {profile?.lastVerified && <span class="tag-pill tag-pill--verified">核验于 {profile.lastVerified}</span>}
       </div>
       <h1>{institution.name}</h1>
       {distinctSub && <p class="detail-long-name">{distinctSub}</p>}
       <p class="detail-summary">
-        {profile?.tldr || institution.aboutZh || '该机构已收录于 ohESG 123 国际 ESG 机构百科。'}
+        {profile?.tldr || institution.aboutZh || `${institution.name}已收录于 ohESG/123 百科。`}
+      </p>
+      <p class="detail-byline">
+        编制与核验：<a href={u('/about/')}>ohESG 团队</a>
+        {profile?.lastVerified && <> · 最后核验于 <time datetime={profile.lastVerified}>{profile.lastVerified}</time></>}
+        {' · '}<a href={u('/about/#methodology')}>编制方法</a>
+        {' · '}<a href={u('/about/#corrections')}>纠错反馈</a>
       </p>
       <div class="detail-actions">
         {institution.website && (
@@ -727,7 +812,7 @@ const esgDimensions = [
 
         <section class="card" id="related" aria-labelledby="sec-related">
           <h2 class="card-title" id="sec-related">
-            <span>{relatedHeading}</span>
+            <span>{relatedHeadingAdjusted}</span>
             <span class="card-subtitle">{relatedItems.length} 家</span>
           </h2>
           <div class="related-grid">
@@ -943,12 +1028,15 @@ const esgDimensions = [
       }
       function statusInfo(inst) {
         if (inst.status === 'merged-into') {
-          return { cls: 'status-badge--merged', text: '已并入 ' + (inst.mergedInto || '上级体系') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '') };
+          return { cls: 'status-badge--merged', text: inst.statusLabel || ('已并入 ' + (inst.mergedInto || '上级体系') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '')) };
         }
         if (inst.status === 'task-transferred') {
-          return { cls: 'status-badge--transferred', text: '职能已移交' + (inst.mergedInto ? ' ' + inst.mergedInto : '') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '') };
+          return { cls: 'status-badge--transferred', text: inst.statusLabel || ('职能已移交' + (inst.mergedInto ? ' ' + inst.mergedInto : '') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '')) };
         }
-        return { cls: 'status-badge--active', text: '活跃运作中' };
+        if (inst.status === 'ceased') {
+          return { cls: 'status-badge--ceased', text: inst.statusLabel || '已停止独立运作' };
+        }
+        return { cls: 'status-badge--active', text: inst.statusLabel || (inst.entityKind === 'standard' || inst.entityKind === 'regulation' ? '现行有效' : '活跃运作中') };
       }
       function scoreInst(inst, q) {
         if (!q) return 1;
@@ -1038,7 +1126,7 @@ const esgDimensions = [
                 '<span class="cmd-option-sub">' + highlight(item.longName || item.aboutZh || '', q) + '</span>' +
               '</span>' +
               '<span class="cmd-option-meta">' +
-                (item.status !== 'active' ? '<span class="status-badge ' + esc(st.cls) + '">' + esc(st.text) + '</span>' : '<span class="tag-pill">' + esc(c.name) + '</span>') +
+                (item.status !== 'active' || item.statusLabel ? '<span class="status-badge ' + esc(st.cls) + '">' + esc(st.text) + '</span>' : '<span class="tag-pill">' + esc(c.name) + '</span>') +
               '</span>' +
             '</button></li>');
         });

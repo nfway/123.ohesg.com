@@ -6,9 +6,9 @@
   "longNameZh": "国际标准化组织",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "ISO（国际标准化组织）ESG 核心标准：ISO 14001:2026、14064 与 14067 全解",
-  "metaDescription": "ISO（国际标准化组织）成立于 1947 年，是全球最权威的国际技术与管理体系标准制定机构；2026 年 4 月 15 日正式发布新版 ISO 14001:2026 环境管理体系（3 年过渡至 2029-04），并正与 GHG Protocol 联合开发统一企业碳核算标准。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ISO 14001:2026 修订要点与碳标准",
+  "metaDescription": "ISO（国际标准化组织）1947 年成立，2026 年 4 月发布 ISO 14001:2026 环境管理体系标准，转换期至 2029-04-30并纳入气候必选项，旗下还有 ISO 14064 等碳核算标准。",
   "tldr": "ISO（国际标准化组织）成立于 1947 年，是全球最具权威的国际技术与管理体系标准制定机构。其 ESG 核心标准簇涵盖环境管理（ISO 14001:2026，2026 年 4 月发布）、组织碳核算（ISO 14064）、产品碳足迹（ISO 14067）、职业健康安全（ISO 45001）与社会责任指南（ISO 26000）。",
   "wikidataOrSameAs": [
     "https://www.iso.org/developing-sustainably.html"
@@ -30,17 +30,17 @@
   "coreStandards": [
     {
       "name": "ISO 14001:2026 环境管理体系（Environmental Management Systems）",
-      "version": "2026-04-15 正式发布生效，取代 ISO 14001:2015（36 个月过渡期至 2029-04-14）",
+      "version": "第 4 版 2026-04-15 正式发布，取代 ISO 14001:2015（Global ACI 三年转换期至 2029-04-30）",
       "scope": "全球应用最广的企业环境管理认证标准。2026 版采用最新协调结构（HS），将气候变化（第 4.1/4.2 条）、生物多样性、自然资源可得性与污染水平正式写入组织环境分析必选项，新增第 6.3 条“变更的策划”，并将全生命周期视角延伸至上下游外包与供应链管控。",
       "mandatory": "自愿性认证标准，但已成为国内外制造业招投标、MSCI/Sustainalytics 评级与客户验厂基础门槛",
-      "url": "https://www.iso.org/developing-sustainably.html"
+      "url": "https://www.iso.org/standard/14001"
     },
     {
       "name": "ISO 14064（温室气体核算核查）与 ISO 14067（产品碳足迹）气候标准簇",
       "version": "ISO 14064-1:2018 / ISO 14067:2018（正与 GHG Protocol 联合开发统一新版企业碳标准）",
       "scope": "ISO 14064-1 规范组织层面 6 大类温室气体量化与报告，ISO 14064-3 规范第三方审定与核查程序，ISO 14067 基于生命周期评价（LCA）规范单一产品碳足迹核算；ISO 已与 GHG Protocol 建立战略合作，共同开发协调一致的企业级碳核算新标准。",
       "mandatory": "第三方碳核查证书与出口产品碳足迹声明（含欧盟电池法/CBAM 前置核算）最常用国际标准",
-      "url": "https://ghgprotocol.org/ghg-protocol-corporate-suite-standards-and-guidance-update-process"
+      "url": "https://www.iso.org/standard/66453.html"
     },
     {
       "name": "ISO 45001 / ISO 37001 / ISO 37301 / ISO 26000 社会与治理标准簇",
@@ -131,7 +131,7 @@
   "faqs": [
     {
       "q": "ISO 14001:2026 已经发布了吗？旧版 ISO 14001:2015 证书什么时候失效？",
-      "a": "是的，ISO 已于 2026 年 4 月 15 日正式发布并生效 ISO 14001:2026，取代沿用十余年的 ISO 14001:2015。新版提供为期 36 个月的过渡期，所有现行 ISO 14001:2015 证书最晚在 2029 年 4 月 14 日前（或依发证机构具体规则）必须完成换版升级。"
+      "a": "是的，ISO 已于 2026 年 4 月 15 日正式发布并生效 ISO 14001:2026，取代沿用十余年的 ISO 14001:2015。新版提供为期 36 个月的过渡期，现行 ISO 14001:2015 认可证书按 Global ACI 安排最晚在 2029 年 4 月 30 日前 14 日前（或依发证机构具体规则）必须完成换版升级。"
     },
     {
       "q": "ISO 14001:2026 相比 2015 版增加了哪些与 ESG 直接相关的新要求？",
@@ -158,14 +158,24 @@
   ],
   "sources": [
     {
-      "title": "ISO 国际标准化组织官方专题页：可持续发展标准体系（Developing Sustainably）",
+      "title": "ISO 14001:2026 官方标准专页（第 4 版，2026-04 发布）",
+      "url": "https://www.iso.org/standard/14001",
+      "type": "official-standard"
+    },
+    {
+      "title": "ISO 官方全球可持续标准体系介绍：Developing Sustainably",
       "url": "https://www.iso.org/developing-sustainably.html",
       "type": "official-portal"
     },
     {
-      "title": "GHG Protocol 与 ISO 联合企业级碳核算标准官方项目页",
-      "url": "https://ghgprotocol.org/ghg-protocol-corporate-suite-standards-and-guidance-update-process",
+      "title": "Global ACI 官方新闻：ISO 14001:2026 转换要求发布（截止 2029-04-30）",
+      "url": "https://global-aci.org/en/news/global-aci-publishes-transition-requirements-for-iso-140012026/",
       "type": "official-notice"
+    },
+    {
+      "title": "ISO 14067:2018 产品碳足迹官方标准页",
+      "url": "https://www.iso.org/standard/71206.html",
+      "type": "official-standard"
     }
   ]
 }

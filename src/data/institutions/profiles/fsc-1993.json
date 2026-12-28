@@ -6,9 +6,9 @@
   "longNameZh": "森林管理委员会",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "FSC（森林管理委员会）认证全解：FM/CoC 标准与 2026 EUDR 监管模块",
-  "metaDescription": "FSC（森林管理委员会）成立于 1993 年，是全球最具公信力的负责任森林认证体系，涵盖森林经营（FM）与产销监管链（CoC）两大认证及 100%/Mix/Recycled 标签；2026 年 8 月发布修订版 FSC 监管模块（Regulatory Module）助力企业合规欧盟 EUDR。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "FSC 森林认证：FM/CoC 标签与 EUDR 模块",
+  "metaDescription": "FSC（森林管理委员会）1993 年发起，设立森林经营 FM 与产销监管链 CoC 认证及三类标签，2026 年 8 月 14 日发布修订版监管模块，帮助持证企业对接欧盟 EUDR 尽调。",
   "tldr": "FSC（森林管理委员会，Forest Stewardship Council）成立于 1993 年，是全球最权威的森林可持续认证体系，通过森林经营（FM）与产销监管链（CoC）认证确保木材、纸浆与包装来源合法且零毁林。2026 年 8 月发布修订版 FSC 监管模块，精准衔接欧盟零毁林法规（EUDR）。",
   "wikidataOrSameAs": [
     "https://fsc.org/",
@@ -29,11 +29,18 @@
   },
   "coreStandards": [
     {
-      "name": "FSC 森林经营（FM）与产销监管链（CoC）核心认证标准",
-      "version": "FM 10 项原则与 70 项准则；CoC 现行标准（含 FSC 核心劳工要求，支持 FSC 100% / Mix / Recycled 三类标签）",
-      "scope": "FM 标准针对林场与林地管理者，从合法性、劳工权益、原住民权利、社区关系、生态影响与高保护价值森林等 10 大原则审核森林经营；CoC 标准针对下游加工、造纸、印刷、包装、家具及贸易企业，确保经认证原材料与非认证物料在采购、生产与销售各环节账实相符、可追溯。",
+      "name": "FSC 森林经营（FM）认证标准（FSC-STD-01-001 及国家森林管理标准）",
+      "version": "全球 10 项原则与 70 项准则（国家森林管理标准按适用版本执行）",
       "mandatory": "自愿性市场认证，但在欧美纸包装、出版印刷、家居零售与消费品牌采购中已成事实准入门槛",
-      "url": "https://fsc.org/en/fsc-eudr"
+      "url": "https://fsc.org/en/forest-management",
+      "scope": "FM 标准针对林场与林地管理者，从合法性、劳工权益、原住民权利、社区关系、生态影响与高保护价值森林等 10 大原则审核森林经营；CoC 标准针对下游加工、造纸、印刷、包装、家具及贸易企业，确保经认证原材料与非认证物料在采购、生产与销售各环节账实相符、可追溯。"
+    },
+    {
+      "name": "FSC 产销监管链（CoC）认证标准（FSC-STD-40-004 V3-1）",
+      "version": "FSC-STD-40-004 V3-1（现行批准版，2021-09-01 生效；含核心劳工要求）",
+      "mandatory": "自愿性市场认证，但在欧美纸包装、出版印刷、家居零售与消费品牌采购中已成事实准入门槛",
+      "url": "https://connect.fsc.org/certification/chain-custody-certification",
+      "scope": "适用于林产品加工、贸易、包装与零售企业的产销监管链认证，要求建立可追溯管理体系，区分 FSC 100%、FSC Mix 与 FSC Recycled 投入及销售声明，并遵循 FSC-STD-40-004a 产品分类与商标使用规范。"
     },
     {
       "name": "FSC 监管模块（FSC Regulatory Module）与 EUDR 数字合规工具集",
@@ -155,9 +162,9 @@
       "type": "official-standard"
     },
     {
-      "title": "FSC 森林管理委员会全球官方网站（FM/CoC 标准与持证数据库入口）",
-      "url": "https://fsc.org/",
-      "type": "official-portal"
+      "title": "FSC 官方 CoC 认证说明与标准文件入口（FSC Connect）",
+      "url": "https://connect.fsc.org/certification/chain-custody-certification",
+      "type": "official-standard"
     }
   ]
 }

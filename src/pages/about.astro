@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_BRAND, SITE_ORG_ID, TITLE_SUFFIX, absUrl, u } from '../lib/site';
+import { institutions } from '../lib/institutions';
+
+const title = `编制说明、信源核验与纠错机制${TITLE_SUFFIX}`;
+const description =
+  '了解 ohESG/123 国际机构百科与 ESG 网址导航的编制团队、一手信源核验标准、AI 辅助起草与人工复核流程、存续状态口径、更新频率与纠错反馈渠道。';
+const pageUrl = absUrl('/about/');
+const aboutJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': SITE_ORG_ID,
+      name: 'ohESG',
+      alternateName: ['ohESG 团队'],
+      url: 'https://ohesg.com/',
+    },
+    {
+      '@type': 'AboutPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: title,
+      description,
+      inLanguage: 'zh-CN',
+      isPartOf: { '@id': absUrl('/#website') },
+      author: { '@id': SITE_ORG_ID },
+      publisher: { '@id': SITE_ORG_ID },
+      about: { '@id': SITE_ORG_ID },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'ESG网址导航与国际机构百科', item: absUrl('/') },
+        { '@type': 'ListItem', position: 2, name: '编制说明与纠错机制', item: pageUrl },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath="/about/"
+  activeNav="about"
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(aboutJsonLd).replace(/</g, '\\u003c')} />
+  <main id="main-content" class="container detail-page">
+    <div class="breadcrumb-bar">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href={u('/')}>{SITE_BRAND} 首页</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span class="breadcrumb-current" aria-current="page">编制说明与纠错机制</span>
+      </nav>
+    </div>
+
+    <article class="prose-page">
+      <h1>编制说明与纠错机制</h1>
+      <p class="detail-summary">
+        {SITE_BRAND} 由 <strong>ohESG 团队</strong>编制与维护，包含中文 ESG 官方网址导航、{institutions.length} 个国际机构与标准法规档案，以及纯浏览器本地运行的排版工具。本页说明内容来源、核验流程、实体分类口径与纠错渠道。
+      </p>
+      <p class="detail-byline">
+        维护方：<a href="https://ohesg.com/about/" target="_blank" rel="noopener noreferrer">ohESG 团队</a> · 独立汇编参考库，与各被收录机构无隶属或官方代言关系
+      </p>
+
+      <h2>我们是谁（Who）</h2>
+      <p>
+        ohESG 团队长期从事 ESG 信息披露、气候变化、可持续供应链与欧盟合规的研究和实务工作，运营主站 <a href="https://ohesg.com/">ohesg.com</a>（ESG 深度文章与研究）及 {SITE_BRAND}。站内所有百科档案、导航条目与工具页面的责任主体均为 ohESG 团队，不代表任何被收录机构的官方立场。
+      </p>
+
+      <h2 id="methodology">档案如何编写与核验（How）</h2>
+      <ul>
+        <li><strong>一手信源优先：</strong>机构与标准档案的核心事实、版本号、生效日期与门槛数字，优先取自官方标准 PDF 原文、法规原文（如 EUR-Lex、IFRS 基金会官网）、监管机构公告、组织年报与官方新闻稿。第三方解读不标注为「官方原文」。</li>
+        <li><strong>AI 辅助与人工复核：</strong>资料检索整理与初稿结构化归纳使用大语言模型辅助完成；发布前由 ohESG 团队对照一手来源复核关键字段、链接指向与存续状态。页面上的「资料核验日期」对应该条目最近一次人工复核的日期，并在结构化数据中以 <code>dateModified</code> 同步标注。</li>
+        <li><strong>版本与整合脉络跟踪：</strong>ESG 领域整合频繁（如 ISSB 承接 TCFD/CRD 职能、标普全球承接 CSA、Cascale 更名自 SAC、Veramark Assurance 升级自 The Copper Mark）。对已经并入其他组织、职能移交或停止独立联盟运作的条目，页面顶部会展示非「活跃运作中」的状态徽章与承接关系提示，并尽量链接到承接方档案。</li>
+        <li><strong>纯本地工具原则：</strong>「一键排版」与「公众号排版」在浏览器本地运行，用户粘贴的文稿不会上传到本站服务器，适合处理未公开的内部报告草稿。</li>
+      </ul>
+
+      <h2>为什么建设本站与实体分类口径（Why）</h2>
+      <p>
+        {SITE_BRAND} 的存在目的是减少 ESG 从业者查找官方原文、辨别现行有效版本与追踪机构合并改名的时间成本，而不是堆砌低质量页面吸引点击。除独立法人机构外，站内还收录了少量实务中高频单独检索的披露准则与法规（例如 IFRS S1、IFRS S2、ESRS、CSRD、CSDDD）。为避免概念混淆：
+      </p>
+      <ul>
+        <li><strong>机构 / 标准 / 法规标签分离：</strong>列表与详情页会对非机构条目展示「标准」或「法规」徽标；事实表中分别使用「存续状态 / 当前状态」「创立年份 / 发布年份」「发起方 / 制定方」。</li>
+        <li><strong>结构化数据类型区分：</strong>独立机构以 <code>Organization</code> 标注；披露准则、原则与技术指引以 <code>TechArticle</code> 标注并指明制定发布方；法规与指令以 <code>Legislation</code> 标注。法规与标准不冒充独立法人机构。</li>
+        <li><strong>存续状态含义：</strong>
+          <ul>
+            <li><code>活跃运作中</code>：组织仍独立存续并正常开展活动；若为标准或法规，指文本在现行体系中适用（具体实施进度以正文说明为准）。</li>
+            <li><code>已并入</code>：该法人或品牌主体已并入其他组织，由承接方继续运营相关业务。</li>
+            <li><code>职能已移交</code>：其核心职能、披露材料或项目职责已移交给其他机构（例如 TPT 披露材料移交 IFRS 基金会、PACTA 移交 RMI）。</li>
+            <li><code>已停止独立运作</code>：联盟或机制经成员决议终止独立运作，历史文件转为公开参考存档（例如 NZBA 于 2025 年 10 月停止联盟运作）。</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2 id="corrections">纠错、更新与收录建议</h2>
+      <p>
+        ESG 法规与准则更新较快，重大合规判断、投资决策或报告签署前，请务必以监管机构或标准制定方官网的最新生效原文为准。若您在本站发现以下问题，欢迎反馈：
+      </p>
+      <ul>
+        <li>外部官网链接失效、跳转至无关页面，或「官方原文」链接未指向对应文件；</li>
+        <li>标准版本号、生效日期、适用门槛或机构存续状态落后于最新官方公告；</li>
+        <li>某家对中文 ESG 实务重要的机构、标准或官方入口尚未收录。</li>
+      </ul>
+      <p>
+        请通过主站服务与合作页 <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">https://ohesg.com/service/</a> 与我们联系，并在留言中附上：<strong>出错页面网址</strong>、<strong>需要更正的具体内容</strong> 以及 <strong>对应的官方一手证据链接</strong>。ohESG 团队核实后会更新条目内容、同步修正 <code>lastVerified</code> 日期并重新发布。
+      </p>
+      <p>
+        您也可以回到 <a href={u('/institutions/')}>国际机构百科</a> 或 <a href={u('/')}>ESG 网址导航首页</a> 继续查阅。
+      </p>
+    </article>
+  </main>
+</BaseLayout>

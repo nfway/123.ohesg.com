@@ -6,9 +6,9 @@
   "longNameZh": "自然相关财务披露工作组",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "TNFD（自然相关财务披露工作组）是什么？LEAP v2.0 与 14 项披露建议全解",
-  "metaDescription": "TNFD（自然相关财务披露工作组）成立于 2021 年，2023 年 9 月发布自然相关财务披露建议 v1.0（四支柱 14 项建议）及 LEAP 评估方法；2026 年升级推出 LEAP v2.0 并深度对接 ISSB 2026 年自然相关实践声明征求意见稿。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "TNFD 披露建议与 LEAP v2.0 评估方法",
+  "metaDescription": "TNFD（自然相关财务披露工作组）成立于 2021 年，2023 年 9 月发布四支柱 14 项自然披露建议及 LEAP 方法，2026 年完成 LEAP v2.0 升级，现阶段为自愿性市场主导框架。",
   "tldr": "TNFD（自然相关财务披露工作组，Taskforce on Nature-related Financial Disclosures）成立于 2021 年，沿用 TCFD/ISSB 四支柱结构，为企业与金融机构提供自然及生物多样性相关风险机遇的披露建议与 LEAP 评估方法（2026 年已升级至 LEAP v2.0）。",
   "wikidataOrSameAs": [
     "https://tnfd.global/"
@@ -30,17 +30,17 @@
   "coreStandards": [
     {
       "name": "TNFD 自然相关财务披露建议（TNFD Recommendations）",
-      "version": "v1.0 于 2023-09 发布；2026 年随 LEAP v2.0 同步更新建议及行业补充指南",
+      "version": "v1.0 于 2023-09 发布；2026-10-15 发布更新版披露建议及行业补充指南",
       "scope": "在 TCFD 11 项气候建议基础上扩展为 14 项自然相关披露建议（新增生态敏感区空间定位、原住民/当地社区参与、价值链自然依赖与影响管理等），兼容单一财务实质性与双重重要性，配套核心全球指标与分行业指南，服务投资者决策并支撑《昆蒙框架》目标 15。",
       "mandatory": "自愿性市场主导框架；已获全球数百家企业与金融机构注册采纳，并成为 ISSB 2026 自然实践声明草案核心参照",
-      "url": "https://tnfd.global/"
+      "url": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/"
     },
     {
-      "name": "TNFD LEAP 自然评估方法（Locate–Evaluate–Assess–Prepare）",
-      "version": "v1.0（2023-09 发布）→ LEAP v2.0（2026 年首次大版本升级）",
-      "scope": "为企业与金融机构提供一套可落地的四阶段自然风险识别评估流程：L（定位与自然交互的优先地点）→ E（评估对生态系统的依赖与影响）→ A（评估由此衍生的重大自然风险与机遇）→ P（准备应对战略、目标与 TNFD 披露报告）。",
+      "name": "TNFD LEAP 自然评估方法 v2.0（Locate–Evaluate–Assess–Prepare）",
+      "version": "LEAP v2.0（2026-10-15 发布，取代 2023 v1.1，扩展为 L1–P4 共 16 个评估组件）",
+      "scope": "四阶段自然相关议题识别评估方法 v2.0：L 定位自然交互、E 评估依赖与影响、A 评估风险与机遇、P 准备应对与披露。v2.0 新增陆地/淡水/海洋自然状态测量、外来入侵物种、环境犯罪、转型计划与金融机构组合评估，并强化与 SBTN 目标设定指南的互操作。",
       "mandatory": "自愿性内部评估工具，已与 SBTN（科学自然目标网络）、GRI 101 及欧盟 ESRS E4 深度映射",
-      "url": "https://tnfd.global/wp-content/uploads/2022/03/tnfd-the-leap-approach.pdf"
+      "url": "https://tnfd.global/publication/additional-guidance-on-assessment-of-nature-related-issues-the-leap-approach/"
     }
   ],
   "chinaRelevance": {
@@ -151,13 +151,13 @@
   ],
   "sources": [
     {
-      "title": "TNFD 官方主页：自然相关财务披露建议与 LEAP v2.0 最新更新",
-      "url": "https://tnfd.global/",
-      "type": "official-portal"
+      "title": "TNFD 官方发布页：自然相关财务披露建议（2026 更新版与行业指南）",
+      "url": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/",
+      "type": "official-report"
     },
     {
-      "title": "TNFD 官方方法学文档 PDF：LEAP 自然风险评估方法（The LEAP Approach）",
-      "url": "https://tnfd.global/wp-content/uploads/2022/03/tnfd-the-leap-approach.pdf",
+      "title": "TNFD 官方方法学 PDF：LEAP 指南 v2.0（2026 年 10 月版）",
+      "url": "https://tnfd.global/wp-content/uploads/2026/10/LEAP-Guidance-2.0_October-2026_DIGITAL.pdf",
       "type": "official-standard"
     }
   ]

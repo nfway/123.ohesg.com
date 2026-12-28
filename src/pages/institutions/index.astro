@@ -1,18 +1,61 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
+  getEntityKind,
+  getEntityKindLabel,
   getInstitutionCategory,
   getInstitutionStatusInfo,
   institutionCategories,
   institutions,
 } from '../../lib/institutions';
-import { u } from '../../lib/site';
+import { SITE_ORG_ID, TITLE_SUFFIX, absUrl, u } from '../../lib/site';
 
-const title = `国际 ESG 机构百科（${institutions.length} 家）· ohESG 123`;
+const title = `国际 ESG 机构、标准与法规百科（${institutions.length} 个档案）${TITLE_SUFFIX}`;
 const description =
-  `按标准制定方、政府监管方、评级与数据、第三方鉴证、联盟与倡议 5 大角色整理 ${institutions.length} 家国际 ESG 关键机构档案、存续状态与官网入口。`;
+  `收录 ${institutions.length} 个国际 ESG 机构、标准与法规档案，按五大生态角色与存续状态整理，提供核心准则版本、实施进展、中国合规衔接、官网入口与一手来源核验。`;
 
 const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare(b.name, 'en'));
+const changedCount = institutions.filter((i) => getInstitutionStatusInfo(i).isChanged).length;
+const wikiJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': SITE_ORG_ID,
+      name: 'ohESG',
+      alternateName: ['ohESG 团队'],
+      url: 'https://ohesg.com/',
+    },
+    {
+      '@type': 'CollectionPage',
+      '@id': absUrl('/institutions/#webpage'),
+      url: absUrl('/institutions/'),
+      name: title,
+      description,
+      inLanguage: 'zh-CN',
+      isPartOf: { '@id': absUrl('/#website') },
+      author: { '@id': SITE_ORG_ID },
+      publisher: { '@id': SITE_ORG_ID },
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: sortedInstitutions.length,
+        itemListElement: sortedInstitutions.map((inst, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          url: absUrl(`/institutions/${inst.slug}/`),
+          name: inst.name,
+        })),
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'ESG网址导航与国际机构百科', item: absUrl('/') },
+        { '@type': 'ListItem', position: 2, name: '国际机构百科', item: absUrl('/institutions/') },
+      ],
+    },
+  ],
+};
 ---
 
 <BaseLayout
@@ -21,10 +64,11 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
   canonicalPath="/institutions/"
   activeNav="institutions"
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(wikiJsonLd).replace(/</g, '\\u003c')} />
   <main id="main-content" class="container detail-page">
     <div class="breadcrumb-bar">
       <nav class="breadcrumb" aria-label="当前位置">
-        <a href={u('/')}>ohESG 123 首页</a>
+        <a href={u('/')}>ohESG/123 首页</a>
         <span class="breadcrumb-sep" aria-hidden="true">/</span>
         <span class="breadcrumb-current" aria-current="page">国际机构百科</span>
       </nav>
@@ -33,7 +77,7 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
     <section class="detail-hero" aria-labelledby="wiki-title">
       <h1 id="wiki-title">国际 ESG 机构百科</h1>
       <p class="detail-summary">
-        收录 {institutions.length} 家国际 ESG 关键机构，按五大生态角色与存续状态组织，点击任意卡片可查看完整机构档案、核心事实与体系整合脉络。
+        收录 {institutions.length} 个国际 ESG 机构、标准与法规条目（含 {changedCount} 个已并入、职能移交或停止运作条目，均已标注最新状态），按五大生态角色组织。点击卡片可查看完整档案、核心准则版本、中国合规衔接与一手信源。
       </p>
       <div class="search-box" style="max-width:520px;margin-top:16px">
         <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -76,7 +120,7 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
             活跃运作中
           </button>
           <button type="button" class="filter-pill" data-status="consolidated" aria-pressed="false">
-            已并入 / 职能已移交
+            已并入 / 移交 / 终止
           </button>
         </div>
 
@@ -88,6 +132,19 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
         </div>
       </div>
 
+      <section class="cat-overview-section" aria-labelledby="cat-overview-title">
+        <h2 id="cat-overview-title" class="cat-overview-heading">五大生态角色概览</h2>
+        <div class="cat-overview-grid">
+          {institutionCategories.map((c) => (
+            <div class="cat-overview-card">
+              <h3>{c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）</h3>
+              <p>{c.info}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <h2 class="sr-only">全部国际 ESG 机构、标准与法规档案列表</h2>
       <div class="inst-grid" id="inst-list-grid">
         {sortedInstitutions.map((inst) => {
           const cat = getInstitutionCategory(inst.categoryId) || {
@@ -95,6 +152,7 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
             containerColor: '#e2f2e9',
             onContainerColor: '#093a23',
           };
+          const kindLabel = getEntityKindLabel(getEntityKind(inst));
           const status = getInstitutionStatusInfo(inst);
           const hay = [
             inst.name,
@@ -131,8 +189,9 @@ const sortedInstitutions = [...institutions].sort((a, b) => a.name.localeCompare
                   {cat.name}
                 </span>
                 <span class={`status-badge ${status.cls}`}>{status.label}</span>
+                {getEntityKind(inst) !== 'organization' && <span class="kind-pill">{kindLabel}</span>}
               </div>
-              <h2 class="inst-card-name">{inst.name}</h2>
+              <h3 class="inst-card-name">{inst.name}</h3>
               <p class="inst-card-about">{inst.aboutZh}</p>
               <div class="inst-card-foot">
                 <span class="esg-mini" aria-label="ESG 覆盖维度">

@@ -1,19 +1,24 @@
 import type { APIRoute } from 'astro';
-import { institutions } from '../lib/institutions';
+import { getInstitutionProfile, institutions } from '../lib/institutions';
 import { absUrl } from '../lib/site';
 
 export const GET: APIRoute = () => {
-  const urls = [
-    absUrl('/'),
-    absUrl('/institutions/'),
-    absUrl('/tools/typeset/'),
-    absUrl('/tools/wechat/'),
-    ...institutions.map((item) => absUrl(`/institutions/${item.slug}/`)),
+  const buildDate = new Date().toISOString().slice(0, 10);
+  const entries: Array<{ loc: string; lastmod: string }> = [
+    { loc: absUrl('/'), lastmod: buildDate },
+    { loc: absUrl('/institutions/'), lastmod: buildDate },
+    { loc: absUrl('/about/'), lastmod: buildDate },
+    { loc: absUrl('/tools/typeset/'), lastmod: buildDate },
+    { loc: absUrl('/tools/wechat/'), lastmod: buildDate },
+    ...institutions.map((item) => ({
+      loc: absUrl(`/institutions/${item.slug}/`),
+      lastmod: getInstitutionProfile(item.slug)?.lastVerified || buildDate,
+    })),
   ];
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((loc) => `  <url><loc>${loc}</loc></url>`).join('\n')}
+${entries.map((e) => `  <url><loc>${e.loc}</loc><lastmod>${e.lastmod}</lastmod></url>`).join('\n')}
 </urlset>
 `;
 

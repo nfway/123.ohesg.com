@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { DIRECTORY_CATEGORIES, TOTAL_SITES, type DirectorySite } from '../data/directory';
 import {
+  getEntityKind,
+  getEntityKindLabel,
   getInstitutionCategory,
   getInstitutionStatusInfo,
   getRelationKindLabel,
@@ -11,7 +13,7 @@ import {
   resolveRelationNodeSlug,
   type RelationNode,
 } from '../lib/institutions';
-import { BASE_PATH, SITE_DESCRIPTION, SITE_TITLE, u } from '../lib/site';
+import { BASE_PATH, SITE_BRAND, SITE_DESCRIPTION, SITE_ORG_ID, SITE_TITLE, absUrl, u } from '../lib/site';
 
 const regionLabels: Record<string, string> = {
   cn: '中国本土',
@@ -82,6 +84,40 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
     nativeTip: buildNativeTip(tipTitle, tag, tipBody),
   };
 }
+
+const homeJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': SITE_ORG_ID,
+      name: 'ohESG',
+      alternateName: ['ohESG 团队'],
+      url: 'https://ohesg.com/',
+      description: 'ESG 研究、披露合规咨询与专业工具站点。',
+    },
+    {
+      '@type': 'WebSite',
+      '@id': absUrl('/#website'),
+      url: absUrl('/'),
+      name: SITE_BRAND,
+      alternateName: ['ESG网址导航', 'ohESG 123 国际机构百科'],
+      description: SITE_DESCRIPTION,
+      inLanguage: 'zh-CN',
+      publisher: { '@id': SITE_ORG_ID },
+    },
+    {
+      '@type': 'WebPage',
+      '@id': absUrl('/#webpage'),
+      url: absUrl('/'),
+      name: SITE_TITLE,
+      description: SITE_DESCRIPTION,
+      inLanguage: 'zh-CN',
+      isPartOf: { '@id': absUrl('/#website') },
+      about: { '@id': SITE_ORG_ID },
+    },
+  ],
+};
 ---
 
 <BaseLayout
@@ -91,14 +127,15 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
   activeNav="directory"
   showHomeCmd={true}
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(homeJsonLd).replace(/</g, '\\u003c')} />
   <main id="main-content" data-base-path={BASE_PATH}>
     <section class="hero" aria-labelledby="hero-title">
       <div class="container">
         <div class="hero-top">
           <div class="hero-copy">
-            <h1 id="hero-title">ESG网址导航与速查</h1>
+            <h1 id="hero-title">ESG网址导航与国际机构百科</h1>
             <p class="hero-desc">
-              直达中国监管、交易所披露、主流评级与欧盟合规官网，并检索 {institutions.length} 家国际 ESG 机构档案与整合脉络。
+              直达中国监管、交易所披露、主流评级与欧盟合规官网，并检索 {institutions.length} 个国际 ESG 机构、标准与法规档案及整合脉络。
             </p>
           </div>
         </div>
@@ -382,7 +419,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
                 活跃运作中
               </button>
               <button type="button" class="filter-pill" data-status="consolidated" aria-pressed="false">
-                已并入 / 职能已移交
+                已并入 / 移交 / 终止
               </button>
             </div>
             <div class="inst-toolbar-meta">
@@ -402,6 +439,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
                 onContainerColor: '#093a23',
               };
               const status = getInstitutionStatusInfo(inst);
+              const kindLabel = getEntityKindLabel(getEntityKind(inst));
               const tipTitle = inst.name + (inst.established ? `（${inst.established}）` : '');
               const tipSub = inst.longName || cat.name;
               const tipBody = inst.aboutZh || '';
@@ -420,6 +458,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
                       {cat.name}
                     </span>
                     <span class={`status-badge ${status.cls}`}>{status.label}</span>
+                    {getEntityKind(inst) !== 'organization' && <span class="kind-pill">{kindLabel}</span>}
                   </div>
                   <h3 class="inst-card-name">{inst.name}</h3>
                   <p class="inst-card-about">{inst.aboutZh || ''}</p>
@@ -821,14 +860,27 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
 
       function statusBadgeHtml(inst) {
         if (inst.status === 'merged-into') {
-          var label = '已并入 ' + (inst.mergedInto || '上级体系') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '');
+          var label = inst.statusLabel || ('已并入 ' + (inst.mergedInto || '上级体系') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : ''));
           return '<span class="status-badge status-badge--merged">' + esc(label) + '</span>';
         }
         if (inst.status === 'task-transferred') {
-          var tlabel = '职能已移交' + (inst.mergedInto ? ' ' + inst.mergedInto : '') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : '');
+          var tlabel = inst.statusLabel || ('职能已移交' + (inst.mergedInto ? ' ' + inst.mergedInto : '') + (inst.mergedYear ? '（' + inst.mergedYear + '）' : ''));
           return '<span class="status-badge status-badge--transferred">' + esc(tlabel) + '</span>';
         }
-        return '<span class="status-badge status-badge--active">活跃运作中</span>';
+        if (inst.status === 'ceased') {
+          return '<span class="status-badge status-badge--ceased">' + esc(inst.statusLabel || '已停止独立运作') + '</span>';
+        }
+        if (inst.statusLabel) {
+          return '<span class="status-badge status-badge--active">' + esc(inst.statusLabel) + '</span>';
+        }
+        var alabel = inst.entityKind === 'standard' || inst.entityKind === 'regulation' ? '现行有效' : '活跃运作中';
+        return '<span class="status-badge status-badge--active">' + alabel + '</span>';
+      }
+
+      function kindPillHtml(inst) {
+        if (inst.entityKind === 'standard') return '<span class="kind-pill">标准</span>';
+        if (inst.entityKind === 'regulation') return '<span class="kind-pill">法规</span>';
+        return '';
       }
 
       function recordRecent(entry) {
@@ -1176,6 +1228,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
             '<div class="inst-card-head">' +
               '<span class="cat-pill" style="background:' + esc(cat.containerColor) + ';color:' + esc(cat.onContainerColor) + '">' + esc(cat.name) + '</span>' +
               statusBadgeHtml(inst) +
+              kindPillHtml(inst) +
             '</div>' +
             '<h3 class="inst-card-name">' + highlight(inst.name, q) + '</h3>' +
             '<p class="inst-card-about">' + highlight(inst.aboutZh || '', q) + '</p>' +

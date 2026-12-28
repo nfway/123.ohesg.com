@@ -3,15 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>中文一键排版 · ohESG 123</title>
-  <meta name="description" content="中文文本一键排版工具：智能标点保护、中英混排加空格、PDF 断行修复、排版体检、修改前后对比、词组级繁简转换与可视化方案流水线。浏览器本地处理，文本不上传。">
+  <title>中文一键排版工具：PDF 断行修复与标点保护 | ohESG/123</title>
+  <meta name="description" content="中文文本一键排版工具：修复 PDF 复制断行、智能标点保护、中英混排加空格、词组级繁简转换与修改前后对比，全程浏览器本地处理，文稿不上传服务器。">
   <link rel="canonical" href="https://ohesg.com/123/tools/typeset/">
   <link rel="icon" href="https://media.ohesg.com/favicon.ico">
-  <meta property="og:title" content="中文一键排版 · ohESG 123">
-  <meta property="og:description" content="智能标点保护、PDF 断行修复、排版体检、Diff 对比、词组级繁简转换与可视化方案流水线，纯浏览器本地处理。">
+  <meta property="og:title" content="中文一键排版工具：PDF 断行修复与标点保护 | ohESG/123">
+  <meta property="og:description" content="智能标点保护、PDF 断行修复、Diff 对比与词组级繁简转换，纯浏览器本地处理，适合 ESG 报告整理。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="ohESG/123">
   <meta property="og:url" content="https://ohesg.com/123/tools/typeset/">
+  <meta property="og:image" content="https://ohesg.com/123/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="中文一键排版工具：PDF 断行修复与标点保护 | ohESG/123">
+  <meta name="twitter:description" content="智能标点保护、PDF 断行修复、Diff 对比与词组级繁简转换，纯浏览器本地处理，适合 ESG 报告整理。">
+  <meta name="twitter:image" content="https://ohesg.com/123/og-default.png">
   <script>
     if (location.hostname === 'ohesg.com') {
       var g = document.createElement('script');
@@ -43,6 +51,17 @@
     }
   </script>
   <link rel="stylesheet" href="style.css?v=bcd3c5b7">
+
+  <style>
+    .tool-about { max-width: 960px; margin: 28px auto 12px; padding: 28px 24px; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; color: #2b3230; line-height: 1.8; font-size: 14.5px; }
+    .tool-about h2 { font-size: 20px; font-weight: 700; margin: 24px 0 10px; color: #16211c; }
+    .tool-about h2:first-of-type { margin-top: 0; }
+    .tool-about h3 { font-size: 16px; font-weight: 700; margin: 18px 0 6px; color: #1f2d26; }
+    .tool-about p, .tool-about li { color: #37423d; }
+    .tool-about ul, .tool-about ol { padding-left: 22px; margin: 8px 0; }
+    .tool-about a { color: #115e3b; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ohesg.com/#organization", "name": "ohESG", "alternateName": ["ohESG 团队"], "url": "https://ohesg.com/"}, {"@type": "WebPage", "@id": "https://ohesg.com/123/tools/typeset/#webpage", "url": "https://ohesg.com/123/tools/typeset/", "name": "中文一键排版工具：PDF 断行修复与标点保护 | ohESG/123", "description": "中文文本一键排版工具：修复 PDF 复制断行、智能标点保护、中英混排加空格、词组级繁简转换与修改前后对比，全程浏览器本地处理，文稿不上传服务器。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://ohesg.com/123/#website"}, "author": {"@id": "https://ohesg.com/#organization"}, "publisher": {"@id": "https://ohesg.com/#organization"}, "about": {"@type": "WebApplication", "name": "中文一键排版", "applicationCategory": "BrowserApplication", "operatingSystem": "Web"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ESG网址导航与国际机构百科", "item": "https://ohesg.com/123/"}, {"@type": "ListItem", "position": 2, "name": "中文一键排版", "item": "https://ohesg.com/123/tools/typeset/"}]}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#editor">跳至文本编辑区</a>
@@ -162,18 +181,43 @@
         <div class="pane" id="pane-plan" role="tabpanel"></div>
       </div>
     </aside>
+  
+  <section class="tool-about" aria-labelledby="typeset-guide-title">
+    <h2 id="typeset-guide-title">中文一键排版：能处理什么、怎么处理</h2>
+    <p>「中文一键排版」面向 ESG 报告、ESG 年报、券商研报与政策文件整理场景。很多官方 PDF 复制到 Word、公众号或 Markdown 编辑器后会出现行尾硬换行、段落断裂、中英文数字间缺少空格、全半角标点混用等问题。本工具在浏览器本地按可组合规则修复这些问题，并提供逐项预览与修改对比。</p>
+    <h2>核心功能模块说明</h2>
+    <h3>1. 快捷方案与可视化流水线</h3>
+    <p>支持打开 <code>.txt</code>、<code>.md</code> 文件，或直接粘贴文本。在「快捷」标签页一键执行常用的「PDF 断行合并 + 标点规范化 + 中英空格」组合；在「方案」标签页可以把多个步骤（去重换行、断行合并、标点保护、词组替换、繁简转换等）自由排序组合并保存方案，便于对多份年度 ESG 报告保持一致的排版风格。</p>
+    <h3>2. PDF 断行修复与段落结构保护</h3>
+    <p>针对 PDF 复制文本常见的「每行末尾硬回车」问题，工具能识别连续中文断行并合并成自然段，同时保留真正的段落分隔。遇到网址、邮箱、文件路径、英文单词换行连字符或数字单位（如 tCO₂e、MtCO₂e）时，采用保守策略避免把两个不相关的词或数字错误粘连在一起。</p>
+    <h3>3. 智能标点保护、中英混排与排版体检</h3>
+    <p>在中文语境下将半角逗号、句号、分号、括号等转换为规范中文全角标点，并对代码块、URL、英文缩写、版本号（如 <code>IFRS S1</code>、<code>v4.3</code>）和英文句子做保护，避免误把英文句点或小数点改成中文句号。「体检」标签页会列出原文中潜在的排版问题位置，「修改前后对比」以 Diff 方式高亮每一处改动，方便复核后再复制结果。</p>
+    <h3>4. 词组级繁简转换与自定义词组替换</h3>
+    <p>内置中文词组级繁简与简繁转换词典，按词语上下文区分多义词（而非逐字硬转），并内置常见 ESG 术语映射，例如「溫室氣體／温室气体」「永續／可持续」「鑑證／鉴证」「財務報導／财务报告」等两岸三地常用表述。也可以在「替换与清理」标签页添加机构自定义简称和术语替换规则。</p>
+    <h2>数据隐私与安全</h2>
+    <p>所有文本处理、词典匹配与 Diff 计算全部在你的浏览器内存中完成，不需要登录账号，文稿不会上传到 ohESG 或任何第三方服务器，断网状态下刷新已加载页面也可继续使用。适合处理尚未发布的 ESG 报告草稿、董事会材料与内部审验底稿。</p>
+    <h2>常见问题</h2>
+    <h3>从年报 PDF 复制后全是断行，应该先用哪个功能？</h3>
+    <p>建议先在「快捷」或「方案」中启用「PDF 断行修复」，然后用「对比」视图检查段落合并结果。若原文包含双栏排版交错或页眉页脚混入正文的情况，建议先删除明显的页眉页脚行再运行断行合并。</p>
+    <h3>处理后会影响英文法规编号或数值小数点吗？</h3>
+    <p>不会主动破坏规范格式。工具对英文单词、连续字母数字编号、版本号和小数点设置了标点保护规则；若你的文稿包含特殊格式编号，可在「标点」面板单独关闭某条规则并即时预览效果。</p>
+    <p>相关工具：需要把整理好的 ESG 文稿发布到公众号，可继续使用 <a href="/123/tools/wechat/">微信公众号排版</a>；查询披露准则与监管机构出处，可访问 <a href="/123/institutions/">国际机构百科</a>
+          <a href="/123/about/">编制说明</a>。</p>
+  </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>ohESG 123 · 中文一键排版（纯浏览器本地处理，文本不上传服务器）</span>
+      <span>ohESG/123 · 中文一键排版（纯浏览器本地处理，文本不上传服务器）</span>
       <div class="footer-links">
         <a href="/123/#directory">ESG导航</a>
         <a href="/123/#relations-atlas">生态图谱</a>
         <a href="/123/institutions/">国际机构百科</a>
         <a href="/123/tools/typeset/">一键排版</a>
         <a href="/123/tools/wechat/">公众号排版</a>
-        <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">纠错与收录</a>
+        <a href="/123/about/">编制说明与纠错</a>
+        <a href="/123/sitemap.xml">Sitemap</a>
       </div>
     </div>
   </footer>

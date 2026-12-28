@@ -4,11 +4,11 @@
   "name": "SEC Climate Rule",
   "longName": "SEC Climate Disclosure Rule",
   "longNameZh": "美国 SEC 气候披露规则",
-  "status": "active",
-  "archetype": "regulator-policy",
+  "status": "ceased",
+  "archetype": "merged-or-transferred",
   "lastVerified": "2026-12-27",
-  "seoTitle": "SEC Climate Rule（美国 SEC 气候披露规则）是什么？2025 停止抗辩与 2026 拟废止最新进展",
-  "metaDescription": "美国 SEC 气候披露规则于 2024 年 3 月 6 日通过，随即因第八巡回上诉法院诉讼暂缓执行；2025 年 3 月 SEC 停止为规则抗辩，2026 年 5 月 29 日正式提议全面废止该规则。",
+  "seoTitle": "SEC Climate Rule：暂缓、抗辩终止与废止提案",
+  "metaDescription": "SEC Climate Rule 于 2024 年 3 月 6 日通过，原拟要求美股公司披露气候风险与范围一二排放；该规则自 2024 年 4 月暂缓后从未生效，2026 年 5 月 29 日已被 SEC 正式提议废止。",
   "tldr": "美国 SEC 气候披露规则于 2024 年 3 月 6 日通过，原拟要求美股上市公司在年报中披露实质性气候风险与范围一、二排放；但该规则自 2024 年 4 月起即被暂缓，2025 年 3 月 SEC 投票停止法庭抗辩，并于 2026 年 5 月 29 日正式提议废止（2026-49）。",
   "wikidataOrSameAs": [
     "https://www.sec.gov/newsroom/press-releases/2026-49-sec-proposes-rescission-climate-related-disclosure-rules"
@@ -161,5 +161,6 @@
       "url": "https://www.sec.gov/newsroom/press-releases/2025-58",
       "type": "official-standard"
     }
-  ]
+  ],
+  "lineageSummary": "SEC 气候披露规则自 2024 年 4 月起被委员会主动暂缓执行，从未生效。SEC 于 2025 年 3 月投票停止在联邦上诉法院为其抗辩，并于 2026 年 5 月 29 日正式提议废止。截至最后核验日该规则仍处拟废止程序中，请以 SEC 官方公报最新公告为准。"
 }

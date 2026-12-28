@@ -3,15 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>微信公众号排版 · ohESG 123</title>
-  <meta name="description" content="Markdown 转微信公众号排版工具：复刻经典衬线/无衬线字体栈，内置素墨、浅绿、湖蓝、山吹黄、墨绿五套配色主题，支持深色预览、外链转脚注与一键复制。纯浏览器本地处理。">
+  <title>微信公众号排版工具：Markdown 转内联样式 | ohESG/123</title>
+  <meta name="description" content="Markdown 转微信公众号纯内联样式 HTML 工具：内置素墨、浅绿、湖蓝、山吹黄、墨绿五套配色主题，支持外链自动转脚注、390px 手机预览，纯本地运行文稿不上传。">
   <link rel="canonical" href="https://ohesg.com/123/tools/wechat/">
   <link rel="icon" href="https://media.ohesg.com/favicon.ico">
-  <meta property="og:title" content="微信公众号排版 · ohESG 123">
-  <meta property="og:description" content="五套配色主题、纯内联样式 HTML、外链转脚注，一键复制到公众号后台，纯浏览器本地处理。">
+  <meta property="og:title" content="微信公众号排版工具：Markdown 转内联样式 | ohESG/123">
+  <meta property="og:description" content="五套配色主题、纯内联样式 HTML、外链转脚注与手机预览，一键复制到公众号后台，纯本地处理。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="ohESG/123">
   <meta property="og:url" content="https://ohesg.com/123/tools/wechat/">
+  <meta property="og:image" content="https://ohesg.com/123/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="微信公众号排版工具：Markdown 转内联样式 | ohESG/123">
+  <meta name="twitter:description" content="五套配色主题、纯内联样式 HTML、外链转脚注与手机预览，一键复制到公众号后台，纯本地处理。">
+  <meta name="twitter:image" content="https://ohesg.com/123/og-default.png">
   <script>
     if (location.hostname === 'ohesg.com') {
       var g = document.createElement('script');
@@ -43,6 +51,17 @@
     }
   </script>
   <link rel="stylesheet" href="style.css?v=e64dbe28">
+
+  <style>
+    .tool-about { max-width: 960px; margin: 28px auto 12px; padding: 28px 24px; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; color: #2b3230; line-height: 1.8; font-size: 14.5px; }
+    .tool-about h2 { font-size: 20px; font-weight: 700; margin: 24px 0 10px; color: #16211c; }
+    .tool-about h2:first-of-type { margin-top: 0; }
+    .tool-about h3 { font-size: 16px; font-weight: 700; margin: 18px 0 6px; color: #1f2d26; }
+    .tool-about p, .tool-about li { color: #37423d; }
+    .tool-about ul, .tool-about ol { padding-left: 22px; margin: 8px 0; }
+    .tool-about a { color: #115e3b; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ohesg.com/#organization", "name": "ohESG", "alternateName": ["ohESG 团队"], "url": "https://ohesg.com/"}, {"@type": "WebPage", "@id": "https://ohesg.com/123/tools/wechat/#webpage", "url": "https://ohesg.com/123/tools/wechat/", "name": "微信公众号排版工具：Markdown 转内联样式 | ohESG/123", "description": "Markdown 转微信公众号纯内联样式 HTML 工具：内置素墨、浅绿、湖蓝、山吹黄、墨绿五套配色主题，支持外链自动转脚注、390px 手机预览，纯本地运行文稿不上传。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://ohesg.com/123/#website"}, "author": {"@id": "https://ohesg.com/#organization"}, "publisher": {"@id": "https://ohesg.com/#organization"}, "about": {"@type": "WebApplication", "name": "微信公众号排版", "applicationCategory": "BrowserApplication", "operatingSystem": "Web"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ESG网址导航与国际机构百科", "item": "https://ohesg.com/123/"}, {"@type": "ListItem", "position": 2, "name": "微信公众号排版", "item": "https://ohesg.com/123/tools/wechat/"}]}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#mdInput">跳至 Markdown 编辑区</a>
@@ -190,26 +209,51 @@
         </article>
       </div>
     </section>
+  
+  <section class="tool-about" aria-labelledby="wechat-guide-title">
+    <h2 id="wechat-guide-title">微信公众号排版：Markdown 一键转内联样式</h2>
+    <p>「微信公众号排版」专为 ESG 行业观察、政策解读与研究报告公众号发布设计。微信公众号后台编辑器会过滤或重写外部 CSS 类样式，直接粘贴普通网页或 Markdown 编辑器内容常出现字体丢失、间距错乱、代码块变形。本工具把 Markdown 直接编译为<strong>纯内联 <code>style</code> 属性</strong>的 HTML，粘贴进公众号后台后样式保持稳定。</p>
+    <h2>排版功能与使用流程</h2>
+    <ol>
+      <li><strong>粘贴或载入文稿：</strong>在左侧编辑区直接输入或粘贴 Markdown，支持标题层级（H1–H4）、加粗与斜体、引用块、有序/无序列表、表格、分割线、代码块与行内代码。首次使用可点击「示例」查看完整效果，草稿会自动保存在浏览器本地，刷新页面不丢失，也可点击「恢复原草稿」回退。</li>
+      <li><strong>选择主题与配色：</strong>内置「素墨、浅绿、湖蓝、山吹黄、墨绿」五套主题，涵盖经典衬线（宋体系）与现代无衬线（黑体系）字体栈。正文行高、段后距、标题层级字号与引用边框均已按中文手机阅读体验调校，点击主题即可实时切换右侧预览。</li>
+      <li><strong>外链自动转脚注：</strong>微信公众号正文通常不允许点击任意外部超链接。开启「外链转脚注」后，工具会把文中的外部参考链接集中整理为文末参考脚注（特别适合列示 EUR-Lex 法规链接、ISSB/GRI 准则链接与官方公告出处），正文保留干净的数字上标引用。</li>
+      <li><strong>手机宽度预览与一键复制：</strong>右侧提供 390px 手机宽度预览与深色外观预览（检查背景色与文字对比度）。确认后点击「复制到公众号」，将渲染后的富文本复制并粘贴到微信公众平台后台正文区域即可。</li>
+    </ol>
+    <h2>ESG 公众号写作的实用建议</h2>
+    <p>发布欧盟 CSRD/ESRS、CBAM、ISSB（IFRS S1/S2）或国内三大交易所《可持续发展报告指引》解读时，建议在文末附上明确的准则版本号、发布日期与官方原文链接（配合「外链转脚注」功能），既提升专业可信度，也避免读者引用过时草案门槛。避免大段连续居中与过度加粗，重点句用引用块突出即可。</p>
+    <h2>数据隐私说明</h2>
+    <p>Markdown 解析、样式内联与本地草稿保存均在浏览器本地完成（草稿仅写入当前浏览器的 localStorage），文稿内容不会上传至 ohESG 服务器。</p>
+    <h2>常见问题</h2>
+    <h3>为什么复制到公众号后部分背景色或深色样式变了？</h3>
+    <p>微信公众号后台在保存或手机夜间模式下会对部分背景色做二次处理。建议正文优先使用默认白底或浅色背景主题（如素墨、浅绿），重要信息通过文字字重与引用左边框强调，少依赖大面积深色底纹。</p>
+    <h3>表格太宽在手机上显示不全怎么办？</h3>
+    <p>公众号正文宽度约 350–390px。建议把对比表控制在 3–4 列以内，过长的多列对照表可拆成两组小表，或改用分点列表呈现。</p>
+    <p>排版前若文稿来自 PDF 或需要统一标点、修复断行，可先用 <a href="/123/tools/typeset/">中文一键排版</a> 清理文本，再回到本工具套入主题。</p>
+  </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <span>ohESG 123 · 微信公众号排版（纯浏览器本地处理，文稿不上传服务器）</span>
+      <span>ohESG/123 · 微信公众号排版（纯浏览器本地处理，文稿不上传服务器）</span>
       <div class="footer-links">
         <a href="/123/#directory">ESG导航</a>
         <a href="/123/#relations-atlas">生态图谱</a>
         <a href="/123/institutions/">国际机构百科</a>
+          <a href="/123/about/">编制说明</a>
         <a href="/123/tools/typeset/">一键排版</a>
         <a href="/123/tools/wechat/">公众号排版</a>
-        <a href="https://ohesg.com/service/" target="_blank" rel="noopener noreferrer">纠错与收录</a>
+        <a href="/123/about/">编制说明与纠错</a>
+        <a href="/123/sitemap.xml">Sitemap</a>
       </div>
     </div>
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="themes.js?v=c4e04758"></script>
-  <script src="markdown.js?v=8e4f7e70"></script>
+  <script defer src="themes.js?v=c4e04758"></script>
+  <script defer src="markdown.js?v=8e4f7e70"></script>
   <script src="app.js?v=4b803bbd"></script>
 </body>
 </html>

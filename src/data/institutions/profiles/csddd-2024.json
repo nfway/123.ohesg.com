@@ -6,9 +6,9 @@
   "longNameZh": "企业可持续尽职调查指令",
   "status": "active",
   "archetype": "regulator-policy",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "CSDDD（企业可持续尽职调查指令）2026 Omnibus 修订后门槛与罚款规则",
-  "metaDescription": "欧盟 CSDDD（企业可持续尽职调查指令）原于 2024 年生效，经 2026 年 3 月 Omnibus I（EU 2026/470）修订后，门槛上调至欧盟企业 ≥5,000 人且全球营收 >15 亿欧元、非欧盟企业在欧营收 >15 亿欧元，转置期延至 2028 年 7 月、2029 年 7 月起合规。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CSDDD 尽职调查指令：修订门槛与合规时间表",
+  "metaDescription": "CSDDD 是欧盟企业可持续尽职调查指令，原 2024 年生效，经 2026 年 3 月 Omnibus I 修订后门槛升至欧盟企业 5,000 人且营收超 15 亿欧元，2028 年 7 月转化、2029 年 7 月合规，罚款上限 3%。",
   "tldr": "CSDDD（企业可持续尽职调查指令）是欧盟强制性供应链人权与环境尽责立法。经 2026 年 3 月生效的 Omnibus I（EU 2026/470）简化后，门槛上调至全球/在欧净营收超 15 亿欧元，合规延至 2029 年 7 月，最高罚款为全球净营收的 3%。",
   "wikidataOrSameAs": [
     "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
@@ -30,14 +30,14 @@
   "coreStandards": [
     {
       "name": "欧盟 CSDDD 经 Omnibus I 修订后的现行指令（Directive (EU) 2024/1760 as amended by (EU) 2026/470）",
-      "version": "原指令 2024-07 生效；Omnibus I 修订版 2026-03-18 生效；成员国须于 2028-07-26 前转化，企业 2029-07 起合规",
+      "version": "原指令 2024-07 生效；Omnibus I 修订 (EU) 2026/470 于 2026-03-18 生效；第 1–3 条转化期限 2027-03-19、第 4 条 2028-07-26",
       "scope": "要求达标超大型企业对自身、子公司及活动链（Chain of Activities）中的重大人权与环境不利影响履行基于风险的尽职调查。2026 修订将门槛提高至欧盟企业 ≥5,000 人且全球净营收 >15 亿欧元（非欧盟企业在欧净营收 >15 亿欧元），删去强制气候转型计划实施义务与欧盟统一民事责任条款，罚款上限设为全球净营收 3%。",
       "mandatory": "欧盟法定强制指令；各成员国指定监管机构执法，非欧盟达标企业须在欧盟指定授权代表",
-      "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
+      "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng"
     },
     {
-      "name": "欧盟委员会 CSDDD 实施指南与自愿示范合同条款（Commission Guidelines & Model Contractual Clauses）",
-      "version": "主要指南预计 2027-07-26 前发布，补充指南预计 2028-07-26 前发布",
+      "name": "欧盟委员会 CSDDD 实施指南与示范合同条款（制定进度跟踪）",
+      "version": "尚未发布最终文本：主要指南法定节点 2027-07-26，补充指南法定节点 2028-07-26",
       "scope": "为企业开展两步式风险识别评估（Scoping Exercise + In-Depth Assessment）、向 5,000 人以下商业伙伴设定信息索取上限、制定预防/纠正行动计划及在采购合同中嵌入负责任采购示范条款提供官方实操依据。",
       "mandatory": "官方合规指引工具，直接决定欧盟大买家对上游中国供应商的合同条款模板",
       "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
@@ -151,14 +151,19 @@
   ],
   "sources": [
     {
+      "title": "EUR-Lex 官方公报：Omnibus I 修订指令 Directive (EU) 2026/470 全文",
+      "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng",
+      "type": "official-notice"
+    },
+    {
       "title": "欧盟委员会官方主页：企业可持续尽职调查指令（CSDDD）最新规则与门槛",
       "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
       "type": "official-portal"
     },
     {
-      "title": "欧盟委员会官方主页：企业可持续报告指令（CSRD）与 Omnibus I 协同框架",
-      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en",
-      "type": "official-portal"
+      "title": "EUR-Lex 官方公报：CSDDD 原始指令 Directive (EU) 2024/1760 全文",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/1760/oj/eng",
+      "type": "official-notice"
     },
     {
       "title": "EFRAG 官方公告：欧盟委员会通过修订版 ESRS 与自愿性标准（2026-09-22）",

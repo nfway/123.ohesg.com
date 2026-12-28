@@ -15,8 +15,11 @@ export interface InstitutionCategory {
   icon: string;
 }
 
+export type EntityKind = 'organization' | 'standard' | 'regulation';
+
 export interface Institution {
   categoryId: string;
+  entityKind?: EntityKind;
   sourceCategoryId?: string;
   name: string;
   longName?: string;
@@ -38,6 +41,7 @@ export interface Institution {
   cnLink?: string;
   newsInstrument?: string;
   status?: string;
+  statusLabel?: string;
   mergedInto?: string;
   mergedYear?: string;
   addedIn?: string;
@@ -188,6 +192,21 @@ export function getInstitutionBySlug(slug: string): Institution | undefined {
   return institutionBySlug.get(slug);
 }
 
+export function getEntityKind(inst: Institution): EntityKind {
+  return inst.entityKind === 'standard' || inst.entityKind === 'regulation'
+    ? inst.entityKind
+    : 'organization';
+}
+
+export function getEntityKindLabel(kind: EntityKind): string {
+  const labels: Record<EntityKind, string> = {
+    organization: '机构',
+    standard: '标准',
+    regulation: '法规',
+  };
+  return labels[kind];
+}
+
 export function getInstitutionStatusInfo(inst: Institution): {
   cls: string;
   label: string;
@@ -198,7 +217,7 @@ export function getInstitutionStatusInfo(inst: Institution): {
     const year = inst.mergedYear ? `（${inst.mergedYear}）` : '';
     return {
       cls: 'status-badge--merged',
-      label: `已并入 ${target}${year}`,
+      label: inst.statusLabel || `已并入 ${target}${year}`,
       isChanged: true,
     };
   }
@@ -207,13 +226,24 @@ export function getInstitutionStatusInfo(inst: Institution): {
     const year = inst.mergedYear ? `（${inst.mergedYear}）` : '';
     return {
       cls: 'status-badge--transferred',
-      label: `职能已移交${target ? ` ${target}` : ''}${year}`,
+      label: inst.statusLabel || `职能已移交${target ? ` ${target}` : ''}${year}`,
       isChanged: true,
     };
   }
+  if (inst.status === 'ceased') {
+    return {
+      cls: 'status-badge--ceased',
+      label: inst.statusLabel || '已停止独立运作',
+      isChanged: true,
+    };
+  }
+  const activeDefault =
+    inst.entityKind === 'standard' || inst.entityKind === 'regulation'
+      ? '现行有效'
+      : '活跃运作中';
   return {
     cls: 'status-badge--active',
-    label: '活跃运作中',
+    label: inst.statusLabel || activeDefault,
     isChanged: false,
   };
 }
@@ -291,7 +321,7 @@ export interface InstitutionGeoProfile {
   name: string;
   longName: string;
   longNameZh: string;
-  status: 'active' | 'merged-into' | 'task-transferred';
+  status: 'active' | 'merged-into' | 'task-transferred' | 'ceased';
   archetype:
     | 'active-standard-cert'
     | 'merged-or-transferred'

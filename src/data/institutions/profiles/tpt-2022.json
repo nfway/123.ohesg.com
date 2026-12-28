@@ -4,12 +4,12 @@
   "name": "TPT",
   "longName": "Transition Plan Taskforce",
   "longNameZh": "转型计划工作组",
-  "status": "active",
-  "archetype": "regulator-policy",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "TPT（转型计划工作组）是什么？气候转型计划黄金标准与 IFRS 基金会承接解读",
-  "metaDescription": "TPT（Transition Plan Taskforce，转型计划工作组）由英国财政部于 2022 年发起，于 2023 年 10 月发布《TPT 披露框架》与行业指南；2024 年起 IFRS 基金会正式承接其披露资源，用于支撑 IFRS S2 转型计划披露。",
-  "tldr": "TPT（转型计划工作组）是英国财政部于 2022 年发起设立的气候转型计划标准制定机构，2023 年发布的《TPT 披露框架》被公认为全球企业气候转型计划“黄金标准”；2024 年起 IFRS 基金会正式承接其披露材料，直接服务于 ISSB IFRS S2 实施。",
+  "status": "task-transferred",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "TPT 披露框架与工作组收官后的材料归属",
+  "metaDescription": "TPT（英国转型计划工作组）存续期为 2022 年 4 月至 2024 年 10 月，2023 年发布披露框架后已完成短期使命；其 13 份披露材料现由 IFRS 基金会负责，非披露材料由 ITPN 支持。",
+  "tldr": "TPT（转型计划工作组）是英国财政部于 2022 年发起的气候转型计划专项工作组，其《TPT 披露框架》被业界视为转型计划披露的标杆参考；TPT 于 2024 年 10 月完成使命并解散，13 份披露文件移交 IFRS 基金会维护。",
   "wikidataOrSameAs": [
     "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources/"
   ],
@@ -36,14 +36,14 @@
       "version": "2023-10 发布（2024 起由 IFRS 基金会承接维护）",
       "scope": "围绕三大原则（雄心、行动、问责）与五大要素（基础、实施战略、参与战略、指标与目标、治理）构建 19 项细化子要素，为上市公司与金融机构提供可审计、可比对的气候转型计划编写蓝图。",
       "mandatory": "自愿黄金标准（英国 FCA 与 IFRS S2 转型计划指南直接借鉴）",
-      "url": "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources/"
+      "url": "https://www.ifrs.org/content/dam/ifrs/knowledge-hub/resources/tpt/disclosure-framework-oct-2023.pdf"
     },
     {
-      "name": "IFRS 基金会 ISSB 转型计划知识库与行业深度指南",
-      "version": "2024–2026 持续整合",
-      "scope": "涵盖资产管理、银行、食品饮料、金属与采矿、油气、电力公用事业等重点行业深度指南，由 ISSB 纳入可持续知识中心（Knowledge Hub），用于指导企业落实 IFRS S2 中的气候转型计划披露要求。",
-      "mandatory": "IFRS S2 实务配套参考教材",
-      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/"
+      "name": "IFRS 基金会 IFRS S2 转型计划披露指南（承接 TPT 披露成果）",
+      "version": "2025-06-23 发布（基于 TPT 披露材料适配 IFRS S2，不新增准则强制要求）",
+      "mandatory": "自愿黄金标准（英国 FCA 与 IFRS S2 转型计划指南直接借鉴）",
+      "scope": "IFRS 基金会在承接的 13 份 TPT 披露材料基础上编制、并于 2025 年 6 月正式发布的官方应用指南，支持企业按 IFRS S2 第 14(a)(iv) 段披露气候转型计划信息（兼顾减缓与适应）。指南删去了超出 IFRS S2 范围的规范性表述与英国本土政策语境内容。",
+      "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/transition-plan-disclosure-s2.pdf"
     }
   ],
   "chinaRelevance": {
@@ -152,14 +152,20 @@
   ],
   "sources": [
     {
-      "title": "IFRS Sustainability Knowledge Hub：Transition Plan Taskforce (TPT) Resources",
+      "title": "IFRS Sustainability Knowledge Hub：TPT 13 份披露材料官方专页",
       "url": "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources/",
-      "type": "official-standard"
+      "type": "official-directory"
     },
     {
-      "title": "IFRS Foundation：International Sustainability Standards Board (ISSB)",
-      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
-      "type": "official-directory"
+      "title": "IFRS 官方新闻：发布 IFRS S2 转型计划披露指南（2025-06-23，承接 TPT 成果）",
+      "url": "https://www.ifrs.org/news-and-events/news/2025/06/ifrs-publishes-guidance-disclosures-transition-plans/",
+      "type": "official-notice"
+    },
+    {
+      "title": "TPT 披露框架原文 PDF：Disclosure Framework（2023-10 版，IFRS 官方存档）",
+      "url": "https://www.ifrs.org/content/dam/ifrs/knowledge-hub/resources/tpt/disclosure-framework-oct-2023.pdf",
+      "type": "official-report"
     }
-  ]
+  ],
+  "lineageSummary": "TPT 于 2022 年 4 月至 2024 年 10 月运行并完成英国政府授予的短期使命。其披露相关材料（13 份披露文件）已移交 IFRS 基金会负责维护，直接支持 ISSB IFRS S2 下的转型计划披露；非披露类的实施与能力建设材料则由国际转型计划网络（ITPN）提供支持。"
 }

@@ -7,8 +7,8 @@
   "status": "merged-into",
   "archetype": "merged-or-transferred",
   "lastVerified": "2026-12-28",
-  "seoTitle": "Truvalue Labs（Truvalue 实时 ESG 数据）是什么？FactSet 承接解读",
-  "metaDescription": "解析 Truvalue Labs 被 FactSet 收购后的演进：原基于 SASB 26 议题的实时舆情评分（Insight、Pulse、Momentum）已整合进 FactSet ESG 体系，覆盖 35 万余家企业，原 Truvalue API 端点已于 2026 年 9 月进入弃用状态。",
+  "seoTitle": "Truvalue Labs 并入 FactSet 与旧接口弃用",
+  "metaDescription": "Truvalue Labs 成立于 2013 年，2020 年被 FactSet 收购后并入 FactSet ESG 体系；舆情算法覆盖超 35 万家企业，旧版 /truvalue/* 接口已于 2026 年 9 月 30 日起弃用。",
   "tldr": "Truvalue Labs 创立于 2013 年，2020 年 10 月被 FactSet 宣布收购并于年内完成交割，原独立品牌已整合入 FactSet ESG 数据体系。其机器学习舆情分析现覆盖 35 万余家企业、24 万余信源（37 种语言）；旧版 /truvalue/* API 端点已于 2026 年 9 月 30 日起弃用。",
   "wikidataOrSameAs": [
     "https://www.factset.com/solutions/sustainable-investment"

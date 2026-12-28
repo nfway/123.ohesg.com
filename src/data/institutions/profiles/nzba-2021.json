@@ -4,11 +4,11 @@
   "name": "NZBA",
   "longName": "Net-Zero Banking Alliance",
   "longNameZh": "净零银行联盟",
-  "status": "active",
-  "archetype": "assurance-alliance",
+  "status": "ceased",
+  "archetype": "merged-or-transferred",
   "lastVerified": "2026-12-27",
-  "seoTitle": "NZBA（净零银行联盟）是什么？2025 年停止联盟运作始末与转型框架解读",
-  "metaDescription": "NZBA（Net-Zero Banking Alliance，净零银行联盟）由 UNEP FI 于 2021 年召集成立，巅峰期覆盖约 74 万亿美元银行资产；2025 年 10 月成员投票决定停止会员制联盟运作并转为独立指导框架。",
+  "seoTitle": "NZBA 停止会员制运作与指南去向",
+  "metaDescription": "NZBA（净零银行联盟）已于 2025 年 10 月经成员投票停止会员制运作，不再招募成员；该联盟 2021 年由 UNEP FI 发起，曾覆盖约 74 万亿美元银行资产，指南转为 UNEP FI 托管的参考框架。",
   "tldr": "NZBA（净零银行联盟）于 2021 年由 UNEP FI 发起，曾聚集全球约 74 万亿美元银行资产推动投融资组合 2050 净零；2025 年 10 月，因多家欧美大型银行退出，成员投票决定停止会员制联盟运作，既有指南转为独立参考框架留存。",
   "wikidataOrSameAs": [
     "https://www.unepfi.org/net-zero-banking/"
@@ -161,5 +161,6 @@
       "url": "https://nazca.unfccc.int/CCI/d9dad694-6b70-f111-ab0c-002248a26bcb",
       "type": "official-directory"
     }
-  ]
+  ],
+  "lineageSummary": "2025 年 10 月，NZBA 经成员投票决定停止会员制联盟运作，不再作为活跃联盟运行。其编制的银行业气候目标设定指南等技术文件已转为公开参考框架留存，并可在 UNEP FI 相关资源页查阅，继续作为银行投融资排放核算与转型规划的参考资料。"
 }
