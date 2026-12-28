@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "pcaf-2015",
+  "name": "PCAF",
+  "longName": "Partnership for Carbon Accounting Financials",
+  "longNameZh": "金融业碳核算伙伴关系",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "PCAF（金融业碳核算伙伴关系）是什么？投融资排放 Part A/B/C 与数据质量评分",
+  "metaDescription": "PCAF（金融业碳核算伙伴关系）成立于 2015 年，制定《金融业全球温室气体核算和报告标准》，分 Part A 投融资排放、Part B 承销促成排放、Part C 承保关联排放，并被 IFRS S2 直接引用。",
+  "tldr": "PCAF（金融业碳核算伙伴关系）是基于 GHG Protocol 制定的全球金融业碳核算事实标准，涵盖 Part A 投融资排放、Part B 承销促成排放与 Part C 承保关联排放，以 1–5 级数据质量评分著称，已被 IFRS S2 直接引用。",
+  "wikidataOrSameAs": [
+    "https://carbonaccountingfinancials.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "资产组合投融资排放（Financed Emissions，GHG Protocol Scope 3 Cat 15）归因核算",
+      "债券与股票承销促成排放（Facilitated Emissions）分摊计量",
+      "商业保险与车险承保关联排放（Insurance-Associated Emissions）核算"
+    ],
+    "s": [
+      "主权债与住房按揭碳核算中对民生公平与能源可及性的口径考量",
+      "通过透明碳数据引导金融资源向实体绿色转型倾斜",
+      "降低中小企业因碳数据缺失被金融排斥的估算工具设计"
+    ],
+    "g": [
+      "1–5 级数据质量评分（Data Quality Score）披露与逐年改善治理",
+      "金融机构表内外敞口碳核算边界与归因因子（Attribution Factor）审计留痕",
+      "与 ISSB IFRS S2 及欧盟 ESRS 气候披露准则的底层数据衔接"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "PCAF 金融业全球温室气体核算和报告标准 Part A（投融资排放）",
+      "version": "Part A 第二版及后续增补（2026 现行）",
+      "scope": "覆盖上市股权与企业债、商业贷款与非上市股权、项目融资、商业地产、住房按揭、汽车贷款及主权债七大资产类别，定义归因因子与 1–5 级数据质量评分规则。",
+      "mandatory": "自愿采用（被 IFRS S2 指南引用为首选方法）",
+      "url": "https://carbonaccountingfinancials.com/standard"
+    },
+    {
+      "name": "PCAF Part B（促成排放）与 Part C（承保关联排放）标准",
+      "version": "2022–2025 现行版",
+      "scope": "Part B 规范投行在股票与债券承销等资本市场业务中促成排放的权重系数（33% 权重）核算；Part C 规范财险与再保险机构商业险及个人车险组合的关联排放计量。",
+      "mandatory": "自愿采用（投行与险企气候披露参考基准）",
+      "url": "https://carbonaccountingfinancials.com/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中资大型商业银行、头部券商、险资与公募基金在推进 IFRS S2 气候披露和人民银行金融机构环境信息披露时，普遍以 PCAF 作为投融资碳核算的国际通用底层方法。",
+    "points": [
+      {
+        "title": "IFRS S2 强制披露 Scope 3 类别 15 的首选方法学",
+        "detail": "ISSB IFRS S2 行业实施指南直接引用 PCAF 标准作为资产管理、商业银行和保险公司核算投融资排放的推荐方法，在港股上市的中资金融股必须熟练掌握。"
+      },
+      {
+        "title": "1–5 级数据质量评分破解中小企业缺数据难题",
+        "detail": "PCAF 允许金融机构在初期使用基于行业营收或投入产出模型（EEIO）的 4–5 级估算数据起步，而不必等所有贷款客户都完成碳盘查，随后再逐年向 1–2 级实测数据迭代。"
+      },
+      {
+        "title": "本土排放因子库适配是落地关键",
+        "detail": "PCAF 全球数据库以欧美排放因子为主，中资金融机构实操时通常需结合中国生态环境部电网因子、本土行业碳强度与客户年报实测值进行本地化校准。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "金融机构按 PCAF 标准核算并披露组合碳排放的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "盘点资产组合并匹配 PCAF 资产类别",
+        "detail": "梳理截至报告期末的表内贷款、股权、债券投资及表外承销/承保敞口，逐笔归类至 Part A/B/C 对应的标准资产类别并明确覆盖率。"
+      },
+      {
+        "step": 2,
+        "name": "收集借款人/被投企业财务与排放数据",
+        "detail": "计算每笔敞口的归因因子（如贷款余额除以企业含现金企业价值 EVIC 或总资产），并按优先顺序采集经核查实测排放、自报排放或行业经济估算值。"
+      },
+      {
+        "step": 3,
+        "name": "汇总组合绝对排放、碳强度与数据质量分",
+        "detail": "计算加权归因排放总量、每百万元投融资碳排放强度，以及按敞口加权的 1–5 级平均数据质量分（1 级最高、5 级最低）。"
+      },
+      {
+        "step": 4,
+        "name": "按 IFRS S2/本地监管要求披露并制定提质计划",
+        "detail": "公开资产覆盖比例、方法学假设、排除项与数据质量分，同时制定针对高碳大额客户的碳数据采集计划，逐年降低数据质量分数值。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "PCAF 与相关碳核算及可持续金融框架对比",
+    "columns": [
+      "标准/框架",
+      "定位",
+      "核算对象",
+      "是否获 GHG Protocol 认证",
+      "与 IFRS S2 的关系"
+    ],
+    "rows": [
+      [
+        "PCAF",
+        "金融业碳核算底层方法学",
+        "银行贷款、股债投资、承销与保险组合",
+        "是（Built on GHG Protocol）",
+        "被 IFRS S2 行业指南直接引用"
+      ],
+      [
+        "GHG Protocol",
+        "跨行业企业碳核算总纲",
+        "实体企业范围一、二及 15 类范围三",
+        "母体标准",
+        "IFRS S2 明确指定的企业碳核算基准"
+      ],
+      [
+        "UNEP FI（PRB）",
+        "负责任银行原则与影响管理",
+        "银行整体业务对气候与社会的正负影响",
+        "否（原则性框架）",
+        "与披露准则互补，常调用 PCAF 数据"
+      ],
+      [
+        "TPT（现由 IFRS 承接）",
+        "气候转型计划披露框架",
+        "实体与金融机构的脱碳战略与实施路线",
+        "否（战略披露框架）",
+        "2024 年起由 IFRS 基金会直接承接"
+      ]
+    ],
+    "takeaway": "PCAF 不是“道德倡议”，而是金融业的“碳会计准则”；无论银行是否加入净零联盟，只要需要按 IFRS S2 或监管要求披露投融资排放，都绕不开 PCAF。"
+  },
+  "faqs": [
+    {
+      "q": "PCAF 的数据质量评分（1–5 分）是 1 分更好还是 5 分更好？",
+      "a": "1 分最好，5 分最低。1 级代表采用经第三方核查的客户实测碳排放数据；2 级为未经核查的客户自报排放；3 级基于客户物理产量/能耗推算；4–5 级则是仅凭客户营收或资产规模套用行业平均因子估算。"
+    },
+    {
+      "q": "什么是 PCAF 中的“归因因子（Attribution Factor）”？",
+      "a": "归因因子决定了金融机构应认领客户多少比例的碳排放。对上市公司而言，通常等于“金融机构持有的股权与债权余额 ÷ 被投企业含现金企业价值（EVIC）”；对非上市企业则通常除以总股本与总负债之和。"
+    },
+    {
+      "q": "PCAF Part B 承销促成排放为什么要乘以 33% 的权重？",
+      "a": "因为投行在股票或债券承销中扮演的是短期资金撮合角色，而非长期持有风险的出资方。为避免与最终买入该债券或股票的投资者（Part A）产生严重重复计算，PCAF Part B 规定对承销促成排放统一适用 33% 的权重系数。"
+    }
+  ],
+  "relatedSlugs": [
+    "ghg-protocol-93",
+    "unep-fi-75",
+    "nzba-2021",
+    "gfanz-2021",
+    "un-pri-36",
+    "tpt-2022"
+  ],
+  "sources": [
+    {
+      "title": "PCAF 全球温室气体核算和报告标准官方主页",
+      "url": "https://carbonaccountingfinancials.com/standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "PCAF 官方网站",
+      "url": "https://carbonaccountingfinancials.com/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "kpmg-30",
+  "name": "KPMG",
+  "longName": "KPMG",
+  "longNameZh": "毕马威",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "KPMG（毕马威）是什么？ESG 鉴证服务、ISSA 5000 过渡与成熟度基准",
+  "metaDescription": "KPMG（毕马威）是全球四大会计师事务所之一，提供基于 ISSA 5000 与 ISAE 3000 的 ESG 报告有限/合理鉴证、CSRD 与 ISSB 鉴证就绪评估，以及全球可持续发展鉴证成熟度基准研究。",
+  "tldr": "KPMG（毕马威）是全球四大会计师事务所之一，核心可持续业务聚焦 ISSA 5000 与 ISAE 3000 独立鉴证、CSRD/ISSB 鉴证就绪诊断及内部控制搭建，其 2025 年全球鉴证成熟度调研覆盖 1,320 家大型企业。",
+  "wikidataOrSameAs": [
+    "https://kpmg.com/xx/en/what-we-do/services/sustainability/assurance.html"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体范围一至三数据鉴证与减排路径核查",
+      "EU CSRD/ESRS 与 ISSB IFRS S2 气候信息披露审计就绪评估",
+      "绿色债券发行前及存续期资金投向独立鉴证"
+    ],
+    "s": [
+      "员工多元化、职业安全及供应链社会指标鉴证",
+      "人权尽职调查流程与内控有效性测试",
+      "企业社会影响指标数据溯源体系建设"
+    ],
+    "g": [
+      "可持续报告内部控制（ICSR）与审计委员会治理架构设计",
+      "ISSA 5000 鉴证准则全面落地与风险评估",
+      "财务报表与可持续披露一致性核对"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ISSA 5000 可持续鉴证通用要求（毕马威实务落地体系）",
+      "version": "2026-12-15 起正式生效",
+      "scope": "国际审计与鉴证准则理事会（IAASB）发布的新一代可持续鉴证 overarching 准则，包含 212 项要求（超过 ISAE 3000 的两倍），自 2026 年 12 月 15 日或之后开始的报告期生效并取代 ISAE 3410。",
+      "mandatory": "自愿或法定鉴证适用（2026-12-15 起生效）",
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/cn/pdf/en/2025/05/enhanced-sustainability-assurance.pdf.coredownload.inline.pdf"
+    },
+    {
+      "name": "KPMG 可持续发展鉴证与就绪服务（Sustainability Assurance）",
+      "version": "2025–2026 现行方法学",
+      "scope": "覆盖鉴证前诊断（Assurance Readiness）、有限鉴证（Limited Assurance）与合理鉴证（Reasonable Assurance），衔接财务审计标准与 ESG 数据治理，并配套全球 1,320 家企业成熟度对标指数。",
+      "mandatory": "自愿委托（在欧盟 CSRD 等辖区配套法定鉴证）",
+      "url": "https://kpmg.com/xx/en/what-we-do/services/sustainability/assurance.html"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "毕马威中国深度参与财政部可持续披露准则配套研究及三大交易所 ESG 报告鉴证实务，是 A+H 股、央国企和出海制造企业最常用的鉴证机构之一。",
+    "points": [
+      {
+        "title": "承接 2026 年底 ISSA 5000 切换窗口",
+        "detail": "ISSA 5000 已于 2026 年 12 月 15 日起正式生效，毕马威面向中国企业发布专门的鉴证升级指南，协助企业将原先仅针对碳数据的 ISAE 3410 鉴证平稳过渡至覆盖全口径 ESG 指标的 ISSA 5000。"
+      },
+      {
+        "title": "财务审计与 ESG 鉴证协同降本",
+        "detail": "对于同时面临港交所气候披露新规、沪深北交易所可持续发展报告指引及欧盟 CSRD 的企业，毕马威强调以“可持续报告内部控制（ICSR）”打通财务与非财务底稿，减少重复取数。"
+      },
+      {
+        "title": "行业对标与董事会治理辅导",
+        "detail": "依托 KPMG Sustainability Assurance Maturity Index（覆盖 1,320 家全球企业），可帮助中国企业管理层和审计委员会直观定位自身在数据治理与鉴证准备度上的全球分位。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "聘请毕马威开展 ESG 报告独立鉴证的标准流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定鉴证范围、准则与保证等级",
+        "detail": "结合监管要求与投资者诉求，明确本报告期纳入鉴证的 KPI 清单（如范围一至三碳排放、能耗、安全工伤率等），选定有限鉴证或合理鉴证以及 ISSA 5000/ISAE 3000 适用基准。"
+      },
+      {
+        "step": 2,
+        "name": "开展鉴证就绪评估与内控差距诊断",
+        "detail": "在正式鉴证前 3–6 个月，由团队梳理数据口径定义、台账留痕、审批流及合并报表边界，提前暴露估算假设缺失或口径漂移问题。"
+      },
+      {
+        "step": 3,
+        "name": "执行底稿抽样、穿行测试与现场核查",
+        "detail": "鉴证团队对关键工厂、子公司及总部汇总表开展数据溯源、计算复核、管理层访谈及异常波动分析，并形成调整建议清单。"
+      },
+      {
+        "step": 4,
+        "name": "出具独立鉴证报告并随年报公开",
+        "detail": "在管理层完成重大差异修正并签署声明书后，签发独立第三方鉴证报告，嵌入企业年度可持续发展报告或 ESG 专章对外发布。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "毕马威与其他主流 ESG 鉴证机构对比",
+    "columns": [
+      "机构",
+      "机构类型",
+      "核心鉴证准则",
+      "突出优势",
+      "典型适用场景"
+    ],
+    "rows": [
+      [
+        "KPMG（毕马威）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000",
+        "鉴证成熟度基准数据扎实，ICSR 与财务审计协同强",
+        "A+H 股、跨国集团 CSRD/ISSB 合规鉴证"
+      ],
+      [
+        "Deloitte（德勤）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000",
+        "气候风险建模与数字化 ESG 报告系统集成能力强",
+        "大型集团 ESG 数字化与鉴证一体化改造"
+      ],
+      [
+        "EY（安永）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000 / AA1000",
+        "全球 CCaSS 团队规模大，绿债与转型金融鉴证丰富",
+        "境外发债、跨国并购尽调与多地监管披露"
+      ],
+      [
+        "LRQA / Bureau Veritas",
+        "国际 TIC 检验认证机构",
+        "ISO 14064-3 / AA1000 / 行业审核",
+        "工厂现场核查与供应链审核网络密、碳核查成本灵活",
+        "制造业工厂碳盘查、产品碳足迹与供应链审核"
+      ]
+    ],
+    "takeaway": "涉及上市监管强制披露、财务报表勾稽或 ISSA 5000 全口径报告鉴证时，毕马威等“四大”在资本市场认可度上占优；若侧重单一工厂碳核查或供应链现场验厂，则可配合 TIC 机构分工。"
+  },
+  "faqs": [
+    {
+      "q": "ISSA 5000 生效后，企业以前用的 ISAE 3000 和 ISAE 3410 还能用吗？",
+      "a": "ISSA 5000 自 2026 年 12 月 15 日或之后开始的报告期正式生效。生效后，专门针对温室气体声明的 ISAE 3410 将被正式废止，由 ISSA 5000 全面承接；ISAE 3000 则继续保留，主要用于非可持续类其他鉴证业务。"
+    },
+    {
+      "q": "毕马威作为公司财务审计师，还能同时做 ESG 鉴证吗？",
+      "a": "通常可以，且许多监管辖区允许法定审计师在满足独立性规范（如 IESBA 国际可持续鉴证道德准则 IESSA）前提下提供可持续鉴证；但同一事务所不能既帮企业从零编制 ESG 数据，又对其独立鉴证，以免触发自我评价冲突。"
+    },
+    {
+      "q": "首次引入毕马威做 ESG 鉴证，建议选有限鉴证还是合理鉴证？",
+      "a": "绝大多数首次开展 ESG 鉴证的企业会从“有限鉴证（Limited Assurance）”起步，先覆盖范围一、范围二碳排放及核心能耗/安全指标，待内部控制（ICSR）和数据自动化成熟后，再按欧盟 CSRD 或交易所要求逐步升级为合理鉴证。"
+    }
+  ],
+  "relatedSlugs": [
+    "deloitte-65",
+    "ey-32",
+    "pwc-31",
+    "lrqa-69",
+    "bureau-veritas-68",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "KPMG Global：Sustainability Assurance 服务主页",
+      "url": "https://kpmg.com/xx/en/what-we-do/services/sustainability/assurance.html",
+      "type": "official-directory"
+    },
+    {
+      "title": "KPMG China：Enhanced Sustainability Assurance（ISSA 5000 专题报告）",
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/cn/pdf/en/2025/05/enhanced-sustainability-assurance.pdf.coredownload.inline.pdf",
+      "type": "official-standard"
+    }
+  ]
+}

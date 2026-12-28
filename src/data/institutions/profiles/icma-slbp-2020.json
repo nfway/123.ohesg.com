@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "slug": "icma-slbp-2020",
+  "name": "ICMA SLBP",
+  "longName": "Sustainability-Linked Bond Principles",
+  "longNameZh": "可持续发展挂钩债券原则",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ICMA SLBP（可持续发展挂钩债券原则）是什么？五大核心组件与利率跳升机制",
+  "metaDescription": "可持续发展挂钩债券原则（ICMA SLBP）于 2020 年推出、2024 年 6 月更新，是全球 SLB 发行通用基准，通过 KPI 选取、SPT 校准、票息调整、年度报告与第三方核验五大组件规范一般用途可持续融资。",
+  "tldr": "可持续发展挂钩债券原则（SLBP）由国际资本市场协会（ICMA）于 2020 年 6 月发布、2024 年 6 月更新修订。与限定专款专用的绿债不同，SLB 资金可用于一般企业用途，但债券票息等条款直接与发行人未来是否达成预设可持续发展绩效目标（SPT）挂钩。",
+  "wikidataOrSameAs": [
+    "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/sustainability-linked-bond-principles-slbp/"
+  ],
+  "esgTopics": {
+    "e": [
+      "碳排放强度、绝对减排量、可再生能源占比等核心气候 KPI",
+      "水耗、再生材料比例及行业转型关键绩效指标"
+    ],
+    "s": [
+      "员工安全、普惠金融、多元化与供应链可持续采购等社会 KPI",
+      "高排放行业转型计划与社会指标结合"
+    ],
+    "g": [
+      "SLBP 五大核心组件（KPI 选取、SPT 校准、债券特性、报告、独立核验）",
+      "至少近 3 年经外部核验的历史基线数据要求",
+      "未达标触发票息跳升（Step-up）或赎回溢价的金融约束机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Sustainability-Linked Bond Principles (SLBP)",
+      "version": "2024-06 修订版（初版 2020-06 发布）",
+      "scope": "确立 SLB 五大核心组件：核心且具战略实质性的 KPI 选取、超越“照常经营（BAU）”的可持续发展绩效目标（SPT）校准、债券财务/结构特性调整（如票息跳升）、年度存续期绩效报告以及由合格独立第三方执行的 SPT 达标核验。",
+      "mandatory": "全球 SLB 市场通用自律准则，2024 版进一步细化了 KPI 选取与主权发行人适用条款",
+      "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2024-updates/Sustainability-Linked-Bond-Principles-June-2024.pdf"
+    },
+    {
+      "name": "ICMA Illustrative KPIs Registry（参考 KPI 指标库）",
+      "version": "持续更新（覆盖主要行业与主权发行人）",
+      "scope": "提供按行业分类的核心与辅助 KPI 参考清单，帮助发行人挑选具备行业可比性、可量化且受国际投资人认可的挂钩指标。",
+      "mandatory": "SLBP 配套参考工具，常用于发行前第二意见（SPO）雄心评估对照",
+      "url": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/sustainability-linked-bond-principles-slbp/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国银行间市场交易商协会（NAFMII）与沪深交易所的“可持续发展挂钩债券（SLB）”规则在框架上高度借鉴 ICMA SLBP；中资能源、制造、消费与地产企业在境内及香港离岸市场均广泛发行 SLB。",
+    "points": [
+      {
+        "title": "解决无足额纯绿项目池企业的 ESG 融资难题",
+        "detail": "对于商业模式难以归集大额单一绿色资产池的综合集团、零售消费、化工和物流企业，SLB 允许募集资金用于补充流动资金或置换存量债务，同时借由可核验的减排或绿电 KPI 向资本市场传递转型承诺。"
+      },
+      {
+        "title": "国际买方对“伪雄心（Low Ambition）”审查趋严",
+        "detail": "近年来欧美债市对 SLB 设定过易达标目标或过晚触发利率跳升的批评增多。中资发行人赴港发离岸 SLB 时，建议提供近 3 年经第三方核验的 KPI 历史基线，并将 SPT 对齐 SBTi 或行业 1.5°C 路径以获得高质量 SPO。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "按 ICMA SLBP 发行可持续发展挂钩债券 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "筛选具战略实质性的 KPI 并核实 3 年基线",
+        "detail": "对照 ICMA KPI 指标库选取 1–3 个与主营业务高度相关、覆盖核心排放或社会议题的指标，并尽可能准备近 3 年经外部核验的历史数据。"
+      },
+      {
+        "step": 2,
+        "name": "校准超越 BAU 的 SPT 并设定金融挂钩条款",
+        "detail": "对照同行基准或科学路径设定阶段性目标（SPT），在募集说明书中明确目标观察日、未达标时的票息跳升幅度（通常 25bp 等）及重算触发条件。"
+      },
+      {
+        "step": 3,
+        "name": "编制 SLB 框架并获取发行前第二意见（SPO）",
+        "detail": "委托独立第三方评估 KPI 实质性与 SPT 雄心水平，随发行文件公开第二意见报告。"
+      },
+      {
+        "step": 4,
+        "name": "存续期年度披露与目标观察日强制核验",
+        "detail": "每年公开 KPI 进展，并在目标观察日由独立第三方出具核验鉴证报告，确认是否触发票息调整。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ICMA SLBP 与 ICMA GBP、ICMA CTB 对比",
+    "columns": [
+      "原则 / 指引",
+      "募集资金用途",
+      "激励约束机制",
+      "核验重点"
+    ],
+    "rows": [
+      [
+        "ICMA SLBP",
+        "一般企业用途，不限特定项目",
+        "目标未达标触发票息跳升或溢价赎回",
+        "发行人整体 KPI/SPT 达标鉴证"
+      ],
+      [
+        "ICMA GBP",
+        "专款专用于合资格绿色项目",
+        "无票息惩罚，靠专户管理与声誉约束",
+        "资金分配与项目环境效益"
+      ],
+      [
+        "ICMA CTB（2025）",
+        "专款专用于难减排行业转型项目",
+        "专户管理 + 防高碳锁定红线",
+        "转型项目合规性与资金追踪"
+      ]
+    ],
+    "takeaway": "资金要用于日常经营或再融资、没有特定绿色项目池时选 SLBP；有明确绿色或转型技改资产池则优先考虑 GBP 或 CTB。"
+  },
+  "faqs": [
+    {
+      "q": "SLB 和绿色债券最本质的区别是什么？",
+      "a": "绿色债券（GBP）管的是“钱花到哪里去”（专款专用）；SLB（SLBP）不管钱具体花在哪个项目，而是管“发行人整体在未来某个日期有没有达成承诺的 ESG 目标”，达不到就要多付利息。"
+    },
+    {
+      "q": "ICMA SLBP 2024 年 6 月版主要更新了什么？",
+      "a": "2024 年 6 月版重点细化了 KPI 选取指南、强化与企业整体转型战略的关联、明确鼓励披露近 3 年经外部核验的 KPI 历史基线，并补充了主权发行人适用细则。"
+    },
+    {
+      "q": "如果发行人在存续期内发生重大并购，KPI 基线能调整吗？",
+      "a": "可以，但必须在发行前的 SLB 框架与债券条款中事先写明触发基线或目标重算的客观条件（如重大并购、剥离或核算方法重大变更），并经外部核验机构复核披露。"
+    }
+  ],
+  "relatedSlugs": [
+    "icma-ctb-2025",
+    "cbs-v43-2025",
+    "eu-gbs-2024",
+    "hkqaa-1989",
+    "sustainalytics-12"
+  ],
+  "sources": [
+    {
+      "title": "ICMA Sustainability-Linked Bond Principles (June 2024, 官方 PDF)",
+      "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2024-updates/Sustainability-Linked-Bond-Principles-June-2024.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "ICMA SLBP 官方专题页",
+      "url": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/sustainability-linked-bond-principles-slbp/",
+      "type": "official-directory"
+    }
+  ]
+}

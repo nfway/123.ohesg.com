@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "sbti-flag-2022",
+  "name": "SBTi FLAG",
+  "longName": "SBTi Forest, Land and Agriculture Guidance",
+  "longNameZh": "SBTi 林业、土地与农业指南",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "SBTi FLAG（SBTi 林业、土地与农业指南）是什么？V1.2 更新、20% 门槛与零毁林要求",
+  "metaDescription": "SBTi FLAG（SBTi 林业、土地与农业指南）于 2022 年发布、2026 年 3 月更新至 V1.2，覆盖占全球 22% 排放的土地利用与农业领域，规定 FLAG 排放超 20% 的企业须单设目标并承诺 2030 年前零毁林。",
+  "tldr": "SBTi FLAG（SBTi 林业、土地与农业指南）是全球首个面向林业、土地利用与农业（占全球碳排放 22%）的科学碳目标核算与减排标准，2026 年 3 月已发布 V1.2 版，要求涉农重点行业及 FLAG 排放占比超 20% 的企业单设 FLAG 目标并做出零毁林承诺。",
+  "wikidataOrSameAs": [
+    "https://sciencebasedtargets.org/sectors/forest-land-and-agriculture"
+  ],
+  "esgTopics": {
+    "e": [
+      "土地利用变化（LUC）排放与毁林零容忍硬性红线（最晚 2030-12-31）",
+      "农业生产过程甲烷、氧化亚氮等非能源温室气体减排",
+      "土壤固碳、森林恢复与农林复合系统生物源碳移除（Removals）核算"
+    ],
+    "s": [
+      "上游小农生计转型与气候韧性农业技术支持",
+      "原住民与林区社区土地权属保护",
+      "食品与农产品供应链可追溯与公平采购"
+    ],
+    "g": [
+      "FLAG 排放与能源/工业排放（Non-FLAG）分开核算与分别设标治理",
+      "衔接 GHG Protocol 土地部门与碳移除标准（2027-01-01 生效）",
+      "跨国食品零售买家对上游供应商 FLAG 减排验证要求"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SBTi FLAG 科学碳目标设定指南（Forest, Land and Agriculture Guidance）",
+      "version": "V1.2（2026-03 发布；V1 于 2022-09 发布）",
+      "scope": "强制适用于林业与造纸、食品生产、食品与主食零售、烟草及农业加工企业，以及任意行业中 FLAG 排放超过范围一至三总量 20% 的企业；要求覆盖至少 95% FLAG 范围一排放与 67% FLAG 范围三排放，并在提交后 2 年内（最迟 2030-12-31）兑现零毁林承诺。",
+      "mandatory": "自愿参与 SBTi，但落入适用门槛的企业必须单设 FLAG 目标",
+      "url": "https://sciencebasedtargets.org/sectors/forest-land-and-agriculture"
+    },
+    {
+      "name": "SBTi FLAG 技术手册与 11 类大宗农产品路径工具",
+      "version": "V1.2 配套 PDF 与计算工具",
+      "scope": "提供全行业通用 FLAG 减排路径（约 3.03%/年）以及牛肉、乳制品、棕榈油、大豆、木材与木纤维、禽肉、猪肉、水稻、皮革等 11 类高排放农林大宗商品的精细化强度路径，并与 GHG Protocol 土地部门与移除标准对接。",
+      "mandatory": "SBTi FLAG 目标验证必备技术规范",
+      "url": "https://files.sciencebasedtargets.org/production/files/SBTiFLAGGuidance.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国的食品饮料、乳业、肉制品、造纸包装、纺织服装（棉花/皮革）及出口欧美超市的农副产品供应链企业，只要计划申请 SBTi 验证或进入跨国食品巨头供应链，就必须面对 FLAG 拆分核算与零毁林要求。",
+    "points": [
+      {
+        "title": "20% 门槛触发范围远超传统农业企业",
+        "detail": "即便企业主营并非种养殖，只要采购大量纸浆、木材、天然橡胶、棉花、棕榈油、大豆或皮革，导致范围三中 FLAG 排放超过公司总排放的 20%，就必须单独拆分并提交 SBTi FLAG 目标。"
+      },
+      {
+        "title": "零毁林承诺与欧盟 EUDR 形成双重倒逼",
+        "detail": "SBTi FLAG 要求所有设定 FLAG 目标的企业承诺在目标提交后 2 年内（且最晚不晚于 2030 年 12 月 31 日）实现主要毁林风险商品的零毁林，与欧盟《零毁林法案》（EUDR）的产地地理坐标溯源高度重叠。"
+      },
+      {
+        "title": "2026 年 V1.2 更新提前衔接 2027 年 GHG Protocol 土地新规",
+        "detail": "2026 年 3 月发布的 V1.2 指南已与将于 2027 年 1 月 1 日生效的《GHG Protocol 土地部门与移除标准》对齐，中国企业此刻搭建农林碳盘查台账可避免短期内推倒重来。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业完成 SBTi FLAG 盘查、设标与提交验证的实操流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判定是否触发 FLAG 强制适用门槛",
+        "detail": "对照指定涉农行业名单，并初步测算公司全价值链中与土地利用变化、农林种植养殖相关的排放是否超过范围一至三总量的 20%。"
+      },
+      {
+        "step": 2,
+        "name": "拆分 FLAG 与非 FLAG 温室气体清单",
+        "detail": "严格按照 GHG Protocol 土地部门与移除标准，将土地利用变化排放、土地管理排放及生物源碳移除从传统能源与工业排放中独立拆分核算。"
+      },
+      {
+        "step": 3,
+        "name": "选定通用或大宗商品路径并起草零毁林承诺",
+        "detail": "覆盖至少 95% FLAG 范围一和 67% FLAG 范围三排放，为占比超 10% 的关键农林大宗商品套用对应商品路径，同时公开发布不晚于 2030 年底的零毁林承诺。"
+      },
+      {
+        "step": 4,
+        "name": "与常规 SBTi 目标打包提交验证并追踪移除",
+        "detail": "将 FLAG 近期/长期目标与常规能源工业目标一并提交 SBTi 审核（FLAG 碳移除不得用来抵消非 FLAG 的化石能源排放），通过后按年披露进度。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SBTi FLAG 与农林及供应链相关可持续标准对比",
+    "columns": [
+      "标准/框架",
+      "核心定位",
+      "核算与覆盖重点",
+      "碳移除抵消规则",
+      "零毁林要求"
+    ],
+    "rows": [
+      [
+        "SBTi FLAG",
+        "农林土地科学碳目标验证标准",
+        "土地利用变化、农林管理排放与生物源移除",
+        "仅允许 FLAG 内部移除抵消 FLAG 排放，严禁抵消化石排放",
+        "强制承诺（提交后 2 年内，最迟 2030-12-31）"
+      ],
+      [
+        "GRI 13（农渔业）",
+        "农渔业可持续发展信息披露准则",
+        "26 项行业实质性议题（含气候、土地权、农药、劳工）",
+        "仅规范披露口径，不设减排目标验证",
+        "要求披露毁林与生态系统转换管理进展"
+      ],
+      [
+        "FSC（森林管理委员会）",
+        "可持续森林经营与产销监管链认证",
+        "林场经营合规与木浆/纸品供应链溯源认证",
+        "不涉及企业级碳目标验证",
+        "严禁采伐高保护价值林及毁林来源木材"
+      ],
+      [
+        "BCI（良好棉花）",
+        "棉花种植可持续农业倡议",
+        "节水、减药、土壤健康与棉农体面劳动",
+        "不涉及企业级碳目标验证",
+        "强调土地保护与合规农业开垦"
+      ]
+    ],
+    "takeaway": "SBTi FLAG 的底线规则极其清晰：农林碳汇只能用来冲抵农林自己的排放，绝对不能拿种树去抵消工厂烧煤烧电的化石能源排放。"
+  },
+  "faqs": [
+    {
+      "q": "企业可以通过在供应链种树（FLAG 碳移除）来抵消工厂的用电或煤炭排放吗？",
+      "a": "绝对不行。SBTi FLAG 明确规定“严禁跨界抵消”：FLAG 产生的生物源碳移除（如土壤固碳、林木恢复）只能计入并冲抵 FLAG 自身的排放目标，能源与工业（Non-FLAG）排放必须通过自身节能与绿电脱碳完成。"
+    },
+    {
+      "q": "什么情况下一家非农业公司也必须设定 SBTi FLAG 目标？",
+      "a": "即使企业不属于林业、食品或烟草等指定行业，只要其全价值链（范围一、二、三合计）中与土地、森林和农业相关的排放占比达到或超过 20%，在申请 SBTi 目标验证时就必须强制单设 FLAG 目标。"
+    },
+    {
+      "q": "2026 年 3 月发布的 SBTi FLAG V1.2 主要带来了什么变化？",
+      "a": "V1.2 版本进一步理顺了 FLAG 指南与将于 2027 年 1 月 1 日生效的《GHG Protocol 土地部门与移除标准》之间的口径衔接，细化了大宗商品路径适用条件及零毁林时间线落地要求，帮助企业减少两套标准间的口径摩擦。"
+    }
+  ],
+  "relatedSlugs": [
+    "gri-13-2022",
+    "ghg-protocol-93",
+    "fsc-1993",
+    "bci-2009",
+    "wbcsd-95"
+  ],
+  "sources": [
+    {
+      "title": "SBTi 官方专题页：Forest, Land and Agriculture (FLAG)",
+      "url": "https://sciencebasedtargets.org/sectors/forest-land-and-agriculture",
+      "type": "official-standard"
+    },
+    {
+      "title": "SBTi FLAG Guidance 官方 PDF 文本",
+      "url": "https://files.sciencebasedtargets.org/production/files/SBTiFLAGGuidance.pdf",
+      "type": "official-standard"
+    }
+  ]
+}

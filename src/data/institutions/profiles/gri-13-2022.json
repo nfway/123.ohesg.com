@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "slug": "gri-13-2022",
+  "name": "GRI 13",
+  "longName": "GRI 13: Agriculture, Aquaculture and Fishing Sector Standard",
+  "longNameZh": "GRI 13 农业、水产养殖与渔业行业准则",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "GRI 13 农业、水产养殖与渔业行业准则是什么？26 项议题与农食 ESG 披露",
+  "metaDescription": "GRI 13 是全球报告倡议组织（GRI）2022 年发布的农业、水产养殖与渔业专属标准（2024-01 生效），预设 26 项实质性议题，覆盖零毁林、土壤健康、农药化肥、动物福利与农工生计。",
+  "tldr": "GRI 13（农业、水产养殖与渔业行业准则）由 GRI 于 2022 年 6 月发布、2024 年 1 月 1 日正式生效，是农林牧渔及食品上游企业的专属可持续发展报告标准。它预设了 26 项可能实质性议题，涵盖零毁林、土壤健康、农药化肥、动物福利与小农生计。",
+  "wikidataOrSameAs": [
+    "https://www.globalreporting.org/standards/sector-program/"
+  ],
+  "esgTopics": {
+    "e": [
+      "土地利用变化、零毁林与生态系统转换（衔接 EUDR 与 SBTi FLAG）",
+      "土壤健康、农药使用、水资源消耗与富营养化控制",
+      "温室气体排放（含畜牧甲烷与化肥氧化亚氮）及气候适应"
+    ],
+    "s": [
+      "食品安全、动物健康与福利及抗菌药物使用披露",
+      "小农与渔民生活收入、土地资源权利与原住民 FPIC",
+      "季节工与外籍劳工反强迫劳动、童工防控与职业安全"
+    ],
+    "g": [
+      "农产品全链条可追溯体系与负责任采购政策",
+      "反腐败、公共政策游说与供应链供应商筛选"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "GRI 13: Agriculture, Aquaculture and Fishing Sectors 2022",
+      "version": "2022 版（2022-06 发布，2024-01-01 起强制生效）",
+      "scope": "适用于农作物种植、畜牧养殖、水产养殖与海洋捕捞企业，列出 26 项行业可能实质性议题及专属增补指标（如高危农药占比、无毁林采购比例、动物福利认证覆盖率与供应链可追溯率），与 GRI 1/2/3 通用标准配套使用。",
+      "mandatory": "声明“符合 GRI 标准（In accordance with GRI Standards）”的农林牧渔企业必须适用",
+      "url": "https://www.globalreporting.org/standards/standards-development/sector-standard-for-agriculture-aquaculture-and-fishing-gri-13/"
+    },
+    {
+      "name": "GRI Sector Program（GRI 行业标准体系总纲）",
+      "version": "现行有效",
+      "scope": "规定适用企业须逐项审视 GRI 13 全部 26 项议题；若部分议题（如捕捞企业不涉及农药）确不适用，须在 GRI 内容索引中写明原因。",
+      "mandatory": "GRI 2021 体系下行业标准使用的基础规则",
+      "url": "https://www.globalreporting.org/standards/sector-program/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国头部农牧、乳业、粮油、水产及食品饮料上市公司（如牧原、温氏、伊利、蒙牛、中粮系、通威农牧等）在编制 ESG 报告时普遍对标 GRI 13，并与欧盟 EUDR 零毁林、SBTi FLAG 和 TNFD 生物多样性披露联动。",
+    "points": [
+      {
+        "title": "衔接欧盟 EUDR 与大宗农产品供应链溯源",
+        "detail": "涉及大豆、棕榈油、牛肉、橡胶、咖啡、可可及木制品进出口的中国粮油和食品企业，可借助 GRI 13 的“自然生态系统转换”与“供应链可追溯”披露条款，与欧盟零毁林条例（EUDR）的地理坐标溯源要求协同建设数据底座。"
+      },
+      {
+        "title": "回应国际食品品牌与港股投资人对畜牧减碳及动物福利的关切",
+        "detail": "GRI 13 明确单列畜牧甲烷排放、抗菌药减量、动物福利与农药风险分级指标，这正是跨国餐饮零售客户审查中国禽畜/水产供应商，以及港股外资买方评估农牧企业 ESG 风险的高频考点。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "农牧与食品企业落地 GRI 13 披露 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "按细分业态筛查 26 项议题",
+        "detail": "区分种植、畜牧、水产养殖还是海洋捕捞业务，逐项判定 26 项预设议题的实质性，并在内容索引记录不适用说明。"
+      },
+      {
+        "step": 2,
+        "name": "归集农业专属环境与食安量化台账",
+        "detail": "汇总土地利用与无毁林采购占比、农药化肥施用强度、农业用水回用率、畜牧温室气体（含 FLAG 排放）及动物福利审核记录。"
+      },
+      {
+        "step": 3,
+        "name": "梳理合作农户与季节工权益数据",
+        "detail": "建立合作社与小农培训、收购定价透明度以及农忙季节工劳动合同与职业安全防护统计。"
+      },
+      {
+        "step": 4,
+        "name": "协同 SBTi FLAG 与 TNFD 对外披露",
+        "detail": "在年度 ESG 报告中附具 GRI 13 内容索引，将土地排放与自然依赖分析复用于 SBTi FLAG 目标和 TNFD 报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GRI 13 与 SBTi FLAG、TNFD、RSPO 对比",
+    "columns": [
+      "标准 / 倡议",
+      "核心聚焦",
+      "适用环节",
+      "主要产出"
+    ],
+    "rows": [
+      [
+        "GRI 13",
+        "农林牧渔全维度影响披露（26 项议题）",
+        "种植、畜牧、水产与渔业企业",
+        "可持续发展报告与 GRI 内容索引"
+      ],
+      [
+        "SBTi FLAG",
+        "林业、土地与农业科学减排目标（含零毁林）",
+        "涉农企业及 FLAG 排放超 20% 的企业",
+        "经认证的土地相关近期/净零碳目标"
+      ],
+      [
+        "TNFD",
+        "自然相关风险、依赖与财务影响披露",
+        "跨行业企业与金融机构",
+        "LEAP 评估与自然相关财务披露"
+      ],
+      [
+        "RSPO / FSC",
+        "单一农产品/林产品产销监管链认证",
+        "棕榈油、木材纸浆等特定品供应链",
+        "实体审核证书与可追溯产品标签"
+      ]
+    ],
+    "takeaway": "农食企业写年度综合 ESG 报告以 GRI 13 为主骨架，定气候减排目标用 SBTi FLAG，做棕榈油/木材等单品认证再叠加 RSPO 或 FSC。"
+  },
+  "faqs": [
+    {
+      "q": "下游食品饮料加工或餐饮企业需要用 GRI 13 吗？",
+      "a": "GRI 13 主要面向直接从事种植、畜牧、水产养殖和捕捞的上游企业，但大型食品加工与零售商如果上游原料采购对土地、毁林和农户有重大影响，也常参考 GRI 13 的议题与供应链追溯指标。"
+    },
+    {
+      "q": "GRI 13 里的动物福利和抗菌药披露对国内养殖企业难在哪里？",
+      "a": "难点在于按品种和养殖环节量化披露无笼/低密度养殖比例、兽用抗菌药（尤其世卫组织关键抗菌药）使用量及减抗进展，需要生产端兽医台账与 ESG 报告口径提前打通。"
+    },
+    {
+      "q": "GRI 13 是哪年开始强制生效的？",
+      "a": "GRI 13 于 2022 年 6 月正式发布，自 2024 年 1 月 1 日及之后开始的报告期正式生效；若企业声称“符合（in accordance with）GRI 标准”编制报告且业务落入农业、水产养殖或渔业范围，则必须适用本行业准则。"
+    }
+  ],
+  "relatedSlugs": [
+    "gri-5",
+    "sbti-flag-2022",
+    "tnfd-2021",
+    "rspo-2004",
+    "fsc-1993",
+    "sai-platform-2002"
+  ],
+  "sources": [
+    {
+      "title": "GRI 13: Agriculture, Aquaculture and Fishing Sectors 2022 官方标准页",
+      "url": "https://www.globalreporting.org/standards/standards-development/sector-standard-for-agriculture-aquaculture-and-fishing-gri-13/",
+      "type": "official-standard"
+    },
+    {
+      "title": "GRI Sector Program 行业标准总览",
+      "url": "https://www.globalreporting.org/standards/sector-program/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "icma-ctb-2025",
+  "name": "ICMA CTB",
+  "longName": "Climate Transition Bond Guidelines",
+  "longNameZh": "气候转型债券指引",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ICMA CTB（气候转型债券指引）是什么？2025 转型债独立标签与规则",
+  "metaDescription": "国际资本市场协会（ICMA）于 2025 年 11 月发布《气候转型债券指引（CTBG）》，正式确立“气候转型债券（CTB）”独立资金用途标签，规范钢铁、化工、航空等难减排行业项目融资。",
+  "tldr": "《气候转型债券指引（Climate Transition Bond Guidelines, CTBG）》由国际资本市场协会（ICMA）于 2025 年 11 月发布，与《气候转型金融手册（CTFH）》配套，正式推出“气候转型债券（CTB）”独立资金用途标签，为钢铁、水泥、化工等难减排行业明确可信转型项目界定与防锁定保障条款。",
+  "wikidataOrSameAs": [
+    "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/"
+  ],
+  "esgTopics": {
+    "e": [
+      "难减排行业（钢铁、水泥、化工、航运、航空）脱碳项目筛选与附录参考清单",
+      "防止化石能源产能扩张与高碳资产寿命延长的“防锁定”保障条款",
+      "存量棕地资产（Brownfield）技术改造界定与 1.5°C 兼容路径"
+    ],
+    "s": [
+      "公正转型（Just Transition）与受影响员工/社区的社会风险缓释披露",
+      "避免重大环境与社会负面影响（DNSH 思路）"
+    ],
+    "g": [
+      "资金用途型债券四大核心组件（资金用途、项目评估筛选、资金管理、年度报告）",
+      "发行人主体级气候转型战略披露（衔接 CTFH）",
+      "建议聘请外部审计或第三方机构核查资金内部追踪与分配"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Climate Transition Bond Guidelines (CTBG)",
+      "version": "2025-11 正式发布",
+      "scope": "首次将“气候转型债券（CTB）”确立为独立的资金用途型债券标签，明确募集资金投向可信气候转型项目（CT Projects）的定义、防高碳锁定保障、棕地资产限定、公正转型考量及附录中的初步项目类别清单。",
+      "mandatory": "全球债券市场自愿性自律指引，与 ICMA 绿色债券原则（GBP）四大核心组件并行适配",
+      "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Climate-Transition-Bond-Guidelines-CTBG-November-2025.pdf"
+    },
+    {
+      "name": "Climate Transition Finance Handbook (CTFH)",
+      "version": "2023 修订版（与 2025 CTBG 配套使用）",
+      "scope": "在发行人主体层面提出四项披露要素：气候转型战略与治理、商业模式环境实质性、科学对齐的转型路径及实施透明度，作为发行 CTB 或转型类 SLB 的主体信誉基线。",
+      "mandatory": "自愿性主体层披露手册，是 CTB 发行人证明自身转型可信度的配套基准",
+      "url": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国钢铁、建材、煤化工、有色金属及航运企业体量庞大但长期受困于“达不到纯绿债门槛”的融资瓶颈；ICMA 2025 年确立 CTB 独立标签后，中资高碳行业赴香港和国际市场发行转型债拥有了全球统一的资金用途贴标依据。",
+    "points": [
+      {
+        "title": "与中国人民银行及香港转型金融目录的国际桥接",
+        "detail": "中国多省市及央行正推进煤电、钢铁、建材、农业等转型金融目录，香港也在扩展可持续金融分类目录的转型活动。ICMA CTBG 明确认可存量棕地技改并给出防锁定红线，帮助中资发行人向欧美与亚洲买方讲清“转型而非漂绿”的合规边界。"
+      },
+      {
+        "title": "离岸高碳龙头的新增债务工具选择",
+        "detail": "此前难减排企业赴海外发债往往只能采用可持续发展挂钩债券（SLB）并承担利率跳升惩罚；有了 CTB 资金用途标签后，企业可将募集资金专项投向电炉短流程炼钢、绿氢冶金或节能改造项目，拓宽资金渠道。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "发行 ICMA 气候转型债券（CTB）4 步实操",
+    "steps": [
+      {
+        "step": 1,
+        "name": "夯实主体级气候转型战略（对齐 CTFH）",
+        "detail": "先公开企业整体减排目标、资本开支规划与治理架构，证明单笔转型项目服务于企业长期低碳转型而非延长高碳产能。"
+      },
+      {
+        "step": 2,
+        "name": "按 CTBG 筛选转型项目并核验防锁定条款",
+        "detail": "对照 CTBG 附录项目类别与地区转型分类目录筛选存量技改项目，逐项核验不导致化石产能扩张或资产超期延寿。"
+      },
+      {
+        "step": 3,
+        "name": "编制转型债券框架并获取外部评审（SPO）",
+        "detail": "按资金用途型债券四大组件建立资金专户与年度分配/减排效益报告机制，聘请第三方出具第二意见（SPO）。"
+      },
+      {
+        "step": 4,
+        "name": "发行后年度分配与减排核验披露",
+        "detail": "按年公开募集资金实际投放进度、减排实效及外部审计/核查机构的资金追踪核验意见。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ICMA CTB 与 ICMA GBP、ICMA SLBP 对比",
+    "columns": [
+      "指引 / 原则",
+      "债券结构",
+      "核心适用对象",
+      "防漂绿抓手"
+    ],
+    "rows": [
+      [
+        "ICMA CTB（2025）",
+        "资金用途型（Use-of-Proceeds）",
+        "钢铁、水泥、化工等难减排行业转型项目",
+        "主体转型战略（CTFH）+ 防高碳锁定条款"
+      ],
+      [
+        "ICMA GBP（绿债原则）",
+        "资金用途型（Use-of-Proceeds）",
+        "光伏、风电、绿建等“纯绿”项目",
+        "合资格绿色项目类别与资金专户"
+      ],
+      [
+        "ICMA SLBP（挂钩原则）",
+        "一般企业用途 + 票息与 KPI 挂钩",
+        "缺乏足额特定项目但有整体减排目标的企业",
+        "主体级 SPT 雄心评估 + 利率跳升条款"
+      ]
+    ],
+    "takeaway": "高碳企业若有明确的技改/降碳资本开支项目池，用 CTB 专款专用更贴合国际买方胃口；若资金用于一般企业周转，则继续选用 SLBP。"
+  },
+  "faqs": [
+    {
+      "q": "ICMA 以前没有专门的转型债券原则，2025 年的新变化是什么？",
+      "a": "2020/2023 年 ICMA 只发布了主体层面的《气候转型金融手册（CTFH）》，当时并未设立独立的转型债标签；2025 年 11 月发布的《气候转型债券指引（CTBG）》首次正式确立“气候转型债券（CTB）”作为独立资金用途型标签，并给出具体项目类别与防锁定红线。"
+    },
+    {
+      "q": "CTB 可以用来给新建化石能源项目融资吗？",
+      "a": "不行。CTBG 明确设置防锁定保障条款，限制用于化石能源产能扩张或延长高碳资产服役寿命，并强调转型项目通常限定于已有存量棕地资产（Brownfield）的实质性降碳改造。"
+    },
+    {
+      "q": "发行 CTB 必须聘请第三方机构吗？",
+      "a": "属于自愿指引但强烈推荐：CTBG 鼓励发行人聘请外部第二意见机构评估框架与主体转型计划，并建议由外部审计或第三方机构核查募集资金内部追踪与分配情况。"
+    }
+  ],
+  "relatedSlugs": [
+    "icma-slbp-2020",
+    "cbs-v43-2025",
+    "eu-gbs-2024",
+    "hkqaa-1989",
+    "tpt-2022",
+    "gfanz-2021"
+  ],
+  "sources": [
+    {
+      "title": "ICMA Climate Transition Bond Guidelines (November 2025, 官方 PDF)",
+      "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Climate-Transition-Bond-Guidelines-CTBG-November-2025.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "ICMA Sustainable Finance Principles 官方总览页",
+      "url": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "slug": "eiti-2003",
+  "name": "EITI",
+  "longName": "Extractive Industries Transparency Initiative",
+  "longNameZh": "采掘业透明度倡议",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "EITI（采掘业透明度倡议）是什么？2023 标准与矿业出海合规",
+  "metaDescription": "EITI（采掘业透明度倡议）成立于 2003 年，是石油、天然气和矿产资源治理的全球透明度标准。2023 年新版 EITI Standard 强化能源转型矿产、受益所有权、合同公开与反腐败披露。",
+  "tldr": "EITI（采掘业透明度倡议，Extractive Industries Transparency Initiative）成立于 2003 年，是由政府、企业与公民社会共同治理的油气与矿产透明度标准。2023 版 EITI Standard 重点强化了合同公开、受益所有权穿透、反腐败及关键矿产能源转型披露。",
+  "wikidataOrSameAs": [
+    "https://eiti.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "能源转型政策、碳定价与化石燃料补贴披露（2023 标准新增）",
+      "采掘项目环境支付与生态影响透明度",
+      "关键矿产特许权审批流程与环境保障披露"
+    ],
+    "s": [
+      "性别敏感数据披露与社区社会支出受益评估",
+      "矿权授予前的当地社区协商流程公开",
+      "手工及小规模采矿（ASM）政策透明化"
+    ],
+    "g": [
+      "矿业与油气勘探开发合同公开（Requirement 2.4）",
+      "受益所有权（Beneficial Ownership）与政治公众人物穿透（Requirement 2.5）",
+      "政府财政收入、税费、特许权使用费与资源抵押贷款核对"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "EITI Standard 2023（采掘业透明度标准 2023 版）",
+      "version": "2023 版（2023-06 达喀尔全球大会正式通过，现行有效）",
+      "scope": "涵盖资源国政府与采掘企业在矿权授予、合同公开、受益所有权、国有企业交易、产量出口、税费对账及能源转型风险等维度的系统性披露要求，由各国多方利益相关者小组（MSG）监督落地并接受 EITI 国际理事会验证（Validation）。",
+      "mandatory": "对加入 EITI 的 50 余个资源国成员具强制验证约束；在成员国运营的油气和矿企须配合当地税费与合同披露",
+      "url": "https://eiti.org/collections/eiti-standard"
+    },
+    {
+      "name": "EITI Expectations for Supporting Companies（支持企业期望规范）",
+      "version": "现行有效",
+      "scope": "要求加入 EITI 的跨国矿业与油气支持企业公开反腐败政策、受益所有权信息、按项目披露向成员国政府支付的税费，并在项目所在地支持合同透明度。",
+      "mandatory": "面向 EITI 支持企业成员的年度合规核验基准",
+      "url": "https://eiti.org/sites/default/files/2023-06/Explainer_EITI%20Standard%202023_%20Summary%20of%20changes.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国虽非 EITI 实施国，但紫金矿业、洛阳钼业、中国五矿、中海油、中石油等中资矿企和油气集团大量资产位于刚果（金）、秘鲁、印尼、赞比亚、几内亚、蒙古等 EITI 成员国，必须直接履行当地 EITI 税费、合同与受益所有权披露义务。",
+    "points": [
+      {
+        "title": "海外关键矿产项目在东道国的法定对账义务",
+        "detail": "锂、钴、铜、镍、铝土矿等新能源关键矿产的主要资源国（如刚果（金）、印尼、秘鲁、赞比亚、几内亚）多为 EITI 实施国。中资矿企在当地必须按年度向国家多方小组（MSG）报送税费、特许权使用费与社区社会支出数据，并接受与政府财政收入的交叉核对。"
+      },
+      {
+        "title": "对接国际矿业标准与海外融资尽调",
+        "detail": "IFC、赤道原则银行以及 Copper Mark、ASI、GRI 14（采矿业标准）均高度重视 EITI 合同公开与税费透明表现；遵循 EITI 披露规范可显著降低中资矿企在海外面临的社区质疑、反腐败审查与东道国政府重谈合同风险。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "出海矿企与油气企业应对 EITI 披露 4 步做法",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核查项目东道国是否属于 EITI 实施国",
+        "detail": "在项目立项与尽调阶段对照 EITI 成员国名单，确认当地多方利益相关者小组（MSG）的年度申报时限与门槛。"
+      },
+      {
+        "step": 2,
+        "name": "梳理按项目核算的税费与社会支出台账",
+        "detail": "按矿区/项目维度归集特许权使用费、企业所得税、红利、基建抵扣与强制性社区支出，确保与东道国财政口径一致。"
+      },
+      {
+        "step": 3,
+        "name": "准备受益所有权与合同公开合规文件",
+        "detail": "依据 2023 标准 Requirement 2.4 与 2.5，提前梳理股权穿透结构与可公开的矿权/分成合同条款，排查涉政关联风险。"
+      },
+      {
+        "step": 4,
+        "name": "联动 ESG 报告与国际标准披露",
+        "detail": "将东道国 EITI 对账数据复用于 GRI 11/12/14 报告、欧盟/加拿大/英国采掘业按国别支付披露及海外银团尽调回复。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "EITI 与矿业/油气相关 ESG 标准对比",
+    "columns": [
+      "机构 / 标准",
+      "核心聚焦",
+      "适用主体",
+      "强制力"
+    ],
+    "rows": [
+      [
+        "EITI（采掘业透明度倡议）",
+        "资源国税费对账、合同与受益所有权透明",
+        "资源国政府 + 油气/矿业企业",
+        "成员国强制验证，东道国企业须配合"
+      ],
+      [
+        "Copper Mark / ASI",
+        "矿山与冶炼厂现场 ESG 与负责任采购认证",
+        "铜/铝/镍/锌/钼等产业链企业",
+        "自愿性认证，获 LME 与下游品牌采信"
+      ],
+      [
+        "GRI 11 / 12 / 14",
+        "油气、煤炭、采矿企业可持续发展报告披露",
+        "采掘业上市公司与大型企业",
+        "自愿披露标准，常与交易所规则配套"
+      ]
+    ],
+    "takeaway": "EITI 解决的是“资源钱去哪了、合同怎么签的”政企透明治理问题，与关注工厂现场碳排和劳工的 ASI/Copper Mark 互补，在非洲、南美与东南亚布局矿产的中企须同步合规。"
+  },
+  "faqs": [
+    {
+      "q": "中国不是 EITI 成员国，为什么中国矿企也要关心 EITI？",
+      "a": "EITI 按“资源所在地”生效。只要中资矿企或油气公司在刚果（金）、印尼、秘鲁、几内亚、赞比亚等 EITI 实施国持有矿权或运营项目，就必须依法配合当地政府的 EITI 税费对账与受益所有权申报。"
+    },
+    {
+      "q": "2023 版 EITI Standard 相比 2019 版新增了哪些重点？",
+      "a": "主要新增四大方向：能源转型政策与碳定价/补贴披露、反腐败与政治公众人物穿透、性别敏感与社区协商透明化，以及资源抵押贷款与生产出口数据的精细化核对。"
+    },
+    {
+      "q": "EITI 要求企业公开商业机密合同吗？",
+      "a": "Requirement 2.4 要求成员国公开自 2021 年起新签或修订的油气矿产勘探开发合同，并对实质性合同设立公开路径；具体公开范围与脱敏规则由东道国法律与多方小组共同确定。"
+    }
+  ],
+  "relatedSlugs": [
+    "copper-mark-2019",
+    "asi-2012",
+    "gri-11-2021",
+    "gri-12-2022",
+    "ipieca-1974",
+    "ifc-91"
+  ],
+  "sources": [
+    {
+      "title": "EITI Standard 官方标准集合页",
+      "url": "https://eiti.org/collections/eiti-standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "EITI Standard 2023 核心修订说明（官方 PDF）",
+      "url": "https://eiti.org/sites/default/files/2023-06/Explainer_EITI%20Standard%202023_%20Summary%20of%20changes.pdf",
+      "type": "official-standard"
+    }
+  ]
+}

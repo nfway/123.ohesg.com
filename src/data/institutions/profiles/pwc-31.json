@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "pwc-31",
+  "name": "PwC",
+  "longName": "PricewaterhouseCoopers",
+  "longNameZh": "普华永道",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "PwC（普华永道）是什么？ESG 报告鉴证、ISSA 5000 解读与合规服务",
+  "metaDescription": "PwC（普华永道）是全球四大会计师事务所之一，提供基于 ISSA 5000 与 ISAE 3000 的 ESG 独立鉴证、CSRD/ISSB 差距诊断与可持续内控建设，并发布权威 ISSA 5000 实务深度指南（INT2025-01）。",
+  "tldr": "PwC（普华永道）是全球四大会计师事务所之一，在 ESG 领域聚焦 ISSA 5000 与 ISAE 3000 独立鉴证、CSRD/ISSB 披露合规及可持续报告内部控制建设，其发布的 ISSA 5000 实务指南被跨国审计团队广泛参考。",
+  "wikidataOrSameAs": [
+    "https://www.pwc.com/gx/en/services/sustainability/compliance-and-assurance.html"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体范围一至三排放与净零转型路径独立鉴证",
+      "EU CSRD/ESRS 与 ISSB IFRS S2 气候财务影响披露就绪评估",
+      "碳定价、欧盟 CBAM 与绿色税务合规咨询"
+    ],
+    "s": [
+      "员工薪酬公平、多元共融与职业健康安全指标鉴证",
+      "供应链人权尽职调查（CSDDD）与现代奴役法案合规",
+      "客户隐私与人工智能伦理治理评估"
+    ],
+    "g": [
+      "ISSA 5000 定性与定量双重重要性鉴证方法学落地",
+      "IESSA 国际可持续鉴证道德准则与独立性合规",
+      "集团 ESG 数据治理与财务报表披露勾稽"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "PwC 可持续合规与独立鉴证服务（Sustainability Assurance）",
+      "version": "2026 现行版（对接 ISSA 5000）",
+      "scope": "为上市公司与跨国集团提供 ESG 鉴证就绪诊断、有限鉴证与合理鉴证，覆盖碳排放、能耗、社会绩效及欧盟 ESRS/ISSB 全口径报告，衔接财务审计内控标准。",
+      "mandatory": "自愿委托（法定强制披露辖区用于满足鉴证要求）",
+      "url": "https://www.pwc.com/gx/en/services/sustainability/compliance-and-assurance.html"
+    },
+    {
+      "name": "PwC ISSA 5000 深度实务解析（In Depth INT2025-01）",
+      "version": "2025-01 发布（配合 2026-12 生效）",
+      "scope": "系统拆解 IAASB 批准的 ISSA 5000 通用可持续鉴证准则，重点阐明定性叙述与定量指标的“分叉重要性（bifurcated materiality）”判断规则及与 IESSA 职业道德准则的衔接。",
+      "mandatory": "专业实务参考（随 ISSA 5000 生效逐步普及）",
+      "url": "https://viewpoint.pwc.com/dt/gx/en/pwc/auditing_in_briefs/ext/external-users/iaasb-approved-standard.html"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "普华永道在港股、美股中概股及跨国在华子公司拥有深厚的 ESG 鉴证与监管合规服务基础，重点支持企业对接港交所 ISSB 气候新规、欧盟 CSRD 及 ISSA 5000 切换。",
+    "points": [
+      {
+        "title": "把握 ISSA 5000 定性与定量“分叉重要性”新规",
+        "detail": "普华永道技术指引指出，ISSA 5000 不再只盯数字台账，还要求鉴证师分别评估定量数据错报与定性文字“漂绿”遗漏，企业年报里的转型承诺措辞同样会接受底稿检验。"
+      },
+      {
+        "title": "跨国多准则映射与一次取数多地披露",
+        "detail": "面向同时在欧美与亚太运营的中国出海企业，普华永道协助搭建单一 ESG 指标字典，减少在 CSRD、IFRS S1/S2 与交易所指引间重复填报的成本。"
+      },
+      {
+        "title": "同步合规 IESSA 独立性要求",
+        "detail": "IESBA 发布的国际可持续鉴证道德准则（IESSA）与 ISSA 5000 同步配套，企业在采购 ESG 咨询与 ESG 鉴证服务时须提前做好利益冲突与独立性隔离。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业对接普华永道推进 ISSA 5000 ESG 鉴证的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确立鉴证适用准则与法定合规边界",
+        "detail": "根据上市地与欧盟业务敞口，明确采用 ISSA 5000 或 ISAE 3000、覆盖报告实体范围以及有限鉴证或合理鉴证目标。"
+      },
+      {
+        "step": 2,
+        "name": "开展鉴证就绪评估与定性声明核查",
+        "detail": "提前对核心量化 KPI 台账及报告中的气候战略、净零承诺等定性叙述进行可验证性测试，补齐缺失的制度与审批留痕。"
+      },
+      {
+        "step": 3,
+        "name": "执行实质性测试与多地子公司抽样",
+        "detail": "鉴证团队复核合并计算逻辑、排放因子选取、外部第三方单据并开展管理层问询，确认无重大错报或误导性遗漏。"
+      },
+      {
+        "step": 4,
+        "name": "签发独立鉴证报告并复盘内控改进",
+        "detail": "出具正式独立鉴证声明随年报披露，并将本年度发现的数据薄弱环节转化为下一财年可持续内控优化清单。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "PwC 与其他主流 ESG 鉴证机构对比",
+    "columns": [
+      "机构",
+      "核心类型",
+      "常用鉴证准则",
+      "技术侧重点",
+      "适用企业"
+    ],
+    "rows": [
+      [
+        "PwC（普华永道）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000",
+        "ISSA 5000 与 IESSA 技术解读深，跨准则合规映射强",
+        "跨国集团、港股及欧盟 CSRD 受管企业"
+      ],
+      [
+        "KPMG（毕马威）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000",
+        "全球鉴证成熟度对标基准全，ICSR 内控落地扎实",
+        "A+H 股与大型国有/民营上市公司"
+      ],
+      [
+        "Deloitte（德勤）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000",
+        "ESG 报告系统集成与气候情景建模工具丰富",
+        "推进 ESG 数字化转型的集团企业"
+      ],
+      [
+        "EY（安永）",
+        "四大会计师事务所",
+        "ISSA 5000 / ISAE 3000 / AA1000",
+        "绿债、转型金融及跨境并购 ESG 尽调经验丰富",
+        "高频境外发债与跨国并购企业"
+      ]
+    ],
+    "takeaway": "“四大”在 ISSA 5000 法定鉴证资质上处于同一梯队；选型时更应看重服务团队对本行业（如制造、金融、消费）的实务案例、独立性冲突规避及本地交付响应度。"
+  },
+  "faqs": [
+    {
+      "q": "PwC 提到的 ISSA 5000“分叉重要性（bifurcated materiality）”是什么意思？",
+      "a": "在财务审计中，重要性主要用金额阈值衡量；而 ESG 报告既有碳排放等定量数字，也有气候战略、人权政策等定性叙述。ISSA 5000 要求鉴证师对定量和定性信息分别判断重要性，防止企业数据虽准、文字却存在夸大或选择性隐瞒。"
+    },
+    {
+      "q": "企业请普华永道做 ESG 咨询后，还能继续请它做当年的 ESG 鉴证吗？",
+      "a": "通常不行或受严格限制。依据 IESBA 可持续鉴证道德准则（IESSA）与各国审计独立性规定，承担鉴证的会计师事务所不得同时代编被鉴证数据或设计将由自己审核的内部控制，企业应在立项前做好咨询与鉴证供应商分工。"
+    },
+    {
+      "q": "中小企业有必要一开始就聘请“四大”做 ESG 鉴证吗？",
+      "a": "不必盲目一步到位。若暂未落入欧盟 CSRD 或交易所强制鉴证范围，中小企业可先从 ISO 14064-3 碳核查或有限指标审验起步，把基础台账建规范后，再按资本市场或大客户要求升级至全口径鉴证。"
+    }
+  ],
+  "relatedSlugs": [
+    "kpmg-30",
+    "deloitte-65",
+    "ey-32",
+    "lrqa-69",
+    "bureau-veritas-68",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "PwC Global：Sustainability Compliance and Assurance 服务主页",
+      "url": "https://www.pwc.com/gx/en/services/sustainability/compliance-and-assurance.html",
+      "type": "official-directory"
+    },
+    {
+      "title": "PwC Viewpoint：IAASB Approved ISSA 5000 实务简报",
+      "url": "https://viewpoint.pwc.com/dt/gx/en/pwc/auditing_in_briefs/ext/external-users/iaasb-approved-standard.html",
+      "type": "official-standard"
+    }
+  ]
+}

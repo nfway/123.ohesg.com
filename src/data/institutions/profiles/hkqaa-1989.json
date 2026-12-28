@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "hkqaa-1989",
+  "name": "HKQAA",
+  "longName": "Hong Kong Quality Assurance Agency",
+  "longNameZh": "香港品质保证局",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "HKQAA（香港品质保证局）是什么？绿色和可持续金融认证与 ESG 评估",
+  "metaDescription": "香港品质保证局（HKQAA）由香港政府于 1989 年成立，是亚洲领先的绿色和可持续金融认证机构，覆盖绿债/绿贷发行前与发行后认证、CBI 核查及碳中和与 ESG 报告鉴证。",
+  "tldr": "香港品质保证局（HKQAA）是香港政府于 1989 年成立的非营利公营认证机构。其“绿色和可持续金融认证计划”对接 ICMA 原则、LMA/APLMA 贷款原则及多国绿色分类目录，是中资机构赴港发行绿色债券、可持续挂钩贷款（SLL）和申请香港绿债资助计划的主力外部评审机构。",
+  "wikidataOrSameAs": [
+    "https://www.hkqaa.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "绿色债券、气候转型债券与绿色贷款环境效益评审",
+      "ISO 14064 温室气体核查、碳中和认证与绿色建筑评估",
+      "欧盟/中欧共同分类目录与香港可持续金融分类目录对标"
+    ],
+    "s": [
+      "社会责任债券、可持续发展债券及普惠金融项目评估",
+      "ESG 供应链与社区可持续发展管理体系认证"
+    ],
+    "g": [
+      "绿债/绿贷发行前（Pre-issuance）与发行后（Post-issuance）独立认证",
+      "可持续发展挂钩债券/贷款（SLB/SLL）KPI 与 SPT 独立核验",
+      "企业 ESG 报告独立验证与治理评级"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "HKQAA Green and Sustainable Finance Certification Scheme（绿色和可持续金融认证计划）",
+      "version": "持续更新（对接 ICMA GBP/SBP/SBG/SLBP/CTFH 及 LMA/APLMA 原则）",
+      "scope": "分为发行前阶段认证（Pre-issuance）和发行后阶段认证（Post-issuance），允许发行人按债项或贷款目标选用国际或国家绿色/社会分类目录，通过审核后获颁认证证书与官方认证标志。",
+      "mandatory": "自愿认证，广泛被香港金管局“绿色和可持续金融资助计划”认可为合资格外部评审机构",
+      "url": "https://www.hkqaa.org/en/page/service/green-and-sustainable-finance-certification-scheme"
+    },
+    {
+      "name": "HKQAA ESG 与碳排放核查认证服务",
+      "version": "ISO 14064 / ISO 14001 / ESG 报告验证",
+      "scope": "面向大湾区及内地企业提供组织温室气体盘查核查、碳足迹评估、ESG 报告独立验证及香港和国际可持续管理体系认证。",
+      "mandatory": "第三方自愿认证与客户/交易所合规支撑服务",
+      "url": "https://www.hkqaa.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "HKQAA 是大湾区和香港离岸绿色金融生态的枢纽型评审机构，内地地方政府、城投、商业银行、房企及央国企赴港发行离岸点心绿债、美元绿债或银团绿贷时使用率极高。",
+    "points": [
+      {
+        "title": "对接香港金管局绿债资助计划的高性价比选择",
+        "detail": "香港特区政府“绿色和可持续金融资助计划”对在港发行合资格绿色/可持续债券及贷款的外部评审费用提供补贴，HKQAA 属于官方认可外部评审机构之一，且熟悉中资发行人的中文项目资料与国内绿色产业指导目录，沟通成本与交付周期显著优于纯欧美机构。"
+      },
+      {
+        "title": "同时具备 CBI 核查与多法域分类目录桥接能力",
+        "detail": "HKQAA 不仅运行自有认证计划，还获气候债券倡议组织（CBI）认可为核查机构，能帮助内地发行人把国内绿债项目清单桥接至 ICMA 原则、中欧《共同分类目录（CGT）》及香港可持续金融分类目录。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "通过 HKQAA 申请绿色金融认证 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定金融工具类型与参考目录",
+        "detail": "明确发行品种（绿债、社债、可持续发展债、SLB 或 SLL）及拟采用的分类标准（如 ICMA 原则、中欧 CGT 或香港分类目录）。"
+      },
+      {
+        "step": 2,
+        "name": "提交绿色金融框架与底层资产清单",
+        "detail": "向 HKQAA 提交框架文件、募集资金管理制度及拟投项目可行性/环评材料，启动发行前评审。"
+      },
+      {
+        "step": 3,
+        "name": "完成技术评审并获颁发行前证书",
+        "detail": "配合 HKQAA 评审团队核实环境/社会效益测算及 KPI 雄心水平，通过后取得发行前认证证书用于路演与发债披露。"
+      },
+      {
+        "step": 4,
+        "name": "存续期年度发行后认证",
+        "detail": "发债或提款后按年度提交资金分配与环境绩效报告，完成发行后阶段认证以维持认证标志有效。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "HKQAA 与 Sustainalytics、安永/中诚信绿金对比",
+    "columns": [
+      "机构",
+      "背景定位",
+      "核心优势",
+      "典型适用场景"
+    ],
+    "rows": [
+      [
+        "HKQAA（香港品质保证局）",
+        "香港政府背景非营利公营认证机构",
+        "大湾区与香港绿债资助对接顺畅、中英双语高效",
+        "赴港离岸人民币/美元绿债、港资银团绿贷"
+      ],
+      [
+        "Sustainalytics",
+        "国际头部 ESG 评级与 SPO 机构",
+        "欧美机构投资人品牌认知度极高",
+        "面向欧洲/全球买方的国际美元/欧元债 SPO"
+      ],
+      [
+        "四大 / 中诚信绿金",
+        "会计师事务所 / 内地专业绿色评估机构",
+        "内地银行间与交易所绿债评估经验丰富",
+        "境内在岸绿债及跨市场双标绿债"
+      ]
+    ],
+    "takeaway": "赴港发离岸绿债或做香港银团可持续挂钩贷款，HKQAA 是兼顾公信力、中文沟通效率与香港资助补贴的优先选项；面向欧洲买方为主的大额欧元债可考虑叠加国际 SPO 机构。"
+  },
+  "faqs": [
+    {
+      "q": "内地企业发在岸（国内银行间/交易所）绿色债券，可以用 HKQAA 吗？",
+      "a": "在岸绿债通常由中国银行间市场交易商协会或交易所认可的境内评估机构出具；HKQAA 的主力场景是香港及离岸市场的绿色债券、点心债、可持续挂钩贷款以及大湾区跨境绿色金融认证。"
+    },
+    {
+      "q": "HKQAA 的发行前认证（Pre-issuance）和发行后认证（Post-issuance）有什么区别？",
+      "a": "发行前认证在发债/放款前评估绿色金融框架和拟投项目是否合规；发行后认证在募集资金实际投放后核实资金流向、环境效益或 SLB/SLL 绩效目标（SPT）是否真实达成。"
+    },
+    {
+      "q": "HKQAA 认证可以申请香港特区政府的费用补贴吗？",
+      "a": "可以。HKQAA 属于香港金管局“绿色和可持续金融资助计划”认可的外部评审机构，符合条件的债券和贷款发行人可按当期资助细则申请外部评审费用资助。"
+    }
+  ],
+  "relatedSlugs": [
+    "hkex-104",
+    "cbs-v43-2025",
+    "cbi-resilience-2025",
+    "icma-slbp-2020",
+    "icma-ctb-2025",
+    "sustainalytics-12"
+  ],
+  "sources": [
+    {
+      "title": "HKQAA Green and Sustainable Finance Certification Scheme 官方页",
+      "url": "https://www.hkqaa.org/en/page/service/green-and-sustainable-finance-certification-scheme",
+      "type": "official-standard"
+    },
+    {
+      "title": "HKQAA 香港品质保证局官网主页",
+      "url": "https://www.hkqaa.org/",
+      "type": "official-directory"
+    }
+  ]
+}

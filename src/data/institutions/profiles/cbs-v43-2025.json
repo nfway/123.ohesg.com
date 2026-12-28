@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "slug": "cbs-v43-2025",
+  "name": "CBS v4.3",
+  "longName": "Climate Bonds Standard v4.3",
+  "longNameZh": "气候债券标准 v4.3",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CBS v4.3（气候债券标准 v4.3）是什么？四大模块与绿债认证流程",
+  "metaDescription": "气候债券标准 v4.3（Climate Bonds Standard v4.3）由 CBI 发布，整合通用要求、行业量化技术准则、主体转型认证与气候韧性准则四大模块，是全球绿色债券市场执行科学门槛的权威认证体系。",
+  "tldr": "气候债券标准 v4.3（Climate Bonds Standard v4.3）由气候债券倡议组织（CBI）发布，是全球绿色债券市场执行科学量化门槛的权威认证体系。它在 v4 系列基础上整合通用要求、行业技术准则、主体转型认证与 2025 年新增的气候韧性准则四大模块。",
+  "wikidataOrSameAs": [
+    "https://www.climatebonds.net/standard"
+  ],
+  "esgTopics": {
+    "e": [
+      "对齐 1.5°C 路径的行业量化碳强度门槛（建筑、交通、能源、钢铁、水泥等）",
+      "全生命周期排放评估与避免高碳资产锁定",
+      "气候适应与物理风险韧性要求"
+    ],
+    "s": [
+      "难减排行业主体转型中的公正转型与社区影响考量",
+      "无重大环境与社会损害底线"
+    ],
+    "g": [
+      "募集资金隔离追踪与 24 个月分配时限",
+      "气候债券标准委员会独立审批与商标授权",
+      "认可第三方核查机构的发行前/后鉴证与年度更新披露"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Climate Bonds Standard v4.3（通用认证标准）",
+      "version": "v4.3（2025 年更新，承接 v4.0/v4.1/v4.2）",
+      "scope": "规定绿色债务工具、非金融企业主体认证及可持续发展挂钩债务（SLD）的通用管理要求，覆盖资金专户追踪、发行前核查、发行后 24 个月分配核查与存续期年度更新报告。",
+      "mandatory": "申请 Climate Bonds Certified 贴标的核心程序性标准",
+      "url": "https://www.climatebonds.net/standard"
+    },
+    {
+      "name": "CBI Sector Criteria（行业科学筛选准则库）",
+      "version": "按行业持续迭代（含建筑、交通、能源、钢铁、水泥、化工及韧性）",
+      "scope": "为各行业设定可量化核查的碳排与技术阈值，例如低碳建筑须位列当地碳强度前 15%，并配套钢铁、水泥等高排放行业的转型路径门槛。",
+      "mandatory": "债项与主体认证必须逐项满足对应行业准则",
+      "url": "https://www.climatebonds.net/standard/available"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中资银行、央国企能源与基建集团在香港、新加坡与伦敦发行离岸绿色债券时，常叠加申请 CBS 认证以获取欧洲及主权基金等深绿投资人的认购溢价。",
+    "points": [
+      {
+        "title": "与香港绿债资助计划及国际买方对接",
+        "detail": "香港特区政府“绿色和可持续金融资助计划”支持合资格离岸绿债的外部评审费用，中资发行人通过 HKQAA、Sustainalytics 等 CBI 认可机构完成 CBS 核查后，更容易进入欧洲 ESG 债基白名单。"
+      },
+      {
+        "title": "高排放央国企的转型融资新通道",
+        "detail": "CBS v4 系列新增的主体认证与可持续挂钩债务模块，使中国钢铁、水泥、化工与电力集团在具备 1.5°C 可信转型计划时，也能突破传统纯绿项目的资产限制。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "申请 CBS v4.3 气候债券认证 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "选定认证路径与行业准则",
+        "detail": "明确采用债项（资金用途型）、企业主体还是可持续挂钩债务路径，并逐项核对对应 CBI 行业技术阈值。"
+      },
+      {
+        "step": 2,
+        "name": "建立绿色金融框架与内部追踪机制",
+        "detail": "编制覆盖募投项目筛选标准、募集资金专户隔离管理流程以及年度环境效益测算方法的绿色金融框架文件。"
+      },
+      {
+        "step": 3,
+        "name": "聘请 CBI 认可核查机构开展发行前核查",
+        "detail": "由 CBI Approved Verifier 按 ISAE 3000 等标准核验拟投项目合规性并出具发行前鉴证意见。"
+      },
+      {
+        "step": 4,
+        "name": "委员会批准贴标与发行后 24 个月复核",
+        "detail": "提交气候债券标准委员会审批后发行贴标债券，并在发行后 24 个月内完成资金分配核查及年度更新披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CBS v4.3 与欧盟绿债标准、ICMA 原则对比",
+    "columns": [
+      "标准 / 体系",
+      "法律属性",
+      "技术门槛",
+      "产品扩展性"
+    ],
+    "rows": [
+      [
+        "CBS v4.3（气候债券标准）",
+        "全球自愿性科学认证标准",
+        "CBI 行业量化准则（对齐 1.5°C）",
+        "覆盖债项、主体转型、SLD 与韧性"
+      ],
+      [
+        "EU GBS（欧盟绿债标准）",
+        "欧盟法定自愿标签（ESMA 监管）",
+        "85% 以上对齐欧盟分类法",
+        "聚焦欧盟分类法对齐绿债"
+      ],
+      [
+        "ICMA GBP（绿色债券原则）",
+        "全球通行行业自律原则",
+        "原则导向，无统一量化阈值",
+        "配套 SBP/SLBP/CTB 全产品线"
+      ]
+    ],
+    "takeaway": "在亚洲和离岸国际市场兼顾科学公信力与实操灵活性，选 CBS；面向欧盟本土机构投资者且资产高度契合欧盟分类法，优先评估 EU GBS。"
+  },
+  "faqs": [
+    {
+      "q": "拿了 ICMA GBP 第二意见（SPO），和拿 CBS 认证有什么区别？",
+      "a": "GBP 第二意见主要评估框架是否符合四大原则；CBS 认证在此基础上强制要求底层资产通过各行业量化科学门槛（如建筑碳强度前 15%），并须经气候债券标准委员会审批及完成发行后核查。"
+    },
+    {
+      "q": "CBS v4.3 可以认证高排放行业的转型融资吗？",
+      "a": "可以。v4 系列引入了实体（Entity）与可持续挂钩债务认证模块，允许钢铁、水泥、基础化工等行业在满足 1.5°C 转型路径与可信转型计划的前提下申请认证。"
+    },
+    {
+      "q": "发行后多久必须完成资金分配核查？",
+      "a": "按 CBS 通用要求，发行人须在债券发行后的 24 个月内完成发行后核查（Post-Issuance Verification），确认募集资金实际投放符合申报的合资格资产。"
+    }
+  ],
+  "relatedSlugs": [
+    "cbi-resilience-2025",
+    "eu-gbs-2024",
+    "icma-ctb-2025",
+    "icma-slbp-2020",
+    "hkqaa-1989"
+  ],
+  "sources": [
+    {
+      "title": "Climate Bonds Standard 官方总览",
+      "url": "https://www.climatebonds.net/standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "CBI 已发布行业准则列表",
+      "url": "https://www.climatebonds.net/standard/available",
+      "type": "official-directory"
+    }
+  ]
+}

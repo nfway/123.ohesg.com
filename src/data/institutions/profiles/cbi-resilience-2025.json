@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "slug": "cbi-resilience-2025",
+  "name": "CBI Resilience",
+  "longName": "Climate Bonds Resilience Criteria",
+  "longNameZh": "气候债券韧性准则",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CBI Resilience（气候债券韧性准则）是什么？适应类绿债认证框架",
+  "metaDescription": "气候债券韧性准则（Climate Bonds Resilience Criteria）由 CBI 于 2025 年 8 月正式纳入认证体系，面向防洪水利、耐候交通与应急电力等气候适应基础设施绿色债券认证。",
+  "tldr": "气候债券韧性准则（Climate Bonds Resilience Criteria）由气候债券倡议组织（CBI）在 2025 年 8 月正式发布并纳入认证框架，与减排类认证互补，专门覆盖防洪水利、耐候交通、抗灾电网等气候适应基础设施与服务的绿色债券认证。",
+  "wikidataOrSameAs": [
+    "https://www.climatebonds.net/resilience"
+  ],
+  "esgTopics": {
+    "e": [
+      "物理气候风险诊断（洪水、高温、干旱、海平面上升）",
+      "气候适应与系统韧性基础设施筛选标准",
+      "避免不良适应（Maladaptation）与生态保护底线"
+    ],
+    "s": [
+      "社区防灾减灾效益与脆弱群体保护",
+      "关键公共服务（水、电、交通）在极端天气下的连续性"
+    ],
+    "g": [
+      "募集资金专户管理与适应效益追踪",
+      "经 CBI 认可的第三方核查机构发行前/后核查",
+      "年度资金分配与韧性成效公开披露"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Climate Bonds Resilience Criteria & Taxonomy（韧性准则与分类目录）",
+      "version": "2025-08 正式纳入 CBS v4.3 认证体系",
+      "scope": "将气候适应与韧性投资划分为“提升资产自身韧性”和“赋能全系统韧性”两类，明确物理气候风险情景诊断、适应措施有效性证明及无重大环境损害要求。",
+      "mandatory": "申请 CBI 气候韧性贴标债券的必选技术筛选标准",
+      "url": "https://www.climatebonds.net/resilience"
+    },
+    {
+      "name": "Climate Bonds Standard v4.3（通用认证程序）",
+      "version": "v4.3（2025 年更新）",
+      "scope": "规定韧性债券发行前评估、发行后 24 个月内资金分配核查及存续期年度报告的统一程序与信息披露义务。",
+      "mandatory": "与韧性技术准则配套执行的程序性标准",
+      "url": "https://www.climatebonds.net/standard"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国在海绵城市、防洪排涝、抗台风电网与耐候铁路领域投资庞大，CBI 韧性准则让中资基建与城投平台在离岸发债时首次拥有国际认可的“纯适应类”绿债科学贴标路径。",
+    "points": [
+      {
+        "title": "打通气候适应基建的离岸绿色融资",
+        "detail": "过去国际绿债高度偏重光伏、风电等减排项目，防洪与应急市政基建因缺乏直接减碳量难以获得深绿标签。借助 CBI Resilience Criteria，中资政策性银行、地方国企与基建企业可将适应类资产纳入离岸绿债募投池。"
+      },
+      {
+        "title": "衔接香港可持续金融分类目录与资助计划",
+        "detail": "香港正推进将气候适应纳入本地可持续金融分类目录，且香港绿色和可持续金融资助计划覆盖符合条件债券的外部评审费用，HKQAA 等本地认可核查机构可承接相关核查。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "发行 CBI 气候韧性认证债券 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "开展物理气候风险诊断",
+        "detail": "基于权威气候情景（如 IPCC SSP），识别项目所在地未来数十年的主要极端天气灾害与资产暴露度。"
+      },
+      {
+        "step": 2,
+        "name": "匹配韧性分类与适应门槛",
+        "detail": "对照 CBI 韧性分类目录界定项目属于自身韧性提升还是系统韧性赋能，并核验不存在不良适应风险。"
+      },
+      {
+        "step": 3,
+        "name": "编制绿债框架并完成发行前核查",
+        "detail": "设立资金专户与适应成效指标，聘请 CBI 认可的第三方核查机构出具发行前鉴证报告。"
+      },
+      {
+        "step": 4,
+        "name": "提交委员会审批与发行后披露",
+        "detail": "获气候债券标准委员会批准贴标后发行债券，并在发行后 24 个月内完成资金分配核查及年度更新报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CBI Resilience 与同类绿色债券标准对比",
+    "columns": [
+      "标准 / 框架",
+      "核心气候目标",
+      "筛选颗粒度",
+      "第三方要求"
+    ],
+    "rows": [
+      [
+        "CBI Resilience Criteria",
+        "气候适应与物理风险韧性",
+        "明确物理风险诊断与适应门槛",
+        "须经 CBI 认可核查机构认证"
+      ],
+      [
+        "CBS 减排类行业准则",
+        "温室气体减排与 1.5°C 路径",
+        "按行业设定量化碳强度阈值",
+        "须经 CBI 认可核查机构认证"
+      ],
+      [
+        "ICMA GBP（绿色债券原则）",
+        "同时涵盖减排与适应",
+        "原则导向，无统一量化技术阈值",
+        "建议但不强制第三方第二意见"
+      ]
+    ],
+    "takeaway": "募投项目属于防洪、抗旱、耐候电网等“适应型”而非直接减碳资产时，采用 CBI Resilience Criteria 比通用 GBP 更能打动欧洲与国际深绿投资人。"
+  },
+  "faqs": [
+    {
+      "q": "气候适应项目几乎不直接减碳，也能申请贴标绿债吗？",
+      "a": "可以。CBI Resilience Criteria 专门针对缺乏直接减排量的气候适应资产，只要基于物理气候风险评估证明项目显著提升韧性且避免不良适应，即可申请 CBI 韧性认证。"
+    },
+    {
+      "q": "CBI 韧性认证需要走一套全新发债程序吗？",
+      "a": "不需要。它直接嵌入 Climate Bonds Standard v4.3 框架下，沿用同一套发行前认证、发行后 24 个月核查与存续期年报流程。"
+    },
+    {
+      "q": "哪些机构可以为 CBI 韧性债券出具核查意见？",
+      "a": "必须从 CBI 官方认可核查机构名录（Approved Verifiers）中选择，包括香港品质保证局（HKQAA）、Sustainalytics、DNV、四大及部分中资绿色评估机构。"
+    }
+  ],
+  "relatedSlugs": [
+    "cbs-v43-2025",
+    "eu-gbs-2024",
+    "icma-ctb-2025",
+    "hkqaa-1989",
+    "sustainalytics-12"
+  ],
+  "sources": [
+    {
+      "title": "Climate Bonds Initiative Resilience 官方专题页",
+      "url": "https://www.climatebonds.net/resilience",
+      "type": "official-standard"
+    },
+    {
+      "title": "Climate Bonds Standard 官方总览",
+      "url": "https://www.climatebonds.net/standard",
+      "type": "official-standard"
+    }
+  ]
+}

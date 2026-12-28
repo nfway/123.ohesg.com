@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "tfs-2011",
+  "name": "TfS",
+  "longName": "Together for Sustainability",
+  "longNameZh": "携手实现可持续发展倡议",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "TfS（携手实现可持续发展倡议）是什么？化工供应链审核、EcoVadis 与 PCF v3 指南",
+  "metaDescription": "TfS（携手实现可持续发展倡议）成立于 2011 年，是全球化工行业头部企业发起的供应链可持续倡议，推行“一次审核、全员共享”的 EcoVadis 评估与现场审核机制，并发布化工产品碳足迹（PCF）指南 v3 及数据模型 v3.1。",
+  "tldr": "TfS（携手实现可持续发展倡议）是全球化工巨头共建的供应链 ESG 协作组织，以“审核结果行业互认”为核心，整合 EcoVadis 评估、TfS 现场审核及化工产品碳足迹（PCF）指南 v3 / 数据模型 v3.1，并于 2026 年 11 月与中国能源化工行业联盟启动碳足迹标准互认。",
+  "wikidataOrSameAs": [
+    "https://www.tfs-initiative.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "化工行业产品碳足迹（PCF）摇篮到大门核算与质量平衡法（Mass Balancing）",
+      "化工生产三废排放、危化品管理与水资源风险管控",
+      "上游原材料范围三（Scope 3 Cat 1）供应链减排协同"
+    ],
+    "s": [
+      "化工工厂职业健康安全（EHS）与工艺安全现场审核",
+      "供应链劳工权益、工时薪酬与人权合规评估",
+      "供应商可持续发展能力建设（TfS Academy 培训）"
+    ],
+    "g": [
+      "“一次评估/审核、全联盟共享”的供应链尽调互认机制",
+      "商业道德、反贿赂与化学品合规管理体系",
+      "PCF Data Exchange 数字化碳数据跨企业交换治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "TfS 评估与现场审核共享体系（EcoVadis + TfS Audit）",
+      "version": "持续更新（2026 现行版）",
+      "scope": "全球超 50 家跨国化工巨头共享同一套供应商 ESG 评估（委托 EcoVadis）与经认可第三方机构执行的 TfS 现场审核，覆盖管理、环境、健康安全、劳工与治理五大模块，大幅减少供应商重复迎审。",
+      "mandatory": "跨国化工买家供应链准入高频硬性要求",
+      "url": "https://www.tfs-initiative.com/"
+    },
+    {
+      "name": "TfS 化工产品碳足迹指南（PCF Guideline v3）与数据模型 v3.0/v3.1",
+      "version": "v3.0（2025-06）/ v3.1（2025-09）",
+      "scope": "专门针对化工行业复杂联产分摊、循环原料与质量平衡（Mass Balancing）场景制定的产品碳足迹核算与数据交换标准，兼容 ISO 14067 与 WBCSD PACT 框架，并与中国能源化工行业联盟在 2026 年 11 月启动标准互认对接。",
+      "mandatory": "化工供应链上游 PCF 交付事实标准",
+      "url": "https://www.tfs-initiative.com/news/tfs-launches-updated-version-v3-0-of-the-tfs-pcf-data-model-to-advance-carbon-transparency"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球最大的化工生产与出口基地，巴斯夫、拜耳、科思创、陶氏、万华等国内外化工产业链核心企业高度活跃于 TfS 生态，中国化工供应商几乎必然面临 TfS 审核与 PCF 数据交付。",
+    "points": [
+      {
+        "title": "一份高分 EcoVadis + TfS 现场审核可同时应付多家跨国化工客户",
+        "detail": "由于 TfS 成员企业共享供应商审核池，中国化工原料、精细化工及包材供应商通过一次审核并完成整改闭环后，可直接向多家欧美日化工巨头授权共享结果，显著压降重复验厂成本。"
+      },
+      {
+        "title": "PCF 指南 v3 与数据模型 v3.1 成为化工出海报价新门槛",
+        "detail": "2025 年更新的 PCF Data Model v3.0/v3.1 正式纳入生物基与回收原料的质量平衡（Mass Balancing）核算规则，未按 TfS 口径核算产品碳足迹的供应商正逐步失去欧洲绿色化工订单优势。"
+      },
+      {
+        "title": "2026 年 11 月中欧化工碳足迹标准迈向互认",
+        "detail": "2026 年 11 月 2 日，TfS 与中国能源和化工行业联盟（Energy and Chemical Industry Alliance）正式启动碳足迹核算标准双向对齐合作，有望降低中国化工企业重复算碳的合规负担。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国化工供应商应对 TfS 审核与 PCF 交付的实操流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认客户发起的 TfS 评估或现场审核类型",
+        "detail": "核实采购方要求的是线上 EcoVadis 评估还是第三方机构执行的 TfS 现场审核，明确共享授权范围与截止时间。"
+      },
+      {
+        "step": 2,
+        "name": "对照 TfS 审核清单排查 EHS 与工艺安全红线",
+        "detail": "重点自查危化品储存、废水废气在线监测、应急预案、特种作业持证及一线工时薪酬等高危否决项，提前补齐台账。"
+      },
+      {
+        "step": 3,
+        "name": "按 TfS PCF 指南 v3 建立单品碳足迹台账",
+        "detail": "围绕核心出口化工品梳理 BOM 物料清单、联产分摊规则、能耗实测数据与上游因子，输出符合 TfS PCF Data Model v3.1 的标准化数据表。"
+      },
+      {
+        "step": 4,
+        "name": "闭环整改不符合项并在联盟内复用成果",
+        "detail": "针对审核开具的重大/一般不符合项按期提交纠正预防措施（CAPA）证据，获颁合格结果后通过平台高效复用于其他 TfS 成员买家。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "TfS 与相关供应链及产品碳足迹标准对比",
+    "columns": [
+      "倡议/标准",
+      "适用行业",
+      "核心交付物",
+      "互认与数据交换机制",
+      "与 PCF 的关系"
+    ],
+    "rows": [
+      [
+        "TfS",
+        "全球化工及上游原材料供应链",
+        "EcoVadis 评分、TfS 现场审核、PCF 数据",
+        "50+ 化工巨头平台内高度互认共享",
+        "拥有行业最细的化工 PCF v3 与质量平衡规则"
+      ],
+      [
+        "WBCSD PACT",
+        "跨行业供应链碳数据交换",
+        "PACT 方法学 v3 与技术交换规范",
+        "跨行业开放 API 标准，兼容 TfS",
+        "跨行业通用 PCF 底层协议，与 TfS 深度对齐"
+      ],
+      [
+        "ASI（铝业管理倡议）",
+        "铝业全产业链",
+        "PS 绩效标准与 CoC 监管链认证",
+        "面向铝业上下游及 LME 认可",
+        "含电解铝碳强度红线，但聚焦铝业单品类"
+      ],
+      [
+        "ISO 14067",
+        "全行业通用国际标准",
+        "产品碳足迹核查声明",
+        "全球通用认证基础，但化工细则较宽泛",
+        "TfS PCF 指南以 ISO 14067 为母体进一步细化"
+      ]
+    ],
+    "takeaway": "在化工行业，ISO 14067 只是底线框架，真正决定跨国化工买家买不买账的实操尺子是 TfS 审核和 TfS PCF v3 数据模型。"
+  },
+  "faqs": [
+    {
+      "q": "TfS 现场审核和 EcoVadis 评级是一回事吗？",
+      "a": "不是一回事，而是互补的两条腿。EcoVadis 是基于企业上传制度和文件开展的线上桌面评估；TfS 现场审核则是由 TfS 认可的第三方机构派审核员亲赴化工厂现场，重点核查环保设施运行、危化品安全、消防和一线劳工真实情况。"
+    },
+    {
+      "q": "2025 年 TfS PCF Data Model v3.0/v3.1 新增的“质量平衡（Mass Balancing）”有什么用？",
+      "a": "化工装置往往同时投入化石原料和生物基/化学回收原料，物理上无法分开管道。质量平衡法允许企业按经认证的投入比例将低碳属性分配给特定产出化工品，v3.0/v3.1 将这一规则标准化后，绿氢与循环化工品的降碳价值终于能被下游客户定量认账。"
+    },
+    {
+      "q": "中国化工企业做完 TfS 审核后，结果有效期多久？",
+      "a": "TfS 现场审核结果通常在完成整改闭环后的 3 年内有效（若存在重大高危项可能需要 1 年内跟踪复审），而配套的 EcoVadis 评估计分卡有效期一般为 12 个月，建议企业结合主要客户年度评审节奏同步更新。"
+    }
+  ],
+  "relatedSlugs": [
+    "wbcsd-95",
+    "iso-86",
+    "ghg-protocol-93",
+    "lrqa-69",
+    "bureau-veritas-68"
+  ],
+  "sources": [
+    {
+      "title": "Together for Sustainability (TfS) 官方网站",
+      "url": "https://www.tfs-initiative.com/",
+      "type": "official-directory"
+    },
+    {
+      "title": "TfS 发布 PCF Data Model v3.0（纳入质量平衡规则）",
+      "url": "https://www.tfs-initiative.com/news/tfs-launches-updated-version-v3-0-of-the-tfs-pcf-data-model-to-advance-carbon-transparency",
+      "type": "official-standard"
+    }
+  ]
+}

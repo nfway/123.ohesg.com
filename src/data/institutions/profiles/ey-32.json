@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "ey-32",
+  "name": "EY",
+  "longName": "Ernst & Young Global Limited",
+  "longNameZh": "安永",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "EY（安永）ESG 鉴证与气候可持续发展服务指南",
+  "metaDescription": "EY（安永）气候变化与可持续发展服务（CCaSS）覆盖 IFRS S1/S2、欧盟 CSRD/ESRS 披露咨询、ISSA 5000/ISAE 3000 报告鉴证及绿色金融第三方评估。",
+  "tldr": "EY（安永）是全球四大会计师事务所之一，其气候变化与可持续发展服务（CCaSS）团队在全球布局成熟，覆盖 IFRS S1/S2、欧盟 CSRD/ESRS 与中国可持续披露准则咨询，并依据 ISAE 3000 与 ISSA 5000 提供可持续报告独立鉴证和绿色债券评估。",
+  "wikidataOrSameAs": [
+    "https://www.ey.com/en_gl/services/sustainability"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候风险披露（IFRS S2 / TCFD）与脱碳路径规划",
+      "范围 1/2/3 温室气体核算与绿色金融资产核查",
+      "欧盟 CBAM 与循环经济合规咨询"
+    ],
+    "s": [
+      "供应链人权尽职调查与社会影响评估",
+      "多元化、健康安全与员工发展绩效数据鉴证"
+    ],
+    "g": [
+      "可持续报告独立鉴证（ISAE 3000 / ISSA 5000）",
+      "审计委员会可持续监督机制与 ESG 内控体系建设",
+      "绿色债券与可持续挂钩融资第三方评估认证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "EY Sustainability Assurance（可持续信息鉴证服务）",
+      "version": "ISAE 3000 / ISSA 5000（2026-12-15 后报告期生效）",
+      "scope": "依托全球审计质量管理体系，为上市公司及跨国集团按 ESRS、IFRS S1/S2、港交所附录 C2 及 GRI 编制的可持续报告与关键 ESG 指标出具独立有限保证或合理保证报告。",
+      "mandatory": "满足欧盟 CSRD 法定鉴证、港股/A 股自愿或强制鉴证及机构投资者尽调需求",
+      "url": "https://www.ey.com/en_us/services/assurance/esg-sustainability"
+    },
+    {
+      "name": "EY CCaSS（气候变化与可持续发展咨询体系）",
+      "version": "2025–2026 全球监管追踪与实施服务",
+      "scope": "追踪全球 35 个以上采用 ISSB 准则法域及欧盟 Omnibus 修订动态，提供双重重要性评估、气候财务情景分析、碳管理数字化及可持续金融框架设计。",
+      "mandatory": "商业咨询服务（与法定鉴证业务按审计独立性规范隔离）",
+      "url": "https://www.ey.com/en_pl/insights/climate-change-sustainability-services/what-do-shifting-sustainability-regulations-mean-for-business"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "安永华明与安永（中国）在大中华区拥有规模领先的 CCaSS 团队，长期担任中资银行、央国企、新能源及互联网巨头在 A+H 股 ESG 报告鉴证和绿色债券评估的主力机构。",
+    "points": [
+      {
+        "title": "绿债第三方评估与 A+H 股鉴证双线布局",
+        "detail": "安永华明在中国银行间及交易所绿色债券评估认证市场份额靠前，同时服务大量港股大型股应对 2025/2026 港交所 IFRS S2 气候披露强制要求及独立鉴证。"
+      },
+      {
+        "title": "跨法域监管协同（财政部准则 + ISSB + CSRD）",
+        "detail": "针对同时面对中国三大交易所、港交所及欧盟子公司的跨国中企，安永 CCaSS 提供多准则交叉映射（Interoperability）方案，减少同一套底层数据的重复填报。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "与安永开展可持续鉴证或绿债评估 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "独立性审查与业务边界确定",
+        "detail": "核查是否涉及财报审计独立性限制，明确拟鉴证的准则（ESRS/IFRS S2/GRI）、覆盖子公司范围与保证等级。"
+      },
+      {
+        "step": 2,
+        "name": "预鉴证与控制点体检",
+        "detail": "提前审阅 ESG 数据收集流程、计算底稿与支撑凭证，识别数据断层并设定整改期限。"
+      },
+      {
+        "step": 3,
+        "name": "底稿抽查、重算与现场访谈",
+        "detail": "对能耗、碳排、用工及治理等重点指标执行抽样重算，并与年报财务口径核对一致性。"
+      },
+      {
+        "step": 4,
+        "name": "签发独立鉴证报告与年度复盘",
+        "detail": "出具符合国际/本土准则的独立鉴证声明，并针对 ISSA 5000 过渡提供次年内控升级路线图。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "EY（安永）与同类鉴证/评估机构对比",
+    "columns": [
+      "机构",
+      "核心优势",
+      "典型中国市场场景",
+      "独立性约束"
+    ],
+    "rows": [
+      [
+        "EY（安永）",
+        "CCaSS 团队成熟，绿债评估与 A+H 股鉴证兼强",
+        "大型金融机构绿债评估、港股/A 股 ESG 鉴证",
+        "须遵守审计独立性隔离规则"
+      ],
+      [
+        "Deloitte / PwC / KPMG",
+        "同属四大，全球法定审计网络与准则研究齐备",
+        "跨国集团 CSRD/ISSB 鉴证与 ESG 咨询",
+        "同受注册会计师独立性约束"
+      ],
+      [
+        "HKQAA / Bureau Veritas",
+        "区域绿债认证或 TIC 现场核查灵活度高",
+        "香港绿债认证、工厂碳核查与供应链审核",
+        "不受财报审计独立性限制"
+      ]
+    ],
+    "takeaway": "需要统筹 A+H 股可持续披露鉴证、跨法域准则映射或大型金融机构绿债第三方评估，安永 CCaSS 经验丰富；单一工厂碳核查或供应链验厂可优先评估 TIC 机构。"
+  },
+  "faqs": [
+    {
+      "q": "安永的 CCaSS 团队和传统财务审计团队是什么关系？",
+      "a": "CCaSS（气候变化与可持续发展服务）是安永鉴证与咨询体系下的专职可持续团队，兼具环境工程、碳核算与会计审计背景，在法定可持续鉴证项目中常与财务审计团队协同复核数据一致性。"
+    },
+    {
+      "q": "安永可以同时为我们做绿色债券评估和年度 ESG 报告鉴证吗？",
+      "a": "两者同属独立第三方鉴证/评估性质，只要不涉及代编框架或冲突性管理咨询，通常可以协同承接；具体仍须按所在上市地审计独立性规则审批。"
+    },
+    {
+      "q": "面对全球 35 个以上法域采纳 ISSB 准则，安永建议企业先做什么？",
+      "a": "核心是尽早建立审计委员会对非财务报告的监督、打通财务与 ESG 底层数据口径，并按 ISSA 5000 要求提前补齐原始凭证留痕，避免临时突击应付鉴证。"
+    }
+  ],
+  "relatedSlugs": [
+    "deloitte-65",
+    "pwc-31",
+    "kpmg-30",
+    "hkqaa-1989",
+    "issb-2021",
+    "csrd-2022"
+  ],
+  "sources": [
+    {
+      "title": "EY Sustainability & ESG Assurance 官方服务页",
+      "url": "https://www.ey.com/en_us/services/assurance/esg-sustainability",
+      "type": "official-directory"
+    },
+    {
+      "title": "EY Global 全球可持续监管趋势分析",
+      "url": "https://www.ey.com/en_pl/insights/climate-change-sustainability-services/what-do-shifting-sustainability-regulations-mean-for-business",
+      "type": "official-standard"
+    }
+  ]
+}

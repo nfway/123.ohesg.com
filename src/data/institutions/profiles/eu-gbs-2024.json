@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "eu-gbs-2024",
+  "name": "EU GBS",
+  "longName": "European Green Bond Standard",
+  "longNameZh": "欧洲绿色债券标准",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "EU GBS（欧洲绿色债券标准）是什么？EuGB 条例与 ESMA 监管要求",
+  "metaDescription": "欧洲绿色债券标准（EU GBS，Regulation (EU) 2023/2631）自 2024 年 12 月 21 日适用，要求 85% 以上募集资金对齐欧盟分类法，且外部评审机构自 2026 年 6 月 21 日起须在 ESMA 注册。",
+  "tldr": "欧洲绿色债券标准（EU GBS，Regulation (EU) 2023/2631）是欧盟设立的全球首个法定自愿性绿色债券金标准，已于 2024 年 12 月 21 日正式适用。贴标“EuGB”须将至少 85% 募集资金投向对齐欧盟分类法的经济活动，且外部评审机构自 2026 年 6 月 21 日起须经 ESMA 注册监管。",
+  "wikidataOrSameAs": [
+    "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/european-green-bond-standard_en"
+  ],
+  "esgTopics": {
+    "e": [
+      "募集资金至少 85% 对齐欧盟可持续分类法（EU Taxonomy）技术筛选标准",
+      "最多 15% 弹性口袋（Flexibility Pocket）用于尚无技术标准的绿色活动",
+      "严格遵循“无重大损害（DNSH）”环境底线"
+    ],
+    "s": [
+      "强制满足欧盟分类法最低社会保障（OECD 跨国企业准则与 UNGP）",
+      "避免人权、劳工与税务合规违规"
+    ],
+    "g": [
+      "标准化发行前概览表（EuGB Factsheet）、年度资金分配报告与环境影响报告",
+      "外部评审机构须接受欧洲证券和市场管理局（ESMA）注册与持续监管",
+      "法定招股书责任与欧盟成员国金融监管执法"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "European Green Bond Regulation（欧洲绿色债券条例）",
+      "version": "Regulation (EU) 2023/2631（2023-11-30 公布，2024-12-21 起正式适用）",
+      "scope": "确立自愿性“European Green Bond (EuGB)”法定标签的发行条件：募集资金须在到期前全额投向欧盟分类法对齐资产（允许 15% 弹性口袋），配套强制格式化的发行前概览表、年度分配报告、最终分配外部评审与影响报告，同时为非 EuGB 绿债与 SLB 提供自愿披露模板。",
+      "mandatory": "自愿选择贴标，但一旦使用“EuGB”名称即须强制遵守条例全部条款并受监管执法",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/european-green-bond-standard_en"
+    },
+    {
+      "name": "ESMA 外部评审机构注册与监管制度",
+      "version": "2026-06-21 过渡期结束，全面实施 ESMA 强制注册",
+      "scope": "规定为 EuGB 提供发行前概览表评审与发行后资金分配评审的外部机构须向 ESMA 正式注册（第三国机构须走等效、背书或认可机制），接受利益冲突隔离、方法学公开与专业资质监管。",
+      "mandatory": "2026 年 6 月 21 日后所有 EuGB 外部评审机构必须完成 ESMA 注册",
+      "url": "https://www.esma.europa.eu/esmas-activities/investors-and-issuers/external-reviewers-european-green-bonds"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "EU GBS 对发行人注册地不设欧盟限制，中国主权/准主权机构、大型商业银行、新能源与基建企业赴欧发行欧元绿债时均可自愿采用 EuGB 标签，但欧盟分类法对齐与 ESMA 注册评审门槛极高。",
+    "points": [
+      {
+        "title": "与中欧《共同分类目录（CGT）》及国内绿债标准的衔接",
+        "detail": "中资发行人若募投项目为光伏、风电、轨交等已纳入中欧《共同分类目录》的绿债资产，对齐欧盟分类法的“实质性贡献”相对容易，但仍须补齐欧盟特有的 DNSH（无重大损害）与最低社会保障（Minimum Safeguards）证据链。"
+      },
+      {
+        "title": "15% 弹性口袋与外部评审选型要点",
+        "detail": "对于中国本土尚无对应欧盟技术标准的创新低碳技术，可利用 15% 弹性口袋；2026 年 6 月 21 日过渡期结束后，发行人必须从 ESMA 官方注册名录中聘请外部评审机构，不可再使用未注册的本地机构出具 EuGB 评审。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "发行欧盟绿色债券（EuGB）4 步合规路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核验资产欧盟分类法对齐度",
+        "detail": "逐项核查拟募投项目是否满足欧盟分类法实质性贡献阈值、DNSH 要求及最低社会保障，确保对齐比例不低于 85%。"
+      },
+      {
+        "step": 2,
+        "name": "编制 EuGB 发行前概览表并完成 ESMA 注册评审",
+        "detail": "按条例附件格式填写 EuGB Factsheet，委托 ESMA 注册的外部评审机构出具发行前积极评审意见并随招股书公开。"
+      },
+      {
+        "step": 3,
+        "name": "存续期按年发布资金分配报告",
+        "detail": "在募集资金全额分配前，每年按标准模板披露资金投放进度与分类法对齐明细。"
+      },
+      {
+        "step": 4,
+        "name": "全额分配后完成外部评审并发布影响报告",
+        "detail": "资金全额分配后须由 ESMA 注册机构完成发行后分配评审，并在存续期内至少发布一次环境影响报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "EU GBS 与 ICMA GBP、CBS v4.3 对比",
+    "columns": [
+      "标准",
+      "法律与监管属性",
+      "绿色资产门槛",
+      "外部评审要求"
+    ],
+    "rows": [
+      [
+        "EU GBS（EuGB）",
+        "欧盟法定自愿标签，ESMA 监管评审机构",
+        "≥85% 对齐欧盟分类法 + DNSH + 最低保障",
+        "强制发行前+全额分配后 ESMA 注册机构评审"
+      ],
+      [
+        "CBS v4.3",
+        "全球自愿性科学认证标准",
+        "CBI 行业量化门槛（1.5°C 对齐）",
+        "强制 CBI 认可核查机构发前/发后核查"
+      ],
+      [
+        "ICMA GBP",
+        "全球市场自律原则",
+        "原则导向，无统一量化技术门槛",
+        "建议第二意见（SPO），无强制法定注册"
+      ]
+    ],
+    "takeaway": "EuGB 是目前合规门槛最高、反漂绿公信力最强的绿债标签，适合赴欧发债且资产高度符合欧盟分类法的发行人；亚洲及美元债市场仍以 ICMA GBP 和 CBS 为主流。"
+  },
+  "faqs": [
+    {
+      "q": "非欧盟的中国企业可以发行贴标 EuGB 的绿色债券吗？",
+      "a": "可以。Regulation (EU) 2023/2631 允许全球任何法域的企业、银行和主权发行人自愿使用 EuGB 标签，前提是全面满足欧盟分类法对齐、模板披露及 ESMA 注册外部评审等法定要求。"
+    },
+    {
+      "q": "没达到 EuGB 标准，在欧盟还能发普通绿色债券吗？",
+      "a": "可以。EuGB 是自愿性“金标准”标签，发行人仍可按 ICMA GBP 在欧盟发行普通绿债，同时条例还提供了可选的统一披露模板，帮助普通绿债和 SLB 提升透明度。"
+    },
+    {
+      "q": "2026 年 6 月 21 日这个节点对 EuGB 意味着什么？",
+      "a": "这是 EuGB 外部评审机构过渡期的截止日。自 2026 年 6 月 21 日起，只有正式在 ESMA 完成注册的外部评审机构才有资格为 EuGB 出具发行前和发行后评审报告。"
+    }
+  ],
+  "relatedSlugs": [
+    "cbs-v43-2025",
+    "cbi-resilience-2025",
+    "icma-ctb-2025",
+    "icma-slbp-2020",
+    "csrd-2022",
+    "esrs-2026"
+  ],
+  "sources": [
+    {
+      "title": "European Commission: European Green Bond Standard 官方主页",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/european-green-bond-standard_en",
+      "type": "official-standard"
+    },
+    {
+      "title": "ESMA: External Reviewers of European Green Bonds 注册与名录",
+      "url": "https://www.esma.europa.eu/esmas-activities/investors-and-issuers/external-reviewers-european-green-bonds",
+      "type": "official-directory"
+    }
+  ]
+}

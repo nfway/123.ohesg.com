@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "slug": "ipieca-1974",
+  "name": "IPIECA",
+  "longName": "International Petroleum Industry Environmental Conservation Association",
+  "longNameZh": "国际油气行业环境保护协会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "IPIECA（国际油气行业环境保护协会）是什么？2025 油气 ESG 报告指南",
+  "metaDescription": "Ipieca（国际油气行业环境保护协会）成立于 1974 年，联合 API 与 IOGP 发布全球油气行业最具实操性的可持续发展报告指南（2025 年更新第 5 版，新增公正转型与 AR6 GWP 口径）。",
+  "tldr": "Ipieca（国际油气行业环境保护协会）成立于 1974 年，总部位于伦敦，是全球油气与能源行业与联合国体系对接的核心非营利环境社会协会。它联合 API 与 IOGP 发布的《油气行业可持续发展报告指南》在 2025 年 6 月更新第 5 版，新增社会模块公正转型视角与 IPCC AR5/AR6 GWP-100 口径。",
+  "wikidataOrSameAs": [
+    "https://www.ipieca.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "油气温室气体核算（CCE-4 对齐 IPCC AR5/AR6 GWP-100）、甲烷与火炬管理",
+      "生物多样性保护区邻近度评估（Env-4，2023 修订）、水资源与溢油应急"
+    ],
+    "s": [
+      "工艺安全（Process Safety）与职业健康安全统计口径",
+      "社会与人权模块全面融入公正转型（Just Transition，2025-06 更新）"
+    ],
+    "g": [
+      "油气企业可持续报告治理流程与利益相关方参与",
+      "商业道德、反腐败、向政府纳税透明与供应链管理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Sustainability Reporting Guidance for the Oil and Gas Industry（油气行业可持续发展报告指南）",
+      "version": "第 5 版（2025-06-23 更新模块 3 气候 GWP 口径与模块 6 社会公正转型）",
+      "scope": "由 Ipieca、美国石油学会（API）与国际油气生产者协会（IOGP）联合发布，包含报告流程、治理与商业道德、气候变化与能源、环境、安全健康与安保、社会共 6 大模块，提供油气行业细颗粒度指标定义与计算单位。",
+      "mandatory": "全球油气行业自愿性实务指南，被国际能源巨头与国家石油公司广泛用于内部统计与 ESG 披露",
+      "url": "https://www.ipieca.org/resources/sustainability-reporting-guidance"
+    },
+    {
+      "name": "Ipieca 气候、自然与公正转型实务资源库",
+      "version": "持续更新",
+      "scope": "涵盖油气范围 3 排放估算指南、甲烷减排实践、生物多样性缓解层级、溢油响应及水资源风险评估等专项技术手册。",
+      "mandatory": "行业最佳实践工具集，供油气企业工程与 ESG 团队落地参考",
+      "url": "https://www.ipieca.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国石油（CNPC）、中国石化（Sinopec）与中国海油（CNOOC）均为 Ipieca 正式成员，三大油企的年度可持续发展报告在工艺安全、溢油、甲烷排放及能源转型指标口径上长期对标 Ipieca 指南。",
+    "points": [
+      {
+        "title": "与 GRI 11、ISSB/SASB 油气准则互补的“工程词典”",
+        "detail": "GRI 11 和 SASB 油气标准告诉企业“要披露什么议题”，而 Ipieca 指南详细界定了油气田与炼厂的火炬气、甲烷逸散、一级/二级工艺安全事件（PSE）与淡水取用量该怎么算、用什么单位，是中国油气及炼化企业搭建内部 ESG 指标字典的核心依据。"
+      },
+      {
+        "title": "2025 更新紧扣 IPCC AR6 与公正转型趋势",
+        "detail": "2025 年 6 月更新明确 CCE-4 推荐采用 IPCC AR5 或 AR6 的 GWP-100 因子（直接影响甲烷碳当量换算），并在社会模块全面加入公正转型指标，帮助中资油气企业在海外能源项目与港股披露中保持口径与国际同行一致。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "油气与炼化企业应用 Ipieca 指南 4 步做法",
+    "steps": [
+      {
+        "step": 1,
+        "name": "按 6 大模块映射企业内部指标字典",
+        "detail": "将 Ipieca 治理、气候、环境、安全与社会 6 大模块指标与企业现有 HSE 及生产统计系统逐项对齐，统一计量单位。"
+      },
+      {
+        "step": 2,
+        "name": "更新甲烷与温室气体 GWP 换算口径",
+        "detail": "按 2025 版模块 3 建议，把甲烷及非二氧化碳温室气体统一过渡至 IPCC AR5/AR6 GWP-100 因子并做好历史基线说明。"
+      },
+      {
+        "step": 3,
+        "name": "补齐生物多样性与公正转型新指标",
+        "detail": "对照 2023 年更新的保护区邻近度指标（Env-4）与 2025 年新增的公正转型社会指标，整理重点油气田和炼厂案例与数据。"
+      },
+      {
+        "step": 4,
+        "name": "建立 Ipieca × GRI 11 × IFRS S2 交叉索引",
+        "detail": "在年度 ESG 报告附录同时列示 Ipieca 与 GRI 11 索引，一次采集同时满足行业同行对比与资本市场监管要求。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Ipieca 与 GRI 11、EITI、SASB 油气标准对比",
+    "columns": [
+      "机构 / 标准",
+      "发起背景",
+      "核心价值",
+      "主要侧重"
+    ],
+    "rows": [
+      [
+        "Ipieca（联合 API/IOGP）",
+        "全球油气行业协会（1974）",
+        "最细颗粒度的油气工程与 HSE 指标口径指南",
+        "内部统计口径、工艺安全、环境与公正转型"
+      ],
+      [
+        "GRI 11",
+        "全球报告倡议组织（多方利益相关方）",
+        "油气行业可持续发展报告法定/主流合规框架",
+        "22 项预设实质性议题与全面影响披露"
+      ],
+      [
+        "SASB 油气标准（ISSB）",
+        "投资者导向财务实质性准则",
+        "资本市场财务风险与估值可比指标",
+        "储量碳风险、气候财务影响与关键 KPI"
+      ],
+      [
+        "EITI",
+        "政府、企业与公民社会三方倡议",
+        "资源国财政透明与反腐败验证机制",
+        "矿权合同、受益所有权与税费对账"
+      ]
+    ],
+    "takeaway": "中国油气及民营炼化企业做 ESG 报告，建议用 GRI 11 搭结构、用 Ipieca 定技术指标口径、用 IFRS S2/SASB 补齐投资者财务气候分析。"
+  },
+  "faqs": [
+    {
+      "q": "Ipieca 指南和 GRI 11 选一个用就行吗？",
+      "a": "两者定位互补而非替代。GRI 11 是多方利益相关方认可的公开报告标准；Ipieca 是油气行业自己编的工程级指标实操手册，且官网提供与 GRI 11、SASB 的交叉对照，大型油企通常结合使用。"
+    },
+    {
+      "q": "Ipieca 2025 年 6 月更新的第五版有哪些实质变化？",
+      "a": "主要有两项核心更新：一是模块 3 的 CCE-4 温室气体指标建议采用 IPCC AR5 或 AR6 的 GWP-100 因子；二是模块 6 社会指标全面引入公正转型（Just Transition）视角并新增专题章节。"
+    },
+    {
+      "q": "非 Ipieca 会员的中国民营炼化或油服企业能免费使用它的指南吗？",
+      "a": "可以。Ipieca 与 API、IOGP 联合发布的《油气行业可持续发展报告指南》及配套技术手册在官网均面向公众免费下载使用。"
+    }
+  ],
+  "relatedSlugs": [
+    "gri-11-2021",
+    "eiti-2003",
+    "ghg-protocol-93",
+    "sasb-6",
+    "ifrs-s2-2023"
+  ],
+  "sources": [
+    {
+      "title": "Ipieca Sustainability Reporting Guidance for the Oil and Gas Industry（2025 第五版官方页）",
+      "url": "https://www.ipieca.org/resources/sustainability-reporting-guidance",
+      "type": "official-standard"
+    },
+    {
+      "title": "Ipieca 国际油气行业环境保护协会官网",
+      "url": "https://www.ipieca.org/",
+      "type": "official-directory"
+    }
+  ]
+}

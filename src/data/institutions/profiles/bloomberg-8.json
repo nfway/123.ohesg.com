@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "bloomberg-8",
+  "name": "Bloomberg",
+  "longName": "Bloomberg L.P. (Bloomberg ESG)",
+  "longNameZh": "彭博",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Bloomberg（彭博）ESG 评分与披露分怎么看？数据覆盖与方法学",
+  "metaDescription": "Bloomberg（彭博）ESG 评分覆盖超 1.2 万家企业与 6 万余只基金，仅采信企业公开披露数据，按 SASB 财务实质性逻辑分行业量化打分，并保留 10 年以上历史时间序列。",
+  "tldr": "Bloomberg（彭博）通过金融终端与企业数据目录提供 ESG 披露分、Bloomberg ESG 表现评分、基金评分及 135 国政府气候评分。其企业评分仅基于公开披露数据自动量化计算，不依赖主观分析师打分，覆盖超 12,000 家公司与全球大中盘指数 99% 市值。",
+  "wikidataOrSameAs": [
+    "https://professional.bloomberg.com/products/bloomberg-terminal/sustainable-finance/scores/"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体范围 1/2/3 排放与减排目标",
+      "能源结构、水资源消耗与废弃物量化数据",
+      "欧盟分类法（EU Taxonomy）与气候转型风险指标"
+    ],
+    "s": [
+      "员工多元性、离职率与职业健康安全指标",
+      "供应链劳工政策与人权争议事件",
+      "产品安全与社区影响公开披露完整度"
+    ],
+    "g": [
+      "董事会独立性、多元化与高管薪酬挂钩",
+      "股东权利、审计独立性与商业道德",
+      "反腐败政策与监管处罚记录"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Bloomberg ESG Scores（企业 ESG 量化评分）",
+      "version": "2020 年推出，持续随企业披露自动重算",
+      "scope": "围绕 30 余项行业特定财务实质性风险因子，参考 SASB 行业实质性框架对企业公开披露数据进行量化打分，覆盖超 12,000 家公司、99% 全球大中盘指数市值与 90% 欧美投资级债指，支持 10 年以上历史回测。",
+      "mandatory": "非强制，买方机构在彭博终端及 PORT/BQuant 中广泛用作投资筛查与风控因子",
+      "url": "https://professional.bloomberg.com/products/bloomberg-terminal/sustainable-finance/scores/"
+    },
+    {
+      "name": "Bloomberg Enterprise ESG Data Catalog",
+      "version": "2025–2026 企业数据目录",
+      "scope": "汇总原始 ESG 披露指标、欧盟 SFDR PAI 必填字段、EU Taxonomy 收入占比及超 60,000 只共同基金与 10,000 只 ETF 的穿透评分，支持机构直接接入内部量化与合规系统。",
+      "mandatory": "商业数据订阅产品，面向资产管理、银行与研究机构",
+      "url": "https://www.bloomberg.com/professional/products/data/enterprise-catalog/esg/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "港股、中概股及沪深 300/中证 800 核心 A 股普遍被彭博收录；外资买方常在终端里直接横向对比中企的彭博 ESG 披露完整度与行业百分位得分。",
+    "points": [
+      {
+        "title": "不发问卷，靠公开报告双语表格拿分",
+        "detail": "彭博完全不向企业发填报问卷，只抓取年报、ESG 报告、官网与 CDP 等公开数据。中企如果把能耗、碳排、员工构成、董事会出席率等指标藏在图片或纯中文段落里，极易被漏抓拉低分数。"
+      },
+      {
+        "title": "与债券承销和 QFII 组合风控直连",
+        "detail": "彭博覆盖欧美投资级债指 90% 以上，中资企业赴海外发美元债或路演外资买方时，投资人常直接在终端调取彭博 ESG 分数与历史趋势作为尽调底稿。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "上市公司维护彭博 ESG 数据 4 步做法",
+    "steps": [
+      {
+        "step": 1,
+        "name": "区分披露分与表现分",
+        "detail": "先确认投资人关注的是“披露完整度分数”还是“Bloomberg ESG 表现评分”，两者计算逻辑与改善抓手不同。"
+      },
+      {
+        "step": 2,
+        "name": "对照行业实质性字段补缺",
+        "detail": "参考 SASB 行业分类梳理所属行业 30 余项风险因子对应的底层量化指标，补齐连续 3 年可比数据。"
+      },
+      {
+        "step": 3,
+        "name": "用机器可读表格发布报告",
+        "detail": "在年度 ESG 报告附录与官网以标准单位和清晰表头公开关键 KPI，最好提供英文对照版本。"
+      },
+      {
+        "step": 4,
+        "name": "核验终端抓取并纠偏",
+        "detail": "报告发布后核对彭博终端抓取的数值与单位，发现遗漏或口径偏差时通过彭博数据反馈渠道附出处页码申请更正。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Bloomberg ESG 与主流机构评级对比",
+    "columns": [
+      "机构 / 体系",
+      "数据来源",
+      "方法透明度",
+      "核心使用场景"
+    ],
+    "rows": [
+      [
+        "Bloomberg（彭博）",
+        "纯公开披露数据（不发问卷）",
+        "高，开放底层权重与指标逻辑",
+        "终端投研、量化回测与债券风控"
+      ],
+      [
+        "MSCI ESG",
+        "公开数据 + 另类数据",
+        "中等，部分模型权重保密",
+        "全球被动指数与 ESG ETF 挂钩"
+      ],
+      [
+        "S&P Global CSA",
+        "企业主动填报问卷 + 公开补充",
+        "中等，按行业公开题库权重",
+        "道琼斯指数与可持续发展年鉴"
+      ]
+    ],
+    "takeaway": "彭博的优势在于透明可复算且原生嵌在金融终端里；上市公司无需额外填表，把公开报告的量化指标写全、口径写清就能直接提升表现。"
+  },
+  "faqs": [
+    {
+      "q": "企业需要主动给彭博填问卷才能获得 ESG 评分吗？",
+      "a": "不需要。彭博 ESG 评分完全基于企业公开披露的年报、可持续报告、监管文件和官网数据自动计算，新报告发布后系统会自动重算。"
+    },
+    {
+      "q": "彭博 ESG 覆盖多少家企业和基金？",
+      "a": "目前覆盖超 12,000 家上市公司（占彭博全球大中盘指数约 99% 市值、欧美投资级债指 90%）以及 60,000 余只共同基金、10,000 余只 ETF 和 135 个国家政府气候评分。"
+    },
+    {
+      "q": "为什么同一家公司的彭博评分和 MSCI 评级有时差异很大？",
+      "a": "彭博严格按公开披露数据走量化公式、不含主观分析师裁量；MSCI 则结合行业同行相对分布和舆情争议扣分，两者议题权重与打分机制不同。"
+    }
+  ],
+  "relatedSlugs": [
+    "msci-9",
+    "s-p-24",
+    "sustainalytics-12",
+    "ftserussell-11",
+    "sasb-6"
+  ],
+  "sources": [
+    {
+      "title": "Bloomberg Sustainability Scores 官方说明",
+      "url": "https://professional.bloomberg.com/products/bloomberg-terminal/sustainable-finance/scores/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Bloomberg Enterprise ESG Data Catalog",
+      "url": "https://www.bloomberg.com/professional/products/data/enterprise-catalog/esg/",
+      "type": "official-directory"
+    }
+  ]
+}

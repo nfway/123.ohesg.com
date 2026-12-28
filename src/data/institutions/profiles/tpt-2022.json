@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "tpt-2022",
+  "name": "TPT",
+  "longName": "Transition Plan Taskforce",
+  "longNameZh": "转型计划工作组",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "TPT（转型计划工作组）是什么？气候转型计划黄金标准与 IFRS 基金会承接解读",
+  "metaDescription": "TPT（Transition Plan Taskforce，转型计划工作组）由英国财政部于 2022 年发起，于 2023 年 10 月发布《TPT 披露框架》与行业指南；2024 年起 IFRS 基金会正式承接其披露资源，用于支撑 IFRS S2 转型计划披露。",
+  "tldr": "TPT（转型计划工作组）是英国财政部于 2022 年发起设立的气候转型计划标准制定机构，2023 年发布的《TPT 披露框架》被公认为全球企业气候转型计划“黄金标准”；2024 年起 IFRS 基金会正式承接其披露材料，直接服务于 ISSB IFRS S2 实施。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources/"
+  ],
+  "esgTopics": {
+    "e": [
+      "企业面向低排放与气候韧性经济的战略雄心（Ambition）与脱碳路径",
+      "资本开支（CapEx）、研发投入与高碳资产退出计划的量化匹配",
+      "价值链上下游及金融投融资组合的实体经济脱碳协同"
+    ],
+    "s": [
+      "转型过程对员工技能再培训、就业与地方社区的影响管理",
+      "供应链中小企业脱碳支持与公正转型考量",
+      "转型举措对自然生态与客户可负担性的连带权衡"
+    ],
+    "g": [
+      "转型计划的董事会监督、高管激励挂钩与内部问责（Accountability）",
+      "与财务规划、年度预算及 IFRS S2 报告的强制一致性",
+      "面向银行、资管、电力、油气、金属矿业等重点行业的专项披露口径"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "TPT 披露框架（Transition Plan Taskforce Disclosure Framework）",
+      "version": "2023-10 发布（2024 起由 IFRS 基金会承接维护）",
+      "scope": "围绕三大原则（雄心、行动、问责）与五大要素（基础、实施战略、参与战略、指标与目标、治理）构建 19 项细化子要素，为上市公司与金融机构提供可审计、可比对的气候转型计划编写蓝图。",
+      "mandatory": "自愿黄金标准（英国 FCA 与 IFRS S2 转型计划指南直接借鉴）",
+      "url": "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources/"
+    },
+    {
+      "name": "IFRS 基金会 ISSB 转型计划知识库与行业深度指南",
+      "version": "2024–2026 持续整合",
+      "scope": "涵盖资产管理、银行、食品饮料、金属与采矿、油气、电力公用事业等重点行业深度指南，由 ISSB 纳入可持续知识中心（Knowledge Hub），用于指导企业落实 IFRS S2 中的气候转型计划披露要求。",
+      "mandatory": "IFRS S2 实务配套参考教材",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "随着港交所、新加坡交易所及全球资本市场全面落地 ISSB IFRS S2，单靠一句“2050 碳中和”口号已无法过关；TPT 框架现已成为中国出海企业、港股上市公司与中资银行撰写“可信气候转型计划”的最权威模板。",
+    "points": [
+      {
+        "title": "直接打通 IFRS S2 转型计划披露难点",
+        "detail": "IFRS S2 要求企业披露“如果有气候转型计划，其关键假设、路径与资源配置是什么”，但原文条款较原则；IFRS 基金会直接承接 TPT 资源后，按 TPT 五大要素编写即可一次满足国际投资者审视。"
+      },
+      {
+        "title": "把“减排口号”落到 CapEx 资本开支与预算表",
+        "detail": "TPT 最硬核的要求是财务连接性——企业必须说明未来 3–5 年准备花多少钱技改、买绿电或淘汰落后产能，不能只在 ESG 报告里画饼而不反映在财务预算中。"
+      },
+      {
+        "title": "助力高碳行业中企获取境外转型金融资金",
+        "detail": "中国钢铁、电力、建材、有色和化工企业在发行境外转型债券（如 ICMA CTB 或港交所/欧盟渠道）时，参照 TPT 行业深度指南编制的转型计划最容易获得国际承销商与第二方意见（SPO）机构认可。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业参照 TPT 五大要素编制气候转型计划的实操步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确立战略基础与短期/中期/长期减排目标",
+        "detail": "对照 TPT“基础（Foundations）”要素，明确企业的净零愿景、时间节点、核心情景假设及对主营业务商业模式的调整方向。"
+      },
+      {
+        "step": 2,
+        "name": "将脱碳行动与资本开支（CapEx）及运营预算绑定",
+        "detail": "按“实施战略（Implementation Strategy）”要求，逐项列出未来 3–5 年减排技术路线、对应资本投入规模、预期减排贡献及高碳资产退出安排。"
+      },
+      {
+        "step": 3,
+        "name": "制定价值链、客户与政策端参与策略",
+        "detail": "落实“参与战略（Engagement Strategy）”，说明如何带动上游供应商降碳、引导下游客户选择低碳产品以及参与行业标准与政策对话。"
+      },
+      {
+        "step": 4,
+        "name": "完善量化指标、董事会治理并嵌入 IFRS S2 年报",
+        "detail": "建立年度跟踪 KPI 与高管薪酬挂钩机制，将转型计划核心内容直接写入年报 IFRS S2 专章，并每 3 年或发生重大并购时全面滚动修订。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "TPT 与相关转型计划及气候披露框架对比",
+    "columns": [
+      "框架/标准",
+      "当前归属",
+      "核心定位",
+      "颗粒度与财务衔接",
+      "主要适用场景"
+    ],
+    "rows": [
+      [
+        "TPT 披露框架",
+        "2024 起由 IFRS 基金会承接",
+        "气候转型计划编写“黄金标准”",
+        "5 大要素 19 项子要素，强绑定 CapEx 与预算",
+        "IFRS S2 / 英国监管 / 国际转型金融披露"
+      ],
+      [
+        "GFANZ 转型计划指南",
+        "跨金融行业联盟",
+        "金融机构组合级净零转型计划框架",
+        "聚焦银行、资管与险企四类转型融资策略",
+        "金融机构对外披露组合脱碳战略"
+      ],
+      [
+        "EU CSRD（ESRS E1）",
+        "欧盟法定披露准则",
+        "欧洲法定气候披露（含转型计划条款）",
+        "法定义务，要求明确披露是否具备 1.5°C 兼容计划",
+        "受欧盟 CSRD 管辖的在欧及跨国企业"
+      ],
+      [
+        "ICMA 气候转型债券指南",
+        "国际资本市场协会",
+        "债市转型融资工具标签与资金用途规则",
+        "侧重发债主体层面的转型可信度核验",
+        "发行境外气候转型债券（CTB）"
+      ]
+    ],
+    "takeaway": "TPT 已经完成了从“英国工作组项目”到“IFRS 全球公共知识资产”的跃升；只要企业要写一份经得起外资机构推敲的气候转型计划，TPT 五大要素就是最省力的通用骨架。"
+  },
+  "faqs": [
+    {
+      "q": "TPT 工作组现在还在独立运作吗？为什么官网跳到了 IFRS？",
+      "a": "TPT 在 2023–2024 年完成《TPT 披露框架》与多套行业深度指南的制定任务后，已按计划收官；2024 年 6 月起，IFRS 基金会正式接管 TPT 所有披露相关知识产权和材料，统一托管在 IFRS 可持续知识中心，直接作为 ISSB IFRS S2 的配套实施资源。"
+    },
+    {
+      "q": "中国企业没有在英国上市，还有必要学 TPT 框架吗？",
+      "a": "很有必要。因为 IFRS 基金会已全面吸收 TPT 材料来指导 IFRS S2 转型计划披露，而香港联交所、新加坡交易所、澳大利亚及多个亚太市场都在直接采用 IFRS S2；掌握 TPT 相当于提前拿到了全球通用的转型计划标准答案。"
+    },
+    {
+      "q": "TPT 转型计划和传统的碳达峰碳中和行动方案有什么本质区别？",
+      "a": "传统碳中和方案往往停留在工程减排措施清单，与财务报表脱节；TPT 则把转型计划当作“商业战略与资本配置方案”，核心强调短期 3–5 年可落地的 CapEx 预算、营收结构变化、供应链联动和高管考核问责。"
+    }
+  ],
+  "relatedSlugs": [
+    "gfanz-2021",
+    "pcaf-2015",
+    "icma-ctb-2025",
+    "csrd-2022",
+    "sgx-103"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Sustainability Knowledge Hub：Transition Plan Taskforce (TPT) Resources",
+      "url": "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IFRS Foundation：International Sustainability Standards Board (ISSB)",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "type": "official-directory"
+    }
+  ]
+}

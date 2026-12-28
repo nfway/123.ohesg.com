@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "slug": "ftserussell-11",
+  "name": "FTSERussell",
+  "longName": "FTSE Russell (LSEG)",
+  "longNameZh": "富时罗素",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "FTSERussell（富时罗素）ESG 评分怎么看？LSEG 评级模型与指数挂钩",
+  "metaDescription": "富时罗素（FTSE Russell，隶属 LSEG）ESG 评分覆盖 47 个市场约 8,000 只证券，基于 3 大支柱、14 个主题与 300 余项量化指标按风险暴露加权打分，直接支撑 FTSE4Good 等可持续指数。",
+  "tldr": "富时罗素（FTSE Russell，隶属伦敦证券交易所集团 LSEG）是全球主要指数与 ESG 数据提供商。其 ESG 评分覆盖 47 个发达及新兴市场约 8,000 只证券，采用 0–5 分制与 3 大支柱、14 个主题、300 余项指标按风险暴露加权，直接决定 FTSE4Good 指数系列成分股资格。",
+  "wikidataOrSameAs": [
+    "https://www.lseg.com/en/ftse-russell/esg-scores"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候变化、生物多样性、污染与资源利用、水安全与环境供应链（5 大环境主题）",
+      "绿色收入（Green Revenues 2.0）占比核算",
+      "TCFD 气候披露整合度评估"
+    ],
+    "s": [
+      "劳工标准、职业健康安全、人权与社区、客户责任与社会供应链（5 大社会主题）",
+      "覆盖 17 项联合国可持续发展目标（SDGs）映射"
+    ],
+    "g": [
+      "反腐败、公司治理、风险管理与税务透明度（4 大治理主题）",
+      "独立外部 ESG 咨询委员会方法学监督"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "FTSE Russell ESG Scores & Data Model（富时罗素 ESG 评分模型）",
+      "version": "现行量化数据模型（覆盖 8,000 证券 / 47 市场）",
+      "scope": "以 0–5 分（保留一位小数）衡量企业 ESG 风险管理表现，底层包含 3 大支柱、14 个主题与超 300 项精细指标；按企业业务所在行业与国别设定风险暴露权重（Exposure-weighted），完全基于公开信息量化打分。",
+      "mandatory": "非强制，但直接决定企业能否入选 FTSE4Good 指数系列及 LSEG 各类 ESG 倾斜指数",
+      "url": "https://www.lseg.com/en/ftse-russell/esg-scores"
+    },
+    {
+      "name": "FTSE4Good Index Series & Green Revenues 2.0",
+      "version": "持续半年度调样（6 月/12 月）",
+      "scope": "FTSE4Good 对发达与新兴市场设置明确 ESG 评分入池门槛（并剔除烟草、争议武器、煤炭等行业），Green Revenues 2.0 则按统一分类目录量化企业来自绿色产品与服务的营收占比。",
+      "mandatory": "全球被动指数基金与 ESG ETF 跟踪基准",
+      "url": "https://www.lseg.com/en/ftse-russell/indices/ftse4good"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "富时罗素是全球将中国 A 股纳入旗舰指数（FTSE GEIS）的核心指数公司，超千家 A 股与港股上市公司处于其 ESG 覆盖池中，直接影响欧洲养老金与全球指数基金的被动配置权重。",
+    "points": [
+      {
+        "title": "A 股与港股企业进入 FTSE4Good 的直接通道",
+        "detail": "由于富时罗素明确公布 14 个主题的评分结构与暴露权重，且每年在 6 月和 12 月定期复核前会开放企业数据核对窗口，A 股和港股龙头（尤其新能源、电力设备、金融与消费制造）常通过针对性补齐公开报告中的气候、供应链与税务透明字段，冲刺 FTSE4Good 成分股资格。"
+      },
+      {
+        "title": "Green Revenues 2.0 利好中国新能源与低碳制造",
+        "detail": "富时罗素独有的绿色收入数据模型可直接量化光伏、风电、储能、新能源汽车与轨交企业的绿色营收占比，为中资绿色科技企业在海外 ESG 主题基金中争取更高权重提供量化依据。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "上市公司应对富时罗素 ESG 评分 4 步实操",
+    "steps": [
+      {
+        "step": 1,
+        "name": "获取企业专属暴露权重与评分报告",
+        "detail": "通过 LSEG / 富时罗素发行人通道确认公司是否已被纳入覆盖池，下载所属行业与地区的 14 个主题暴露度分布与失分项。"
+      },
+      {
+        "step": 2,
+        "name": "按高暴露主题优先补齐公开披露",
+        "detail": "富时罗素只采信公开可查资料，应围绕高暴露主题（如气候、水安全、供应链劳工、反腐败与税务政策）在 ESG 报告与官网补齐制度和量化数据。"
+      },
+      {
+        "step": 3,
+        "name": "在官方核对窗口提交公开出处",
+        "detail": "在半年度评估（通常 6 月/12 月）前的企业反馈窗口，向富时罗素提交已公开报告的英文页码或链接，确保新增披露被准确计入。"
+      },
+      {
+        "step": 4,
+        "name": "同步梳理绿色收入业务拆分",
+        "detail": "若公司具备低碳或环保业务，在年报分部收入中清晰列示对应营收口径，便于富时罗素 Green Revenues 2.0 准确识别。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "FTSE Russell 与 MSCI、Sustainalytics 对比",
+    "columns": [
+      "评级机构",
+      "评分尺度",
+      "核心特色",
+      "指数与资金联动"
+    ],
+    "rows": [
+      [
+        "FTSE Russell（富时罗素）",
+        "0–5 分（精细到 0.1）",
+        "暴露度加权 + 300+ 公开量化指标 + 绿色收入模型",
+        "直接挂钩 FTSE4Good 与 LSEG 指数体系"
+      ],
+      [
+        "MSCI ESG",
+        "AAA–CCC 七档",
+        "同行相对评级 + 财务实质性争议扣分",
+        "全球 ESG ETF 挂钩规模最大"
+      ],
+      [
+        "Sustainalytics",
+        "绝对风险分（越低越好）",
+        "衡量“未管理 ESG 风险”绝对值",
+        "欧洲机构风控与晨星基金星级"
+      ]
+    ],
+    "takeaway": "富时罗素评分规则清晰、支持半年度数据核对且配套绿色收入分类，特别适合被纳入富时全球指数的中国 A/H 股及新能源产业链企业重点维护。"
+  },
+  "faqs": [
+    {
+      "q": "富时罗素 ESG 评分是满分 5 分吗？多少分能进 FTSE4Good？",
+      "a": "是的，总分范围为 0–5 分。FTSE4Good 指数对发达市场和新兴市场设有不同的最低入池分门槛（新兴市场通常低于发达市场），且同时审查争议事件与行业剔除红线。"
+    },
+    {
+      "q": "企业不买 LSEG 终端，也能核对自己的富时罗素 ESG 数据吗？",
+      "a": "可以。富时罗素在每轮评估期间会向被覆盖的上市公司开放免费的企业数据核对（Corporate Engagement）通道，企业可核验公开数据抓取是否完整，但不接受未公开的内部文件。"
+    },
+    {
+      "q": "富时罗素的 Green Revenues（绿色收入）和 ESG 评分是一回事吗？",
+      "a": "不是。ESG 评分衡量企业运营与治理的 ESG 风险管理水平；Green Revenues 2.0 衡量企业营收中有多大比例来自低碳环保产品与服务，两者常在可持续主题指数中组合使用。"
+    }
+  ],
+  "relatedSlugs": [
+    "msci-9",
+    "s-p-24",
+    "sustainalytics-12",
+    "bloomberg-8",
+    "iss-13"
+  ],
+  "sources": [
+    {
+      "title": "LSEG FTSE Russell ESG Scores 官方方法学与数据模型页",
+      "url": "https://www.lseg.com/en/ftse-russell/esg-scores",
+      "type": "official-standard"
+    },
+    {
+      "title": "FTSE4Good Index Series 官方指数页",
+      "url": "https://www.lseg.com/en/ftse-russell/indices/ftse4good",
+      "type": "official-directory"
+    }
+  ]
+}

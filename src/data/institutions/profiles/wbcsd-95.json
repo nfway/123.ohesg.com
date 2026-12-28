@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "wbcsd-95",
+  "name": "WBCSD",
+  "longName": "World Business Council for Sustainable Development",
+  "longNameZh": "世界可持续发展工商理事会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "WBCSD（世界可持续发展工商理事会）是什么？GHG Protocol 联合发起方与 PACT v3 碳足迹标准",
+  "metaDescription": "WBCSD（世界可持续发展工商理事会）是全球跨国企业 CEO 领导的可持续商业联盟，与 WRI 联合创立了 GHG Protocol，并于 2026 年 6 月发布 PACT 方法学第 3 版，引领跨行业产品碳足迹（PCF）数据交换。",
+  "tldr": "WBCSD（世界可持续发展工商理事会）是由全球 200 余家跨国企业 CEO 领导的可持续商业联盟，既是全球企业碳核算母标准 GHG Protocol 的联合创立者（与 WRI 共建），也是跨行业产品碳足迹交换标准 PACT（2026 年 6 月已发布 v3 版）的主导方。",
+  "wikidataOrSameAs": [
+    "https://www.wbcsd.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "跨行业产品碳足迹（PCF）核算与数据交换标准（PACT Methodology v3）",
+      "与 WRI 联合治理全球温室气体核算体系（GHG Protocol）",
+      "自然向好（Nature Positive）、循环经济转型指标（CTI）与工业深度脱碳"
+    ],
+    "s": [
+      "商业人权、价值链生活工资（Living Wage）与公平转型倡议",
+      "企业可持续绩效与员工福祉衡量框架",
+      "面向新兴市场的可持续基础设施与包容性增长项目"
+    ],
+    "g": [
+      "“Vision 2050”企业中长期转型战略与董事会可持续治理指南",
+      "企业绩效与问责制（CPAS）：打通碳核算、财务报告与资本市场估值",
+      "跨行业供应链碳数据互操作与第三方验证（Assurance）路径"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "PACT 方法学（Pathfinder Framework）第 3 版",
+      "version": "Version 3（2026-06-02 正式发布）",
+      "scope": "WBCSD 主导的全球跨行业“摇篮到大门（Cradle-to-Gate）”产品碳足迹核算与交换方法学，2026 年 6 月发布的 v3 版新增土地部门排放与碳移除、改进电力核算规则、碳捕集利用（CCU）、服务业碳足迹及验证路径，实现跨 ERP 与碳平台自动互换。",
+      "mandatory": "自愿跨行业事实标准（跨国采购商范围三 PCF 交换主流协议）",
+      "url": "https://www.wbcsd.org/resources/pact-methodology-version-3/"
+    },
+    {
+      "name": "GHG Protocol（与 WRI 联合发起）及 WBCSD 行业转型工具体系",
+      "version": "1998 联合发起（2026–2027 持续修订土地与范围二标准）",
+      "scope": "WBCSD 与世界资源研究所（WRI）共同创立并维护全球使用最广泛的温室气体核算体系（GHG Protocol），同时发布循环转型指标（CTI）、水泥/建筑/出行等行业脱碳路线图与 Vision 2050 战略框架。",
+      "mandatory": "GHG Protocol 为全球碳核算事实基准；其余工具为自愿采用",
+      "url": "https://www.wbcsd.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中石化、国家电网、腾讯、宁德时代、伊利、联想等中国龙头企业深度参与 WBCSD 及其在华合作网络；对中国出海制造与 SaaS 碳管理厂商而言，PACT v3 已成为对接欧美大客户产品级范围三数据的核心接口规范。",
+    "points": [
+      {
+        "title": "PACT v3 正在统一跨行业产品碳足迹“数据语言”",
+        "detail": "以前出口企业面对汽车、电子、化工、快消不同客户，要按不同 Excel 模板反复填报产品碳足迹；PACT v3 定义了统一的数据模型与开放 API 规范，让一次核算的 PCF 数据可直接接入 Catena-X、TfS 与 SAP/西门子等主流碳交换网络。"
+      },
+      {
+        "title": "2026 年 6 月 v3 新增条款直击中国出口痛点",
+        "detail": "PACT v3 专门补齐了绿电核算细则、碳捕集利用（CCU）、农林土地部门排放/移除及第三方核查路径，直接呼应了中国新能源、化工、食品与服务外包企业向欧洲交付可核验 PCF 的现实需求。"
+      },
+      {
+        "title": "在华深度合作与全球规则前沿对话窗口",
+        "detail": "WBCSD 长期与中国可持续发展工商理事会（CBCSD）合作，参与 GHG Protocol 修订与国际可持续标准对话，是大型中国企业提前感知国际范围三与自然披露风向的重要渠道。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业应用 WBCSD PACT v3 标准核算并交换产品碳足迹的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定重点出口产品边界与核算层级",
+        "detail": "选定大客户优先索要碳足迹的核心 SKU，依据 PACT v3 界定“摇篮到大门”系统边界，识别原材料采购、生产能耗、电力及土地相关关键排放源。"
+      },
+      {
+        "step": 2,
+        "name": "按 PACT v3 采集实测数据并套用细分规则",
+        "detail": "优先使用工厂实测一次数据（Primary Data），按 2026 版新规处理绿电采购凭证、联产分摊、CCU 或涉农土地排放与移除，并记录一次数据占比（PDS）。"
+      },
+      {
+        "step": 3,
+        "name": "完成第三方核查并封装为 PACT 标准 JSON 数据包",
+        "detail": "对照 PACT v3 验证路径引入第三方机构核验关键参数，通过兼容 PACT 技术规范的碳管理软件生成标准化数据模型，避免手工发 Excel 导致口径丢失。"
+      },
+      {
+        "step": 4,
+        "name": "跨平台安全交换并用于下游范围三核算",
+        "detail": "经授权后将标准化 PCF 数据一键推送至跨国客户碳平台或行业网络（如 TfS、Catena-X），同时把实测低碳优势转化为绿色溢价与招投标加分项。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "WBCSD（含 PACT）与相关碳核算及供应链联盟对比",
+    "columns": [
+      "组织/标准",
+      "核心定位",
+      "覆盖范围",
+      "技术/数据交换特色",
+      "相互关系"
+    ],
+    "rows": [
+      [
+        "WBCSD（PACT v3）",
+        "全球 CEO 商业联盟 + 跨行业 PCF 交换标准",
+        "跨行业摇篮到大门产品碳足迹（含服务与 CCU）",
+        "强调标准化数据模型与跨系统 API 自动互换",
+        "与 WRI 共建 GHG Protocol，向下兼容 TfS 等行业规则"
+      ],
+      [
+        "GHG Protocol",
+        "企业级与项目级温室气体核算母标准",
+        "组织范围一、二、三及产品生命周期总纲",
+        "全球法规与披露准则的底层核算基石",
+        "由 WBCSD 与 WRI 联合创立并共同维护"
+      ],
+      [
+        "TfS（化工倡议）",
+        "化工行业供应链审核与 PCF 标准",
+        "化工原材料、精细化工与质量平衡场景",
+        "结合 EcoVadis/现场审核与化工专用 PCF 模型",
+        "与 WBCSD PACT 深度对齐并实现数据互认"
+      ],
+      [
+        "ISO 14067",
+        "国际标准化组织产品碳足迹通用标准",
+        "全行业产品生命周期碳足迹量化原则",
+        "国际公认认证依据，但不规定数字化交换 API",
+        "PACT v3 建构在 ISO 14067 与 GHG Protocol 之上"
+      ]
+    ],
+    "takeaway": "GHG Protocol 解决了“公司一年排多少碳”，ISO 14067 解决了“单品碳足迹怎么算”，而 WBCSD PACT v3 解决的是“算完之后怎么跨供应链、跨软件零摩擦互认交换”。"
+  },
+  "faqs": [
+    {
+      "q": "WBCSD 和大名鼎鼎的 GHG Protocol 是什么关系？",
+      "a": "WBCSD 与世界资源研究所（WRI）是 GHG Protocol 的两大联合创立者与共同召集方。1998 年双方合作启动了 GHG Protocol 计划，确立了如今全球通用的范围一、范围二、范围三碳核算体系，目前仍共同主导土地部门与范围二等核心标准修订。"
+    },
+    {
+      "q": "2026 年 6 月发布的 WBCSD PACT 方法学第 3 版主要升级了哪些内容？",
+      "a": "PACT v3 于 2026 年 6 月 2 日发布，重点新增了五大关键升级：纳入土地部门排放与碳移除规则、优化市场法与外购电力核算细则、首次明确碳捕集与利用（CCU）处理方式、扩展至服务型企业碳足迹核算，并细化了第三方验证（Verification）分级路径。"
+    },
+    {
+      "q": "中小企业不是 WBCSD 会员，也能免费使用 PACT 方法学吗？",
+      "a": "完全可以。虽然 WBCSD 的正式会员多为年营收数十亿美元以上的全球跨国企业，但 WBCSD 开发的 PACT 方法学、技术交换规范（PACT Technical Specifications）以及循环转型指标（CTI）等公共标准均面向全行业免费公开使用。"
+    }
+  ],
+  "relatedSlugs": [
+    "ghg-protocol-93",
+    "tfs-2011",
+    "iso-86",
+    "sbti-flag-2022",
+    "csrd-2022"
+  ],
+  "sources": [
+    {
+      "title": "WBCSD：PACT Methodology Version 3 官方发布页面",
+      "url": "https://www.wbcsd.org/resources/pact-methodology-version-3/",
+      "type": "official-standard"
+    },
+    {
+      "title": "WBCSD（世界可持续发展工商理事会）官方网站",
+      "url": "https://www.wbcsd.org/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "slug": "gri-11-2021",
+  "name": "GRI 11",
+  "longName": "GRI 11: Oil and Gas Sector Standard",
+  "longNameZh": "GRI 11 石油和天然气行业准则",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "GRI 11（石油和天然气行业准则）是什么？22 项核心议题与披露要求",
+  "metaDescription": "GRI 11 是全球报告倡议组织（GRI）发布的首部行业标准（2021-10 发布，2023-01 生效），为油气全产业链界定 22 项可能实质性议题，涵盖范围 3 排放、甲烷泄漏、资产关停与反腐败。",
+  "tldr": "GRI 11（石油和天然气行业准则）是 GRI 行业标准体系的首部准则，于 2021 年 10 月发布、2023 年 1 月 1 日正式生效。它为上游勘探开采、中游储运与下游炼化企业预设了 22 项可能实质性议题，强制要求采用“符合 GRI 标准”声明的油气企业逐项回应或解释不适用理由。",
+  "wikidataOrSameAs": [
+    "https://www.globalreporting.org/standards/sector-program/"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体排放（含范围 3 下游燃烧排放与甲烷逸散）及气候适应转型",
+      "空气排放、生物多样性、废弃物及油气泄漏应急响应",
+      "水资源与污水排放管理及油田设施退役/关停修复"
+    ],
+    "s": [
+      "职业健康安全、过程安全与重大事故预防",
+      "劳工权益、非歧视、强迫劳动与当地社区/原住民权益（FPIC）",
+      "土地与资源权利、冲突与安全实践"
+    ],
+    "g": [
+      "资产封存与退役准备金披露",
+      "反腐败、向政府支付税费（衔接 EITI）与公共政策游说",
+      "反竞争行为与供应链尽职调查"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "GRI 11: Oil and Gas Sector 2021（石油和天然气行业标准）",
+      "version": "2021 版（2021-10 发布，2023-01-01 起强制生效）",
+      "scope": "面向油气勘探开发、运输储存、炼油及油服企业，列出 22 项行业可能实质性议题及其对应的 GRI 议题标准披露项与行业专属增补指标（如甲烷排放强度、储量碳含量与资产退役计划），需与 GRI 1/2/3 通用标准配套使用。",
+      "mandatory": "声明“符合 GRI 标准（In accordance with GRI Standards）”的油气企业必须适用",
+      "url": "https://www.globalreporting.org/standards/standards-development/sector-standard-for-oil-and-gas-gri-11/"
+    },
+    {
+      "name": "GRI Sector Program（GRI 行业标准体系总纲）",
+      "version": "持续扩展（已发布 GRI 11/12/13/14，金融与纺织在研）",
+      "scope": "规定组织在使用 GRI 通用标准（GRI 3）确定实质性议题时，必须优先对照适用的行业标准逐项评估；如判定某项行业议题不实质，须在 GRI 内容索引中写明理由。",
+      "mandatory": "GRI 2021 模块化体系的核心规则",
+      "url": "https://www.globalreporting.org/standards/sector-program/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中石油、中石化、中海油及大型民营炼化与油服上市公司在编制年度 ESG/可持续发展报告时，均以 GRI 11 作为核心行业索引，并与港交所气候新规、沪深交易所指引和 Ipieca 指南交叉对齐。",
+    "points": [
+      {
+        "title": "范围 3 排放与甲烷披露成为油气报告硬核考题",
+        "detail": "GRI 11 明确要求油气企业评估售出油气产品燃烧产生的范围 3（类别 11）排放、甲烷放空与火炬燃烧数据，以及低碳转型资本开支占比，直接衔接港交所 2026 大型股 IFRS S2 强制披露与国际能源投资者尽调。"
+      },
+      {
+        "title": "海外油气区块的社区、税费与退役披露",
+        "detail": "对于在中东、非洲、拉美与中亚运营海外油气田的中资能源企业，GRI 11 关于向东道国政府支付税费（对接 EITI）、原住民与社区冲突管理及油井退役复垦的条款，可直接复用为海外 ESG 风险披露底稿。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "油气企业应用 GRI 11 编制 ESG 报告 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "对照 22 项议题开展实质性筛查",
+        "detail": "结合 GRI 3 通用标准与企业上中下游业务占比，逐项评估 GRI 11 的 22 项预设议题；不适用或非实质议题须记录理由。"
+      },
+      {
+        "step": 2,
+        "name": "补齐行业专属量化指标与口径",
+        "detail": "重点整理温室气体范围 1/2/3、甲烷排放、火炬气、油气泄漏次数、工艺安全事件率（Tier 1/2 PSE）及向政府纳税明细。"
+      },
+      {
+        "step": 3,
+        "name": "映射 IFRS S2 / 交易所指引减少重复编写",
+        "detail": "利用 GRI 与 ISSB/Ipieca 的交叉索引表，把气候转型、资本开支与风险治理章节同步满足港交所或 A 股监管要求。"
+      },
+      {
+        "step": 4,
+        "name": "在 GRI 内容索引中标注 GRI 11 编号",
+        "detail": "在报告附录的 GRI 索引表中逐条列明 GRI 11 议题编号、对应页码及遗漏解释，完成合规声明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GRI 11 与 Ipieca、SASB 油气标准对比",
+    "columns": [
+      "标准",
+      "视角与受众",
+      "核心结构",
+      "典型用途"
+    ],
+    "rows": [
+      [
+        "GRI 11（油气行业准则）",
+        "影响实质性（多利益相关方）",
+        "22 项预设实质性议题 + 行业增补指标",
+        "全面可持续发展报告与 GRI 合规索引"
+      ],
+      [
+        "Ipieca 油气可持续报告指南",
+        "油气行业实务操作（联合 API/IOGP）",
+        "6 大模块（2025 更新社会公正转型与 GWP）",
+        "油气企业内部指标口径与工艺安全统计"
+      ],
+      [
+        "SASB 油气行业标准（ISSB）",
+        "财务实质性（投资者导向）",
+        "分勘探/中游/炼化/油服 4 个子行业 KPI",
+        "衔接 IFRS S1/S2 与资本市场财报披露"
+      ]
+    ],
+    "takeaway": "油气上市公司通常以 GRI 11 搭可持续发展报告主框架，用 SASB/IFRS S2 强化投资者财务气候指标，并参考 Ipieca 统一油气工艺与安全统计口径。"
+  },
+  "faqs": [
+    {
+      "q": "油气企业用 GRI 写报告，可以只挑 GRI 11 里的几个议题吗？",
+      "a": "如果声明“符合 GRI 标准（In accordance with）”，就必须逐项审视 GRI 11 的全部 22 项议题；确实不实质的议题可以不披露具体数据，但必须在 GRI 内容索引中说明不实质的理由。"
+    },
+    {
+      "q": "油田服务或单纯的成品油销售企业也要用 GRI 11 吗？",
+      "a": "是的。GRI 11 适用范围涵盖上游勘探开采、油气田技术服务、中游管输储存以及下游炼油和营销业务，企业只需按自身业务环节判断各项议题的适用性。"
+    },
+    {
+      "q": "GRI 11 和 2025 年新发布的 GRI 102（气候变化）冲突吗？",
+      "a": "不冲突。GRI 102（气候变化）与 GRI 103（能源）将于 2027 年 1 月生效并更新原 GRI 305/302 议题标准，届时油气企业在披露 GRI 11 气候议题时应同步对接新版 GRI 102/103 指标。"
+    }
+  ],
+  "relatedSlugs": [
+    "gri-5",
+    "gri-12-2022",
+    "ipieca-1974",
+    "eiti-2003",
+    "sasb-6",
+    "ifrs-s2-2023"
+  ],
+  "sources": [
+    {
+      "title": "GRI 11: Oil and Gas Sector 2021 官方标准页",
+      "url": "https://www.globalreporting.org/standards/standards-development/sector-standard-for-oil-and-gas-gri-11/",
+      "type": "official-standard"
+    },
+    {
+      "title": "GRI Sector Program 行业标准总览",
+      "url": "https://www.globalreporting.org/standards/sector-program/",
+      "type": "official-directory"
+    }
+  ]
+}

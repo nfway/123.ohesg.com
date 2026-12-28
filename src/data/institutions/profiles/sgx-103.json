@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "sgx-103",
+  "name": "SGX",
+  "longName": "Singapore Exchange",
+  "longNameZh": "新加坡交易所",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "SGX（新加坡交易所）是什么？2025 延期后 ISSB 气候披露路线图与合规指南",
+  "metaDescription": "SGX（新加坡交易所）联合 ACRA 于 2025 年 8 月更新气候披露时间表：所有上市公司 2025 财年起强制披露范围一、二排放，STI 成分股 2026 财年强制范围三，非 STI 全面 ISSB 披露延至 2028/2030 年，外部鉴证延至 2029 年。",
+  "tldr": "SGX（新加坡交易所）是东南亚最核心的资本市场与可持续披露标杆。2025 年 8 月 SGX RegCo 与 ACRA 调整时间表：全市场 2025 财年起强制披露范围一、二排放，STI 成分股 2026 财年起强制范围三，其余非 STI 上市公司全面 ISSB 披露与外部鉴证则分别延后至 2028/2030 与 2029 财年。",
+  "wikidataOrSameAs": [
+    "https://www.sgxgroup.com/media-centre/20250825-extended-timelines-most-climate-reporting-requirements-support"
+  ],
+  "esgTopics": {
+    "e": [
+      "全部上市公司 FY2025 起强制披露范围一与范围二温室气体排放",
+      "海峡时报指数（STI）成分股 FY2026 起强制披露范围三排放",
+      "对接 ISSB IFRS S2 标准的气候相关风险、情景分析与转型计划"
+    ],
+    "s": [
+      "董事会多元化政策与员工性别、年龄及培训核心指标披露",
+      "职业健康安全与供应链可持续劳工实践报告",
+      "新加坡本土可持续发展报告人才能力建设与政府补贴（SRG）"
+    ],
+    "g": [
+      "新加坡上市规则（SGX-ST Listing Rules）年度可持续发展报告强制要求",
+      "董事会全体成员须完成交易所认可的可持续发展专项培训",
+      "范围一、二排放外部有限鉴证（FY2029 起强制）与内审复核机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SGX RegCo & ACRA 修订版 ISSB 气候披露路线图（2025-08 更新）",
+      "version": "2025-08-25 修订生效",
+      "scope": "采用分层过渡：所有上市公司 FY2025 起强制披露范围一、二；STI 成分股 FY2025 全面执行 ISSB 气候披露并自 FY2026 强制范围三；非 STI 市值 ≥10 亿新元公司全面 ISSB 延至 FY2028，市值 <10 亿新元延至 FY2030，范围三暂保持自愿。",
+      "mandatory": "新加坡上市公司及大型非上市公司分阶段法定强制",
+      "url": "https://www.sgxgroup.com/media-centre/20250825-extended-timelines-most-climate-reporting-requirements-support"
+    },
+    {
+      "name": "ACRA 气候报告与外部鉴证时间表（含大型非上市公司）",
+      "version": "2025-08 修订现行版",
+      "scope": "规定上市公司范围一、二外部有限鉴证延后至 FY2029 生效；大型非上市公司（Large NLCos，年营收 ≥10 亿新元且总资产 ≥5 亿新元）气候报告推迟至 FY2030 强制，其外部有限鉴证推迟至 FY2032。",
+      "mandatory": "新加坡法定强制要求（配套 EDB/EnterpriseSG 报告补贴）",
+      "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "大量中资企业选择在新加坡设立区域总部、大型非上市子公司或赴新交所上市（“龙筹股”及 REITs），2025 年 8 月的延期安排为中小市值中企和在星区域总部赢得了 2–5 年的宝贵缓冲期。",
+    "points": [
+      {
+        "title": "范围一、二排放没有延期，FY2025 起全员刚性执行",
+        "detail": "尽管非 STI 公司的全面 ISSB 气候披露与外部鉴证获得展期，但所有新交所上市公司从 2025 财年起仍必须强制披露范围一和范围二碳排放，基础碳盘查不可拖延。"
+      },
+      {
+        "title": "在星大型中资非上市子公司缓冲至 FY2030",
+        "detail": "满足营收 ≥10 亿新元且总资产 ≥5 亿新元的中资在新加坡贸易、航运或投资主体（Large NLCos），原定 2027 财年的强制气候披露已推迟至 2030 财年，鉴证推迟至 2032 财年。"
+      },
+      {
+        "title": "善用新加坡政府可持续发展报告补贴（SRG）",
+        "detail": "符合条件的新加坡注册企业可申请新加坡经济发展局（EDB）或企业发展局（EnterpriseSG）的 Sustainability Reporting Grant（SRG），用于补贴首次编制 ISSB 报告和咨询开支。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "新交所上市公司及在星中企落实 SGX/ACRA 气候披露的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "按市值与上市身份定位准确合规梯队",
+        "detail": "确认企业属于 STI 成分股、非 STI 市值 ≥10 亿新元、非 STI 市值 <10 亿新元还是大型非上市公司（Large NLCo），锁定各模块强制生效财年。"
+      },
+      {
+        "step": 2,
+        "name": "优先夯实范围一、二碳盘查与董事会培训",
+        "detail": "确保 FY2025 及之后每个财年按 GHG Protocol 完整披露范围一、二排放，并核验所有董事已完成 SGX 认可的可持续发展培训。"
+      },
+      {
+        "step": 3,
+        "name": "分步建设 ISSB IFRS S2 情景分析与范围三能力",
+        "detail": "STI 成分股须在 FY2026 落实范围三披露；非 STI 企业可利用至 FY2028/FY2030 的缓冲期，逐步完成气候情景分析、财务影响量化与供应链碳数据摸底。"
+      },
+      {
+        "step": 4,
+        "name": "提前筹备内审复核与 FY2029 外部有限鉴证",
+        "detail": "当前阶段须由内部审计部门对可持续发展报告流程执行内审复核，并对照 ISSA 5000 完善数据底稿，平稳迎接 FY2029 强制外部有限鉴证。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SGX 与亚太及欧美主要资本市场气候披露制度对比",
+    "columns": [
+      "交易所/监管机构",
+      "基准准则",
+      "范围一、二强制时间",
+      "范围三强制要求",
+      "外部鉴证时间"
+    ],
+    "rows": [
+      [
+        "新加坡 SGX / ACRA",
+        "ISSB（IFRS S2 为主）",
+        "FY2025 全上市公司强制",
+        "STI 成分股 FY2026 强制；非 STI 暂自愿",
+        "上市公司 FY2029 强制有限鉴证"
+      ],
+      [
+        "欧盟 CSRD / ESRS",
+        "ESRS（双重重要性）",
+        "2024 财年起分批强制",
+        "重大范围三强制披露",
+        "自首年报告起即强制有限鉴证"
+      ],
+      [
+        "美国 SEC 气候规则",
+        "原拟自建 SEC 规则",
+        "已暂缓并于 2026-05 提议废止",
+        "终稿已删除范围三",
+        "已停摆（以加州 SB 253 为主）"
+      ],
+      [
+        "香港联交所（HKEX）",
+        "对接 ISSB IFRS S2",
+        "2025 财年强制",
+        "大型股 2026 财年起强制（其余不遵守就解释）",
+        "暂未统一强制，鼓励独立鉴证"
+      ]
+    ],
+    "takeaway": "2025 年 8 月调整后，新加坡 SGX 采取了极其务实的“大企业领跑、中小股给足缓冲、全市场守住范围一二底线”策略，对跨国区域总部的友好度明显提升。"
+  },
+  "faqs": [
+    {
+      "q": "2025 年 8 月 SGX 延期后，非 STI 上市公司 2025 财年还需要报碳排放吗？",
+      "a": "需要。SGX RegCo 明确强调范围一和范围二排放的强制披露时间没有推迟，所有在新交所上市的公司（无论市值大小）从 2025 财年起都必须强制披露范围一和范围二温室气体排放；获得延期的是其余 ISSB 气候披露条款与外部鉴证。"
+    },
+    {
+      "q": "非 STI 成分股什么时候需要强制披露范围三（Scope 3）排放？",
+      "a": "根据 2025 年 8 月 25 日发布的最新时间表，目前仅海峡时报指数（STI）成分股须自 FY2026 起强制披露范围三排放；所有非 STI 上市公司及大型非上市公司的范围三披露目前均保持自愿，监管机构将在另行评估后再宣布后续安排。"
+    },
+    {
+      "q": "什么是新加坡 ACRA 监管下的“大型非上市公司（Large NLCos）”？",
+      "a": "指在新加坡注册、未上市但连续两个财年满足“年营收 ≥10 亿新元且总资产 ≥5 亿新元”的企业。按 2025 年 8 月修订案，这类企业须自 FY2030 起提交符合 ISSB 基准的气候报告，并自 FY2032 起对范围一、二排放实施外部有限鉴证。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "sec-climate-rule-2024",
+    "tpt-2022",
+    "hkqaa-1989",
+    "ghg-protocol-93",
+    "kpmg-30"
+  ],
+  "sources": [
+    {
+      "title": "SGX Group 官方公告：2025-08-25 气候披露时间表延期说明",
+      "url": "https://www.sgxgroup.com/media-centre/20250825-extended-timelines-most-climate-reporting-requirements-support",
+      "type": "official-standard"
+    },
+    {
+      "title": "新加坡会计与企业管制局（ACRA）：可持续发展报告要求与时间表",
+      "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/",
+      "type": "official-standard"
+    }
+  ]
+}

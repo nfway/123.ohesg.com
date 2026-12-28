@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "slug": "gresb-2009",
+  "name": "GRESB",
+  "longName": "Global Real Estate Sustainability Benchmark",
+  "longNameZh": "全球房地产可持续性基准",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "GRESB（全球房地产可持续性基准）是什么？星级评级与不动产 ESG 申报",
+  "metaDescription": "GRESB（全球房地产可持续性基准）成立于 2009 年，是全球不动产与基础设施私募基金、REITs 及资产管理人最权威的资产级 ESG 评估基准，采用百分制与 1–5 星评级。",
+  "tldr": "GRESB（全球房地产可持续性基准，Global Real Estate Sustainability Benchmark）创立于 2009 年，是全球机构投资人评估不动产与基础设施基金、REITs 及数据中心资产 ESG 表现的核心基准，以资产级实测能耗碳排数据为基础输出 0–100 分与 1–5 星评级。",
+  "wikidataOrSameAs": [
+    "https://www.gresb.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "资产级能源消耗、温室气体排放、水资源与废弃物实测数据覆盖率",
+      "绿色建筑认证（LEED / BREEAM / WELL / 绿建三星）占比",
+      "净零目标、物理气候风险与过渡风险韧性评估"
+    ],
+    "s": [
+      "租户健康福祉、社区参与与租户绿色租赁条款",
+      "施工与物业运维环节的职业健康安全及员工多元性"
+    ],
+    "g": [
+      "基金管理人 ESG 治理政策、风险管理与高管激励",
+      "利益相关方沟通、反腐败与第三方数据鉴证覆盖率"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "GRESB Real Estate Assessment（房地产评估标准）",
+      "version": "年度迭代（每年 4 月开放填报、7 月 1 日截止、10 月发布基准报告）",
+      "scope": "分为管理（Management，占 30%）与绩效（Performance，占 70%）或开发（Development）两大模块，对商业写字楼、物流仓储、数据中心、长租公寓及 REITs 进行同业分位对比，输出总分、Green Star 徽章与 1–5 星评级。",
+      "mandatory": "自愿参与，但已成为欧美、澳洲、日本及新加坡主权基金与养老金投资地产基金的事实门槛",
+      "url": "https://www.gresb.com/nl-en/real-estate-assessment/"
+    },
+    {
+      "name": "GRESB Infrastructure & Data Center Assessment",
+      "version": "2025–2026 基础设施与数据中心评估体系",
+      "scope": "覆盖基础设施基金、在运基础设施资产、开发期资产以及独立的数据中心评估（Data Center Assessment），重点考核 PUE、可再生能源比例与资产气候韧性。",
+      "mandatory": "全球基础设施 LP 与数据中心机构投资人尽调的核心基准",
+      "url": "https://www.gresb.com/benchmark-report/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国头部商业地产开发商、物流地产平台、IDC 数据中心运营商及港股/新加坡上市 REITs（如领展、太古、新世界、普洛斯、万国数据等）普遍每年参评 GRESB，以对接海外 LP 募资与可持续发展挂钩银团贷款。",
+    "points": [
+      {
+        "title": "海外 LP 募资与港/新 REITs 估值的核心凭证",
+        "detail": "境外美元地产基金、物流仓储基金与亚洲 REITs 的机构投资人（如 GIC、APG、CPP Investments）高度依赖 GRESB 星级报告评估底层资产运营效率，拿到 4–5 星和 Green Star 是续募和争取绿色贷款利差优惠的重要筹码。"
+      },
+      {
+        "title": "数据中心与绿色建筑认证的联动加分",
+        "detail": "随着中国数据中心出海东南亚及国内公募 REITs 探索 ESG 披露，GRESB 专项的数据中心评估及对 LEED、BREEAM、WELL、中国绿建三星认证的加分机制，成为资产管理人提升评分的直接抓手。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "不动产/基础设施机构参评 GRESB 年度 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "资产边界确认与能耗水碳台账归集（1–3 月）",
+        "detail": "梳理纳入评估基金或 REITs 旗下的全部物业与项目清单，尽可能提高整栋建筑（含租户区）的电、气、水与废弃物实测数据覆盖率。"
+      },
+      {
+        "step": 2,
+        "name": "整理绿色建筑证书与第三方鉴证（3–5 月）",
+        "detail": "汇总 LEED/BREEAM/绿建三星等有效证书、租户满意度调查及能源碳排第三方数据核查报告。"
+      },
+      {
+        "step": 3,
+        "name": "在 GRESB Portal 填报并提交证据（4–7 月 1 日）",
+        "detail": "对照年度评估手册逐项上传制度与资产级数据表，在每年 7 月 1 日截止前完成正式提交。"
+      },
+      {
+        "step": 4,
+        "name": "获取基准报告并向 LP 路演（10 月起）",
+        "detail": "10 月取得 Benchmark Report、星级与同业分位排名，定位失分项用于下一年度物业节能改造与租赁条款优化。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GRESB 与 LEED/BREEAM、MSCI ESG 对比",
+    "columns": [
+      "体系",
+      "评估对象",
+      "核心机制",
+      "主要受众"
+    ],
+    "rows": [
+      [
+        "GRESB",
+        "不动产/基础设施基金、REITs 与资产组合",
+        "组合级实测数据 + 管理体系，输出 1–5 星",
+        "私募地产 LP、主权基金、养老金与银团"
+      ],
+      [
+        "USGBC (LEED) / BREEAM",
+        "单体建筑物设计、施工与运维",
+        "单体建筑技术打分与等级认证",
+        "开发商、租户与绿色建筑监管"
+      ],
+      [
+        "MSCI ESG",
+        "公开上市公司主体",
+        "公司级财务实质性 AAA–CCC 评级",
+        "公开市场股票与债券投资者"
+      ]
+    ],
+    "takeaway": "LEED/BREEAM 管“单栋楼绿不绿”，GRESB 管“整个地产基金/REITs 的资产组合管理得好不好”；做地产与基础设施机构募资离不开 GRESB。"
+  },
+  "faqs": [
+    {
+      "q": "GRESB 的 5 星评级是怎么算出来的？",
+      "a": "GRESB 星级（1–5 星）不是固定分数线，而是按所有参评实体的总分五分位排名决定：排名前 20% 获得 5 星，接下来每 20% 依次为 4 星至 1 星，每年随同行整体进步动态浮动。"
+    },
+    {
+      "q": "没有上市的私募地产基金或物流园区能参评 GRESB 吗？",
+      "a": "完全可以，且私募地产基金、非上市基础设施基金正是 GRESB 最核心的参评群体；评结果仅向基金授权的机构投资人（LP）开放，不会强制对公众公开。"
+    },
+    {
+      "q": "提升 GRESB 分数最快的抓手是什么？",
+      "a": "绩效模块占 70%，提升底层资产的能耗/水耗/废弃物实测数据覆盖率（Data Coverage）、取得第三方数据鉴证，以及补充有效绿色建筑认证通常提分最明显。"
+    }
+  ],
+  "relatedSlugs": [
+    "usgbc-leed-1993",
+    "bre-breeam-1990",
+    "iwbi-well-2013",
+    "msci-9",
+    "un-pri-36"
+  ],
+  "sources": [
+    {
+      "title": "GRESB Real Estate Assessment 官方标准页",
+      "url": "https://www.gresb.com/nl-en/real-estate-assessment/",
+      "type": "official-standard"
+    },
+    {
+      "title": "GRESB Benchmark Report 官方说明页",
+      "url": "https://www.gresb.com/benchmark-report/",
+      "type": "official-directory"
+    }
+  ]
+}

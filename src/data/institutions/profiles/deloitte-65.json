@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "deloitte-65",
+  "name": "Deloitte",
+  "longName": "Deloitte Touche Tohmatsu Limited",
+  "longNameZh": "德勤",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Deloitte（德勤）ESG 鉴证与可持续合规咨询服务指南",
+  "metaDescription": "Deloitte（德勤）是全球四大会计师事务所之一，提供 CSRD/ESRS、IFRS S1/S2 可持续报告鉴证（ISAE 3000/ISSA 5000）、气候风险建模及 ESG 内控与数字化落地服务。",
+  "tldr": "Deloitte（德勤）是全球四大会计师事务所之一，其可持续与气候服务覆盖 IFRS S1/S2、欧盟 CSRD/ESRS 与中国财政部基本准则的披露咨询，并依据 ISAE 3000 及 IAASB 发布的 ISSA 5000 准则为大型企业提供可持续信息独立鉴证。",
+  "wikidataOrSameAs": [
+    "https://www2.deloitte.com/global/en/pages/risk/solutions/deloitte-sustainability-services.html"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候情景分析、财务影响量化与转型计划设计",
+      "范围 1/2/3 碳盘查体系与数据内控搭建",
+      "欧盟 CBAM 与可持续产品合规咨询"
+    ],
+    "s": [
+      "价值链人权尽职调查（对齐 EU CSDDD）",
+      "员工多元化、薪酬公平与安全健康数据鉴证"
+    ],
+    "g": [
+      "可持续报告独立鉴证（ISAE 3000 / ISSA 5000 有限与合理保证）",
+      "董事会 ESG 治理架构与审计委员会监督机制",
+      "ESG 信息系统选型与财务-非财务数据同源控制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ISSA 5000 / ISAE 3000 可持续信息独立鉴证服务",
+      "version": "ISSA 5000（IAASB 2024-11 发布，2026-12-15 后报告期生效）",
+      "scope": "依据国际审计与鉴证准则理事会（IAASB）新发布的跨框架可持续鉴证基线准则 ISSA 5000 及现行 ISAE 3000，为企业按 ESRS、IFRS S1/S2 或 GRI 编制的可持续报告提供有限保证或合理保证。",
+      "mandatory": "欧盟 CSRD 强制要求有限鉴证；港交所、A 股及国际投资者日益要求外部鉴证背书",
+      "url": "https://www2.deloitte.com/global/en/pages/risk/solutions/deloitte-sustainability-services.html"
+    },
+    {
+      "name": "Deloitte Sustainability & Climate 咨询服务框架",
+      "version": "2025–2026 全球服务体系",
+      "scope": "围绕双重重要性评估、气候财务影响量化、可持续信息系统建设与绿色供应链转型，协助跨国集团建立可经受审计检验的可持续披露与内控闭环。",
+      "mandatory": "商业咨询服务（注：法定审计独立性规则下，鉴证与部分设计咨询须注意利益冲突隔离）",
+      "url": "https://www2.deloitte.com/global/en/pages/risk/solutions/deloitte-sustainability-services.html"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "德勤中国在上海、北京、香港、深圳等核心城市均设有大型气候变化与可持续发展团队，深度服务 A+H 上市公司、央国企及出海欧洲的制造业集团。",
+    "points": [
+      {
+        "title": "A+H 上市与财政部基本准则衔接",
+        "detail": "围绕中国财政部《企业可持续披露准则——基本准则（试行）》、沪深北三大交易所指引及港交所 IFRS S2 气候新规，德勤中国提供从差距诊断、数据内控搭建到年度 ESG 报告鉴证的全周期服务。"
+      },
+      {
+        "title": "出海欧盟集团的 CSRD/ISSA 5000 跨境鉴证",
+        "detail": "对于在欧洲设有大型子公司的中资车企、新能源与科技集团，德勤可依托欧盟成员国本地注册会计师牌照与全球统一方法论，协同完成财报审计与可持续报告法定有限鉴证。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "聘请德勤开展 ESG 报告鉴证 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "独立性核查与范围界定",
+        "detail": "先核验是否存在审计独立性冲突，再明确拟鉴证的准则依据（ESRS/IFRS S1/S2/GRI）、KPI 清单与保证等级。"
+      },
+      {
+        "step": 2,
+        "name": "鉴证前准备度评估（Pre-Assurance）",
+        "detail": "在正式报告期前梳理数据口径、内部控制断点与原始凭证链条，提前修复无法通过审计抽样的缺陷。"
+      },
+      {
+        "step": 3,
+        "name": "实质性测试与管理层访谈",
+        "detail": "执行数据重算、关键子公司及工厂底稿抽查、与财务报表勾稽核对以及治理层访谈。"
+      },
+      {
+        "step": 4,
+        "name": "出具独立鉴证声明与管理建议书",
+        "detail": "在年报或 ESG 报告中附具独立鉴证报告，并向审计委员会提交后续内控改进建议。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Deloitte（德勤）与同类鉴证机构对比",
+    "columns": [
+      "机构",
+      "核心优势",
+      "擅长准则与场景",
+      "独立性注意"
+    ],
+    "rows": [
+      [
+        "Deloitte（德勤）",
+        "大型集团数字化转型、财务-ESG 内控整合强",
+        "CSRD/ISSB 鉴证、ESG 系统落地与内控",
+        "须遵守审计独立性隔离规则"
+      ],
+      [
+        "PwC / EY / KPMG",
+        "同属四大，全球法定审计网络与准则研究齐备",
+        "A+H 及跨国集团法定可持续鉴证",
+        "同受注册会计师独立性约束"
+      ],
+      [
+        "Bureau Veritas / LRQA",
+        "TIC 工程现场核查与产品碳足迹性价比高",
+        "ISO 14064/14067、电池法与工厂验厂",
+        "不受财报审计独立性限制"
+      ]
+    ],
+    "takeaway": "需要把 ESG 数据内控做进 ERP 财务体系并满足 A+H/欧盟法定鉴证，德勤等四大是首选；若侧重单一工厂碳核查或产品碳足迹，TIC 机构更轻量高效。"
+  },
+  "faqs": [
+    {
+      "q": "为什么欧盟 CSRD 和港股企业越来越强调 ISSA 5000？",
+      "a": "ISSA 5000 是 IAASB 于 2024 年 11 月正式发布的全球首个跨框架可持续鉴证基线准则，自 2026 年 12 月 15 日起开始的报告期生效，覆盖 ESRS、IFRS S1/S2 与 GRI，并将逐步取代旧版 ISAE 3410。"
+    },
+    {
+      "q": "同一家四大可以既帮我写 ESG 报告又做鉴证吗？",
+      "a": "通常不行。出于审计独立性要求，负责出具法定独立鉴证报告的会计师事务所不能同时代编核心披露数据或设计被审计的内部控制，企业需将咨询方与鉴证方分开。"
+    },
+    {
+      "q": "首次做 ESG 鉴证应该选有限保证还是合理保证？",
+      "a": "绝大多数企业首年选择有限保证（Limited Assurance），聚焦能耗、范围 1/2 排放与核心员工指标；待内控和凭证体系成熟后再逐步扩大范围或升级为合理保证。"
+    }
+  ],
+  "relatedSlugs": [
+    "pwc-31",
+    "ey-32",
+    "kpmg-30",
+    "bureau-veritas-68",
+    "csrd-2022",
+    "issb-2021"
+  ],
+  "sources": [
+    {
+      "title": "Deloitte Sustainability Services 全球总览",
+      "url": "https://www2.deloitte.com/global/en/pages/risk/solutions/deloitte-sustainability-services.html",
+      "type": "official-directory"
+    },
+    {
+      "title": "Deloitte Global 官网主页",
+      "url": "https://www.deloitte.com/global/en.html",
+      "type": "official-directory"
+    }
+  ]
+}

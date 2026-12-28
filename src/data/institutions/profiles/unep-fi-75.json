@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "unep-fi-75",
+  "name": "UNEP FI",
+  "longName": "United Nations Environment Programme Finance Initiative",
+  "longNameZh": "联合国环境规划署金融倡议",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "UNEP FI（联合国环境规划署金融倡议）是什么？PRB 负责任银行原则、PSI 与 ESRS 互操作解读",
+  "metaDescription": "UNEP FI（联合国环境规划署金融倡议）成立于 1992 年，由联合国环境规划署与全球金融业共建，主导负责任银行原则（PRB）、可持续保险原则（PSI）与 NZAOA，并推出 PRB 与欧盟 ESRS 互操作工具包。",
+  "tldr": "UNEP FI（联合国环境规划署金融倡议）成立于 1992 年，是联合国体系内连接全球银行、保险和投资机构的核心可持续金融平台，主导《负责任银行原则》（PRB）、《可持续保险原则》（PSI）与净零资产所有者联盟（NZAOA），并推出与欧盟 ESRS 衔接的转型金融工具包。",
+  "wikidataOrSameAs": [
+    "https://www.unepfi.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "银行信贷与保险承保组合的气候、生物多样性与自然资本影响分析",
+      "银行业转型金融工具套件（Transition Finance Suite）与实体脱碳路径",
+      "绿色信贷、蓝色经济金融与气候物理风险压力测试"
+    ],
+    "s": [
+      "金融健康与普惠金融（Financial Health & Inclusion）目标设定",
+      "银行人权尽职调查与公正转型（Just Transition）实践",
+      "灾害保险保障缺口缩小与社区气候韧性建设"
+    ],
+    "g": [
+      "负责任银行原则（PRB）六大原则年度自评、影响分析与目标治理",
+      "UNEP FI–ESRS 互操作包：打通自愿原则报告与欧盟法定披露",
+      "净零资产所有者联盟（NZAOA）第四版目标设定协议治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "负责任银行原则（Principles for Responsible Banking, PRB）",
+      "version": "2019 发布（配套 2025–2026 ESRS 互操作包）",
+      "scope": "面向全球商业银行的六大原则框架（一致性、影响与目标设定、客户、利益相关方、治理与文化、透明度与问责），要求签署银行对自身信贷组合开展正负影响分析，在气候、自然或普惠金融等重大领域设定至少两项 SMART 目标并定期报告，现已配套 UNEP FI–ESRS 互操作指南。",
+      "mandatory": "自愿签署（签署银行须按周期提交 PRB 报告与自评）",
+      "url": "https://www.unepfi.org/banking/bankingprinciples/"
+    },
+    {
+      "name": "可持续保险原则（PSI）与净零资产所有者联盟（NZAOA）框架",
+      "version": "PSI（2012 起）/ NZAOA 第 4 版目标协议",
+      "scope": "PSI 指导全球保险公司将 ESG 风险融入承保、理赔与投资决策；NZAOA 由 UNEP FI 与 PRI 联合召集，代表大型养老金与保险资产所有者制定科学的投资组合减排目标与政策沟通路线。",
+      "mandatory": "自愿加入并遵循对应行业披露规范",
+      "url": "https://www.unepfi.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "工商银行、农业银行、中国银行、建设银行、兴业银行、招商银行等中国头部商业银行以及多家大型险企均为 UNEP FI 成员或 PRB/PSI 签署机构，是中国金融业参与全球可持续金融规则制定的核心主渠道。",
+    "points": [
+      {
+        "title": "中资大行国际 ESG 治理与发债背书的核心框架",
+        "detail": "多家中国国有大行与股份制银行深度参与 PRB 制定与年度自评，PRB 的“组合影响分析（Portfolio Impact Analysis）”方法学已广泛嵌入中资银行绿色金融中长期规划与年度 ESG 报告。"
+      },
+      {
+        "title": "PRB 与欧盟 ESRS 互操作包助力中资海外分行降本",
+        "detail": "UNEP FI 推出的 UNEP FI–ESRS Interoperability Package 系统映射了 PRB 报告与欧盟 CSRD/ESRS 双重重要性条款，在欧洲设有子行或分行的中资银行可直接复用现有 PRB 影响分析底稿。"
+      },
+      {
+        "title": "在 NZBA 停摆后，PRB 成为银行业更稳健的长期共识底座",
+        "detail": "2025 年 10 月专项净零银行联盟（NZBA）停止会员制运作后，覆盖气候、自然与金融包容性等多元议题的 PRB 与转型金融套件反而显示出更强的政策韧性与跨区域包容度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "商业银行签署并落地 UNEP FI 负责任银行原则（PRB）的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "完成高层签署并正式加入 UNEP FI 成员网络",
+        "detail": "由银行董事长或行长签署 PRB 承诺文件，明确内部牵头部门（通常为绿色金融部、董事会办公室或风险管理部）并对接 UNEP FI 秘书处。"
+      },
+      {
+        "step": 2,
+        "name": "开展全行信贷组合正负影响分析（Impact Analysis）",
+        "detail": "运用 UNEP FI 组合影响分析工具，结合投放行业与区域特征，识别银行在气候变化、生物多样性、循环经济和金融包容性等领域最显著的正面与负面影响。"
+      },
+      {
+        "step": 3,
+        "name": "针对至少两项最重大影响设定 SMART 量化目标",
+        "detail": "在签署后规定周期内发布具体、可衡量、有明确时间节点的业务目标（如绿色信贷占比、高碳行业减排强度或小微普惠金融目标），并配套产品与授信政策。"
+      },
+      {
+        "step": 4,
+        "name": "公开年度 PRB 报告与自评表，并衔接法定披露",
+        "detail": "随年报或 ESG 报告同步披露 PRB 进展与自评矩阵，利用 UNEP FI–ESRS 互操作映射表减少向监管机构与国际投资者的重复报送。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "UNEP FI 与主要国际可持续金融组织对比",
+    "columns": [
+      "组织/框架",
+      "牵头背景",
+      "主力覆盖行业",
+      "核心工具与原则",
+      "当前定位（2026）"
+    ],
+    "rows": [
+      [
+        "UNEP FI",
+        "联合国环境规划署（1992）",
+        "商业银行、保险公司、资产所有者",
+        "PRB、PSI、NZAOA、影响分析工具与 ESRS 互操作包",
+        "联合国体系内银行与保险业核心枢纽"
+      ],
+      [
+        "UN PRI",
+        "联合国支持的独立机构（2006）",
+        "资管公司、养老金、PE/VC",
+        "负责任投资六大原则 + 年度星级报告",
+        "全球买方资管界最大负责任投资网络"
+      ],
+      [
+        "NZBA",
+        "原由 UNEP FI 召集（2021）",
+        "商业银行与投行",
+        "高碳行业净零目标指南",
+        "2025-10 已终止会员制运作，指南留作独立参考"
+      ],
+      [
+        "PCAF",
+        "金融机构共建碳核算标准（2015）",
+        "银行、资管与保险机构",
+        "Part A/B/C 投融资/承销/承保碳核算标准",
+        "全球金融业碳核算底层方法学基准"
+      ]
+    ],
+    "takeaway": "UNEP FI 是联合国体系内深耕金融业超过三十年的老牌平台；即使部分单项净零联盟因地缘政治出现调整，PRB 和 PSI 依然是全球银行与险企最主流的可持续治理框架。"
+  },
+  "faqs": [
+    {
+      "q": "UNEP FI 的 PRB（负责任银行原则）和已经停止运作的 NZBA 是同一个东西吗？",
+      "a": "不是。PRB 是覆盖气候、生物多样性、资源效率、金融包容性与人权等全维度可持续议题的银行治理原则，目前正常运作且签署行广泛分布在全球（含多家中国大行）；NZBA 只是 2021 年在 UNEP FI 框架下发起的专项净零银行联盟，已于 2025 年 10 月停止会员制运作。"
+    },
+    {
+      "q": "中国银行、工商银行等中资银行加入 PRB 后，需要对外披露什么？",
+      "a": "签署银行须在加入后 18 个月内发布首份 PRB 报告与自评模板（Reporting and Self-Assessment Template），此后按年随 ESG 报告或年报更新组合影响分析结果、已设定量化目标的年度完成进度及治理机制落实情况。"
+    },
+    {
+      "q": "除了银行，保险公司和资管机构也能参与 UNEP FI 吗？",
+      "a": "可以。保险与再保险公司可签署 UNEP FI 主导的《可持续保险原则》（PSI）；大型养老金、主权基金和保险资产所有者则可参与 UNEP FI 与 UN PRI 联合召集的净零资产所有者联盟（NZAOA）。"
+    }
+  ],
+  "relatedSlugs": [
+    "un-pri-36",
+    "nzba-2021",
+    "gfanz-2021",
+    "pcaf-2015",
+    "tpt-2022",
+    "csrd-2022"
+  ],
+  "sources": [
+    {
+      "title": "UNEP FI：Principles for Responsible Banking (PRB) 官方页面",
+      "url": "https://www.unepfi.org/banking/bankingprinciples/",
+      "type": "official-standard"
+    },
+    {
+      "title": "UNEP FI（联合国环境规划署金融倡议）官方网站",
+      "url": "https://www.unepfi.org/",
+      "type": "official-directory"
+    }
+  ]
+}

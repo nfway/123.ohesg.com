@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "slug": "bureau-veritas-68",
+  "name": "Bureau Veritas",
+  "longName": "Bureau Veritas",
+  "longNameZh": "必维国际检验集团",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Bureau Veritas（必维国际检验集团）ESG 鉴证与碳核查服务全览",
+  "metaDescription": "必维国际检验集团（Bureau Veritas）创立于 1828 年，提供 ESG 报告独立鉴证（ISAE 3000/ISSA 5000/AA1000AS）、ISO 14064 碳核查、产品碳足迹（LCA/EPD）及欧盟电池法、EUDR 等供应链审核。",
+  "tldr": "必维国际检验集团（Bureau Veritas，简称 BV）创立于 1828 年，总部位于法国，是全球头部测试、检验与认证（TIC）机构。其 ESG 业务覆盖可持续报告独立鉴证、ISO 14064 碳核查、产品碳足迹审定及欧盟电池法、ISCC、EUDR 和供应链社会责任审核。",
+  "wikidataOrSameAs": [
+    "https://group.bureauveritas.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "ISO 14064 组织碳核查与 ISO 14067 产品碳足迹审定",
+      "欧盟电池法碳足迹、EUDR 零毁林与 ISCC 生物质认证",
+      "ISO 14001/50001 环境与能源管理体系认证"
+    ],
+    "s": [
+      "供应链社会责任审核（SA8000 / SMETA / amfori BSCI）",
+      "职业健康安全管理体系（ISO 45001）认证",
+      "供应链尽职调查与整改核验"
+    ],
+    "g": [
+      "ESG 与可持续发展报告独立鉴证（有限/合理保证）",
+      "绿色债券与可持续发展挂钩贷款第三方评估",
+      "反贿赂管理体系（ISO 37001）认证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "BV Sustainability Solutions（可持续鉴证与核查服务体系）",
+      "version": "2025–2026 全球服务框架",
+      "scope": "涵盖企业 ESG 报告独立鉴证（对接 GRI、IFRS S1/S2、欧盟 ESRS 与 ISSA 5000）、碳盘查与产品生命周期 LCA/EPD、欧盟电池法与 EUDR 合规及供应链验厂五大板块。",
+      "mandatory": "第三方商业鉴证与认证服务，用于满足监管鉴证或跨国客户准入要求",
+      "url": "https://group.bureauveritas.com/magazine/navigating-complex-esg-regulatory-landscape-disclosure-confidence"
+    },
+    {
+      "name": "ISO 14064 / ISO 14067 温室气体与产品碳足迹核查",
+      "version": "ISO 14064-3:2019 / ISO 14067:2018",
+      "scope": "依据国际认可的核查准则，对企业组织层面范围 1/2/3 排放清单及单一产品摇篮到大门/坟墓碳足迹开展文件审阅与工厂现场核验并签发核查声明。",
+      "mandatory": "自愿或客户强制要求，广泛用于出口碳数据背书与碳披露",
+      "url": "https://group.bureauveritas.com/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "必维在中国大陆、香港与台湾布局密集的本地审核员与实验室网络，是出口制造企业做 ISO 14064/14067、ISCC、ASI、SMETA 验厂及港股/A 股 ESG 鉴证的主力 TIC 机构。",
+    "points": [
+      {
+        "title": "制造业现场核查与产品碳足迹强项",
+        "detail": "电池、光伏、汽车零部件、消费电子与化工企业在应对欧盟电池法、CBAM 碳数据及客户 PCF 要求时，常委托必维下厂核对工艺能耗、计量仪表与物料平衡。"
+      },
+      {
+        "title": "兼顾国际认可资质与本土交付成本",
+        "detail": "必维同时持有 CNAS、UKAS 等多国认可委资质，也是 ASI 等国际行业认证的认可审核机构，在多厂区现场审核和供应链验厂场景下比纯会计师事务所更具工程经验与性价比。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "委托必维开展 ESG 鉴证或碳核查 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "选定适用准则与保证等级",
+        "detail": "明确监管或客户要求的标准（如报告鉴证选 ISAE 3000/ISSA 5000，碳核查选 ISO 14064-3）以及有限保证还是合理保证。"
+      },
+      {
+        "step": 2,
+        "name": "提交边界与数据底稿预审",
+        "detail": "提供组织边界清单、计算公式、排放因子来源及内部制度，由审核组识别高风险数据点并制定抽样方案。"
+      },
+      {
+        "step": 3,
+        "name": "文件复核与工厂现场抽查",
+        "detail": "审核员赴总部或重点工厂核对电费/燃气原始账单、计量器具校准记录与用工台账，并访谈业务负责人。"
+      },
+      {
+        "step": 4,
+        "name": "偏差整改与签发声明",
+        "detail": "针对核查发现的计算误差或证据缺失完成修正，复核关闭后签发独立鉴证声明或核查证书。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Bureau Veritas 与同类鉴证/核查机构对比",
+    "columns": [
+      "机构",
+      "核心强项",
+      "典型适用场景",
+      "资质特点"
+    ],
+    "rows": [
+      [
+        "Bureau Veritas（必维）",
+        "工程现场核查、产品碳足迹与供应链验厂",
+        "制造业碳核查、电池法/ISCC、中大型 ESG 鉴证",
+        "多国认可委 TIC 认证资质齐全"
+      ],
+      [
+        "LRQA（劳盛）",
+        "ISO 体系、工业海事与供应链尽调平台",
+        "能源/制造碳核查与供应链风控",
+        "全球管理体系与碳核查积淀深"
+      ],
+      [
+        "四大（PwC/EY/KPMG/Deloitte）",
+        "财务报表连接与上市公司财报同源审计",
+        "大型跨国集团 CSRD/ISSB 法定鉴证",
+        "注册会计师法定审计牌照优势"
+      ]
+    ],
+    "takeaway": "需要下工厂核工艺数据、做产品碳足迹/ISCC/电池法或供应链验厂，选必维等 TIC 机构更贴合现场；需要与年报财务审计深度绑定则优先考虑四大。"
+  },
+  "faqs": [
+    {
+      "q": "必维出具的 ESG 鉴证报告，港交所和欧盟 CSRD 认可吗？",
+      "a": "港交所接受具备资质的独立第三方按 ISAE 3000 或 AA1000AS 出具的鉴证声明；欧盟 CSRD 允许各成员国认可的“独立鉴证服务提供商（IASP）”执业，选型时需核实其在目标成员国的 IASP 资质范围。"
+    },
+    {
+      "q": "必维和四大会计师事务所做 ESG 鉴证主要差在哪？",
+      "a": "必维出身检验检测认证（TIC），强在工厂现场核查、工艺排放、产品碳足迹和供应链验厂；四大强在财务内控、准则解读以及与年报审计的协同，收费也通常更高。"
+    },
+    {
+      "q": "做一次 ISO 14064 组织碳核查通常需要多长时间？",
+      "a": "在企业碳盘查底稿与原始账单齐备的前提下，单厂区通常需 4–8 周完成文件审阅、现场核查与发证；多厂区集团一般需 2–3 个月。"
+    }
+  ],
+  "relatedSlugs": [
+    "lrqa-69",
+    "erm-cvs-33",
+    "iso-86",
+    "csrd-2022",
+    "ghg-protocol-93",
+    "asi-2012"
+  ],
+  "sources": [
+    {
+      "title": "Bureau Veritas ESG 监管与独立鉴证官方文章",
+      "url": "https://group.bureauveritas.com/magazine/navigating-complex-esg-regulatory-landscape-disclosure-confidence",
+      "type": "official-standard"
+    },
+    {
+      "title": "Bureau Veritas 集团官网",
+      "url": "https://group.bureauveritas.com/",
+      "type": "official-directory"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "slug": "b-lab-100",
+  "name": "B Lab",
+  "longName": "B Lab (Certified B Corporation)",
+  "longNameZh": "共益实验室",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "B Lab（共益实验室）是什么？B Corp V2 新标准与认证路径",
+  "metaDescription": "B Lab（共益实验室）负责运营全球共益企业（B Corp）认证。2025 年发布的 B Lab Standards V2 取消 80 分制，改为基础合规要求加 7 大影响力议题全项达标，并引入独立第三方鉴证。",
+  "tldr": "B Lab（共益实验室）成立于 2006 年，是全球共益企业（Certified B Corporation）认证的发起与标准制定机构。2025 年 4 月发布的 B Lab Standards V2 取消了沿用多年的 80 分总分制，改为基础合规要求加 7 大影响力议题按规模全项达标，并交由独立第三方鉴证机构审核。",
+  "wikidataOrSameAs": [
+    "https://www.bcorporation.net/en-us/movement/about-b-lab/"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候行动计划与范围 1/2/3 减排（V2 气候行动议题）",
+      "环境管理体系、产品循环性与包装减量",
+      "生态影响评估与供应链环境要求"
+    ],
+    "s": [
+      "公平工作条件、生活工资与员工权益",
+      "正义、公平、多元与包容（JEDI）制度",
+      "人权尽职调查与社区影响评估"
+    ],
+    "g": [
+      "公司章程嵌入利益相关方治理法律条款",
+      "商业道德、税务透明与公共事务游说披露",
+      "3 年与 5 年周期性复审及独立第三方鉴证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "B Lab Standards V2（共益企业新标准）",
+      "version": "V2.0（2025-04 发布；2025-08 / 2026-02 / 2026-12 陆续发布 V2.1 修订）",
+      "scope": "取代旧版 80 分积分制，由基础要求（合法营利存续满 12 个月、法律条款、风险画像）与 7 大影响力议题（治理、公平工作、JEDI、人权、气候行动、环境与循环、公共事务）构成，按企业员工数或营收（取较低一档）匹配必达条款。",
+      "mandatory": "新申请及复审 B Corp 认证的核心强制标准",
+      "url": "https://www.bcorporation.net/en-us/standards/"
+    },
+    {
+      "name": "B Impact 评估工具（B Impact Assessment）",
+      "version": "2025–2026 在线版本",
+      "scope": "面向全球企业的免费在线自我评估与差距分析平台，用于对照 B Lab Standards V2 梳理治理、劳工、环境与社区证据缺口并生成改进清单。",
+      "mandatory": "自愿免费使用，认证申请前须完成基础风险画像与自评",
+      "url": "https://www.bcorporation.net/en-us/programs-and-tools/b-impact-assessment/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国大陆通过共益企业中国（B Corps China）社群落地，已在消费品、户外、咖啡、设计及新能源领域认证数十家企业，成为出海消费品牌对接欧美渠道与影响投资人的重要信任背书。",
+    "points": [
+      {
+        "title": "中国《公司法》下的法律条款适配",
+        "detail": "由于中国大陆没有美国 Benefit Corporation 独立法人形态，内地企业通常通过在公司章程中增补“兼顾员工、社区与环境等利益相关方”条款，来满足 B Lab 认证的法律治理门槛。"
+      },
+      {
+        "title": "出海消费品牌与欧美零售渠道加分",
+        "detail": "面向欧洲与北美商超、DTC 电商及影响投资基金的中国消费品和生活方式品牌，常以 B Corp 认证作为区别于普通漂绿宣传的第三方背书；V2 改为独立第三方鉴证后，也更易应对欧盟反漂绿指令（ECGT）审查。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国企业申请 B Corp 认证 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认资格与规模分级",
+        "detail": "确认企业已合法营利运营满 12 个月，按员工数与营收（取较低一档）确定 B Lab Standards V2 适用条款。"
+      },
+      {
+        "step": 2,
+        "name": "完成风险画像与差距自评",
+        "detail": "在 B Impact 平台完成基础风险筛查，逐项核对 7 大影响力议题的必达条款与证据缺口。"
+      },
+      {
+        "step": 3,
+        "name": "修订公司章程法律条款",
+        "detail": "按中国内地适用模板修订公司章程，确立董事会决策兼顾多方利益相关方的治理义务。"
+      },
+      {
+        "step": 4,
+        "name": "独立第三方鉴证与 3/5 年复审",
+        "detail": "提交制度与运行证据接受 B Lab 认可的独立鉴证机构审核；获证后在第 3 年与第 5 年落实进阶子条款并复审。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "B Lab (B Corp) 与同类企业认证/倡议对比",
+    "columns": [
+      "机构 / 标准",
+      "核心定位",
+      "达标机制",
+      "治理硬约束"
+    ],
+    "rows": [
+      [
+        "B Lab（B Corp）",
+        "企业级综合影响力认证",
+        "V2 取消 80 分制，7 大议题按档全项达标",
+        "须修改公司章程嵌入利益相关方条款"
+      ],
+      [
+        "EcoVadis",
+        "供应链 ESG 评分与奖牌",
+        "0–100 分相对百分位评级",
+        "不要求修改公司章程"
+      ],
+      [
+        "UNGC（联合国全球契约）",
+        "企业可持续发展自愿倡议",
+        "年度 CoP 问卷披露，无合格线",
+        "CEO 承诺信，无章程约束"
+      ]
+    ],
+    "takeaway": "面向终端消费者与影响投资人展示企业整体使命与治理，选 B Corp；B2B 制造企业回应跨国大客户采购准入优先做 EcoVadis。"
+  },
+  "faqs": [
+    {
+      "q": "B Corp 认证现在还需要凑够 80 分吗？",
+      "a": "不需要。2025 年 4 月发布的 B Lab Standards V2 已废除 80 分总分制，改为基础要求加 7 大影响力议题全项达标，避免企业靠单项高分掩盖气候或劳工短板。"
+    },
+    {
+      "q": "中国大陆企业没有 Benefit Corporation 法律形态能认证吗？",
+      "a": "可以。中国内地企业通过在公司章程中增补利益相关方治理条款即可满足 B Lab 法律要求，B Corps China 提供本土操作指引。"
+    },
+    {
+      "q": "V2 新标准下审核还是由 B Lab 自己做吗？",
+      "a": "不是。B Lab 保留标准制定与商标授权权，实际审核已转向由 B Lab 认可的独立第三方鉴证机构执行，以增强公信力并衔接欧盟反漂绿法规。"
+    }
+  ],
+  "relatedSlugs": [
+    "ungc-1",
+    "gri-5",
+    "rba-2004",
+    "wbcsd-95",
+    "imp-45"
+  ],
+  "sources": [
+    {
+      "title": "B Lab Standards 官方主页",
+      "url": "https://www.bcorporation.net/en-us/standards/",
+      "type": "official-standard"
+    },
+    {
+      "title": "B Impact Assessment 评估工具页",
+      "url": "https://www.bcorporation.net/en-us/programs-and-tools/b-impact-assessment/",
+      "type": "official-directory"
+    }
+  ]
+}

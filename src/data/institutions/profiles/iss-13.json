@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "iss-13",
+  "name": "ISS",
+  "longName": "Institutional Shareholder Services",
+  "longNameZh": "机构股东服务公司",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ISS（机构股东服务公司）是什么？ESG 企业评级、QualityScore 与 Prime 徽章解读",
+  "metaDescription": "ISS（Institutional Shareholder Services，现 ESG 业务归属 ISS STOXX）是全球头部代理投票与 ESG 评级机构，核心产品包括 A+ 至 D- 企业评级（Prime 徽章）与 1–10 分披露质量评分，受欧盟 2026 年 ESG 评级新规监管。",
+  "tldr": "ISS 是全球影响力最大的代理投票顾问及 ESG 评级机构之一，现 ESG 业务由 ISS STOXX 运营，通过 A+ 至 D- 企业评级（Prime 身份）和 1–10 分披露质量评分影响跨国机构股东投票与资产配置。",
+  "wikidataOrSameAs": [
+    "https://www.issgovernance.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "行业定制化气候转型风险与范围一至三排放披露评估",
+      "产品生命周期与能源效率表现评分",
+      "环境披露质量分（E&S Disclosure QualityScore）"
+    ],
+    "s": [
+      "劳工权益、供应链合规与职业健康安全表现",
+      "产品安全与客户隐私争议事件监控",
+      "社会议题信息披露完整性评分"
+    ],
+    "g": [
+      "董事会独立性、高管薪酬与股东投票权结构（Governance QualityScore）",
+      "年度股东大会（AGM）代理投票建议",
+      "反腐败、税务透明度与商业道德治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ISS ESG Corporate Rating（企业评级与 Prime 徽章）",
+      "version": "持续更新（2026 现行版）",
+      "scope": "面向全球上市公司与发债主体的绝对表现评级体系，按行业定制 100 余项指标，结果分为 A+ 至 D- 共 12 档；达到所属行业绝对门槛的企业可获颁 Prime 徽章。",
+      "mandatory": "自愿参与（市场被动评级，免费门户核对）",
+      "url": "https://www.issgovernance.com/"
+    },
+    {
+      "name": "ISS Governance & E&S Disclosure QualityScore",
+      "version": "持续更新（2026 现行版）",
+      "scope": "采用 1 至 10 分十分位制衡量企业治理风险与环境、社会信息披露质量（1 分代表最低风险/最高披露质量，10 分代表最高风险），直接嵌入机构股东投票决策系统。",
+      "mandatory": "自愿参与（机构投资者投票核心参考）",
+      "url": "https://www.iss-stoxx.com/press-releases/iss-esg-2025-global-outlook-report-identifies-key-esg-risks-and-opportunities-for-investors/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "A 股沪深港通标的及港股、美股中概股均被广泛纳入 ISS 代理投票与 ESG 评级覆盖范围，直接影响外资机构在年度股东大会上的赞成率。",
+    "points": [
+      {
+        "title": "外资股东大会投票风向标",
+        "detail": "欧美主权基金与大型资管机构高度依赖 ISS 代理投票报告及 Governance QualityScore，董事会独立性或薪酬披露不足常直接触发反对票。"
+      },
+      {
+        "title": "免费使用评级结果须遵守合规条款",
+        "detail": "依据 ISS STOXX 使用规则，被评企业可免费在官网或年报中对外披露主评级、分项得分及 Prime 徽章，但必须注明计算日期并附上官方方法学链接，不得擅改表述。"
+      },
+      {
+        "title": "欧盟 ESG 评级新规带来更高透明度",
+        "detail": "欧盟《ESG 评级条例》(EU) 2024/3005 已于 2026 年 7 月 2 日正式适用，ISS STOXX 在欧盟开展评级业务须满足方法学公开与利益冲突隔离要求，中国出海企业申诉与核对数据的渠道更清晰。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国上市公司应对 ISS 评级与披露评分的实操流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "认领并核对 ISS 免费企业反馈门户",
+        "detail": "通过 ISS ESG 官方数据核对通道查询本公司当前 Corporate Rating 与 QualityScore 分项得分，确认基础公司资料与行业分类是否准确。"
+      },
+      {
+        "step": 2,
+        "name": "拆解行业权重与 Prime 门槛差距",
+        "detail": "对照所属行业的五项核心议题权重，梳理拉低总分的关键缺口，重点补齐碳排放边界、董事会独立性与反腐败制度的英文公开披露。"
+      },
+      {
+        "step": 3,
+        "name": "在年报与 ESG 报告窗口期提交补充佐证",
+        "detail": "所有佐证材料必须为可公开访问的文件（官网政策、年报或可持续发展报告），并在 ISS 年度或滚动复核窗口期内完成提交。"
+      },
+      {
+        "step": 4,
+        "name": "合规引用评级与 Prime 徽章",
+        "detail": "取得更新评级后，若在新闻稿、年报或官网展示，务必按 ISS STOXX 条款标注评分日期与方法学链接，避免误用未授权子指标数据。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ISS 与主流 ESG 评级及投票顾问机构对比",
+    "columns": [
+      "机构",
+      "核心产品",
+      "评分尺度",
+      "核心应用场景",
+      "对企业的影响路径"
+    ],
+    "rows": [
+      [
+        "ISS（ISS STOXX）",
+        "代理投票建议、Corporate Rating、QualityScore",
+        "A+ 至 D-（Prime 门槛）；1–10 分",
+        "股东大会投票与绝对 ESG 表现筛选",
+        "直接左右外资股东投票与欧盟可持续基金配置"
+      ],
+      [
+        "Bloomberg",
+        "ESG 披露分与 ESG 表现分",
+        "0–100（披露分）；0–10（表现分）",
+        "买方终端定量筛选与同业对标",
+        "通过彭博终端影响全球二级市场分析师覆盖"
+      ],
+      [
+        "FTSE Russell",
+        "FTSE4Good 与 ESG 评级",
+        "0–5 分（行业暴露加权）",
+        "指数编制与被动资金跟踪",
+        "决定能否入选富时社会责任指数系列"
+      ],
+      [
+        "RepRisk",
+        "RRI 风险指数与 RRR 评级",
+        "0–100 风险分；AAA 至 D",
+        "外部媒体与争议事件实时风控",
+        "纯由外向内监控，不受企业自愿披露左右"
+      ]
+    ],
+    "takeaway": "ISS 的独特之处在于把“代理投票话语权”与“ESG 绝对评级”捆绑在一起；企业若忽视其治理与披露质量分，往往会在股东大会表决中立刻感受到压力。"
+  },
+  "faqs": [
+    {
+      "q": "ISS 的 QualityScore 是分数越高越好，还是越低越好？",
+      "a": "越低越好。ISS Governance QualityScore 与 E&S Disclosure QualityScore 均采用 1 至 10 十分位制，1 分代表所属地区或行业中治理风险最低、披露质量最高，10 分则代表最高风险或最差披露水平。"
+    },
+    {
+      "q": "什么是 ISS ESG 的 Prime 徽章？",
+      "a": "Prime 是 ISS ESG 授予行业领先企业的绝对表现认证。只要企业在 Corporate Rating 中的综合得分超过所属行业设定的绝对门槛（例如部分高影响行业门槛为 C+ 或 B-），即可获评 Prime 身份，常被欧美可持续债券与基金用作白名单准入条件。"
+    },
+    {
+      "q": "ISS 与 ISS-oekom、ISS STOXX 是什么关系？",
+      "a": "ISS 于 2018 年收购德国老牌评级机构 oekom research 后整合组建了 ISS ESG；此后德意志交易所集团收购 ISS 并将指数与 ESG 业务整合为 ISS STOXX 平台，原 oekom 评级体系即演变为如今的 ISS ESG Corporate Rating。"
+    }
+  ],
+  "relatedSlugs": [
+    "iss-oekom-70",
+    "bloomberg-8",
+    "ftserussell-11",
+    "reprisk-23",
+    "s-p-24"
+  ],
+  "sources": [
+    {
+      "title": "ISS Governance 官方网站",
+      "url": "https://www.issgovernance.com/",
+      "type": "official-directory"
+    },
+    {
+      "title": "ISS STOXX：ISS ESG 2025 全球展望报告新闻稿",
+      "url": "https://www.iss-stoxx.com/press-releases/iss-esg-2025-global-outlook-report-identifies-key-esg-risks-and-opportunities-for-investors/",
+      "type": "official-standard"
+    }
+  ]
+}

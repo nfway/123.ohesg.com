@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "slug": "erm-cvs-33",
+  "name": "ERM CVS",
+  "longName": "Environmental Resources Management CVS",
+  "longNameZh": "伊尔姆认证与核查服务",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ERM CVS（伊尔姆认证与核查服务）ESG 鉴证与碳市场核查指南",
+  "metaDescription": "ERM CVS（伊尔姆认证与核查服务）成立于 1996 年，隶属全球最大纯可持续发展咨询集团 ERM，专注 ESG 报告鉴证、温室气体核查、产品低碳声明审定及自愿碳市场 VVB 核证。",
+  "tldr": "ERM CVS（伊尔姆认证与核查服务）创立于 1996 年，是全球最大纯可持续发展咨询集团 ERM 旗下的独立认证与鉴证机构。它专注 ESG 与可持续报告独立鉴证、范围 1/2/3 碳核查、可持续金融 SPT 核验、产品碳足迹声明审定及碳市场项目 VVB 审定核证。",
+  "wikidataOrSameAs": [
+    "https://www.erm.com/ermcvs/"
+  ],
+  "esgTopics": {
+    "e": [
+      "组织温室气体排放清单（ISO 14064-3 / ISAE 3410）独立核查",
+      "产品碳足迹、低碳/再生材料声明第三方审定",
+      "自愿与合规碳市场项目审定与核证（VVB）"
+    ],
+    "s": [
+      "供应链社会责任审核与 EHS 管理体系认证（ISO 45001）",
+      "跨国企业健康安全绩效指标独立鉴证"
+    ],
+    "g": [
+      "ESG 与可持续发展报告独立鉴证（ISAE 3000 / ISSA 5000）",
+      "绿色债券与可持续发展挂钩贷款（SLL）绩效目标（SPT）年度核验",
+      "ISO 9001/14001/50001 多厂区管理体系整合认证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ERM CVS ESG & Sustainability Reporting Assurance",
+      "version": "ISAE 3000 / ISSA 5000 / ISO 14064-3",
+      "scope": "针对跨国企业按 GRI、IFRS S1/S2、欧盟 ESRS 及 CDP 披露的环境、碳排与社会绩效数据，提供有限保证或合理保证独立鉴证，并支持可持续金融 SPT 达标核验。",
+      "mandatory": "独立第三方鉴证服务，用于满足监管披露、银行贷后核验与投资者背书",
+      "url": "https://www.erm.com/ermcvs/"
+    },
+    {
+      "name": "ERM CVS Carbon Market & Product Claims Assurance",
+      "version": "2025–2026 VVB 与产品声明审定体系",
+      "scope": "作为独立审定与核证机构（VVB），为碳信用项目开发商、碳买方提供碳减排项目核证，并为企业低碳产品、碳强度及再生含量声明出具独立鉴证，降低反漂绿合规风险。",
+      "mandatory": "自愿碳市场签发与欧美市场产品环保声明合规常用第三方背书",
+      "url": "https://www.erm.com/ermcvs/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "ERM 在中国内地（上海、北京、广州等）及香港深耕数十年，ERM CVS 常服务在华跨国制造、化工、医药、科技巨头及有高标准海外披露需求的中国领先企业。",
+    "points": [
+      {
+        "title": "与 ERM 专业环保背景结合的深度技术鉴证",
+        "detail": "相比泛化型认证机构，ERM CVS 背靠 ERM 集团的环境工程与 EHS 技术积淀（同时在治理上保持独立鉴证防火墙），在化工、能源、制药、数据中心等复杂排放与 EHS 指标鉴证中优势突出。"
+      },
+      {
+        "title": "可持续挂钩贷款（SLL）与产品低碳声明核验",
+        "detail": "中资企业在海外银团申请 SLL 或向欧美客户出具再生材料、低碳产品声明时，ERM CVS 出具的独立核验报告在国际投行与欧洲品牌方中认可度较高。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "委托 ERM CVS 开展可持续鉴证 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "范围界定与独立性确认",
+        "detail": "确认 ERM 集团未就同一鉴证标的提供冲突性设计咨询，明确适用准则（ISAE 3000/ISSA 5000/ISO 14064-3）与 KPI 边界。"
+      },
+      {
+        "step": 2,
+        "name": "数据系统与方法学审阅",
+        "detail": "审核团队审阅核算手册、排放因子选取、数据汇总逻辑与内控节点，定位高风险厂区与指标。"
+      },
+      {
+        "step": 3,
+        "name": "抽样核查与现场/远程访谈",
+        "detail": "抽查典型运营点的原始凭证、监测记录与第三方检测报告，访谈数据填报与复核人员。"
+      },
+      {
+        "step": 4,
+        "name": "整改闭环与签发独立鉴证报告",
+        "detail": "企业修正发现的口径或计算偏差，ERM CVS 复核通过后出具可随年报公开的独立鉴证声明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ERM CVS 与同类鉴证机构对比",
+    "columns": [
+      "机构",
+      "背景基因",
+      "核心专长",
+      "典型客户"
+    ],
+    "rows": [
+      [
+        "ERM CVS",
+        "纯可持续发展与环境咨询集团旗下独立机构",
+        "EHS/碳排放深度技术鉴证、碳市场 VVB、产品声明",
+        "化工、能源、医药、科技跨国集团"
+      ],
+      [
+        "Bureau Veritas / LRQA",
+        "百年检验检测认证（TIC）集团",
+        "大规模工厂体系认证、供应链验厂与测试",
+        "多厂区制造、消费品与出口供应链"
+      ],
+      [
+        "四大（PwC/EY/KPMG/Deloitte）",
+        "国际会计师事务所",
+        "财务-ESG 同源内控与上市公司法定鉴证",
+        "A+H 上市公司与大型金融机构"
+      ]
+    ],
+    "takeaway": "业务涉及复杂工业排放、EHS、碳信用项目 VVB 或欧美产品低碳声明核验，ERM CVS 的环保技术深度很具优势；若需与法定财报审计一体化则优先选四大。"
+  },
+  "faqs": [
+    {
+      "q": "ERM CVS 和 ERM 咨询是什么关系？同时找它们会有独立性问题吗？",
+      "a": "ERM CVS 是 ERM 集团旗下独立运营的认证与鉴证实体，遵循严格公正性防火墙。如果 ERM 咨询为某企业设计了 ESG 报告或碳盘查底稿，ERM CVS 通常不能再对同一标的出具独立鉴证，以免违反独立性准则。"
+    },
+    {
+      "q": "ERM CVS 支持欧盟 CSRD 和可持续挂钩贷款（SLL）核验吗？",
+      "a": "支持。ERM CVS 提供对照 ISAE 3000 / ISSA 5000 的可持续报告鉴证，以及针对绿债和 SLL 绩效目标（SPT）的年度独立核验。"
+    },
+    {
+      "q": "ERM CVS 的产品声明鉴证能帮助应对欧盟反漂绿法规吗？",
+      "a": "可以。针对产品碳足迹、再生含量或低碳强度声明，由 ERM CVS 等独立第三方出具核验报告，可为企业应对欧盟 ECGT 反漂绿指令提供关键证据支撑。"
+    }
+  ],
+  "relatedSlugs": [
+    "bureau-veritas-68",
+    "lrqa-69",
+    "deloitte-65",
+    "iso-86",
+    "ghg-protocol-93"
+  ],
+  "sources": [
+    {
+      "title": "ERM CVS 官方主页与服务总览",
+      "url": "https://www.erm.com/ermcvs/",
+      "type": "official-directory"
+    },
+    {
+      "title": "ERM 集团可持续发展官网",
+      "url": "https://www.erm.com/",
+      "type": "official-directory"
+    }
+  ]
+}
