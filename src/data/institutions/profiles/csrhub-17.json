@@ -3,11 +3,11 @@
   "slug": "csrhub-17",
   "name": "CSRHub",
   "longName": "CSRHub",
-  "longNameZh": "CSRHub（ESG 共识评级聚合平台）",
+  "longNameZh": "CSRHub",
   "status": "active",
   "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "CSRHub（ESG 共识评级聚合平台）是什么？多源标准化聚合算法与 0–100 评分解读",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CSRHub：ESG 共识评级聚合平台与多源标准化评分方法学解读",
   "metaDescription": "CSRHub 是全球知名的 ESG 共识评级聚合平台，通过将数百家评级机构、NGO、政府与研究数据源的 5,000 余项数据元素映射至 4 大类 12 子类并去偏归一化，生成 0–100 分的企业综合共识评分。",
   "tldr": "CSRHub 是全球代表性的“元评级（Meta-Rating）”ESG 共识聚合平台，不依赖单一机构观点，而是汇集全球数百家评级机构、NGO、行业协会与研究数据源，将 5,000 余项数据映射至 4 大类 12 子类并去偏归一化，输出 0–100 分的客观共识 ESG 评分。",
   "wikidataOrSameAs": [
@@ -159,7 +159,7 @@
     {
       "title": "CSRHub 官方网站",
       "url": "https://www.csrhub.com/",
-      "type": "official-directory"
+      "type": "official-portal"
     }
   ]
 }

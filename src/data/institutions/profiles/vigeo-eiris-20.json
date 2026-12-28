@@ -3,15 +3,15 @@
   "slug": "vigeo-eiris-20",
   "name": "Vigeo Eiris",
   "longName": "Vigeo Eiris",
-  "longNameZh": "Vigeo Eiris（现穆迪 ESG 解决方案 / 评级数据向 MSCI 过渡）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "Vigeo Eiris（穆迪 ESG 与 MSCI 过渡）评级与 SPO 指南",
-  "metaDescription": "梳理欧洲老牌 ESG 评级与第二方意见机构 Vigeo Eiris 的演变：2019 年并入穆迪成为 Moody’s ESG Solutions，以及 2024 年起穆迪 ESG 评分数据向 MSCI 过渡的最新格局。",
-  "tldr": "Vigeo Eiris 由法国 Vigeo 与英国 EIRIS 于 2015 年合并而成，曾是欧洲领先的 ESG 评级与可持续债券第二方意见（SPO）机构。2019 年被穆迪收购并更名；2024 年穆迪与 MSCI 达成合作，将公开企业 ESG 评分数据逐步切往 MSCI，自身聚焦可持续债券 SPO 与信用-ESG 整合。",
+  "longNameZh": "欧洲可持续评级先驱",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Vigeo Eiris（欧洲可持续评级先驱）与穆迪 SPO、MSCI 承接解读",
+  "metaDescription": "解析欧洲老牌 ESG 评级机构 Vigeo Eiris 的归属变迁：2015 年由 Vigeo 与 EIRIS 合并成立，2019 年并入穆迪，2024–2025 年公开企业 ESG 评分数据切换至 MSCI，债券 SPO 业务保留于穆迪 Ratings。",
+  "tldr": "Vigeo Eiris 由法国 Vigeo 与英国 EIRIS 于 2015 年合并成立，2019 年被穆迪收购，独立法人及品牌已不再运营。原公开企业 ESG 评分随 2024 年穆迪与 MSCI 战略合作逐步切换至 MSCI 数据；绿色与可持续债券第二方意见（SPO）则保留在穆迪 Ratings 持续提供。",
   "wikidataOrSameAs": [
-    "https://www.moodys.com/"
+    "https://www.moodys.com/web/en/us/solutions/ratings/spo.html"
   ],
   "esgTopics": {
     "e": [
@@ -25,25 +25,25 @@
       "供应链劳工合规与争议事件监测"
     ],
     "g": [
-      "Moody’s Second Party Opinions（SPO）采用 SQS1–SQS5 五级可持续质量评分",
+      "Moody’s Second Party Opinions（SPO）采用 SQS 五级可持续质量评分（五分制）",
       "公司治理结构、审计独立性、商业道德与反腐败内控审查",
       "2024 年起公开企业 ESG 评级数据通过战略合作向 MSCI ESG 体系平滑迁移"
     ]
   },
   "coreStandards": [
     {
-      "name": "Moody’s Second Party Opinions（原 Vigeo Eiris SPO）",
-      "version": "SQS1–SQS5 五级可持续质量评分现行版",
-      "scope": "针对绿色债券、社会债券、可持续发展债券及可持续发展挂钩债券（SLB）框架出具独立第二方意见，评估框架合规性与可持续贡献质量。",
+      "name": "Moody’s Second Party Opinions（SPO，承接原 Vigeo Eiris SPO 业务）",
+      "version": "现行官方版本（SQS 五分制：SQ1 最优至 SQ5，亦标作 SQS1–SQS5）",
+      "scope": "针对绿色、社会、可持续发展债券框架或可持续发展挂钩工具（SLB）出具独立第二方意见，评估与 ICMA 原则、LMA 原则等市场准则的一致性及对长期可持续发展的预期贡献；出具可持续质量评分（SQS），并明确区别于发行人主体 ESG 评级或 ESG 分数。",
       "mandatory": "自愿委托（国际债券发行人满足 ICMA 原则与欧洲机构投资者的主流外部评审选择）",
-      "url": "https://www.moodys.com/"
+      "url": "https://www.moodys.com/web/en/us/solutions/ratings/spo.html"
     },
     {
-      "name": "原 V.E 公开企业 ESG 评分向 MSCI ESG 数据过渡协议",
-      "version": "2024 年穆迪与 MSCI 战略合作公告",
-      "scope": "原 Vigeo Eiris 覆盖欧洲及全球上市公司的公开 ESG 评分与指数数据逐步停止独立维护，引导订户与指数产品切换至 MSCI ESG 数据；穆迪聚焦非上市企业、信用-ESG 与债券 SPO。",
+      "name": "穆迪与 MSCI 战略合作下的 ESG 数据过渡（ESGView 接入 MSCI）",
+      "version": "2024-07 战略合作达成；2025-01 起 ESGView 正式纳入 MSCI 评分数据",
+      "scope": "根据双方合作安排，穆迪逐步将原有公开 ESG 数据与分数迁移至 MSCI 可持续内容；自 2025 年 1 月起，穆迪 ESGView 平台在保留穆迪 ESG in Credit（IPS/CIS 信用影响指标）与气候转型数据的同时，引入 MSCI ESG Ratings（评级与底层暴露/管理分及分析师评论）和 MSCI ESG Controversies。",
       "mandatory": "非强制（投资者与指数编制方外部参考数据迁移安排）",
-      "url": "https://www.msci.com/documents/10199/670b7bbb-0ce9-f20b-de43-9d4ab8e839dd"
+      "url": "https://www.moodys.com/web/en/us/creditview/blog/esgview.html"
     }
   ],
   "chinaRelevance": {
@@ -136,7 +136,7 @@
     },
     {
       "q": "穆迪与 MSCI 合作后，原来的绿色债券 SPO 业务受影响吗？",
-      "a": "不受影响，反而更加聚焦。穆迪保留并强化了源自 Vigeo Eiris 的可持续金融第二方意见（SPO）与净零评估业务，归入 Moody’s Ratings 旗下运作，采用 SQS1 至 SQS5 的可持续质量评分体系，仍是全球绿色债券与 SLB 市场的核心外部评审机构之一。"
+      "a": "不受影响，反而更加聚焦。2024 年穆迪与 MSCI 合作公告明确，穆迪 Ratings 继续提供可持续金融外部评审，包括源自原 Vigeo Eiris 传统的第二方意见（SPO）与净零评估；SPO 采用五级可持续质量评分（SQS1 至 SQS5，官方页面亦写作 SQ1 至 SQ5），且针对具体融资工具而非企业主体 ESG 打分。"
     },
     {
       "q": "为什么很多欧洲 ESG 指数或旧文件里还能看到 V.E 或 Vigeo Eiris 的名字？",
@@ -156,14 +156,20 @@
   ],
   "sources": [
     {
-      "title": "MSCI and Moody’s Strategic Collaboration Announcement (2024)",
-      "url": "https://www.msci.com/documents/10199/670b7bbb-0ce9-f20b-de43-9d4ab8e839dd",
-      "type": "official-standard"
+      "title": "Moody’s 官方产品页：Second Party Opinion（SPO）与 SQS 五分制说明",
+      "url": "https://www.moodys.com/web/en/us/solutions/ratings/spo.html",
+      "type": "official-portal"
     },
     {
-      "title": "Moody’s Corporation Official Website",
-      "url": "https://www.moodys.com/",
+      "title": "Moody’s 官方说明：Unlocking insights through ESGView — The Moody’s and MSCI partnership",
+      "url": "https://www.moodys.com/web/en/us/creditview/blog/esgview.html",
       "type": "official-directory"
+    },
+    {
+      "title": "Moody’s 官方新闻稿目录（含 2024-07-01 穆迪与 MSCI 战略合作公告）",
+      "url": "https://www.moodys.com/web/en/us/media-relations/press-releases.html",
+      "type": "official-notice"
     }
-  ]
+  ],
+  "lineageSummary": "Vigeo Eiris 于 2019 年被穆迪（Moody’s）收购并并入其可持续业务；2024 年穆迪与 MSCI 达成战略合作，公开企业 ESG 评分逐步切换至 MSCI 数据（穆迪 ESGView 自 2025 年 1 月起接入 MSCI ESG Ratings 与争议数据），而债券第二方意见（SPO）与净零评估保留在 Moody’s Ratings。因此上方“官网”链接指向现由穆迪运营的官方 SPO 页面。"
 }

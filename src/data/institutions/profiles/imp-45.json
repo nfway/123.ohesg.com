@@ -4,12 +4,12 @@
   "name": "IMP",
   "longName": "Impact Management Project",
   "longNameZh": "影响力管理项目",
-  "status": "active",
-  "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
+  "status": "task-transferred",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
   "seoTitle": "IMP（影响力管理项目）是什么？影响五维度、ABC 分类法与影响力管理平台解读",
-  "metaDescription": "IMP（Impact Management Project，影响力管理项目）运行于 2016–2022 年，凝聚全球 2,000 余家机构共识建立了影响五维度与 ABC 分类法；现已演变为由 OECD 与 UNEP FI 共同主持的 Impact Management Platform（影响力管理平台）。",
-  "tldr": "IMP（影响力管理项目）曾于 2016–2022 年间凝聚全球 2,000 余家企业与投资机构共识，开创了“影响力五维度”与“ABC 影响力分类法”；项目收官后，其核心公共资产由 OECD 与 UNEP FI 共同主持、IFC/UNDP/UNGC 监督的 Impact Management Platform 持续承接。",
+  "metaDescription": "IMP（Impact Management Project，影响力管理项目）于 2016–2022 年凝聚全球 2,000 余家机构共识建立影响五维度与 ABC 分类法；项目收官后公共成果已移交 Impact Management Platform 持续承接与维护。",
+  "tldr": "IMP（影响力管理项目）曾于 2016–2022 年间凝聚全球 2,000 余家企业与投资机构共识，开创“影响力五维度”与“ABC 影响力分类法”；项目已于 2022 年收官，其核心公共成果移交 Impact Management Platform 持续承接（该平台现由 Capitals Coalition 与 UNEP FI 联席主持）。",
   "wikidataOrSameAs": [
     "https://impactmanagementplatform.org/"
   ],
@@ -33,7 +33,7 @@
   "coreStandards": [
     {
       "name": "IMP 影响力五维度与 ABC 分类共识框架（由 Impact Management Platform 承接）",
-      "version": "2016–2022 IMP 奠基；2021 起由 Impact Management Platform 持续维护",
+      "version": "2016–2022 IMP 奠基共识；现由 Impact Management Platform 持续维护",
       "scope": "用五个核心问题（What、Who、How Much、Contribution、Risk）结构化衡量任何组织或资产对人与自然的正负影响，并将资产按影响目标划分为 A（避免伤害）、B（惠及利益相关方）、C（提供解决方案）三大类。",
       "mandatory": "全球影响力投资、开发性金融与企业影响管理通用共识框架",
       "url": "https://impactmanagementplatform.org/impact-management/"
@@ -41,7 +41,7 @@
     {
       "name": "Impact Management Platform 术语词典与跨准则协同指引",
       "version": "2021–2026 持续更新",
-      "scope": "由 OECD 与 UNEP FI 联合主持、IFC/UNDP/UNGC 共同监督，统一界定影响路径、影响实质性、财务实质性、基准线、货币化估值与变革理论（Theory of Change）等核心术语，衔接 GRI、ISSB 与 GIIN IRIS+。",
+      "scope": "统一界定影响路径、影响实质性、财务实质性、基准线、货币化估值与变革理论（Theory of Change）等核心术语，衔接 GRI、ISSB 与 GIIN IRIS+。据平台官方治理说明，OECD 与 UNEP FI 为创始联席主席，2025–2026 年度联席主席为 Capitals Coalition 与 UNEP FI，UNEP FI 担任当前托管方（Hosting Partner）。",
       "mandatory": "跨机构公共标准术语与实务参考平台",
       "url": "https://impactmanagementplatform.org/terms-and-concepts/"
     }
@@ -99,8 +99,8 @@
     ],
     "rows": [
       [
-        "IMP / Impact Management Platform",
-        "由 OECD 与 UNEP FI 共同主持运行",
+        "IMP（原项目）/ Impact Management Platform",
+        "原 IMP 2016–2022 已收官；Platform 持续运行（Capitals Coalition 与 UNEP FI 联席主持）",
         "影响力五维度 + ABC 分类法 + 统一术语库",
         "影响力投资尽调、PE/VC 与企业影响管理",
         "顶层共识框架，兼容 GRI、ISSB 与 GIIN IRIS+"
@@ -153,14 +153,20 @@
   ],
   "sources": [
     {
-      "title": "Impact Management Platform（原 IMP 承接平台）：影响管理定义与框架",
+      "title": "Impact Management Platform 官方：影响管理定义与核心框架",
       "url": "https://impactmanagementplatform.org/impact-management/",
       "type": "official-standard"
     },
     {
-      "title": "Impact Management Platform：核心术语与概念词典",
+      "title": "Impact Management Platform 官方：核心术语与概念词典",
       "url": "https://impactmanagementplatform.org/terms-and-concepts/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Impact Management Platform 官方治理说明：About the Impact Management Platform",
+      "url": "https://impactmanagementplatform.org/about/",
       "type": "official-directory"
     }
-  ]
+  ],
+  "lineageSummary": "Impact Management Project（IMP）作为多方共识共建项目于 2016–2022 年运行并收官，不再以原项目名义开展活动；其影响五维度、ABC 分类法与术语库等公共成果已移交 Impact Management Platform 持续维护。上方“官网”按钮指向承接平台官网。"
 }

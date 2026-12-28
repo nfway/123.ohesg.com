@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "slug": "thomson-reuters-10",
   "name": "Thomson Reuters",
-  "longName": "Thomson Reuters",
-  "longNameZh": "汤森路透（现 LSEG / 原 Refinitiv ESG 评分）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "Thomson Reuters（现 LSEG / 原 Refinitiv ESG）是什么？ESG 评分演进与方法学解读",
-  "metaDescription": "Thomson Reuters（汤森路透）ESG 评分源自 ASSET4，2018 年分拆更名为 Refinitiv（路孚特），2021 年被伦敦证券交易所集团收购并演变为现行 LSEG ESG Scores，采用 0–100 分与 A+ 至 D- 相对分位制及争议叠加评分（ESGC）。",
-  "tldr": "原汤森路透 ESG 评分已随 Refinitiv 并入伦敦证券交易所集团（LSEG），现称 LSEG ESG 评分。体系基于公开披露数据，按 10 大主题 630 余项指标计算行业相对得分并叠争议扣分，企业可免费通过 LSEG ESG Portal 核对原始数据。",
+  "longName": "Thomson Reuters ESG Scores",
+  "longNameZh": "汤森路透 ESG 评分",
+  "status": "task-transferred",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Thomson Reuters（汤森路透 ESG 评分）是什么？向 LSEG 评分演进解读",
+  "metaDescription": "梳理 Thomson Reuters（汤森路透）ESG 评分从 ASSET4、Refinitiv（路孚特）到 LSEG ESG Scores 的品牌演进与业务移交，解读新一代 12 主题、240 余项指标的 LSEG ESG Scores and Data 与 legacy 旧版评分的衔接及核对方式。",
+  "tldr": "原汤森路透 ESG 评分源自 ASSET4，2018 年随 Refinitiv 独立、2021 年并入伦交所集团（LSEG），现由 LSEG ESG 评分承接（汤森路透集团本身仍独立运营）。LSEG 官方已推出新一代 12 主题评分体系逐步替代旧版相对分位评分。",
   "wikidataOrSameAs": [
-    "https://21775616.fs1.hubspotusercontent-na1.net/hubfs/21775616/ESG%20METHODOLOGY%20AND%20GLOSSARY.pdf"
+    "https://www.lseg.com/en/data-analytics/sustainable-finance/sustainability-ratings-and-data"
   ],
   "esgTopics": {
     "e": [
       "资源利用（Resource Use）、碳排放（Emissions）与环境产品创新三大类别相对分位评估",
-      "基于 TRBC 行业分类对同业定量排放与能耗数据进行无偏百分位排名",
+      "旧版按 TRBC 行业分类对标百分位；新体系采用重构行业分类与双重实质性矩阵（不相关、相关、重要、关键四档）",
       "欧盟分类法与气候转型相关公开指标提取"
     ],
     "s": [
@@ -26,28 +26,28 @@
     ],
     "g": [
       "管理层与董事会（Management）、股东权利（Shareholders）与 CSR 战略三大治理类别",
-      "公司治理类别以所属注册国家/地区为对标基准（而非全球行业），兼顾本土公司法差异",
-      "ESG Score（常规披露表现）与 ESGC（叠加争议惩罚后的综合得分）双轨输出"
+      "旧版治理类别曾按注册国家/地区对标以适配公司法差异；新体系转向绝对管理质量与绩效评估",
+      "新体系提供 12 个主题分与总体 ESG 分，并通过 ESG Scores Plus 单独整合争议、主权风险与影响指标"
     ]
   },
   "coreStandards": [
     {
-      "name": "LSEG ESG Scores（原 Thomson Reuters / Refinitiv ESG 评分方法学）",
-      "version": "ASSET4 (2009) → Refinitiv (2018) → LSEG (2021 至今现行)",
-      "scope": "完全基于企业公开披露文件（年报、ESG 报告、官网、交易所公告），围绕 E/S/G 三大支柱下设 10 大类别，采用客观百分位排名公式生成 0–100 分及 D- 至 A+ 十二档评级，并通过内置 400 余项逻辑校验确保数据质量。",
-      "mandatory": "全球主流金融终端（LSEG Workspace / 原 Eikon）内置商业 ESG 评级与学术高频基准",
-      "url": "https://21775616.fs1.hubspotusercontent-na1.net/hubfs/21775616/ESG%20METHODOLOGY%20AND%20GLOSSARY.pdf"
+      "name": "LSEG ESG Scores and Data（承接原汤森路透 / Refinitiv 评分的现行新体系）",
+      "version": "2026 过渡推广版（逐步替代原 LSEG ESG Scores，旧版转入 legacy 过渡期）",
+      "scope": "官方新一代评分框架围绕 12 个 ESG 主题与总体 ESG 分，衡量企业绝对 ESG 管理质量与绩效（区别于旧版相对分位）；底层含 240 余项标准化指标（170 项公开披露指标、23 项 TPI 气候管理质量指标及 50 余项媒体与宏观数据点），ESG Scores Plus 另整合企业争议、主权 ESG 风险及绿色营收影响指标。",
+      "mandatory": "LSEG Workspace 等终端内置商业 ESG 评分与数据服务（官方披露覆盖超 1.6 万家公司）",
+      "url": "https://www.lseg.com/en/data-analytics/sustainable-finance/sustainability-ratings-and-data"
     },
     {
-      "name": "LSEG ESG 综合争议评分（ESGC）与 IOSCO 合规治理演进",
-      "version": "2021–2026 现行 LSEG 方法学体系",
-      "scope": "在常规 ESG Score 基础上叠加全球媒体捕捉的 23 项重大争议主题（ESG Controversies Score），若企业当年爆发严重负面事件，ESGC 综合分会被显著拉低；现行方法学持续对照 IOSCO 良好实践与英国/欧盟监管披露修订。",
-      "mandatory": "机构投资者风控、D&O 保险核保与学术研究核心数据源",
-      "url": "https://apexinsurancebrokers.co.uk/wiki/refinitiv-esg/"
+      "name": "原 LSEG ESG Scores（legacy 旧版）官方方法学与监管披露体系",
+      "version": "legacy 过渡现行旧版（官方公告将随新体系推广转入历史过渡状态）",
+      "scope": "旧版官方方法学将企业公开披露数据转化为 220 余项指标与 12 个主题分数，聚合为三大支柱分数并输出相对评分；LSEG 已发布符合欧盟 ESG 评级条例（EU 2024/3005）的监管披露与方法学映射表，企业可通过官方 Contributor Tool 核对底层指标数据。",
+      "mandatory": "机构投资者风控、合规核对与学术研究常用参考（处于新旧切换过渡期）",
+      "url": "https://www.lseg.com/content/dam/data-analytics/en_us/documents/methodology/lseg-esg-scores-methodology.pdf"
     }
   ],
   "chinaRelevance": {
-    "summary": "在国际金融市场与中国高校 ESG 实证研究中，原汤森路透 / 路孚特（现 LSEG）ESG 评分是覆盖中国 A 股与港股历史跨度最长、透明度最高的主流国际评级之一；其“高度奖励详尽定量披露、不发付费问卷”的特点对中国上市公司尤为友好。",
+    "summary": "在国际金融市场与中国高校 ESG 实证研究中，原汤森路透 / 路孚特（现 LSEG）ESG 评分是历史序列最长的主流国际评级之一；现阶段阅读研报或对标分数时，首要前提是区分对方引用的是旧版相对分位分还是 LSEG 新一代评分。",
     "points": [
       {
         "title": "理清四代品牌更迭：ASSET4 → 汤森路透 → 路孚特（Refinitiv）→ LSEG",
@@ -55,36 +55,36 @@
       },
       {
         "title": "透明度极高、纯靠公开披露驱动，不吃“私下填问卷”这一套",
-        "detail": "与标普 CSA 需要提交内部保密文件不同，LSEG（原汤森路透）只抓取企业公开年报与 ESG 报告；而且方法学完全公开透明，定量指标缺失即不计正分，因此把量化绩效表写全写准提分效果立竿见影。"
+        "detail": "与部分需要长问卷的评级不同，LSEG 以公开年报、可持续报告与官网披露为核心数据源；在新体系 240 余项标准化指标与双重实质性矩阵下，把公开量化绩效写全写准仍是提升数据完整度的基础。"
       },
       {
-        "title": "注意 ESG Score 与 ESGC 综合分之间的“争议扣分陷阱”",
-        "detail": "一家披露极佳的企业在常规 ESG Score 上可能拿到 A-，但如果当年发生重大环保罚款、反垄断处罚或安全事故，叠加争议后的 ESGC 分数会被大幅下调，且市值越大的公司受媒体关注度权重越高。"
+        "title": "注意常规评分与争议/影响信号的区分（含新旧体系差异）",
+        "detail": "旧版通过争议评分机制叠加媒体负面事件影响；新一代体系则将常规 ESG 主题分与企业争议、主权风险等放进不同模块（常规分与 ESG Scores Plus）。跨机构或跨年比较时不可混用两版口径。"
       }
     ]
   },
   "workflow": {
-    "title": "中国上市公司应对并提升原汤森路透（现 LSEG）ESG 评级的步骤",
+    "title": "中国上市公司对接原汤森路透（现 LSEG）ESG 评级的实操步骤",
     "steps": [
       {
         "step": 1,
-        "name": "在 LSEG 发行人数据核对通道下载公司指标明细",
-        "detail": "确认公司在 LSEG（原 Refinitiv/汤森路透）中的 TRBC 行业分类、当前 ESG Score、ESGC 分数以及 10 个细分品类得分，识别被标为“未披露”的关键定量字段。"
+        "name": "在 LSEG 官方工具核对当前公司评分与数据版本",
+        "detail": "通过 LSEG 官网 Scores Finder 与发行人数据核对工具（Contributor Tool）确认公司当前展示的是新 LSEG ESG Scores 还是 legacy 旧版分数，并导出底层指标明细与缺失项清单。"
       },
       {
         "step": 2,
-        "name": "对照 10 大类别补齐中英文公开定量绩效表",
-        "detail": "在年度可持续发展报告和年报中系统公开碳排、能耗、水耗、废弃物、员工多元与培训、安全工伤、供应商审核及董事会治理等量化数字，确保机器与分析师一目了然。"
+        "name": "围绕 12 个 ESG 主题补齐公开定量绩效表",
+        "detail": "在年报和可持续发展报告中系统披露碳排放、能耗、水耗、废弃物、员工多元与培训、职业健康安全和董事会治理等量化指标，方便数据抓取与分析师复核。"
       },
       {
         "step": 3,
-        "name": "重点防范重大合规争议事件拉低 ESGC 评分",
-        "detail": "建立环保、反腐败、数据隐私与产品安全红线预警机制，一旦发生公开处罚及时通过公告说明整改闭环，减轻负面舆情在 ESGC 模型中的扣分冲击。"
+        "name": "管理争议事件影响并跟踪新旧版本切换",
+        "detail": "旧版通过争议评分拉低综合表现，新体系则在 ESG Scores Plus 中整合争议信号；发生环保或合规处罚后应及时公开整改进展，并关注 LSEG 官方公布的 legacy 过渡期节点。"
       },
       {
         "step": 4,
-        "name": "年报发布后主动向 LSEG 反馈新报告链接并核验刷新",
-        "detail": "在每年年报与 ESG 报告正式挂网后，通过 LSEG 官方免费反馈入口提交报告链接并复核关键字段抓取是否准确，避免因数据滞后错失评级上调窗口。"
+        "name": "年报发布后主动向 LSEG 反馈链接并核验刷新",
+        "detail": "在每年年报与 ESG 报告正式挂网后，通过 LSEG 官方数据反馈/贡献入口提交最新报告链接并复核关键字段抓取是否准确，避免因数据滞后影响评分更新。"
       }
     ]
   },
@@ -99,11 +99,11 @@
     ],
     "rows": [
       [
-        "Thomson Reuters → LSEG ESG",
+        "Thomson Reuters（现 LSEG）",
         "伦敦证券交易所集团（LSEG）",
-        "0–100 分 / D- 至 A+（双轨 ESG/ESGC）",
+        "新体系 12 主题分+总分；旧版 legacy 220+ 指标相对分",
         "否（纯抓取公开披露）",
-        "方法学高度透明，E/S 按全球行业对标，G 按国家对标"
+        "新体系看绝对管理质量与绩效；旧版按行业/国家对标分位"
       ],
       [
         "Bloomberg ESG",
@@ -132,15 +132,15 @@
   "faqs": [
     {
       "q": "Thomson Reuters、Refinitiv 和 LSEG 的 ESG 评分是同一个体系吗？",
-      "a": "是同一个连续演进的体系。它最早源自瑞士 ASSET4（2009 年被汤森路透收购），2018 年随汤森路透金融与风险部门独立更名为 Refinitiv（路孚特），2021 年 1 月又被伦敦证券交易所集团（LSEG）收购，现已统一命名为 LSEG ESG Scores。"
+      "a": "是同一血脉演进的体系。它最早源自瑞士 ASSET4（2009 年被汤森路透收购），2018 年随汤森路透金融与风险部门独立为 Refinitiv（路孚特），2021 年并入伦敦证券交易所集团（LSEG）。目前 LSEG 正用新一代 LSEG ESG Scores and Data 逐步替代旧版评分。"
     },
     {
       "q": "LSEG（原汤森路透）的 ESG Score 和 ESGC Score 有什么区别？",
-      "a": "ESG Score 仅基于企业自行公开的年报、ESG 报告和官网数据计算；ESGC（ESG Combined Score）则是在 ESG Score 基础上叠加了全球媒体捕捉的重大负面争议（Controversies）惩罚，若企业当年爆发严重丑闻，ESGC 会明显低于 ESG Score。"
+      "a": "ESGC（ESG Combined Score）是原体系中的“ESG 评分 + 媒体重大争议扣分”合并得分：常规分看公开披露表现，争议部分来自全球媒体捕捉的负面事件。在 LSEG 新一代评分框架中，常规 ESG 主题分与总体分衡量绝对管理质量与绩效，企业争议、主权 ESG 风险及绿色营收等指标则通过 ESG Scores Plus 整合呈现。"
     },
     {
-      "q": "为什么中国企业在这套评级里经常发现“治理（G）”分数比“环境（E）”和“社会（S）”更容易拿高分？",
-      "a": "因为该方法学有一个独特设计：环境和社科的 7 个类别是与全球同行业（TRBC）公司比百分位，而公司治理（G）的 3 个类别则是与“同一注册国家/地区”的上市公司比百分位，从而避免了不同国家公司法制度差异带来的不公平扣分。"
+      "q": "旧版 LSEG 评分里“治理（G）分数偏高”的说法是怎么来的，现在还适用吗？",
+      "a": "这是旧版（含汤森路透/Refinitiv 时期）方法的典型现象：环境和社会类别与全球同行业公司比百分位，而治理类别与同一注册国家/地区的公司比百分位，规避了不同公司法制度差异。LSEG 新体系转向基于行业实质性矩阵的绝对管理质量与绩效评估，不能再用旧版的国家对标规律推断当前得分。"
     }
   ],
   "relatedSlugs": [
@@ -152,14 +152,20 @@
   ],
   "sources": [
     {
-      "title": "Refinitiv / LSEG（原汤森路透）ESG Scores 官方方法学与术语手册（PDF）",
-      "url": "https://21775616.fs1.hubspotusercontent-na1.net/hubfs/21775616/ESG%20METHODOLOGY%20AND%20GLOSSARY.pdf",
+      "title": "LSEG 官方产品页：ESG Scores and Data（含新旧体系过渡说明与 Scores Finder）",
+      "url": "https://www.lseg.com/en/data-analytics/sustainable-finance/sustainability-ratings-and-data",
+      "type": "official-portal"
+    },
+    {
+      "title": "LSEG 官方方法学 PDF：LSEG ESG Scores Methodology（legacy 旧版）",
+      "url": "https://www.lseg.com/content/dam/data-analytics/en_us/documents/methodology/lseg-esg-scores-methodology.pdf",
       "type": "official-standard"
     },
     {
-      "title": "LSEG / Refinitiv（原汤森路透）ESG 演进与方法学合规综述",
-      "url": "https://apexinsurancebrokers.co.uk/wiki/refinitiv-esg/",
+      "title": "LSEG 官方监管披露页：ESG Ratings and Data Regulatory Disclosures（EU 2024/3005）",
+      "url": "https://www.lseg.com/en/data-analytics/sustainable-finance/regulatory-disclosures",
       "type": "official-directory"
     }
-  ]
+  ],
+  "lineageSummary": "此处指原汤森路透 ESG 评级业务线（非汤森路透集团本身）：其随 Refinitiv 于 2021 年并入伦交所集团（LSEG），现由 LSEG ESG 评分承接；汤森路透集团作为独立上市公司仍正常运营。"
 }

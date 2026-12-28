@@ -1543,6 +1543,20 @@ a.rel-node-card:hover {
   margin-top: 2px;
 }
 .esg-cell.is-active .esg-cell-state { color: var(--brand-ink); }
+.esg-cell.is-related {
+  background: var(--surface);
+  border-style: dashed;
+}
+.esg-cell.is-related .esg-cell-state {
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.esg-matrix-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-3);
+}
 
 /* Timeline (3-Column Grid) */
 .timeline {

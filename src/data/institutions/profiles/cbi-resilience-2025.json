@@ -6,7 +6,7 @@
   "longNameZh": "气候债券韧性准则",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "seoTitle": "CBI Resilience（气候债券韧性准则）是什么？适应类绿债认证框架",
   "metaDescription": "气候债券韧性准则（Climate Bonds Resilience Criteria）由 CBI 于 2025 年 8 月正式纳入认证体系，面向防洪水利、耐候交通与应急电力等气候适应基础设施绿色债券认证。",
   "tldr": "气候债券韧性准则（Climate Bonds Resilience Criteria）由气候债券倡议组织（CBI）在 2025 年 8 月正式发布并纳入认证框架，与减排类认证互补，专门覆盖防洪水利、耐候交通、抗灾电网等气候适应基础设施与服务的绿色债券认证。",
@@ -35,14 +35,14 @@
       "version": "2025-08 正式纳入 CBS v4.3 认证体系",
       "scope": "将气候适应与韧性投资划分为“提升资产自身韧性”和“赋能全系统韧性”两类，明确物理气候风险情景诊断、适应措施有效性证明及无重大环境损害要求。",
       "mandatory": "申请 CBI 气候韧性贴标债券的必选技术筛选标准",
-      "url": "https://www.climatebonds.net/resilience"
+      "url": "https://www.climatebonds.net/expertise/resilience-finance"
     },
     {
       "name": "Climate Bonds Standard v4.3（通用认证程序）",
       "version": "v4.3（2025 年更新）",
       "scope": "规定韧性债券发行前评估、发行后 24 个月内资金分配核查及存续期年度报告的统一程序与信息披露义务。",
       "mandatory": "与韧性技术准则配套执行的程序性标准",
-      "url": "https://www.climatebonds.net/standard"
+      "url": "https://www.climatebonds.net/our-expertise/standard-sector-criteria-certification/the-standard"
     }
   ],
   "chinaRelevance": {
@@ -137,12 +137,12 @@
   "sources": [
     {
       "title": "Climate Bonds Initiative Resilience 官方专题页",
-      "url": "https://www.climatebonds.net/resilience",
+      "url": "https://www.climatebonds.net/expertise/resilience-finance",
       "type": "official-standard"
     },
     {
       "title": "Climate Bonds Standard 官方总览",
-      "url": "https://www.climatebonds.net/standard",
+      "url": "https://www.climatebonds.net/our-expertise/standard-sector-criteria-certification/the-standard",
       "type": "official-standard"
     }
   ]

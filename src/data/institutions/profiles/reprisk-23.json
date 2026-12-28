@@ -3,11 +3,11 @@
   "slug": "reprisk-23",
   "name": "RepRisk",
   "longName": "RepRisk",
-  "longNameZh": "RepRisk（ESG 风险数据机构）",
+  "longNameZh": "RepRisk",
   "status": "active",
   "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "RepRisk（ESG 风险数据机构）是什么？RRI 风险指数、RRR 评级与舆情风控解析",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "RepRisk：RRI 风险指数、RRR 评级与由外向内舆情风控解析",
   "metaDescription": "RepRisk 是全球知名的“由外向内”ESG 风险数据机构，每日筛查 100 种语言超 250 万份公开信源，覆盖超 36 万家公私企业与 12 万个基建项目，提供 0–100 分 RRI 指数与 AAA–D 风险评级。",
   "tldr": "RepRisk 是专注于“由外向内（outside-in）”ESG 与商业行为风险监测的瑞士数据机构，完全剔除企业自报信息，每日用 AI 与 150 余名分析师筛查 100 种语言超 250 万份公开信源，生成 RRI 风险指数与 RRR 评级。",
   "wikidataOrSameAs": [
@@ -159,7 +159,7 @@
     {
       "title": "RepRisk AI 与人工分析技术架构说明",
       "url": "https://www.reprisk.com/technology",
-      "type": "official-directory"
+      "type": "official-standard"
     }
   ]
 }

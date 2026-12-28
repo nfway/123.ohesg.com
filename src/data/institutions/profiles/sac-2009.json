@@ -3,12 +3,12 @@
   "slug": "sac-2009",
   "name": "SAC",
   "longName": "Sustainable Apparel Coalition (Cascale)",
-  "longNameZh": "可持续服装联盟（现 Cascale）",
+  "longNameZh": "可持续服装联盟",
   "status": "active",
   "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "SAC（可持续服装联盟（现 Cascale））是什么？Higg FEM/FSLM 与 2026 CAF v2.0 指南",
-  "metaDescription": "SAC（可持续服装联盟）于 2024 年正式更名为 Cascale，是全球鞋服、纺织与消费品行业最具影响力的可持续联盟，拥有著名的 Higg Index 工具套件（托管于 Worldly），2026 年推出升级版 Higg FSLM CAF v2.0。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SAC（可持续服装联盟）是什么？Higg FSLM CAF 2.0 与 Cascale 解读",
+  "metaDescription": "SAC（可持续服装联盟）于 2024 年正式更名为 Cascale（组织持续活跃运作），是全球鞋服与消费品行业重要可持续联盟；其拥有的 Higg 工具套件托管于 Worldly，2026 年 12 月发布 Higg FSLM CAF 2.0 升级。",
   "tldr": "SAC（可持续服装联盟）成立于 2009 年，2024 年起正式更名为 Cascale，覆盖全球数百家鞋服、纺织、家纺品牌与制造商。其拥有的 Higg Index 工具套件（含工厂环境模块 FEM、社会劳工模块 FSLM 与材料指数 MSI，由 Worldly 独家运营）是中国纺织服装出口工厂最常面临的年度评估体系。",
   "wikidataOrSameAs": [
     "https://cascale.org/"
@@ -33,14 +33,21 @@
   "coreStandards": [
     {
       "name": "Higg Index 工厂与产品可持续工具套件（FEM / FSLM / MSI / PM / BRM）",
-      "version": "Higg FEM 4.0 / Higg FSLM 2026（CAF v2.0）现行版",
-      "scope": "由 Cascale（原 SAC）拥有、Worldly 平台独家托管运营的行业标准工具群：工厂端包含环境模块（FEM）与社会劳工模块（FSLM，2026 年升级 CAF v2.0 精简题项并强制工人参与）；产品端包含材料指数（MSI）与产品模块（PM）；品牌端包含 BRM。",
+      "version": "Higg FEM 4.0 / Higg FSLM（基于 SLCP CAF）现行体系",
+      "scope": "由 Cascale（原 SAC）拥有、Worldly 平台独家托管运营的行业工具群：工厂端含环境模块（FEM）与社会劳工模块（FSLM，底层内容基于 SLCP 融合评估框架 CAF，Cascale 制定风险与评分方法学）；产品端含材料指数（MSI）与产品模块（PM）；品牌端含品牌零售模块（BRM）。",
       "mandatory": "全球头部运动、快时尚与户外鞋服品牌供应链准入与年度验厂刚性要求",
       "url": "https://howtohigg.cascale.org/"
     },
     {
-      "name": "Cascale（原 SAC）Higg 产品工具独立评审与欧盟 PEF 对齐框架",
-      "version": "2023 独立评审后持续迭代（2024 更名 Cascale，2026 持续更新）",
+      "name": "Higg FSLM 2026 升级：基于 SLCP CAF 2.0 的新版社会劳工评估",
+      "version": "CAF v2.0 更新（Cascale 于 2026-12-11 官方发布）",
+      "scope": "基于 SLCP 融合评估框架 CAF 2.0 升级：问卷更精简且按相关性定制题项，章节围绕 ILO 核心劳工标准组织；强制纳入工人参与（Worker Engagement Protocol）与 HRDD 人权尽调文件；验证转向针对性风险导向，并以 14 或 28 天窗口的半通知审核替代原通知/不通知模式。",
+      "mandatory": "全球鞋服供应链社会劳工年度评估的重要升级版本",
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-higg-fslm-2026-update-with-more-actionable-social-and-labor-data/"
+    },
+    {
+      "name": "Cascale（原 SAC）Higg 产品工具独立评审与 PEF 对齐",
+      "version": "2023 独立评审后持续迭代（材料与产品工具改进参考）",
       "scope": "针对 Higg MSI 与 PM 开展独立外部科学评审，持续改进材料生命周期数据透明度并与欧盟产品环境足迹（PEF）方法学对齐，同时推动成员企业制定科学减排目标（SBTi）。",
       "mandatory": "鞋服纺织行业供应链环境与劳工绩效统一评估基准",
       "url": "https://cascale.org/resources/press-news/press-releases/sustainable-apparel-coalition-shares-independent-review-of-higg-index-product-tools/"
@@ -152,14 +159,19 @@
   ],
   "sources": [
     {
-      "title": "Cascale（原 SAC）：How to Higg 官方工具学习中心",
-      "url": "https://howtohigg.cascale.org/",
-      "type": "official-standard"
+      "title": "Cascale 官方新闻稿（2026-12-11）：Higg FSLM 2026 更新（CAF v2.0）",
+      "url": "https://cascale.org/resources/press-news/press-releases/cascale-higg-fslm-2026-update-with-more-actionable-social-and-labor-data/",
+      "type": "official-notice"
     },
     {
-      "title": "Cascale 官网新闻稿：Higg Index 产品工具独立评审与 2026 FSLM 更新",
-      "url": "https://cascale.org/resources/press-news/press-releases/sustainable-apparel-coalition-shares-independent-review-of-higg-index-product-tools/",
-      "type": "official-directory"
+      "title": "Cascale（原 SAC）官方工具学习中心：How to Higg",
+      "url": "https://howtohigg.cascale.org/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Cascale 官方 How to Higg：Higg FSLM 介绍与 CAF 2.0 风险评分说明",
+      "url": "https://howtohigg.cascale.org/higg-index-tools/higg-fslm/",
+      "type": "official-standard"
     }
   ]
 }

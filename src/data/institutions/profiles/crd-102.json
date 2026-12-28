@@ -4,12 +4,12 @@
   "name": "CRD",
   "longName": "Corporate Reporting Dialogue",
   "longNameZh": "企业报告对话机制",
-  "status": "active",
-  "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
+  "status": "task-transferred",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
   "seoTitle": "CRD（企业报告对话机制）是什么？更好对齐项目与向 ISSB 历史整合脉络解读",
   "metaDescription": "CRD（Corporate Reporting Dialogue，企业报告对话机制）由 IIRC 于 2014 年召集，曾汇聚 CDP、CDSB、GRI、IASB、ISO、SASB 等主流准则机构开展“更好对齐项目”；随着 ISSB 成立，其历史使命已于 2021 年完成。",
-  "tldr": "CRD（企业报告对话机制）是国际综合报告委员会（IIRC）于 2014 年发起的跨准则协调平台，曾聚集 CDP、CDSB、GRI、IASB、SASB、ISO 等机构推进“更好对齐项目（Better Alignment Project）”，为后来 2021 年 ISSB 成立与全球 ESG 披露准则大整合奠定了关键基础。",
+  "tldr": "CRD（企业报告对话机制）由 IIRC 于 2014 年发起，曾汇聚 CDP、CDSB、GRI、IASB、SASB、ISO 等机构推进“更好对齐项目”；随着 IFRS 基金会于 2021 年成立 ISSB，CRD 于 2021 年 11 月召开最后一次会议后决议解散，协调使命已由 ISSB 承接。",
   "wikidataOrSameAs": [
     "https://www.ifrs.org/news-and-events/news/2019/07/corporate-reporting-dialogue-publishes-paper-on-transparency-and-accountability/"
   ],
@@ -132,7 +132,7 @@
   "faqs": [
     {
       "q": "CRD（企业报告对话机制）现在还在运作吗？",
-      "a": "已不再作为独立对话平台运作。CRD 自 2014 年运行至 2021 年，在完成《更好对齐项目》并促成 IFRS 基金会成立国际可持续准则理事会（ISSB）后，其主要参与方（CDSB、IIRC、SASB）已实质性并入 IFRS 体系，CRD 也随之完成历史使命。"
+      "a": "已不再运作。CRD 自 2014 年运行至 2021 年；据 IFRS 基金会官网存档记载，CRD 于 2021 年 11 月召开最后一次会议，并因全球准则协调取得实质进展而决议解散（dissolve）。其主要参与方 CDSB、IIRC、SASB 随后并入 IFRS 基金会体系，跨准则协调工作由 ISSB 承接。"
     },
     {
       "q": "企业编制 ESG 报告时可以写“依据 CRD 标准编制”吗？",
@@ -152,14 +152,20 @@
   ],
   "sources": [
     {
-      "title": "IFRS 基金会档案：Corporate Reporting Dialogue 透明度与问责报告公告",
+      "title": "IFRS 基金会官网存档（明确记载 CRD 于 2021 年 11 月最后一次会议决议解散）",
       "url": "https://www.ifrs.org/news-and-events/news/2019/07/corporate-reporting-dialogue-publishes-paper-on-transparency-and-accountability/",
-      "type": "official-standard"
+      "type": "official-notice"
     },
     {
-      "title": "IFRS Foundation：International Sustainability Standards Board (ISSB)",
-      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "title": "IFRS 基金会官网声明（确认 CRD 主席任期 2017–2021 及整合目标于 2022 年达成）",
+      "url": "https://www.ifrs.org/news-and-events/news/2023/05/statement-on-the-death-of-former-iasb-vice-chair-ian-mackintosh/",
       "type": "official-directory"
+    },
+    {
+      "title": "IFRS 基金会官方：International Sustainability Standards Board (ISSB)",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "type": "official-portal"
     }
-  ]
+  ],
+  "lineageSummary": "CRD 于 2021 年 11 月召开最后一次会议并决议解散（IFRS 官网档案明确记载），机构已不再存续；其推动的跨准则协调使命由 ISSB 承接，CDSB、IIRC、SASB 等原核心参与方于 2022 年前后并入 IFRS 基金会体系。上方链接指向 IFRS 官网记载 CRD 解散的存档页。"
 }

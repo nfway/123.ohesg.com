@@ -46,34 +46,35 @@ const category = getInstitutionCategory(institution.categoryId) || {
 const status = getInstitutionStatusInfo(institution);
 const cnToolUrl = formatInstitutionCnLink(institution.cnLink);
 const newsInstrumentUrl = formatInstitutionNewsLink(institution.newsInstrument);
-const copyEn = institution.longName && institution.longName.trim() !== institution.name.trim() ? institution.longName.trim() : "";
-const copyZh = (profile?.longNameZh || institution.longNameZh || "").trim();
-const copyMeta = [copyEn, copyZh].filter((v, i, a) => v && v !== institution.name.trim() && a.indexOf(v) === i).join("，");
-const copyPrefix = copyMeta ? `${institution.name}（${copyMeta}）` : institution.name;
+const resolvedLongName = (profile?.longName || institution.longName || '').trim();
 const resolvedLongNameZh = (profile?.longNameZh || institution.longNameZh || '').trim();
+const copyEn = resolvedLongName && resolvedLongName !== institution.name.trim() ? resolvedLongName : '';
+const copyZh = resolvedLongNameZh;
+const copyMeta = [copyEn, copyZh].filter((v, i, a) => v && v !== institution.name.trim() && a.indexOf(v) === i).join('，');
+const copyPrefix = copyMeta ? `${institution.name}（${copyMeta}）` : institution.name;
 const distinctSub = getDistinctSubtitle({
   ...institution,
-  longName: profile?.longName || institution.longName,
+  longName: resolvedLongName,
   longNameZh: resolvedLongNameZh,
 });
 const group = findRelationGroupForInstitution(institution);
 
+const CONSOLIDATION_TARGET_SLUGS: Record<string, string> = {
+  'IFRS Foundation': 'ifrs-foundation-2001',
+  'IFRS-ISSB': 'issb-2021',
+  ISSB: 'issb-2021',
+};
 let targetSlug: string | null = null;
 let targetLabel = institution.mergedInto || '承接机构';
 if (status.isChanged && institution.mergedInto) {
-  if (institution.mergedInto.includes('IFRS') || institution.mergedInto.includes('ISSB')) {
-    targetSlug = 'issb-2021';
-    targetLabel = 'ISSB';
-  } else {
-    const matched = institutions.find(
-      (x) =>
-        x.name === institution.mergedInto ||
-        (x.longName && x.longName.includes(institution.mergedInto!))
-    );
-    if (matched) {
-      targetSlug = matched.slug;
-      targetLabel = matched.name;
-    }
+  const target = institution.mergedInto.trim();
+  const mappedSlug = CONSOLIDATION_TARGET_SLUGS[target];
+  const mappedInst = mappedSlug ? getInstitutionBySlug(mappedSlug) : undefined;
+  const matched =
+    mappedInst || institutions.find((x) => x.name.trim().toLowerCase() === target.toLowerCase());
+  if (matched) {
+    targetSlug = matched.slug;
+    targetLabel = matched.name;
   }
 }
 
@@ -146,13 +147,13 @@ const pageUrl = absUrl(canonicalPath);
 const orgSameAs = Array.from(
   new Set(
     [...(profile?.wikidataOrSameAs || []), institution.website].filter(
-      (v): v is string => Boolean(v && /^https:\/\//i.test(v))
+      (v): v is string => Boolean(v && /^https:\/\//i.test(v) && !/\.pdf(\?|#|$)/i.test(v))
     )
   )
 );
 const altNames = Array.from(
   new Set(
-    [profile?.longName || institution.longName, resolvedLongNameZh].filter(
+    [resolvedLongName, resolvedLongNameZh].filter(
       (v): v is string => Boolean(v && v.trim() && v.trim() !== institution.name)
     )
   )
@@ -225,7 +226,7 @@ const jsonLd = {
 
 const facts: Array<{ label: string; value?: string; href?: string; extLabel?: string }> = [
   { label: '机构简称', value: institution.name },
-  { label: '英文全称', value: profile?.longName || institution.longName || '' },
+  { label: '英文全称', value: resolvedLongName },
   { label: '中文全称', value: resolvedLongNameZh },
   { label: '生态角色', value: `${category.name}${category.nameEn ? `（${category.nameEn}）` : ''}` },
   { label: '存续状态', value: status.label },
@@ -272,9 +273,29 @@ if (cnToolUrl) {
   });
 }
 
-const hasE = Boolean(institution.e || profile?.esgTopics?.e?.length);
-const hasS = Boolean(institution.s || profile?.esgTopics?.s?.length);
-const hasG = Boolean(institution.g || profile?.esgTopics?.g?.length);
+const esgDimensions = [
+  {
+    key: 'e',
+    code: 'E · Environment',
+    label: '环境与气候',
+    isCore: Boolean(institution.e),
+    topics: profile?.esgTopics?.e || [],
+  },
+  {
+    key: 's',
+    code: 'S · Social',
+    label: '社会与劳工',
+    isCore: Boolean(institution.s),
+    topics: profile?.esgTopics?.s || [],
+  },
+  {
+    key: 'g',
+    code: 'G · Governance',
+    label: '公司治理',
+    isCore: Boolean(institution.g),
+    topics: profile?.esgTopics?.g || [],
+  },
+];
 ---
 
 <BaseLayout
@@ -334,22 +355,27 @@ const hasG = Boolean(institution.g || profile?.esgTopics?.g?.length);
           <div class="lineage-banner-copy">
             <strong>
               {institution.status === 'merged-into'
-                ? `机构整合提示：${institution.name} 已于 ${institution.mergedYear || ''} 年并入 ${institution.mergedInto || '上级机构'}`
-                : `职能移交提示：${institution.name} 的相关工作已于 ${institution.mergedYear || ''} 年移交${institution.mergedInto ? `至 ${institution.mergedInto}` : ''}`}
+                ? `机构整合提示：${institution.name}${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}并入 ${institution.mergedInto || '上级机构'}`
+                : `职能移交提示：${institution.name} 的相关职能${institution.mergedYear ? ` 已于 ${institution.mergedYear} 年` : '已'}移交${institution.mergedInto ? `至 ${institution.mergedInto}` : ''}`}
             </strong>
-            <p>该机构的历史框架与技术资产已承接至现行体系中。开展当前年度披露或引用标准时，请以承接方最新生效准则为准。</p>
+            <p>
+              {profile?.lineageSummary ||
+                '该机构的历史框架与技术资产已承接至现行体系中。开展当前年度披露或引用标准时，请以承接方最新生效准则为准。'}
+            </p>
           </div>
         </div>
-        <div class="lineage-banner-actions">
-          {targetSlug && (
-            <a class="btn btn--primary" href={u(`/institutions/${targetSlug}/`)}>
-              查看承接方 {targetLabel} 档案
-            </a>
-          )}
-          {group && (
-            <a class="btn btn--quiet" href="#consolidation">查看整合脉络</a>
-          )}
-        </div>
+        {(targetSlug || group) && (
+          <div class="lineage-banner-actions">
+            {targetSlug && (
+              <a class="btn btn--primary" href={u(`/institutions/${targetSlug}/`)}>
+                查看承接方 {targetLabel} 档案
+              </a>
+            )}
+            {group && (
+              <a class="btn btn--quiet" href="#consolidation">查看整合脉络</a>
+            )}
+          </div>
+        )}
       </div>
     )}
 
@@ -398,37 +424,30 @@ const hasG = Boolean(institution.g || profile?.esgTopics?.g?.length);
             {category.nameEn && <span class="card-subtitle">{category.nameEn}</span>}
           </h2>
           <div class="esg-matrix" role="list" aria-label="E、S、G 覆盖矩阵">
-            <div class={`esg-cell${hasE ? ' is-active' : ''}`} role="listitem">
-              <div class="esg-cell-code">E · Environment</div>
-              <div class="esg-cell-label">环境与气候</div>
-              <div class="esg-cell-state">{hasE ? '核心覆盖' : '非主要聚焦'}</div>
-              {profile?.esgTopics?.e?.length ? (
-                <ul class="esg-topic-list">
-                  {profile.esgTopics.e.map((topic) => <li>{topic}</li>)}
-                </ul>
-              ) : null}
-            </div>
-            <div class={`esg-cell${hasS ? ' is-active' : ''}`} role="listitem">
-              <div class="esg-cell-code">S · Social</div>
-              <div class="esg-cell-label">社会与劳工</div>
-              <div class="esg-cell-state">{hasS ? '核心覆盖' : '非主要聚焦'}</div>
-              {profile?.esgTopics?.s?.length ? (
-                <ul class="esg-topic-list">
-                  {profile.esgTopics.s.map((topic) => <li>{topic}</li>)}
-                </ul>
-              ) : null}
-            </div>
-            <div class={`esg-cell${hasG ? ' is-active' : ''}`} role="listitem">
-              <div class="esg-cell-code">G · Governance</div>
-              <div class="esg-cell-label">公司治理</div>
-              <div class="esg-cell-state">{hasG ? '核心覆盖' : '非主要聚焦'}</div>
-              {profile?.esgTopics?.g?.length ? (
-                <ul class="esg-topic-list">
-                  {profile.esgTopics.g.map((topic) => <li>{topic}</li>)}
-                </ul>
-              ) : null}
-            </div>
+            {esgDimensions.map((dim) => {
+              const cellCls = dim.isCore ? ' is-active' : dim.topics.length ? ' is-related' : '';
+              const stateText = dim.isCore
+                ? '核心覆盖'
+                : dim.topics.length
+                  ? '延伸关联'
+                  : '非主要聚焦';
+              return (
+                <div class={`esg-cell${cellCls}`} role="listitem" data-dim={dim.key} data-core={dim.isCore ? '1' : '0'}>
+                  <div class="esg-cell-code">{dim.code}</div>
+                  <div class="esg-cell-label">{dim.label}</div>
+                  <div class="esg-cell-state">{stateText}</div>
+                  {dim.topics.length ? (
+                    <ul class="esg-topic-list">
+                      {dim.topics.map((topic) => <li>{topic}</li>)}
+                    </ul>
+                  ) : null}
+                </div>
+              );
+            })}
           </div>
+          <p class="esg-matrix-note">
+            「核心覆盖」与机构目录卡片的 E/S/G 高亮口径一致；「延伸关联」为该机构方法学或业务中涉及、但非核心定位的议题。
+          </p>
         </section>
 
         {profile?.coreStandards?.length ? (

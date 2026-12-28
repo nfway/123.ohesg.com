@@ -3,11 +3,11 @@
   "slug": "shcc-74",
   "name": "SHCC",
   "longName": "Social and Human Capital Coalition",
-  "longNameZh": "社会与人力资本联盟（现资本联盟）",
-  "status": "active",
-  "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "SHCC（社会与人力资本联盟（现资本联盟））是什么？社会与人力资本议定书解读",
+  "longNameZh": "社会与人力资本联盟",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SHCC（社会与人力资本联盟）是什么？社会与人力资本议定书解读",
   "metaDescription": "SHCC（Social and Human Capital Coalition，社会与人力资本联盟）发布了全球首套《社会与人力资本议定书》；2020 年与自然资本联盟合并组建 Capitals Coalition（资本联盟），现已升级整合为《Capitals Protocol》。",
   "tldr": "SHCC（社会与人力资本联盟）是推动企业将员工技能、健康福祉与社区信任纳入商业决策核算的国际联盟，曾于 2019 年发布《社会与人力资本议定书》；2020 年该联盟与自然资本联盟合并升级为 Capitals Coalition（资本联盟），并持续纳入 2025–2026 年新版《四资本议定书》。",
   "wikidataOrSameAs": [
@@ -26,21 +26,28 @@
     ],
     "g": [
       "与自然资本联盟合并为 Capitals Coalition，统一四资本综合决策框架（2025 整合版）",
-      "四阶段七步骤迭代评估流程，助力管理层权衡财务回报与社会人力影响",
+      "2025 承接版采用筹备、评估、行动三阶段七步骤迭代流程，助力管理层权衡财务回报与社会人力影响",
       "衔接欧盟 ESRS S1–S4 社会披露、ISSB 人力资本研究与影响力管理平台（IMP）"
     ]
   },
   "coreStandards": [
     {
-      "name": "资本议定书（Capitals Protocol，整合原社会与人力资本议定书）",
-      "version": "2025-07 四资本整合版（传承 2019 社会与人力资本议定书）",
-      "scope": "将原《社会与人力资本议定书》与《自然资本议定书》合二为一，界定自然、社会、人力与生产四大资本的存量与流量，指导企业通过四阶段七步骤识别并评估员工培训、健康安全、供应链劳工与社区关系对企业及社会的真实价值。",
-      "mandatory": "全球企业与机构自愿采用的社会与人力资本估值方法学",
+      "name": "社会与人力资本议定书（Social & Human Capital Protocol，SHCC 原创核心标准）",
+      "version": "2019-02 发布版（4 阶段 9 步骤；现由 Capitals Coalition 归档维护）",
+      "scope": "由 SHCC 历时四年、汇集 50 余家企业试点与 250 余方公众咨询制定，明确界定社会资本（社会网络、共享规范与信任）与人力资本（个人的知识、技能、能力与属性），采用框定、范围、衡量与估值、应用 4 阶段 9 步骤评估企业对两者的影响与依赖。",
+      "mandatory": "全球企业自愿采用的社会与人力资本价值评估框架",
+      "url": "https://capitalscoalition.org/resources/social-human-capital-protocol/"
+    },
+    {
+      "name": "资本议定书（Capitals Protocol，整合承接原社会与人力资本议定书）",
+      "version": "2025-07 发布整合版（三阶段七步骤：Assemble、Assess、Act）",
+      "scope": "将原《社会与人力资本议定书》与《自然资本议定书》方法学整合进自然、社会、人力与生产四大资本的统一评估框架，通过筹备（Assemble）、评估（Assess）、行动（Act）三阶段七步骤指导企业识别并评估员工技能、健康安全、供应链关系与社区信任的价值及资本间取舍。",
+      "mandatory": "承接原 SHCC 方法学的现行综合资本估值框架（自愿采用）",
       "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf"
     },
     {
       "name": "综合资本评估原则（Principles of Integrated Capitals Assessments）",
-      "version": "2026-09 最新修订版",
+      "version": "2026-09 修订版",
       "scope": "提出将人力资本（个人技能与健康）和社会资本（群体规范、信任与协作网络）与自然及生产资本协同纳入决策的原则，明确归因边界与多方利益相关者价值视角差异。",
       "mandatory": "企业 S 维度量化估值与综合价值决策参考标准",
       "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf"
@@ -152,14 +159,15 @@
   ],
   "sources": [
     {
-      "title": "Capitals Coalition（原 SHCC 合并承接机构）：2025 Capitals Protocol（PDF）",
-      "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf",
+      "title": "Capitals Coalition 官方资源页：Social & Human Capitals Protocol（原 SHCC 议定书）",
+      "url": "https://capitalscoalition.org/resources/social-human-capital-protocol/",
       "type": "official-standard"
     },
     {
-      "title": "Capitals Coalition：2026 综合资本评估原则（PDF）",
-      "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf",
+      "title": "Capitals Coalition 官方 PDF：Capitals Protocol（2025-07 整合版）",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf",
       "type": "official-standard"
     }
-  ]
+  ],
+  "lineageSummary": "社会与人力资本联盟（SHCC）于 2020 年与自然资本联盟（NCC）合并组建 Capitals Coalition（资本联盟），不再作为独立联盟运作；原《社会与人力资本议定书》归档于资本联盟官网，并由 2025 年《Capitals Protocol》整合升级。"
 }

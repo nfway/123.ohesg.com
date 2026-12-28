@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "slug": "ceres-94",
   "name": "CERES",
-  "longName": "Coalition for Environmentally Responsible EconomieS",
-  "longNameZh": "谷神星（环保经济联盟）",
+  "longName": "Ceres",
+  "longNameZh": "美国环保经济联盟",
   "status": "active",
   "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "CERES（谷神星（环保经济联盟））是什么？北美气候投资者网络与企业转型倡导解读",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CERES（美国环保经济联盟）是什么？气候投资者网络与转型倡导解读",
   "metaDescription": "Ceres 成立于 1989 年，是北美最具影响力的可持续发展非营利组织，联合机构投资者、大型企业与政策制定者推动气候转型、水资源保护与清洁能源政策，也是 GRI 与 Climate Action 100+ 的联合发起方。",
-  "tldr": "Ceres（谷神星）创立于 1989 年，是总部位于美国波士顿的资深可持续发展非营利组织，运营北美核心气候投资者网络（INCR）与企业联盟，历史上曾联合发起 GRI（全球报告倡议组织）与 Climate Action 100+，长期在资本市场推动气候风险治理与水资源可持续。",
+  "tldr": "Ceres 创立于 1989 年，是总部位于美国波士顿的资深可持续发展非营利组织（法定前身为 Coalition for Environmentally Responsible Economies），运营北美核心气候投资者网络与企业联盟，历史上曾联合发起 GRI 与 Climate Action 100+，长期在资本市场推动气候风险治理与水资源可持续。",
   "wikidataOrSameAs": [
     "https://www.ceres.org/"
   ],
@@ -33,17 +33,17 @@
   "coreStandards": [
     {
       "name": "Ceres 2030 路线图（Ceres Roadmap 2030）与企业转型框架",
-      "version": "2020–2030 十年战略路线图",
-      "scope": "面向大型跨国企业的可持续治理与战略行动蓝图，围绕治理问责、气候与水资源科学目标、价值链脱碳、公平转型及公开政策游说透明度五大维度设定 2030 标杆期望。",
+      "version": "2020–2030 十年战略路线图（2020-10-06 发布）",
+      "scope": "面向大型跨国企业的可持续领导力十年行动计划，围绕关键影响行动（稳定气候、保护水资源与自然资源、建设公正包容经济）、业务整合行动与系统变革行动三大维度设定企业行动里程碑，覆盖公司治理、战略规划与信息披露整合。",
       "mandatory": "自愿企业治理与投资者沟通参考框架",
-      "url": "https://www.ceres.org/about"
+      "url": "https://www.ceres.org/resources/reports/ceres-roadmap-2030"
     },
     {
-      "name": "Ceres 投资者气候风险与水金融倡议网络（INCR / VWFI）",
-      "version": "持续运作（北美核心气候投资者网络）",
-      "scope": "汇聚北美大型养老金、资管公司与主权基金，通过集体企业沟通（如联合发起 Climate Action 100+ 与 Valuing Water Finance Initiative）推动高排放和高耗水上市公司完善气候与水安全治理。",
+      "name": "Ceres 投资者气候网络与企业倡议网络（Investor & Company Networks）",
+      "version": "持续运作（北美核心气候投资者与企业协作网络）",
+      "scope": "通过官方投资者网络汇聚北美大型养老金、资管公司与基金会，开展企业集体沟通（如共同发起 Climate Action 100+ 与 Valuing Water Finance Initiative）并推动气候与水安全治理；另设企业网络与政策网络协同推进可持续商业实践。",
       "mandatory": "投资者集体沟通与倡导平台",
-      "url": "https://www.ceres.org/"
+      "url": "https://www.ceres.org/networks/investor"
     }
   ],
   "chinaRelevance": {
@@ -152,14 +152,19 @@
   ],
   "sources": [
     {
+      "title": "Ceres 官方报告页：Ceres Roadmap 2030",
+      "url": "https://www.ceres.org/resources/reports/ceres-roadmap-2030",
+      "type": "official-standard"
+    },
+    {
+      "title": "Ceres 官方投资者网络页面（Networks: Investor）",
+      "url": "https://www.ceres.org/networks/investor",
+      "type": "official-portal"
+    },
+    {
       "title": "Ceres 官方关于页面（About Ceres）",
       "url": "https://www.ceres.org/about",
       "type": "official-directory"
-    },
-    {
-      "title": "Ceres 官方网站",
-      "url": "https://www.ceres.org/",
-      "type": "official-standard"
     }
   ]
 }

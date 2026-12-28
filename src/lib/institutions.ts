@@ -101,12 +101,22 @@ for (const mod of Object.values(profileModules)) {
 }
 
 export const institutionCategories = rawCategories as InstitutionCategory[];
+function normalizeFounders(text?: string): string | undefined {
+  if (!text) return text;
+  return text
+    .split(/\r?\n/)
+    .map((part) => part.replace(/\s+/g, ' ').trim())
+    .filter(Boolean)
+    .join('、');
+}
+
 export const institutions: Institution[] = (rawInstitutions as Institution[]).map((item) => {
   const profile = profileBySlug.get(item.slug);
   return {
     ...item,
     longName: profile?.longName?.trim() || item.longName,
     longNameZh: profile?.longNameZh?.trim() || item.longNameZh,
+    founders: normalizeFounders(item.founders),
     aboutZh: stripHtmlTags(item.aboutZh),
   };
 });
@@ -289,6 +299,7 @@ export interface InstitutionGeoProfile {
     | 'rating-data'
     | 'assurance-alliance';
   lastVerified: string;
+  lineageSummary?: string;
   seoTitle: string;
   metaDescription: string;
   tldr: string;

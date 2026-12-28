@@ -6,7 +6,7 @@
   "longNameZh": "Federated Hermes EOS 尽责管理",
   "status": "active",
   "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "seoTitle": "Hermes EOS（Federated Hermes EOS 尽责管理）是什么？2.3 万亿美元积极所有权解读",
   "metaDescription": "Hermes EOS（现称 EOS at Federated Hermes）是全球规模最大的机构投资者尽责管理（Stewardship）服务商之一，截至 2026 年 6 月受托提供建议的资产规模达 2.3 万亿美元，年均与全球数百家上市公司董事会开展深度 ESG 沟通与投票建议。",
   "tldr": "Hermes EOS（现称 EOS at Federated Hermes）是创立于 2004 年（渊源可追溯至 1983 年）的全球顶级机构投资者尽责管理（Stewardship）外包服务商。截至 2026 年 6 月底，其受托建议资产规模达 2.3 万亿美元，2025 年全年与全球 859 家企业深度沟通并为 13,516 场股东大会出具投票建议。",
@@ -39,11 +39,11 @@
       "url": "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship"
     },
     {
-      "name": "EOS 全球代理投票政策与受托责任评估框架",
-      "version": "年度更新（2025 年覆盖 13,516 场股东大会）",
-      "scope": "立足长期股东价值保护与系统性风险缓释，为全球机构客户提供兼顾本土市场特色的定制化股东大会投票建议、争议筛查以及年度尽责管理影响报告。",
-      "mandatory": "买方机构委托投票与尽责管理操作依据",
-      "url": "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship"
+      "name": "EOS 尽责管理外包服务与全球投票建议执行框架",
+      "version": "现行服务说明（2025 年执行 13,516 场股东大会投票建议）",
+      "scope": "面向机构投资者的委托尽责管理服务说明，涵盖受托沟通目标设定、代理投票建议与执行政策衔接、尽责管理成效报告以及监管利益相关方沟通（官方页面披露 2025 年与监管机构及利益相关方开展专题讨论等年度统计），供机构评估外包积极所有权服务质量。",
+      "mandatory": "商业委托尽责管理（Stewardship as a Service）服务",
+      "url": "https://www.federatedhermes.com/en-gb/capabilities/responsible-investing/eos-stewardship-service"
     }
   ],
   "chinaRelevance": {
@@ -152,13 +152,13 @@
   ],
   "sources": [
     {
-      "title": "Federated Hermes：EOS Stewardship Service 官方主页与 2026 数据",
+      "title": "Federated Hermes 官方：EOS Stewardship Service 主页（含 $2.3tn、859 家、13,516 场官方数据）",
       "url": "https://www.federatedhermes.com/capabilities/responsible-investing/eos-stewardship",
-      "type": "official-standard"
+      "type": "official-portal"
     },
     {
-      "title": "Federated Hermes 官方网站",
-      "url": "https://www.federatedhermes.com/",
+      "title": "Federated Hermes 官方服务说明页：EOS stewardship service（en-gb）",
+      "url": "https://www.federatedhermes.com/en-gb/capabilities/responsible-investing/eos-stewardship-service",
       "type": "official-directory"
     }
   ]

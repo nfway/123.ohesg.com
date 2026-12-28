@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "slug": "2-ii-90",
   "name": "2°ii",
-  "longName": "2 degrees Investing Initiative",
-  "longNameZh": "2度投资倡议（现可持续金融观察站）",
-  "status": "active",
-  "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "2°ii（2度投资倡议（现可持续金融观察站））是什么？PACTA 气候情景分析工具解读",
-  "metaDescription": "2°ii（2 degrees Investing Initiative）是总部位于欧洲的可持续金融智库，开发了全球著名的 PACTA 气候情景对齐工具（2022 年移交 RMI 运营），并于 2025 年正式更名为 Sustainable Finance Observatory。",
-  "tldr": "2°ii（2度投资倡议）是专注于金融市场与《巴黎协定》气候目标对齐的国际非营利智库，因开发免费开源的 PACTA 投资组合与信贷气候情景工具闻名全球；其于 2022 年将 PACTA 运营权移交落基山研究所（RMI），并于 2025 年正式更名为 Sustainable Finance Observatory。",
+  "longName": "2° Investing Initiative (2DII)",
+  "longNameZh": "2度投资倡议",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "2°ii（2度投资倡议）是什么？PACTA 工具与观察站合并解读",
+  "metaDescription": "梳理欧洲气候金融智库 2°ii（2° Investing Initiative）的沿革：开发开源组合气候情景对齐工具 PACTA（2022 年移交 RMI 运营），2024 年底宣布与法国可持续金融观察站合并，2025 年起统一以 Sustainable Finance Observatory 运营。",
+  "tldr": "2°ii（2度投资倡议）是欧洲可持续金融智库，因开发免费开源的 PACTA 投资组合与信贷气候情景对齐工具闻名；PACTA 运营权已于 2022 年移交 RMI，而 2°ii 机构本体于 2024 年 12 月宣布与法国可持续金融观察站合并，2025 年起统一以 Sustainable Finance Observatory 运作。",
   "wikidataOrSameAs": [
-    "https://sustainablefinanceobservatory.org/"
+    "https://sustainablefinanceobservatory.org/sustainable-finance-observatory-at-a-glance/"
   ],
   "esgTopics": {
     "e": [
@@ -33,17 +33,17 @@
   "coreStandards": [
     {
       "name": "PACTA（巴黎协定资本转型评估工具，现由 RMI 维护）",
-      "version": "PACTA for Investors / PACTA for Banks（2022 移交 RMI）",
+      "version": "PACTA for Investors / PACTA for Banks（2022 移交 RMI 现行托管）",
       "scope": "全球使用最广泛的开源金融组合气候情景分析工具，基于未来 5 年底层实体资产（电厂、车企产能、油气井等）生产计划而非历史碳排放，评估股债与银行信贷组合与不同温升情景的匹配度。",
       "mandatory": "自愿开源工具（被瑞士、加州等多地金融监管机构采纳用于全市场测试）",
-      "url": "https://sustainablefinanceobservatory.org/2-investing-initiative-transfers-stewardship-of-pacta-to-rmi/"
+      "url": "https://pacta.rmi.org/"
     },
     {
-      "name": "Sustainable Finance Observatory（原 2°ii）气候影响力与监管研究框架",
-      "version": "2025 更名后现行研究体系",
-      "scope": "聚焦追踪金融机构行动是否真正带来实体经济减排（TAC 方法学），并持续发布欧盟与全球可持续金融防漂绿、零售投资者偏好及转型影响力评估报告。",
-      "mandatory": "智库公开研究与方法学参考",
-      "url": "https://sustainablefinanceobservatory.org/"
+      "name": "Sustainable Finance Observatory（2°ii 合并承接机构）研究体系",
+      "version": "2025 合并成立后现行研究体系",
+      "scope": "合并后的可持续金融观察站聚焦追踪金融行动是否真正转化为实体经济减排（TAC 影响追踪方法学），并持续开展欧盟及全球可持续金融监管、零售投资者偏好、防漂绿与转型金融影响力的独立政策研究。",
+      "mandatory": "智库公开研究与政策方法学参考",
+      "url": "https://sustainablefinanceobservatory.org/sustainable-finance-observatory-at-a-glance/"
     }
   ],
   "chinaRelevance": {
@@ -132,7 +132,7 @@
   "faqs": [
     {
       "q": "2°ii 和 Sustainable Finance Observatory、RMI 是什么关系？",
-      "a": "2° Investing Initiative（2°ii）是最初开发 PACTA 工具的欧洲气候金融智库。2022 年 6 月，2°ii 将 PACTA 工具及团队的长期运营权正式移交给了落基山研究所（RMI）；2025 年，2°ii 智库本体更名为 Sustainable Finance Observatory，继续深耕可持续金融政策与防漂绿研究。"
+      "a": "2° Investing Initiative（2°ii / 2DII）是最初开发 PACTA 工具的欧洲气候金融智库。2022 年 6 月，2°ii 将 PACTA 的长期管理运营移交给了落基山研究所（RMI）；2024 年 12 月，2°ii 宣布与法国 Observatoire de la finance durable 合并，2025 年起双方统一以 Sustainable Finance Observatory（可持续金融观察站）名义开展研究，因此并非单纯更名而是机构合并。"
     },
     {
       "q": "PACTA 工具和普通的组合碳足迹核算有什么不同？",
@@ -152,14 +152,15 @@
   ],
   "sources": [
     {
-      "title": "Sustainable Finance Observatory（原 2°ii）官方网站",
-      "url": "https://sustainablefinanceobservatory.org/",
+      "title": "Sustainable Finance Observatory 官方介绍页（2°ii 合并承接机构）",
+      "url": "https://sustainablefinanceobservatory.org/sustainable-finance-observatory-at-a-glance/",
       "type": "official-directory"
     },
     {
-      "title": "Sustainable Finance Observatory：2°ii 将 PACTA 移交 RMI 官方公告",
-      "url": "https://sustainablefinanceobservatory.org/2-investing-initiative-transfers-stewardship-of-pacta-to-rmi/",
+      "title": "PACTA for Investors 官方工具门户（RMI 托管维护）",
+      "url": "https://pacta.rmi.org/pacta-for-investors/",
       "type": "official-standard"
     }
-  ]
+  ],
+  "lineageSummary": "2° Investing Initiative（2°ii / 2DII）于 2024 年 12 月宣布与法国可持续金融观察站（Observatoire de la finance durable）合并，自 2025 年起两家机构统一以 Sustainable Finance Observatory（可持续金融观察站）名义运营；其核心工具 PACTA 已于 2022 年 6 月先行移交 RMI。"
 }

@@ -6,10 +6,10 @@
   "longNameZh": "皮革工作组",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "seoTitle": "LWG（皮革工作组）是什么？制革厂金银铜牌环保审计（P7）与供应链追溯指南",
-  "metaDescription": "LWG（Leather Working Group，皮革工作组）成立于 2005 年，是全球最大的负责任皮革制造环保审计与认证组织，通过 P7 制革厂审核协议颁发金/银/铜牌认证，被 LVMH、耐克、阿迪达斯与主流车企广泛采信。",
-  "tldr": "LWG（皮革工作组）创立于 2005 年，由全球头部鞋服、奢侈品与皮革制造商共同发起，通过现行 P7 制革厂审核协议对废水、能耗、化学品管理（对接 AFIRM RSL）、原皮追溯与社会责任进行现场打分，颁发金/银/铜牌，是制革企业进入国际大牌供应链的硬门槛。",
+  "metaDescription": "LWG（Leather Working Group，皮革工作组）成立于 2005 年，通过现行 P7（LMAP）制革厂审核协议颁发金、银、铜牌与 Audited 认证，并计划于 2027 年推进新一代皮革生产与监管链标准切换。",
+  "tldr": "LWG（皮革工作组）创立于 2005 年，通过现行 P7 制革厂审核协议（LMAP，2021 年强制实施）对废水、能耗、化学品（对接 AFIRM RSL）、原皮追溯与社会责任进行现场审核，颁发金、银、铜牌；官方计划 2027 年 Q2 发布替代新标准。",
   "wikidataOrSameAs": [
     "https://www.leatherworkinggroup.com/"
   ],
@@ -32,18 +32,25 @@
   },
   "coreStandards": [
     {
-      "name": "LWG 制革厂审核协议（Leather Manufacturer Audit Standard, P7）",
-      "version": "Protocol 7.x（现行主力全面 ESG 审核版）",
-      "scope": "面向全球制革企业的核心现场审核标准，覆盖环境管理体系、原皮可追溯性、水能耗效率、废水废气与危废处置、限用化学品管理（AFIRM RSL 对齐）及第三方社会责任审核计分，按综合与单项最低分授予金、银、铜牌。",
+      "name": "LWG 制革厂审核协议（Leather Manufacturer Audit Protocol, LMAP / P7）",
+      "version": "P7（2021-02-22 发布、2021-08-22 起强制实施，现行主力版本）",
+      "scope": "面向制革企业的核心现场审核标准，覆盖 17 个章节（含环境管理体系、原皮追溯、水能耗、废水废气与危废、化学品及第三方社会责任审核计分）；按各章节得分（受关键章节约束）授予金牌（85–100%）、银牌（75–84%）、铜牌（65–74%）或 Audited（50–64%），证书有效期 2 年。",
       "mandatory": "自愿认证（LVMH、耐克、阿迪达斯、主流鞋包与汽车真皮内饰供应链硬性准入门槛）",
-      "url": "https://www.leatherworkinggroup.com/fileadmin/uploads/lwg/Documents/Annual_Report/LWG_AR_0410.pdf"
+      "url": "https://www.leatherworkinggroup.com/certification/leather-manufacturer-standard/"
     },
     {
-      "name": "LWG 贸易商、委托制造商与分包商审核标准（Trader / Subcontractor）",
-      "version": "2017–2020 起配套现行标准体系",
-      "scope": "将环境与追溯审核从单一制革厂延伸至蓝湿皮/成品革贸易商、委外生产商及后整理分包环节，堵住皮革供应链中游贸易倒手导致的来源断链与合规盲区。",
+      "name": "LWG 贸易商、委托制造商与分包商审核协议（TAP / CMAP / SCAP）",
+      "version": "现行配套审核协议（纳入 2027 年新标准过渡范围）",
+      "scope": "将审核与追溯要求延伸至皮革贸易商（Trader Audit Protocol, TAP）、委托制造商（Commissioning Manufacturer Audit Protocol, CMAP）与分包商（Subcontractor Audit Protocol, SCAP），与制革厂主协议（LMAP）共同构成 LWG 现行四类现场审核体系。",
       "mandatory": "国际品牌皮革全链路追溯采购合规依据",
-      "url": "https://www.leatherworkinggroup.com/"
+      "url": "https://www.leatherworkinggroup.com/certification/"
+    },
+    {
+      "name": "LWG 新一代标准过渡计划：Leather Production and Chain of Custody Standard",
+      "version": "计划 2027 年 Q2 发布；发布后 6 个月过渡期，再过 6 个月强制实施",
+      "scope": "LWG 官方标准发展计划明确，2027 年将用统一的 Leather Production and Chain of Custody Standard 取代现有 LMAP、CMAP、SCAP 与 TAP 协议：新增供应链监管链（Chain of Custody）追踪，并将有效第三方社会责任审核设为审核准入条件（新标推出两年后强制）。",
+      "mandatory": "官方已公布路线图的过渡规划（现阶段工厂仍按 P7 等现行协议审核）",
+      "url": "https://www.leatherworkinggroup.com/what-we-do/standards-development-programme/"
     }
   ],
   "chinaRelevance": {
@@ -152,14 +159,19 @@
   ],
   "sources": [
     {
-      "title": "Leather Working Group (LWG) 官方网站",
-      "url": "https://www.leatherworkinggroup.com/",
-      "type": "official-directory"
+      "title": "LWG 官方：Leather Manufacturer Audit Protocol (LMAP) 认证说明页",
+      "url": "https://www.leatherworkinggroup.com/certification/leather-manufacturer-standard/",
+      "type": "official-standard"
     },
     {
-      "title": "LWG 官方年度报告与 P7 制革厂审核标准说明（PDF）",
-      "url": "https://www.leatherworkinggroup.com/fileadmin/uploads/lwg/Documents/Annual_Report/LWG_AR_0410.pdf",
+      "title": "LWG 官方 PDF：Leather Manufacturer Audit P7 Audit Assessment Overview",
+      "url": "https://www.leatherworkinggroup.com/fileadmin/uploads/lwg/Documents/LWG_Standard_P7.pdf",
       "type": "official-standard"
+    },
+    {
+      "title": "LWG 官方：Standards Development Programme（2027 新标准与过渡时间表）",
+      "url": "https://www.leatherworkinggroup.com/what-we-do/standards-development-programme/",
+      "type": "official-notice"
     }
   ]
 }

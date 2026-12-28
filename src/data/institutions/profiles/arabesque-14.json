@@ -2,16 +2,17 @@
   "schemaVersion": 1,
   "slug": "arabesque-14",
   "name": "Arabesque",
-  "longName": "Arabesque",
-  "longNameZh": "Arabesque 量化 ESG",
+  "longName": "Arabesque (Arabesque AI)",
+  "longNameZh": "Arabesque",
   "status": "active",
   "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "seoTitle": "Arabesque 量化 ESG 是什么？S-Ray 与 ESG Book 并入 EthiFinance 解读",
-  "metaDescription": "Arabesque 是创立于伦敦与法兰克福的量化 ESG 金融科技集团，其核心数据产品 Arabesque S-Ray 演变为 ESG Book，覆盖超 76,000 家上市公司，并于 2026 年 7 月与欧洲评级机构 EthiFinance 合并运营。",
-  "tldr": "Arabesque 是以量化算法与 AI 驱动 ESG 评分闻名的金融科技集团，旗下核心评级工具 Arabesque S-Ray 后独立运营为 ESG Book，覆盖全球超 7.6 万家上市公司、每日更新；2026 年 7 月 ESG Book 已与欧洲可持续评级机构 EthiFinance 合并。",
+  "metaDescription": "解析 Arabesque 的业务演进：原 ESG 评分工具 S-Ray 后独立为 ESG Book，并于 2026 年 7 月与 EthiFinance 合并；Arabesque 主体（Arabesque AI）仍存续，现聚焦 AutoCIO 机构 AI 组合管理平台。",
+  "tldr": "Arabesque 是 2013 年成立的量化金融科技集团，旗下 ESG 评分工具 S-Ray 后独立为 ESG Book，2026 年 7 月 ESG Book 与欧洲评级机构 EthiFinance 合并并归入 EthiFinance 品牌运营；Arabesque 主体（Arabesque AI）仍存续，现主打 AutoCIO 组合管理平台。",
   "wikidataOrSameAs": [
-    "https://arabesque.com/"
+    "https://autocio.com/",
+    "https://www.ethifinance.com/"
   ],
   "esgTopics": {
     "e": [
@@ -32,18 +33,18 @@
   },
   "coreStandards": [
     {
-      "name": "Arabesque S-Ray / ESG Book 量化 ESG 评分体系",
-      "version": "2026-07 与 EthiFinance 合并整合版",
-      "scope": "融合企业公开财报、可持续报告与全球新闻舆情信号，按财务实质性（SASB 映射）与规范性（UNGC 原则）每日计算 500 余项 ESG 指标，覆盖全球 170 个国家超 76,000 家上市公司（含 9,000+ 深度覆盖）。",
-      "mandatory": "商业量化 ESG 数据与 API 订阅产品",
-      "url": "https://bigdata.com/sources/esg-book-esg-scores"
+      "name": "ESG Book（原 Arabesque S-Ray）并入 EthiFinance 的整合体系",
+      "version": "2026-07 合并交易签署并公布（统一以 EthiFinance 品牌运营）",
+      "scope": "EthiFinance 与 ESG Book 于 2026 年 7 月 8 日签署、7 月 9 日公布合并交易，组建欧洲独立信用与可持续评级集团；合并后统一在 EthiFinance 品牌下运营，整合 ESG Book 的 ESG 数据与分析平台能力（官方公告披露合并集团核心覆盖超 1 万家公司、部分数据集最高达 7.6 万家）与信用/ESG 评级服务。esgbook.com 官网已实际跳转至 ethifinance.com。",
+      "mandatory": "商业 ESG 评级、数据与组合分析服务",
+      "url": "https://www.ethifinance.com/press-releases/sustainable-finance-leaders-unite-to-build-a-new-european-independent-rating-champion"
     },
     {
-      "name": "Arabesque 量化可持续资产管理与 AI 技术平台",
-      "version": "持续演进（2026 现行）",
-      "scope": "将量化 ESG 因子、气候风险模型与人工智能平台（如 Aether）结合，为机构投资者提供定制化可持续股票策略、合规筛选与投资组合碳排放管理服务。",
-      "mandatory": "资管与金融科技商业服务",
-      "url": "https://arabesque.com/"
+      "name": "AutoCIO（Arabesque AI 机构投资组合管理与智能代理平台）",
+      "version": "AutoCIO 3.0（2026-04 上线 Google Cloud Marketplace）",
+      "scope": "由 Arabesque AI Limited 开发的机构级组合管理平台，基于每日更新的机器学习股票预测信号（覆盖 5 万余只全球股票）与多智能体 AI 助手，提供组合构建、优化、回测、风险约束管理及基金/ETF 分析，支持上传现有基金或从零构建定制组合，并拥有逾 4 年实盘 UCITS 基金运行记录。",
+      "mandatory": "资管机构与金融科技商业平台（非 ESG 评级认证标准）",
+      "url": "https://autocio.com/about"
     }
   ],
   "chinaRelevance": {
@@ -132,7 +133,7 @@
   "faqs": [
     {
       "q": "Arabesque、Arabesque S-Ray、ESG Book 和 EthiFinance 之间是什么关系？",
-      "a": "Arabesque 最初推出量化 ESG 评分工具 Arabesque S-Ray；随后该数据科技业务独立品牌为 ESG Book，主打全球 ESG 数据云平台；2026 年 7 月，ESG Book 与欧洲可持续发展评级与研究机构 EthiFinance 完成合并，现统一在 EthiFinance 品牌下运营数据业务。"
+      "a": "Arabesque（现运营主体为 Arabesque AI Limited）最初推出量化 ESG 工具 Arabesque S-Ray；该数据业务随后以独立品牌 ESG Book 运营。2026 年 7 月，ESG Book 与欧洲评级机构 EthiFinance 合并并统一以 EthiFinance 品牌运营（esgbook.com 已跳转至 ethifinance.com）。而 Arabesque 集团本体仍存续，现主营 AutoCIO AI 组合管理平台（arabesque.com 跳转至 autocio.com）。"
     },
     {
       "q": "Arabesque S-Ray / ESG Book 的评分和 MSCI、S&P CSA 相比有什么不同？",
@@ -152,14 +153,19 @@
   ],
   "sources": [
     {
-      "title": "Arabesque 官方网站",
-      "url": "https://arabesque.com/",
-      "type": "official-directory"
+      "title": "EthiFinance 官方新闻稿（2026-07-09）：与 ESG Book 合并组建欧洲独立评级集团",
+      "url": "https://www.ethifinance.com/press-releases/sustainable-finance-leaders-unite-to-build-a-new-european-independent-rating-champion",
+      "type": "official-notice"
     },
     {
-      "title": "ESG Book（原 Arabesque S-Ray，现与 EthiFinance 合并）数据说明",
-      "url": "https://bigdata.com/sources/esg-book-esg-scores",
-      "type": "official-standard"
+      "title": "EthiFinance 官方：ESG 解决方案主页（esgbook.com 现跳转归宿）",
+      "url": "https://www.ethifinance.com/solution/esg",
+      "type": "official-portal"
+    },
+    {
+      "title": "Arabesque AI 官方：About AutoCIO（含公司沿革与 AutoCIO 平台介绍）",
+      "url": "https://autocio.com/about",
+      "type": "official-directory"
     }
   ]
 }

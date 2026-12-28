@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "slug": "iwbi-well-2013",
   "name": "IWBI (WELL)",
-  "longName": "International WELL Building Institute / WELL",
-  "longNameZh": "国际 WELL 建筑研究院 / WELL 认证",
+  "longName": "International WELL Building Institute",
+  "longNameZh": "国际 WELL 建筑研究院",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "IWBI (WELL)（国际 WELL 建筑研究院 / WELL 认证）是什么？WELL v2 指南",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IWBI (WELL)（国际 WELL 建筑研究院）是什么？WELL v2 健康建筑指南",
   "metaDescription": "IWBI（国际 WELL 建筑研究院）运营全球首个专注于“建筑如何影响人类健康与福祉”的 WELL 建筑标准；现行 WELL v2 涵盖空气、水、营养、光、运动、热舒适、声环境、材料、精神与社区十大概念，并配套健康安全（HSR）与公平评价。",
   "tldr": "IWBI（国际 WELL 建筑研究院）创立于 2013 年，是全球健康建筑认证体系 WELL Building Standard 的运营机构。现行 WELL v2 通过空气、水、营养、光、运动、热舒适、声环境、材料、精神与社区十大概念，以现场实测验证建筑对人的健康福祉影响，常与 LEED、BREEAM 组合打造“绿色 + 健康”双认证。",
   "wikidataOrSameAs": [
@@ -39,11 +39,11 @@
       "url": "https://v2.wellcertified.com/"
     },
     {
-      "name": "WELL 专项评价体系（HSR 健康安全、Performance 性能、Equity 公平）",
-      "version": "2020–2026 现行模块化评价产品",
-      "scope": "面向存量办公楼、商业综合体、酒店与工业园区的轻量化年度评价路径，允许业主快速聚焦空气水质实测（Performance）、应急安全运维（HSR）或多元无障碍文化（Equity），降低首次认证门槛。",
-      "mandatory": "自愿专项评价（深受企业总部与 ESG 报告 S 维度披露青睐）",
-      "url": "https://www.wellcertified.com/certification/v2-pilot/"
+      "name": "WELL 专项评级体系（Health-Safety Rating 与 Performance Rating）",
+      "version": "现行模块化年度评级产品（含年度续期机制）",
+      "scope": "WELL Health-Safety Rating 聚焦运营健康安全策略（至少获得 15 分并经第三方文件审查，按年续期）；WELL Performance Rating 基于现场测试与传感器数据验证室内空气、水、采光、热舒适、声环境等 7 个行动领域表现（需达成 21 项特性）。两者均可独立申请或作为通往 WELL 认证的里程碑。",
+      "mandatory": "自愿申请（企业自选的专项健康安全与室内性能评级产品）",
+      "url": "https://www.wellcertified.com/ratings/"
     }
   ],
   "chinaRelevance": {
@@ -99,7 +99,7 @@
     ],
     "rows": [
       [
-        "WELL（IWBI）",
+        "IWBI（WELL）",
         "建筑空间对人的健康、舒适与心理福祉影响",
         "是（强制现场空气/水质/声光实测）",
         "强 S（员工健康/安全/DEI）+ 室内环境",
@@ -152,13 +152,18 @@
   ],
   "sources": [
     {
-      "title": "IWBI：WELL v2 Standard 官方标准门户",
+      "title": "IWBI 官方标准门户：WELL v2 Standard",
       "url": "https://v2.wellcertified.com/",
       "type": "official-standard"
     },
     {
-      "title": "IWBI：WELL v2 十大概念与认证等级说明",
-      "url": "https://www.wellcertified.com/certification/v2-pilot/",
+      "title": "IWBI 官方评级总览页：WELL Ratings（Health-Safety / Performance 等）",
+      "url": "https://www.wellcertified.com/ratings/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IWBI 官方说明页：WELL Performance Rating（7 大行动领域与实测核验）",
+      "url": "https://www.wellcertified.com/performance/",
       "type": "official-directory"
     }
   ]

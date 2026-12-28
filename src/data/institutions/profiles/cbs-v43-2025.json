@@ -6,7 +6,7 @@
   "longNameZh": "气候债券标准 v4.3",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "seoTitle": "CBS v4.3（气候债券标准 v4.3）是什么？四大模块与绿债认证流程",
   "metaDescription": "气候债券标准 v4.3（Climate Bonds Standard v4.3）由 CBI 发布，整合通用要求、行业量化技术准则、主体转型认证与气候韧性准则四大模块，是全球绿色债券市场执行科学门槛的权威认证体系。",
   "tldr": "气候债券标准 v4.3（Climate Bonds Standard v4.3）由气候债券倡议组织（CBI）发布，是全球绿色债券市场执行科学量化门槛的权威认证体系。它在 v4 系列基础上整合通用要求、行业技术准则、主体转型认证与 2025 年新增的气候韧性准则四大模块。",
@@ -35,14 +35,14 @@
       "version": "v4.3（2025 年更新，承接 v4.0/v4.1/v4.2）",
       "scope": "规定绿色债务工具、非金融企业主体认证及可持续发展挂钩债务（SLD）的通用管理要求，覆盖资金专户追踪、发行前核查、发行后 24 个月分配核查与存续期年度更新报告。",
       "mandatory": "申请 Climate Bonds Certified 贴标的核心程序性标准",
-      "url": "https://www.climatebonds.net/standard"
+      "url": "https://www.climatebonds.net/our-expertise/standard-sector-criteria-certification/the-standard"
     },
     {
       "name": "CBI Sector Criteria（行业科学筛选准则库）",
       "version": "按行业持续迭代（含建筑、交通、能源、钢铁、水泥、化工及韧性）",
       "scope": "为各行业设定可量化核查的碳排与技术阈值，例如低碳建筑须位列当地碳强度前 15%，并配套钢铁、水泥等高排放行业的转型路径门槛。",
       "mandatory": "债项与主体认证必须逐项满足对应行业准则",
-      "url": "https://www.climatebonds.net/standard/available"
+      "url": "https://www.climatebonds.net/expertise/standard-sector-criteria-certification/sector-criteria"
     }
   ],
   "chinaRelevance": {
@@ -137,12 +137,12 @@
   "sources": [
     {
       "title": "Climate Bonds Standard 官方总览",
-      "url": "https://www.climatebonds.net/standard",
+      "url": "https://www.climatebonds.net/our-expertise/standard-sector-criteria-certification/the-standard",
       "type": "official-standard"
     },
     {
       "title": "CBI 已发布行业准则列表",
-      "url": "https://www.climatebonds.net/standard/available",
+      "url": "https://www.climatebonds.net/expertise/standard-sector-criteria-certification/sector-criteria",
       "type": "official-directory"
     }
   ]

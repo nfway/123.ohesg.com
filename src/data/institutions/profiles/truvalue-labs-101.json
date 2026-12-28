@@ -3,15 +3,15 @@
   "slug": "truvalue-labs-101",
   "name": "Truvalue Labs",
   "longName": "Truvalue Labs",
-  "longNameZh": "Truvalue Labs（现 FactSet Truvalue ESG 数据）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "Truvalue Labs（FactSet 旗下 AI ESG 数据）与 SASB 映射指南",
-  "metaDescription": "解析 Truvalue Labs（2020 年被 FactSet 收购）基于自然语言处理与 SASB 26 项实质性议题的实时 ESG 舆情评分体系，说明 Insight、Pulse 与 Momentum 指标及企业监测要点。",
-  "tldr": "Truvalue Labs 创立于 2013 年，2020 年 10 月被 FactSet 收购并整合为 FactSet Truvalue SASB ESG 数据。它利用自然语言处理每日抓取全球新闻、NGO 报告与监管文件，映射到 SASB 26 项财务实质性议题，生成实时 Insight、Pulse 与 Momentum 得分。",
+  "longNameZh": "Truvalue 实时 ESG 数据",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Truvalue Labs（Truvalue 实时 ESG 数据）是什么？FactSet 承接解读",
+  "metaDescription": "解析 Truvalue Labs 被 FactSet 收购后的演进：原基于 SASB 26 议题的实时舆情评分（Insight、Pulse、Momentum）已整合进 FactSet ESG 体系，覆盖 35 万余家企业，原 Truvalue API 端点已于 2026 年 9 月进入弃用状态。",
+  "tldr": "Truvalue Labs 创立于 2013 年，2020 年 10 月被 FactSet 宣布收购并于年内完成交割，原独立品牌已整合入 FactSet ESG 数据体系。其机器学习舆情分析现覆盖 35 万余家企业、24 万余信源（37 种语言）；旧版 /truvalue/* API 端点已于 2026 年 9 月 30 日起弃用。",
   "wikidataOrSameAs": [
-    "https://www.factset.com/"
+    "https://www.factset.com/solutions/sustainable-investment"
   ],
   "esgTopics": {
     "e": [
@@ -32,18 +32,18 @@
   },
   "coreStandards": [
     {
-      "name": "FactSet Truvalue SASB Scores（Insight / Pulse / Momentum）",
-      "version": "2020 年并入 FactSet 后持续迭代现行版",
-      "scope": "利用自然语言处理每日分析十万余个全球独立信源的非结构化文本，精准映射到 SASB 26 项实质性议题，输出长期结构得分（Insight）、短期事件得分（Pulse）与趋势动量（Momentum）。",
+      "name": "FactSet ESG 评分与数据体系（承接原 Truvalue 机器学习 ESG 数据）",
+      "version": "FactSet ESG v3 现行版（原 /truvalue/* 端点 2026-09-30 起弃用）",
+      "scope": "延续 Truvalue 由外向内的外部信源机器学习方法，基于每月数百万份文件与 24 万余个信源（37 种语言）提取并分类 ESG 正负面事件，生成持续更新的实质性 ESG 分数，覆盖超 35 万家公私企业；官方 API 文档明确原 /truvalue/scores、/truvalue/spotlights 等端点自 2026-09-30 起 deprecated，续用可能产生陈旧数据。",
       "mandatory": "自愿订阅（机构投资者与量化基金采购数据，非企业主动填报问卷）",
-      "url": "https://investor.factset.com/news-releases/news-release-details/factset-enters-agreement-acquire-truvalue-labs"
+      "url": "https://www.factset.com/marketplace/catalog/product/factset-esg-api"
     },
     {
-      "name": "Truvalue Volume & Spotlight Events（信息量与聚焦事件监测）",
-      "version": "FactSet Workstation / Open:FactSet 现行模块",
-      "scope": "量化追踪特定企业或议题的外部讨论热度（Volume）及重大争议/正面里程碑事件（Spotlight），辅助投资者识别漂绿与突发声誉风险。",
+      "name": "FactSet ESG Platform（原 Truvalue Platform 工作台视图）与开发者接口规范",
+      "version": "FactSet Developer Portal 现行文档（ESG Dashboard / ESG API）",
+      "scope": "FactSet 开发者门户提供基于原 Truvalue Platform 的 ESG Dashboard 嵌入式视图（支持穿透至单篇信源文章）以及 FactSet ESG API 的 OpenAPI 规范与迁移说明，机构量化与风控团队应据官方接口目录将旧 Truvalue 调用迁移至新版 v3 路径。",
       "mandatory": "非强制（买方机构尽职调查与争议预警工具）",
-      "url": "https://www.factset.com/"
+      "url": "https://developer.factset.com/api-catalog/factset-esg-api"
     }
   ],
   "chinaRelevance": {
@@ -132,7 +132,7 @@
   "faqs": [
     {
       "q": "Truvalue Labs 现在还独立存在吗？和 FactSet 是什么关系？",
-      "a": "Truvalue Labs 已于 2020 年 10 月被金融数据巨头 FactSet 正式收购，不再作为独立公司运营。其原有的 Truvalue Platform 与数据库已整合进 FactSet 生态，现常称为 FactSet Truvalue ESG 数据或 Truvalue SASB 评分，供全球资产管理机构与量化团队调用。"
+      "a": "不再独立存在。Truvalue Labs 于 2020 年 10 月被 FactSet 宣布收购并于当年完成交割。其数据与算法已并入 FactSet ESG 体系；机构用户需注意官方已将旧 API 中的 /truvalue/* 端点标记为 2026-09-30 起弃用，新接入或迁移应使用新版 FactSet ESG v3 接口。"
     },
     {
       "q": "企业可以向 Truvalue Labs 提交 ESG 问卷或申请修改评分吗？",
@@ -140,7 +140,7 @@
     },
     {
       "q": "Truvalue 的 Insight、Pulse 和 Momentum 三个分数分别代表什么？",
-      "a": "Pulse 反映短期内最新新闻与事件对公司 ESG 表现的即时冲击，波动较快；Insight 是对 Pulse 进行指数加权平滑后的长期结构性表现，更能体现企业持续治理水平；Momentum 则衡量 Insight 得分在过去一段时期的变化斜率，帮助投资者捕捉改善或恶化趋势。"
+      "a": "Pulse、Insight 和 Momentum 是原 Truvalue 评分体系的经典三指标：Pulse 反映最新外部事件与新闻的即时冲击，波动较快；Insight 是对 Pulse 平滑后的长期结构性表现得分；Momentum 衡量 Insight 的变化趋势（改善或恶化斜率）。三者在原体系与 SASB 议题映射结合使用；迁移至 FactSet ESG 新接口时应以官方当前返回的指标字段说明为准。"
     },
     {
       "q": "为什么 Truvalue Labs 特别强调与 SASB 标准的映射？",
@@ -156,14 +156,20 @@
   ],
   "sources": [
     {
-      "title": "FactSet Enters Into Agreement to Acquire Truvalue Labs (Oct 20, 2020)",
-      "url": "https://investor.factset.com/news-releases/news-release-details/factset-enters-agreement-acquire-truvalue-labs",
+      "title": "FactSet 官方产品目录：FactSet ESG API（含 Truvalue 端点弃用公告）",
+      "url": "https://www.factset.com/marketplace/catalog/product/factset-esg-api",
       "type": "official-standard"
     },
     {
-      "title": "FactSet Official Website",
-      "url": "https://www.factset.com/",
+      "title": "FactSet 开发者门户：FactSet ESG API 接口目录与迁移说明",
+      "url": "https://developer.factset.com/api-catalog/factset-esg-api",
       "type": "official-directory"
+    },
+    {
+      "title": "FactSet 开发者门户：ESG Platform（原 Truvalue Platform 视图）说明",
+      "url": "https://developer.factset.com/views-catalog/esg-dashboard",
+      "type": "official-portal"
     }
-  ]
+  ],
+  "lineageSummary": "Truvalue Labs 于 2020 年 10 月被 FactSet 宣布收购并于当年完成交割，不再作为独立公司存在。原 Truvalue 数据与机器学习技术已并入 FactSet ESG 产品体系（原 API 中 /truvalue/* 端点已于 2026-09-30 标记弃用，官方提示继续使用可能返回过时数据，应迁移至新版 FactSet ESG 接口）。"
 }

@@ -3,15 +3,15 @@
   "slug": "robecosam-15",
   "name": "RobecoSAM",
   "longName": "RobecoSAM",
-  "longNameZh": "瑞银荷宝（原 RobecoSAM ESG 评级）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "RobecoSAM（原 RobecoSAM ESG 评级）是什么？CSA 问卷并入标普全球 S&P Global 解读",
-  "metaDescription": "RobecoSAM 原为瑞士苏黎世可持续投资先驱，因创立企业可持续发展评估（CSA）问卷与道琼斯可持续发展指数（DJSI）闻名全球；2019 年底其 ESG 评级业务出售给标普全球，现已全面整合为 S&P Global CSA。",
-  "tldr": "RobecoSAM 原为总部位于瑞士的可持续投资与 ESG 研究先驱，自 1999 年起创立著名的企业可持续发展评估（CSA）深度问卷并联合推出道琼斯可持续发展指数（DJSI）；2019 年 11 月标普全球（S&P Global）收购其 ESG 评级业务，原 RobecoSAM 评级现已全面演变为 S&P Global CSA。",
+  "longNameZh": "荷宝可持续投资",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "RobecoSAM（荷宝可持续投资）是什么？CSA 并入标普全球解读",
+  "metaDescription": "解析 RobecoSAM（原荷宝旗下可持续评级机构）的品牌归宿：1995 年成立、1999 年创立 CSA 问卷并联合推出 DJSI，2019 年 ESG 评级业务被标普全球收购，现整合为 S&P Global CSA 与 S&P Global ESG Scores。",
+  "tldr": "RobecoSAM 原为瑞士可持续投资研究机构，1999 年创立企业可持续发展评估（CSA）问卷并联合推出道琼斯可持续发展指数（DJSI）；2019 年其 ESG 评级业务被标普全球收购，现已整合为 S&P Global CSA 与 S&P Global ESG Score（与资管公司 Robeco 荷宝相互独立）。",
   "wikidataOrSameAs": [
-    "https://www.spglobal.com/sustainable1/en"
+    "https://www.spglobal.com/sustainable1/en/csa"
   ],
   "esgTopics": {
     "e": [
@@ -26,24 +26,24 @@
     ],
     "g": [
       "公司治理结构、商业道德、税务战略、风险危机管理与信息安全",
-      "行业定制化 60 余个细分行业问卷（每年 100+ 道深度题项）",
+      "行业定制化 62 个细分行业专属问卷（每份约 100–130 题、平均覆盖 23 项可持续议题）",
       "企业 ESG 评分直接决定道琼斯领先指数（原 DJSI）及标普可持续年鉴入选资格"
     ]
   },
   "coreStandards": [
     {
       "name": "S&P Global 企业可持续发展评估（CSA，源自 RobecoSAM）",
-      "version": "1999 创立；2019 标普收购整合（2026 现行版）",
-      "scope": "全球题量最细、颗粒度最深的企业主动填报型 ESG 评估体系，覆盖 60 多个细分行业，结合企业提交的公开/非公开佐证文件与外部媒体争议分析（MSA），生成 0–100 分的 S&P Global CSA 与 ESG 评分。",
+      "version": "1999 创立；2019 并入标普全球（62 份行业专属问卷现行体系）",
+      "scope": "企业主动填报型深度 ESG 评估：采用 62 份行业专属问卷，每份约 100–130 道题、平均覆盖 23 项关键可持续议题，平均处理约 1,000 个企业数据点并输出 0–100 分的 CSA Score（即不含建模补充的 S&P Global ESG Score）；一般性管理标准约占 40–50%，其余为行业特定风险与机遇。",
       "mandatory": "自愿受邀参评（全球头部上市公司角逐标普可持续年鉴与道琼斯可持续指数核心门票）",
-      "url": "https://www.spglobal.com/sustainable1/en"
+      "url": "https://www.spglobal.com/sustainable1/en/csa/methodology"
     },
     {
-      "name": "原 RobecoSAM 品牌传承与 S&P Global Sustainable1 整合体系",
-      "version": "2019-11 收购交割后全面整合至标普全球",
-      "scope": "标普全球收购原 RobecoSAM 的 ESG 评级部门（含 CSA 方法学与苏黎世研究团队）后，将其与 Trucost 环境数据整合进 S&P Global Sustainable1（现进一步整合至 S&P Global Energy Horizons / Market Intelligence 生态）；Robeco 母公司则保留资管主业。",
+      "name": "S&P Global CSA 官方门户与参评资源体系",
+      "version": "2026 现行（2025 年度超 3,600 家企业主动参评）",
+      "scope": "CSA 官方门户提供参评报名、行业问卷资源、结果解读指南与基准对标工具；除 3,600 余家主动参评企业外，标普全球还基于公开信息对约 9,000 家企业进行评估，形成覆盖广泛的可比 ESG 数据库并支撑可持续年鉴与相关指数评选。",
       "mandatory": "全球主流商业 ESG 评级与指数编制体系",
-      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results"
+      "url": "https://www.spglobal.com/sustainable1/en/csa"
     }
   ],
   "chinaRelevance": {
@@ -152,14 +152,20 @@
   ],
   "sources": [
     {
-      "title": "S&P Global Sustainable1（整合原 RobecoSAM CSA 与 Trucost）官方主页",
-      "url": "https://www.spglobal.com/sustainable1/en",
-      "type": "official-directory"
+      "title": "S&P Global 官方 CSA 主页：Corporate Sustainability Assessment",
+      "url": "https://www.spglobal.com/sustainable1/en/csa",
+      "type": "official-portal"
     },
     {
-      "title": "S&P Global CSA：如何获取与解读 CSA 评估结果官方指南",
-      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results",
+      "title": "S&P Global 官方 CSA 方法学说明（62 问卷、0–100 分、CSA 与 ESG Score 关系）",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/methodology",
       "type": "official-standard"
+    },
+    {
+      "title": "S&P Global 官方 CSA 资源与结果解读目录",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/resources",
+      "type": "official-directory"
     }
-  ]
+  ],
+  "lineageSummary": "RobecoSAM 的 ESG 评级与 CSA 问卷业务已于 2019 年并入标普全球（S&P Global），现以 S&P Global CSA 与 S&P Global ESG Score 运营；Robeco（荷宝）集团本身仍独立开展资产管理业务，与评级业务分属不同主体。上方“官网”按钮指向承接方 S&P Global CSA 官方页面。"
 }

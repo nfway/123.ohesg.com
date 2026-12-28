@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "slug": "trucost-82",
   "name": "trucost",
-  "longName": "trucost",
-  "longNameZh": "Trucost（现标普全球 Sustainable1 环境数据）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "trucost（现标普全球 Sustainable1）是什么？环境外部性估值与碳/物理风险数据解读",
+  "longName": "Trucost",
+  "longNameZh": "Trucost 环境数据",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "trucost（Trucost 环境数据）是什么？碳与物理气候风险模型解读",
   "metaDescription": "Trucost 原为英国领先的环境数据与自然资本估值先驱，2016 年被标普全球收购并深度整合进 S&P Global Sustainable1 平台，为全球碳核算、物理气候风险评估、自然资本成本测算与标普碳效率指数提供底层数据。",
   "tldr": "Trucost 原为创立于伦敦的全球环境风险与自然资本数据先驱，以“把企业碳排、耗水与污染折算为环境外部性财务成本”闻名；2016 年被标普全球（S&P Global）收购后，已全面整合进 S&P Global Sustainable1 生态，支撑标普气候指数、碳数据与物理风险评估。",
   "wikidataOrSameAs": [
-    "https://www.spglobal.com/sustainable1/en"
+    "https://www.spglobal.com/sustainable1/en/solutions/net-zero"
   ],
   "esgTopics": {
     "e": [
@@ -32,18 +32,18 @@
   },
   "coreStandards": [
     {
-      "name": "S&P Global Sustainable1（整合原 Trucost 碳与物理气候风险数据集）",
-      "version": "2016 标普收购整合（2026 现行 Sustainable1 / Energy Horizons 生态）",
-      "scope": "整合原 Trucost 的全球企业环境数据库、EEIO 环境扩展投入产出模型与资产级物理气候风险模型，覆盖碳排放、能源转型风险、水压力、生物多样性与欧盟分类法对齐，广泛应用于标普指数与机构风控。",
+      "name": "S&P Global Trucost 净零与物理气候风险数据方案",
+      "version": "2026 现行（整合原 Trucost 数据集于 S&P Global 气候金融方案）",
+      "scope": "提供 Trucost 碳足迹（覆盖运营与全价值链供应链排放）、物理气候风险数据（评估野火、洪水、干旱、极端高温、飓风等厂址级资产敞口）、巴黎协定对齐数据（Paris Alignment）与碳收益风险数据（Carbon Earnings at Risk），支持金融机构测算气候情景财务影响。",
       "mandatory": "商业气候与环境金融数据底座（标普气候指数核心数据源）",
-      "url": "https://www.spglobal.com/sustainable1/en"
+      "url": "https://www.spglobal.com/sustainable1/en/solutions/net-zero"
     },
     {
-      "name": "Trucost 环境外部性成本与企业碳强度评估方法学（并入标普生态）",
-      "version": "持续迭代（配套标普 CSA 与气候指数方法学）",
-      "scope": "结合企业自报核查数据与行业投入产出估算模型，量化企业直接运营与全供应链的环境成本及每百万美元营收碳排放强度，帮助机构投资人快速填补未披露企业的范围三数据空白。",
+      "name": "Trucost Environmental Data 环境数据模型方法学（V2.0 / V3.0 BETA）",
+      "version": "Trucost Environmental Model V2.0（现行）与 V3.0 BETA 并行过渡",
+      "scope": "官方模型覆盖超 18,000 家全球大型上市公司、约 500 个行业部门与 100 余项环境 KPI（温室气体、大气/土地/水污染、废弃物及自然资源使用）；V3.0 BETA 增强模型的准确性、颗粒度与可审计性，过渡期内与 Classic V2.0 并行提供，另含非上市企业与主权碳敞口数据集。",
       "mandatory": "机构投资组合碳足迹分析与气候情景测试商业标准",
-      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results"
+      "url": "https://www.spglobal.com/sustainable1/en/solutions/dataset-tools/methodologies-behind-our-datasets"
     }
   ],
   "chinaRelevance": {
@@ -152,14 +152,15 @@
   ],
   "sources": [
     {
-      "title": "S&P Global Sustainable1（整合原 Trucost 环境与物理气候风险数据）官方主页",
-      "url": "https://www.spglobal.com/sustainable1/en",
-      "type": "official-directory"
+      "title": "S&P Global 官方方法学目录：Methodologies Behind Our Datasets（含 Trucost 各模型方法学下载）",
+      "url": "https://www.spglobal.com/sustainable1/en/solutions/dataset-tools/methodologies-behind-our-datasets",
+      "type": "official-standard"
     },
     {
-      "title": "S&P Global Sustainable1：CSA 与可持续数据解读官方指南",
-      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results",
-      "type": "official-standard"
+      "title": "S&P Global 官方方案页：Net Zero（Trucost 碳足迹、物理风险与巴黎对齐数据）",
+      "url": "https://www.spglobal.com/sustainable1/en/solutions/net-zero",
+      "type": "official-portal"
     }
-  ]
+  ],
+  "lineageSummary": "Trucost 于 2016 年被标普全球（S&P Global）收购并整合，独立公司主体已不存在；但 Trucost 品牌仍作为 S&P Global Trucost 环境与气候数据产品线持续运营。上方“官网”按钮指向承载 Trucost 数据的标普官方气候方案页。"
 }

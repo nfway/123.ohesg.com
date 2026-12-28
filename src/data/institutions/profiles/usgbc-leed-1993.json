@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "slug": "usgbc-leed-1993",
   "name": "USGBC (LEED)",
-  "longName": "U.S. Green Building Council / LEED",
-  "longNameZh": "美国绿色建筑委员会 / LEED 认证",
+  "longName": "U.S. Green Building Council",
+  "longNameZh": "美国绿色建筑委员会",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "USGBC (LEED) 美国绿色建筑委员会 / LEED 认证：v5 脱碳与认证指南",
-  "metaDescription": "详解美国绿色建筑委员会（USGBC）与 LEED 绿色建筑认证体系，涵盖 2025 年发布的 LEED v5 三大目标、铂金级全电气化要求及 2027 年 v4/v4.1 停注节点。",
-  "tldr": "美国绿色建筑委员会（USGBC）成立于 1993 年，其主导的 LEED 是全球应用最广的绿色建筑评价体系。2025 年 5 月正式上线的 LEED v5 围绕脱碳、生活质量与生态保护重构评分，铂金级要求全电气化与隐含碳削减；2027 年 7 月起商业项目新注册将全面切换至 v5。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "USGBC (LEED)（美国绿色建筑委员会）是什么？LEED v5 认证指南",
+  "metaDescription": "详解美国绿色建筑委员会（USGBC）与 LEED 绿色建筑认证体系，涵盖 2025 年上线的 LEED v5 三大目标、铂金级全电气化要求，以及 2026 年官方延长的 v4/v4.1 商业注册截止节点（2027-06-30）。",
+  "tldr": "美国绿色建筑委员会（USGBC）成立于 1993 年，其主导的 LEED 是全球应用最广的绿色建筑评价体系。2025 年上线的 LEED v5 围绕脱碳、生活质量与生态保护重构评分；多数商业类 LEED v4/v4.1 体系新注册已官方延长至 2027 年 6 月 30 日截止。",
   "wikidataOrSameAs": [
     "https://www.usgbc.org/"
   ],
@@ -39,18 +39,18 @@
       "url": "https://usgbc.my.site.com/support/s/article/LEED-v5"
     },
     {
-      "name": "LEED Zero 与 LEED for Cities",
-      "version": "LEED v5 for Cities 已于 2025-11 至 2026-06 公开征求意见",
-      "scope": "分别面向已获 LEED 认证建筑的净零碳/能源/水/废弃物实际运营核验，以及城市与大型社区尺度的可持续治理与脱碳绩效评估。",
-      "mandatory": "自愿认证（LEED Zero 须基于连续实际运营监测数据核验）",
-      "url": "https://www.usgbc.org/"
+      "name": "LEED 认证注册与版本切换时间表（LEED v4 / v4.1 截止规则）",
+      "version": "现行官方截止表（2026-05-27 公告延长：多数商业类 v4/v4.1 注册截止至 2027-06-30）",
+      "scope": "明确 LEED v4 与 v4.1 的 BD+C、ID+C、O+M 等多数商业体系于 2027 年 6 月 30 日关闭新注册、2033 年 6 月 30 日到达认证截止日（sunset），其中 Volume 新原型路径注册截止例外延至 2030 年 6 月 30 日；LEED Zero 仅面向已获 LEED 认证项目开放，不受上述 v4/v4.1 停注日限制。",
+      "mandatory": "采用 LEED 体系的项目注册与认证排期必须遵循的官方时间规则",
+      "url": "https://www.usgbc.org/tools/leed-certification/deadlines"
     }
   ],
   "chinaRelevance": {
     "summary": "中国长期位居 LEED 全球核心市场前列，一二线城市甲级写字楼、产业园区、跨国制造工厂及商业综合体普遍将 LEED 金级/铂金级作为吸引外资租户、发行绿色债券及提升 GRESB 评分的标配。",
     "points": [
       {
-        "title": "2027 年 7 月商业新项目全面切入 LEED v5，设计需提前介入",
+        "title": "2027 年 6 月 30 日商业 v4/v4.1 停注后切换 LEED v5，设计需提前介入",
         "detail": "LEED v4/v4.1 商业项目新注册将于 2027 年 6 月 30 日关闭。国内新拿地或拟启动方案设计的商业地产与外资工厂项目，应尽早按 v5 脱碳与隐含碳要求调整机电及建材选型。"
       },
       {
@@ -104,7 +104,7 @@
     ],
     "rows": [
       [
-        "LEED",
+        "USGBC (LEED)",
         "美国 USGBC / GBCI",
         "建筑全生命周期环境与脱碳绩效",
         "v5（2025）强推脱碳、全电气化与隐含碳",
@@ -141,7 +141,7 @@
     },
     {
       "q": "LEED v4 和 v4.1 什么时候停止新项目注册？",
-      "a": "根据 USGBC 公布的官方过渡时间表，LEED v4 与 v4.1 的商业项目（BD+C、ID+C、O+M）新注册窗口将于 2027 年 6 月 30 日关闭；自 2027 年 7 月 1 日起，LEED v5 将成为新注册商业项目的唯一可用版本。此前已注册的项目仍可在规定有效期内完成认证。"
+      "a": "根据美国 USGBC 官方最新时间表及 2026 年 5 月 27 日延长公告，多数商业类 LEED v4 与 v4.1 评级体系（含 BD+C、ID+C、O+M）的新注册通道将于 2027 年 6 月 30 日关闭，此后新启动的商业项目以注册 LEED v5 为主；认证提交截止（sunset）日期为 2033 年 6 月 30 日（Volume 新原型注册截止另设 2030 年 6 月 30 日例外），此前已注册项目可在有效期内继续完成认证。"
     },
     {
       "q": "LEED 认证和 WELL 认证有什么区别，有必要同时做吗？",
@@ -161,14 +161,19 @@
   ],
   "sources": [
     {
-      "title": "USGBC Official Support: LEED v5 Overview & Timeline",
+      "title": "USGBC 官方支持页：LEED v5 Overview & Timeline",
       "url": "https://usgbc.my.site.com/support/s/article/LEED-v5",
       "type": "official-standard"
     },
     {
-      "title": "U.S. Green Building Council (USGBC) Official Website",
-      "url": "https://www.usgbc.org/",
-      "type": "official-directory"
+      "title": "USGBC 官方时间表：LEED certification deadlines（v4/v4.1 注册与认证截止日）",
+      "url": "https://www.usgbc.org/tools/leed-certification/deadlines",
+      "type": "official-standard"
+    },
+    {
+      "title": "USGBC 官方公告（2026-05-27）：LEED v4 and v4.1 commercial registration close extended to June 30, 2027",
+      "url": "https://www.usgbc.org/articles/leed-v4-and-v41-commercial-registration-close-extended-june-30-2027",
+      "type": "official-notice"
     }
   ]
 }

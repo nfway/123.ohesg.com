@@ -3,13 +3,13 @@
   "slug": "natural-capital-106",
   "name": "Natural Capital",
   "longName": "Natural Capital Coalition",
-  "longNameZh": "自然资本联盟（现资本联盟）",
-  "status": "active",
-  "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "Natural Capital（自然资本联盟（现资本联盟））是什么？自然资本议定书与四资本评估解读",
+  "longNameZh": "自然资本联盟",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Natural Capital（自然资本联盟）是什么？自然资本议定书解读",
   "metaDescription": "Natural Capital Coalition（自然资本联盟）制定了著名的《自然资本议定书》；2020 年与社会与人力资本联盟合并成立 Capitals Coalition（资本联盟），现已升级发布整合自然、社会、人力与生产四资本的《Capitals Protocol》。",
-  "tldr": "Natural Capital（自然资本联盟）是全球自然资本核算先驱组织，其制定的《自然资本议定书》开创了企业量化自然依赖与影响的方法学；2020 年该机构与社会与人力资本联盟（SHCC）合并升级为 Capitals Coalition（资本联盟），2025–2026 年持续推出《四资本议定书》综合评估框架。",
+  "tldr": "Natural Capital（自然资本联盟）是全球自然资本核算先驱联盟，2016 年发布《自然资本议定书》（4 阶段 9 步骤），开创企业量化自然依赖与影响的标准化流程；2020 年与 SHCC 合并为 Capitals Coalition（资本联盟），相关方法学已由 2025 年《Capitals Protocol》整合升级。",
   "wikidataOrSameAs": [
     "https://capitalscoalition.org/"
   ],
@@ -25,22 +25,29 @@
       "防止“只算碳账却伤及生态或社区”的单一指标决策失误"
     ],
     "g": [
-      "《Capitals Protocol》（2025 整合版）与综合资本评估原则（2026 更新版）",
+      "《Capitals Protocol》（2025 整合承接版，3 阶段 7 步骤流程）",
       "将自然资本与财务/生产资本并列纳入董事会综合决策治理",
       "与 ISSB、TNFD、GRI 及影响力管理平台（IMP）保持底层概念协同"
     ]
   },
   "coreStandards": [
     {
-      "name": "资本议定书（Capitals Protocol，整合升级原自然资本议定书）",
-      "version": "2025-07 发布整合版（传承 2016 自然资本议定书）",
-      "scope": "提出四阶段七步骤迭代流程，指导企业系统识别、衡量并货币化或定量估值其经营与供应链对自然、社会、人力与生产四大资本的依赖与影响，将不可见的生态外部性转化为可决策的商业信息。",
-      "mandatory": "全球企业与金融机构自愿采用的自然与综合资本核算通用方法学",
+      "name": "自然资本议定书（Natural Capital Protocol，NCC 原创核心标准）",
+      "version": "2016 版（NCC 历史核心标准；现由 Capitals Coalition 官方归档维护）",
+      "scope": "NCC 于 2016 年发布的标志性框架，确立“框定（Frame）、界定范围（Scope）、衡量与估值（Measure & Value）、应用（Apply）”4 个阶段与 9 个步骤，指导企业识别、衡量和估值对自然资本的直接影响与依赖；协议不指定单一估值工具，兼容定性、物理量与货币化方法。",
+      "mandatory": "全球企业与金融机构自愿采用的自然资本核算通用方法学",
+      "url": "https://capitalscoalition.org/resources/natural-capital-protocol/"
+    },
+    {
+      "name": "资本议定书（Capitals Protocol，承接并整合自然/社会人力资本议定书）",
+      "version": "2025-07 发布整合版（三阶段七步骤：筹备、评估、行动）",
+      "scope": "由合并后的 Capitals Coalition 推出，将自然、社会、人力与生产四大资本纳入统一的“筹备（Assemble）、评估（Assess）、行动（Act）”三阶段七步骤迭代流程，指导企业权衡资本间的协同与取舍（trade-offs），把外部性转化为可支持内部决策的信息。",
+      "mandatory": "承接原两联盟方法学的现行综合资本评估框架（自愿采用）",
       "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf"
     },
     {
       "name": "综合资本评估原则（Principles of Integrated Capitals Assessments）",
-      "version": "2026-09 最新修订版",
+      "version": "2026-09 修订版（承接体系配套原则文件）",
       "scope": "明确全资本纳入、系统关联与临界点考量、归因影响度匹配及利益相关方差异识别等核心原则，强调自然资本是一切社会、人力与生产资本的底层基石。",
       "mandatory": "企业综合资本估值与 TNFD 进阶评估参考原则",
       "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf"
@@ -140,7 +147,7 @@
     },
     {
       "q": "企业做自然资本估值必须把所有生态价值都折算成人民币或美元吗？",
-      "a": "不必强求全部货币化。《Capitals Protocol》明确指出估值可以分为定性、定量（如物理量或生态健康指数）和货币化三个层级，企业应根据具体决策需求与数据可得性选择最合适、最稳健的表达方式。"
+      "a": "不必强求全部货币化。自然资本议定书及 2025 年《Capitals Protocol》均支持按决策需求采用定性、定量（如物理量或生态状况指标）与货币化三个层级的估值方法；企业应优先选择对当前管理决策最相关、数据最稳健且可复现的表达方式。"
     }
   ],
   "relatedSlugs": [
@@ -152,14 +159,20 @@
   ],
   "sources": [
     {
-      "title": "Capitals Coalition（原自然资本联盟）：2025 Capitals Protocol 完整指南（PDF）",
+      "title": "Capitals Coalition 官方资源页：Natural Capital Protocol（2016 议定书入口）",
+      "url": "https://capitalscoalition.org/resources/natural-capital-protocol/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Capitals Coalition 官方 PDF：Capitals Protocol（2025-07 整合版）",
       "url": "https://capitalscoalition.org/wp-content/uploads/2025/07/Capitals-Protocol.pdf",
       "type": "official-standard"
     },
     {
-      "title": "Capitals Coalition：2026 综合资本评估原则（PDF）",
+      "title": "Capitals Coalition 官方 PDF：Principles of Integrated Capitals Assessments（2026-09）",
       "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/Principles-of-integrated-capitals-assessments_v362.pdf",
-      "type": "official-standard"
+      "type": "official-directory"
     }
-  ]
+  ],
+  "lineageSummary": "自然资本联盟（Natural Capital Coalition，NCC）于 2020 年与社会与人力资本联盟（SHCC）合并组建 Capitals Coalition（资本联盟），原机构不再独立存续。旧域名 naturalcapitalcoalition.org 证书已异常，现行议定书、资本协议与资源均由 capitalscoalition.org 统一发布。"
 }

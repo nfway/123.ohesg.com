@@ -6,7 +6,7 @@
   "longNameZh": "可持续农业倡议平台",
   "status": "active",
   "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
+  "lastVerified": "2026-12-28",
   "seoTitle": "SAI Platform（可持续农业倡议平台）是什么？FSA 农场评估与再生农业框架解读",
   "metaDescription": "SAI Platform（可持续农业倡议平台）成立于 2002 年，由雀巢、达能、联合利华等全球食品饮料巨头共建，免费向全行业开放农场可持续性评估工具（FSA）与“共同再生（Regenerating Together）”再生农业框架。",
   "tldr": "SAI Platform（可持续农业倡议平台）是全球食品与饮料行业非营利农业可持续协作组织，汇聚百余家跨国食品巨头，核心产品为免费开放的农场可持续性评估工具（FSA，金/银/铜分级）以及 2024 年起与 FSA 深度整合的“共同再生（Regenerating Together）”再生农业框架。",
@@ -33,8 +33,8 @@
   "coreStandards": [
     {
       "name": "农场可持续性评估工具（Farm Sustainability Assessment, FSA）",
-      "version": "FSA 3.0 现行版（2024 起整合再生农业模块）",
-      "scope": "面向全球农作物种植基地与食品原料供应链的免费标准化自评与验证工具，覆盖土壤、水、气候、生物多样性、植保及劳工权益，经认可第三方核验后授予金/银/铜牌，并支持与全球上百种本地农业认证对标互认，避免农户重复验厂。",
+      "version": "FSA 3.0（2021-04 发布的现行版本；109 题自评问卷）",
+      "scope": "面向农场层面的可持续评估与验证工具集：FSA 3.0 自评问卷含 109 道核心题目，按 Essential/Intermediate/Advanced 达成情况评定铜（Bronze）、银（Silver）、金（Gold）等级，并被上百套农业可持续标准用于等效对标（benchmarking）；工具免费开放，第三方独立审核验证结果。",
       "mandatory": "完全免费开放使用（跨国食品饮料巨头农业原料采购高频认可基准）",
       "url": "https://saiplatform.org/schemes-and-frameworks/fsa/"
     },
@@ -152,14 +152,19 @@
   ],
   "sources": [
     {
-      "title": "SAI Platform：Farm Sustainability Assessment (FSA) 官方主页",
+      "title": "SAI Platform 官方：Farm Sustainability Assessment (FSA) 主页",
       "url": "https://saiplatform.org/schemes-and-frameworks/fsa/",
+      "type": "official-portal"
+    },
+    {
+      "title": "SAI Platform 官方新闻稿：FSA 3.0 launch accelerates growth of sustainable agriculture",
+      "url": "https://saiplatform.org/news/fsa-3-0-launch-accelerates-growth-of-sustainable-agriculture/",
       "type": "official-standard"
     },
     {
-      "title": "SAI Platform：FSA 与 Regenerating Together 再生农业整合官方公告",
-      "url": "https://saiplatform.org/news/fsa-and-regenerating-together-forge-joint-industry-solution/",
-      "type": "official-standard"
+      "title": "SAI Platform 官方：FSA 媒体与概览资料页（注明现行版本 FSA 3.0）",
+      "url": "https://saiplatform.org/press-area/fsa/",
+      "type": "official-directory"
     }
   ]
 }

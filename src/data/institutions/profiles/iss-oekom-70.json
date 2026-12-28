@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "slug": "iss-oekom-70",
   "name": "ISS-oekom",
-  "longName": "Instit. Shareholder Service-oekom",
-  "longNameZh": "ISS-oekom（现 ISS ESG 企业评级）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "ISS-oekom（现 ISS ESG 企业评级）是什么？德国 oekom 演进与 Prime 评级解读",
+  "longName": "oekom research (ISS-oekom)",
+  "longNameZh": "oekom 可持续评级",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ISS-oekom（oekom 可持续评级）是什么？Prime 评级与演进解读",
   "metaDescription": "ISS-oekom 源于德国慕尼黑老牌可持续评级机构 oekom research，2018 年被 ISS 收购后更名为 ISS-oekom，现已全面整合为 ISS STOXX 旗下的核心产品 ISS ESG Corporate Rating（A+ 至 D- 及 Prime 身份）。",
   "tldr": "ISS-oekom 是德国老牌可持续评级机构 oekom research 于 2018 年被 ISS 收购后的过渡品牌名称，以严苛的行业绝对表现评级（A+ 至 D-）与 Prime 身份认证闻名欧洲；目前该品牌已全面整合入 ISS STOXX 旗下的 ISS ESG Corporate Rating 体系。",
   "wikidataOrSameAs": [
-    "https://www.issgovernance.com/"
+    "https://www.iss-stoxx.com/research-advisory/sustainability-ratings/"
   ],
   "esgTopics": {
     "e": [
@@ -33,17 +33,17 @@
   "coreStandards": [
     {
       "name": "ISS ESG Corporate Rating（原 oekom Corporate Rating）",
-      "version": "2018 收购整合；2026 现行 ISS STOXX 评级体系",
+      "version": "2018 收购整合；ISS STOXX 现行评级体系",
       "scope": "沿袭德国 oekom research 开创的 100 余项行业定制化指标与 12 档绝对评级（A+ 至 D-），区分于纯同业相对排名，明确设定各行业 Prime 绝对门槛，广泛应用于欧洲绿色债券、主权基金与伦理投资筛选。",
       "mandatory": "欧洲可持续投资与主权/养老金债券白名单核心参考评级",
-      "url": "https://www.issgovernance.com/"
+      "url": "https://www.iss-stoxx.com/research-advisory/sustainability-ratings/"
     },
     {
-      "name": "ISS STOXX ESG 评级与企业免费反馈核对机制",
-      "version": "2025–2026 现行合规版",
-      "scope": "原 ISS-oekom 现已统一归口 ISS STOXX 品牌运营，保留公开信息核验与企业反馈门户，并允许获评企业按规定免费引用主评级、分项分及 Prime 徽章。",
+      "name": "ISS STOXX 可持续评级方法学与企业评级核对机制",
+      "version": "ISS STOXX 官方现行方法学文档库（Corporate Rating Methodology）",
+      "scope": "ISS STOXX 官方方法学页面集中发布 Corporate Rating 等评级的详细方法论文档、指标定义与模型说明，供企业和投资者查阅评级如何构建；获评企业可通过官方渠道获取评级报告并核对底层数据与事实表述。",
       "mandatory": "商业 ESG 评级服务（受欧盟 ESG 评级新规监管）",
-      "url": "https://www.iss-stoxx.com/press-releases/iss-esg-2025-global-outlook-report-identifies-key-esg-risks-and-opportunities-for-investors/"
+      "url": "https://www.iss-stoxx.com/research-advisory/methodology/"
     }
   ],
   "chinaRelevance": {
@@ -152,14 +152,15 @@
   ],
   "sources": [
     {
-      "title": "ISS ESG：Corporate Rating（原 ISS-oekom 评级体系）官方页面",
-      "url": "https://www.issgovernance.com/",
-      "type": "official-standard"
+      "title": "ISS STOXX 官方：Sustainability Ratings（含 Corporate Rating 说明）",
+      "url": "https://www.iss-stoxx.com/research-advisory/sustainability-ratings/",
+      "type": "official-portal"
     },
     {
-      "title": "ISS STOXX：ISS ESG 2025 全球展望报告官方新闻稿",
-      "url": "https://www.iss-stoxx.com/press-releases/iss-esg-2025-global-outlook-report-identifies-key-esg-risks-and-opportunities-for-investors/",
-      "type": "official-directory"
+      "title": "ISS STOXX 官方：Methodology（Corporate Rating 方法学文档下载页）",
+      "url": "https://www.iss-stoxx.com/research-advisory/methodology/",
+      "type": "official-standard"
     }
-  ]
+  ],
+  "lineageSummary": "德国 oekom research 于 2018 年被 Institutional Shareholder Services（ISS）收购，其后以 ISS-oekom 品牌过渡，现已整合至 ISS STOXX 旗下的 ISS ESG Corporate Rating 体系。上方“官网”按钮指向 ISS STOXX 官方可持续评级页面，点击承接方卡片可查看 ISS 档案。"
 }

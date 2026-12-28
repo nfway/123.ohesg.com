@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "slug": "copper-mark-2019",
   "name": "Copper Mark",
-  "longName": "The Copper Mark",
+  "longName": "The Copper Mark (Veramark Assurance)",
   "longNameZh": "铜标志",
   "status": "active",
   "archetype": "active-standard-cert",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "Copper Mark（铜标志）是什么？RRA 3.0 33 项准则与矿冶认证指南",
-  "metaDescription": "Copper Mark（铜标志）成立于 2019 年，是全球铜（并扩展至钼、镍、锌）产业链最具影响力的负责任生产保障体系；依托与 RMI 联合发布的 RRA 3.0（33 项 ESG 准则，2024-01 生效）及监管链标准，获 LME 负责任采购认可。",
-  "tldr": "Copper Mark（铜标志，The Copper Mark）成立于 2019 年，是全球铜及钼、镍、锌矿山与冶炼厂负责任生产保障体系。其认证以与 RMI 联合发布的风险准备度评估 RRA 3.0（33 项 ESG 准则）为核心，覆盖治理、社会与环境全维度，获 LME 负责任采购认可。",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Copper Mark（铜标志）是什么？升级 Veramark 与 RRA 3.0 认证解读",
+  "metaDescription": "Copper Mark（铜标志）于 2026 年 10 月 15 日正式升级为 Veramark Assurance，向跨金属全价值链保障体系扩展；既有 The Copper Mark 等奖项继续有效，并采用与 RMI 联合制定的 RRA 3.0 准则开展评估。",
+  "tldr": "Copper Mark（铜标志）2019 年成立，是面向铜及相关金属负责任生产的保障体系，核心采用与 RMI 联合制定的 RRA 3.0（33 项准则）；2026 年 10 月 15 日该组织正式升级为 Veramark Assurance 并扩展至跨金属价值链，既有 The Copper Mark 奖项与保证承诺继续有效。",
   "wikidataOrSameAs": [
     "https://coppermark.org/"
   ],
@@ -36,11 +36,11 @@
       "url": "https://www.responsiblemineralsinitiative.org/minerals-due-diligence/risk-management/risk-readiness-assessment-(rra)/"
     },
     {
-      "name": "Copper Mark 保障框架与监管链标准（Assurance Framework & Chain of Custody）",
-      "version": "现行保障框架（同步覆盖铜、钼、镍、锌四类关键矿产生产设施）",
-      "scope": "规范参评厂区承诺、自评、第三方独立审核、整改关闭及 3 年周期复评的完整保障流程；配套监管链（CoC）标准确保经认证的负责任铜原料在矿山、冶炼、精炼至下游加工环节之间可追溯。",
-      "mandatory": "自愿性行业认证，但已成为伦敦金属交易所（LME）交割品牌与新能源车/电网大客户的重要准入依据",
-      "url": "https://coppermark.org/"
+      "name": "Veramark Assurance（原 The Copper Mark）保障延续与奖项规则",
+      "version": "2026-10-15 品牌升级后现行规则（既有奖项与审核周期保持有效）",
+      "scope": "根据官方 FAQ 与升级公告，Veramark Assurance 由原 The Copper Mark 演进而来，将范围从铜扩展至多金属生产与采购全价值链，并计划引入 Veramark Global Mining Standard（预计 2027 年 Q1 发布）；现有参与企业的 The Copper Mark 及其他金属标志奖项、保证承诺与审核周期均继续有效。",
+      "mandatory": "现行保障体系延续规则（机构层面升级，非重新认证清零）",
+      "url": "https://veramark.org/resources/faqs/"
     }
   ],
   "chinaRelevance": {
@@ -123,8 +123,8 @@
   },
   "faqs": [
     {
-      "q": "Copper Mark 认证只针对铜行业吗？镍、锌、钼企业能申请吗？",
-      "a": "不只针对铜。Copper Mark 虽于 2019 年发源于铜行业，但已将其保障框架扩展至钼（Molybdenum）、镍（Nickel）和锌（Zinc）的矿山、冶炼与精炼设施，采用同一套与 RMI 联合制定的 RRA 3.0 33 项 ESG 准则开展设施级独立审核。"
+      "q": "Copper Mark 升级 Veramark Assurance 后，还是只针对铜行业吗？",
+      "a": "The Copper Mark 标志本身最初面向铜，后扩展至钼、镍、锌；2026 年 10 月 15 日起，背后的组织整体升级为 Veramark Assurance，定位扩展为跨商品、跨价值链的矿产与金属责任保障体系。既有参与者已获得的 The Copper Mark 奖项继续有效，同时未来将通过 Veramark 新体系覆盖更广泛的金属与价值链环节。"
     },
     {
       "q": "Copper Mark 使用的 RRA 3.0 和过去的 RRA 2.0 有什么主要区别？",
@@ -149,19 +149,19 @@
   ],
   "sources": [
     {
-      "title": "Copper Mark 官方网站（保障框架、认证名录与标准体系）",
-      "url": "https://coppermark.org/",
-      "type": "official-portal"
+      "title": "Veramark 官方公告（2026-10-15）：The Copper Mark Evolves Into Veramark Assurance",
+      "url": "https://veramark.org/the-copper-mark-evolves-into-veramark-assurance-and-announces-new-board-of-directors/",
+      "type": "official-notice"
     },
     {
-      "title": "RMI 官方页面：与 Copper Mark 联合发布的风险准备度评估 RRA 3.0（33 项准则）",
+      "title": "Veramark 官方 FAQ（原 Copper Mark 升级后常见问题解答）",
+      "url": "https://veramark.org/resources/faqs/",
+      "type": "official-directory"
+    },
+    {
+      "title": "RMI 官方：Risk Readiness Assessment (RRA 3.0) 准则页面",
       "url": "https://www.responsiblemineralsinitiative.org/minerals-due-diligence/risk-management/risk-readiness-assessment-(rra)/",
       "type": "official-standard"
-    },
-    {
-      "title": "RMI 官方公告：RMI 与 Copper Mark 联合发布 RRA 3.0 准则与指南",
-      "url": "https://www.responsiblemineralsinitiative.org/news/rra-3.0-launch/",
-      "type": "official-notice"
     }
   ]
 }

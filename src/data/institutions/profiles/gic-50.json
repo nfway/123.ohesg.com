@@ -4,14 +4,14 @@
   "name": "GIC",
   "longName": "Global Investor Coalition on Climate Change",
   "longNameZh": "全球气候变化投资者联盟",
-  "status": "active",
-  "archetype": "assurance-alliance",
-  "lastVerified": "2026-12-27",
+  "status": "task-transferred",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
   "seoTitle": "GIC（全球气候变化投资者联盟）是什么？四大区域气候投资者网络协同机制解读",
-  "metaDescription": "GIC（Global Investor Coalition on Climate Change，全球气候变化投资者联盟）是由欧洲 IIGCC、北美 Ceres、亚洲 AIGCC 与澳新 IGCC 四大区域气候投资者网络组成的跨洲联合平台，注意与新加坡政府投资公司（GIC）区分。",
-  "tldr": "GIC（全球气候变化投资者联盟）是连接欧洲 IIGCC、北美 Ceres（INCR）、亚洲 AIGCC 与澳新 IGCC 四大区域气候投资者网络的联合平台，负责协调全球机构投资者的气候政策建言、年度气候投资调研以及 Climate Action 100+ 等跨洲集体行动。",
+  "metaDescription": "GIC（Global Investor Coalition on Climate Change，全球气候变化投资者联盟）2012 年由 IIGCC、INCR（Ceres）、IGCC、AIGCC 四大区域网络联合成立；现无独立活跃官网，跨洲协同主要由四大区域网络与 CA100+ 等承接，须与新加坡主权基金 GIC 区分。",
+  "tldr": "GIC（全球气候变化投资者联盟）是由欧洲 IIGCC、北美 Ceres（INCR）、澳新 IGCC 与亚洲 AIGCC 四大区域气候投资者网络于 2012 年发起的跨洲联合平台。目前其原独立官网域名已失效，跨洲政策倡导与企业集体行动主要由四大区域网络及 Climate Action 100+ 等机制延续。",
   "wikidataOrSameAs": [
-    "https://www.ceres.org/"
+    "https://blogs.worldbank.org/en/team/g/global-investor-coalition-climate-change"
   ],
   "esgTopics": {
     "e": [
@@ -32,17 +32,17 @@
   },
   "coreStandards": [
     {
-      "name": "GIC 四大区域气候投资者网络联合政策声明与全球调研机制",
-      "version": "2012 起协同运作（现依托四大区域网络及 The Investor Agenda 延续）",
-      "scope": "整合欧洲 IIGCC、北美 Ceres、亚洲 AIGCC 与澳新 IGCC 成员力量，代表数百家管理数十万亿美元资产的机构投资者向各国政府与联合国气候大会（COP）提交气候政策建言，并开展全球投资者气候行动调研。",
-      "mandatory": "跨洲机构投资者自愿政策倡导与协同平台",
-      "url": "https://unfccc.int/files/parties_observers/submissions_from_observers/application/pdf/621.pdf"
+      "name": "GIC 四大区域气候投资者网络联合政策建言与跨洲协同机制",
+      "version": "2012 年成立机制（现依托四大区域网络及 The Investor Agenda 等延续）",
+      "scope": "整合欧洲 IIGCC、北美 Ceres、澳新 IGCC 与亚洲 AIGCC 的成员力量，就国际气候政策、联合国气候大会（COP）进程与投资者实践开展联合发声和政策建言；近年具体集体行动主要经各区域网络及全球协作机制落地执行。",
+      "mandatory": "跨洲机构投资者自愿政策倡导与协同机制",
+      "url": "https://blogs.worldbank.org/en/team/g/global-investor-coalition-climate-change"
     },
     {
       "name": "GIC 全球投资者气候变化调研报告（Global Investor Survey on Climate Change）",
-      "version": "系列年度调研（联合 Mercer 等机构发布）",
-      "scope": "系统跟踪全球养老金、主权基金、保险与资管公司在气候风险评估、不动产与权益气候敞口分析、积极所有权沟通及化石资产配置策略上的实务演进。",
-      "mandatory": "国际机构投资者气候实践基准参考",
+      "version": "2013 年第 3 期年度报告（历史存档 PDF，非 2026 现行年报）",
+      "scope": "以下链接为 GIC 早期发布的历史存档件——第 3 期《Global Investor Survey on Climate Change》（2013 年成稿，由 IIGCC 编制、各区域网络委托），记录当时全球机构投资者在气候风险、碳估值与股东沟通上的早期实践；近年投资者气候行动跟踪请参考 CA100+ 与各区域网络最新年报。",
+      "mandatory": "国际投资者气候行动历史基准参考（非现行年度报告）",
       "url": "https://www.ceres.org/download/fecd0cbc-df1a-4204-a0a1-23258390b40a"
     }
   ],
@@ -152,14 +152,15 @@
   ],
   "sources": [
     {
-      "title": "UNFCCC 档案：Global Investor Coalition on Climate Change (GIC) 联合政策意见书",
-      "url": "https://unfccc.int/files/parties_observers/submissions_from_observers/application/pdf/621.pdf",
-      "type": "official-standard"
+      "title": "世界银行博客官方专页：Global Investor Coalition on Climate Change（GIC）",
+      "url": "https://blogs.worldbank.org/en/team/g/global-investor-coalition-climate-change",
+      "type": "official-directory"
     },
     {
-      "title": "Ceres / GIC：Global Investor Survey on Climate Change 联合调研报告",
+      "title": "Ceres 存档 PDF：GIC Global Investor Survey on Climate Change 第 3 期报告（2013 历史版）",
       "url": "https://www.ceres.org/download/fecd0cbc-df1a-4204-a0a1-23258390b40a",
-      "type": "official-directory"
+      "type": "official-report"
     }
-  ]
+  ],
+  "lineageSummary": "此处 GIC 指气候变化投资者全球联盟（非新加坡政府投资公司 GIC）。其原独立域名 globalinvestorcoalition.org 已停止解析；跨洲投资者政策倡导与全球气候行动目前主要由 IIGCC、Ceres（INCR）、IGCC、AIGCC 四大区域网络及 Climate Action 100+、The Investor Agenda 等机制延续推进。上方链接为世界银行博客平台的 GIC 官方专页存档，不是新加坡主权基金网站。"
 }

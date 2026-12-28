@@ -3,15 +3,15 @@
   "slug": "carbon-delta-71",
   "name": "Carbon Delta",
   "longName": "Carbon Delta",
-  "longNameZh": "Carbon Delta（现 MSCI 气候风险估值）",
-  "status": "active",
-  "archetype": "rating-data",
-  "lastVerified": "2026-12-27",
-  "seoTitle": "Carbon Delta（现 MSCI 气候风险估值）是什么？Climate VaR 模型解读",
+  "longNameZh": "碳风险价值模型先驱",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Carbon Delta（碳风险价值模型先驱）是什么？Climate VaR 模型解读",
   "metaDescription": "Carbon Delta 原为瑞士苏黎世气候金融科技公司，以气候风险价值（Climate VaR）模型闻名；2019 年被 MSCI 收购并整合为核心产品 MSCI Climate VaR，用于量化政策转型、低碳技术专利与物理气候风险对企业估值的影响。",
   "tldr": "Carbon Delta 原为瑞士苏黎世环境金融科技公司，于 2019 年被 MSCI 收购并演变为 MSCI 苏黎世气候风险中心，其开创的气候风险价值（Climate VaR）模型现已深度整合进 MSCI ESG 气候分析体系，用于测算转型政策与极端天气对证券估值的财务冲击。",
   "wikidataOrSameAs": [
-    "https://ir.msci.com/news-releases/news-release-details/msci-strengthen-climate-risk-capability-acquisition-carbon-delta"
+    "https://www.msci.com/data-and-analytics/sustainability-solutions"
   ],
   "esgTopics": {
     "e": [
@@ -33,8 +33,8 @@
   "coreStandards": [
     {
       "name": "MSCI Climate Value-at-Risk (Climate VaR，源自 Carbon Delta)",
-      "version": "2020 整合发布并持续迭代（2026 现行）",
-      "scope": "将政策转型成本、低碳技术专利收益与极端天气物理风险统一量化为对上市公司股权与债券估值的百分比冲击，并支持计算投资组合隐含温升潜力（Warming Potential）。",
+      "version": "2020-02 随 MSCI Climate VaR 正式发布（源自 2019 收购 Carbon Delta）",
+      "scope": "将气候政策转型成本、低碳技术专利机遇与极端天气物理风险统一量化为对上市公司股权与债券估值的百分比冲击，为机构投资者提供前瞻的气候情景估值压力测试工具（2020 年 2 月 MSCI 官方发布稿即为该模型整合落地的公告）。",
       "mandatory": "商业机构投资者气候估值风控工具",
       "url": "https://www.msci.com/documents/10199/670b7bbb-0ce9-f20b-de43-9d4ab8e839dd"
     },
@@ -154,12 +154,13 @@
     {
       "title": "MSCI 投资者关系公告：收购 Carbon Delta 强化气候风险能力",
       "url": "https://ir.msci.com/news-releases/news-release-details/msci-strengthen-climate-risk-capability-acquisition-carbon-delta",
-      "type": "official-directory"
+      "type": "official-notice"
     },
     {
-      "title": "MSCI 官方发布文件：基于 Carbon Delta 推出 MSCI Climate VaR",
+      "title": "MSCI 官方新闻稿 PDF（2020-02-05）：基于 Carbon Delta 推出 MSCI Climate VaR",
       "url": "https://www.msci.com/documents/10199/670b7bbb-0ce9-f20b-de43-9d4ab8e839dd",
-      "type": "official-standard"
+      "type": "official-notice"
     }
-  ]
+  ],
+  "lineageSummary": "Carbon Delta 于 2019 年被 MSCI 收购，团队与技术并入 MSCI 苏黎世气候风险中心；其开创的 Climate VaR 模型已整合进 MSCI 气候投资方案体系，Carbon Delta 不再作为独立公司运营。上方“官网”按钮指向承接方 MSCI 官方可持续投资方案页。"
 }
