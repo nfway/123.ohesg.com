@@ -284,7 +284,7 @@ const hasG = Boolean(institution.g || profile?.esgTopics?.g?.length);
   activeNav="detail"
 >
   <Fragment slot="head">
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
   </Fragment>
 
   <main id="main-content" class="container detail-page">
@@ -852,12 +852,21 @@ const hasG = Boolean(institution.g || profile?.esgTopics?.g?.length);
       'use strict';
       var copyBtn = document.getElementById('copy-dossier-link');
       if (copyBtn) {
+        var copyResetTimer = null;
+        var setCopyLabel = function (label) {
+          copyBtn.textContent = label;
+          if (copyResetTimer) clearTimeout(copyResetTimer);
+          copyResetTimer = setTimeout(function () { copyBtn.textContent = '复制档案'; }, 1800);
+        };
         copyBtn.addEventListener('click', function () {
+          var text = (copyBtn.getAttribute("data-copy-prefix") || document.title) + " " + window.location.href;
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText((copyBtn.getAttribute("data-copy-prefix") || document.title) + " " + window.location.href).catch(function () {});
+            navigator.clipboard.writeText(text)
+              .then(function () { setCopyLabel('已复制'); })
+              .catch(function () { setCopyLabel('复制失败'); });
+          } else {
+            setCopyLabel('复制失败');
           }
-          copyBtn.textContent = '已复制';
-          setTimeout(function () { copyBtn.textContent = '复制档案'; }, 1800);
         });
       }
 

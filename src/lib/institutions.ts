@@ -89,11 +89,27 @@ function stripHtmlTags(text?: string): string {
     .trim();
 }
 
+const profileModules = import.meta.glob<{ default: InstitutionGeoProfile }>(
+  '../data/institutions/profiles/*.json',
+  { eager: true }
+);
+
+const profileBySlug = new Map<string, InstitutionGeoProfile>();
+for (const mod of Object.values(profileModules)) {
+  const p = mod?.default;
+  if (p && p.slug) profileBySlug.set(p.slug, p);
+}
+
 export const institutionCategories = rawCategories as InstitutionCategory[];
-export const institutions: Institution[] = (rawInstitutions as Institution[]).map((item) => ({
-  ...item,
-  aboutZh: stripHtmlTags(item.aboutZh),
-}));
+export const institutions: Institution[] = (rawInstitutions as Institution[]).map((item) => {
+  const profile = profileBySlug.get(item.slug);
+  return {
+    ...item,
+    longName: profile?.longName?.trim() || item.longName,
+    longNameZh: profile?.longNameZh?.trim() || item.longNameZh,
+    aboutZh: stripHtmlTags(item.aboutZh),
+  };
+});
 export const relationGroups = ((rawRelations as { groups: RelationGroup[] }).groups ||
   []) as RelationGroup[];
 
@@ -315,17 +331,6 @@ export interface InstitutionGeoProfile {
       | 'official-portal'
       | 'official-report';
   }>;
-}
-
-const profileModules = import.meta.glob<{ default: InstitutionGeoProfile }>(
-  '../data/institutions/profiles/*.json',
-  { eager: true }
-);
-
-const profileBySlug = new Map<string, InstitutionGeoProfile>();
-for (const mod of Object.values(profileModules)) {
-  const p = mod?.default;
-  if (p && p.slug) profileBySlug.set(p.slug, p);
 }
 
 export function getInstitutionProfile(slug: string): InstitutionGeoProfile | undefined {

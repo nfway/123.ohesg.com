@@ -1091,12 +1091,13 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
       }
 
       function syncInstFilterPills() {
+        var catReady = Object.keys(instCatMap).length > 0;
         Array.prototype.forEach.call(document.querySelectorAll('#inst-cat-pills [data-icat]'), function (b) {
           var active = b.getAttribute('data-icat') === state.instCat;
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
           var dot = b.querySelector('.pill-dot');
-          if (dot) {
+          if (dot && catReady) {
             var c = instCatMap[b.getAttribute('data-icat')];
             dot.style.background = active ? '#ffffff' : (c ? c.accent : '#115e3b');
           }
@@ -1121,6 +1122,7 @@ function nodeDisplay(node: RelationNode, isHub: boolean) {
         var resetInstBtn = document.getElementById('reset-inst-filters');
         var q = state.query.trim();
         var hasInstFilter = state.instCat !== 'all' || state.instStatus !== 'all';
+        syncInstFilterPills();
 
         var scored = [];
         insts.forEach(function (item) {
