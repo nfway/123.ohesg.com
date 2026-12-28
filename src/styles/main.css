@@ -2192,7 +2192,6 @@ a.related-card:hover .related-card-name { color: var(--brand); }
 .geo-point-card {
   padding: 14px 16px;
   border: 1px solid var(--line);
-  border-left: 3px solid var(--brand);
   border-radius: var(--radius);
   background: var(--surface);
 }
