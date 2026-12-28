@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "slug": "cdsb-4",
+  "name": "CDSB",
+  "longName": "Climate Disclosure Standards Board",
+  "longNameZh": "气候披露准则委员会",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CDSB（气候披露准则委员会）档案：已并入 IFRS/ISSB 后的沿革与参考指南",
+  "metaDescription": "CDSB（气候披露准则委员会）成立于 2007 年，2022 年 1 月 31 日正式并入 IFRS 基金会（承接至 ISSB）。原框架与气候/水/生物多样性应用指南并未失效，IFRS S1 第 55(b) 段仍明文列为自然与水披露官方可选参考来源。",
+  "tldr": "CDSB（气候披露准则委员会，Climate Disclosure Standards Board）成立于 2007 年，主张将气候与自然资本信息写入主流财务年报。2022 年 1 月 31 日正式并入 IFRS 基金会（ISSB）后不再发布新标准，但其水与生物多样性应用指南仍获 IFRS S1 第 55(b) 段列为官方可选参考。",
+  "wikidataOrSameAs": [
+    "https://www.cdsb.net/"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候变化风险与机遇（与主流财务报告及 TCFD 衔接）",
+      "水资源披露应用指南（CDSB Water Guidance，IFRS S1 官方列明参考）",
+      "生物多样性与土地利用披露应用指南（CDSB Biodiversity Guidance，IFRS S1 官方列明参考）",
+      "自然资本依赖与环境影响边界界定"
+    ],
+    "s": [
+      "2022 年最终版框架扩展纳入社会相关财务实质性信息",
+      "社会议题与企业商业模式及价值创造的财务关联"
+    ],
+    "g": [
+      "将环境与社会信息纳入主流年度财务报告（MD&A / 董事会报告）的治理要求",
+      "董事会在气候与自然风险中的监督责任与内控一致性"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CDSB 框架（CDSB Framework for reporting environmental and social information）",
+      "version": "2022-01-31 最终版（并入 IFRS 基金会同日发布，不再更新）",
+      "scope": "提出 7 项指导原则（P1–P7：关联性、忠实表述、连通性、一致性与可比性、清晰可理解、可验证、前瞻性）与 12 项报告要求（REQ-01–REQ-12：治理、管理层环境政策与战略、风险与机遇、影响源、绩效与对比分析、展望、组织边界、报告政策、报告期、一致性、合规声明、鉴证），核心方法论已被吸收进 IFRS S1 通用要求框架。",
+      "mandatory": "历史自愿性框架；2022 年后由 IFRS S1 / S2 承接，不再作为独立新建报告标准",
+      "url": "https://www.cdsb.net/cdsb-framework-2022"
+    },
+    {
+      "name": "CDSB 水相关披露应用指南（Application Guidance for Water-related Disclosures）",
+      "version": "2021-08 发布（现行有效参考材料）",
+      "scope": "围绕 CDSB 框架 REQ-01 至 REQ-06，指导企业在主流年报中披露水资源取用/排放/水压力区风险、水管理目标及对现金流与资产估值的财务影响。",
+      "mandatory": "获现行 IFRS S1 第 55(b)(i) 段明文引用，作为缺乏专项 IFRS 水准则时的官方可选参考指引",
+      "url": "https://www.cdsb.net/water"
+    },
+    {
+      "name": "CDSB 生物多样性相关披露应用指南（Application Guidance for Biodiversity-related Disclosures）",
+      "version": "2021-11 发布（现行有效参考材料）",
+      "scope": "结合 ENCORE 自然依赖模型，指导企业识别土地利用变化、生态系统退化与供应链生物多样性风险的财务传导路径，并按治理、战略、风险管理与指标结构写进主流报告。",
+      "mandatory": "获现行 IFRS S1 第 55(b)(i) 段明文引用，在 ISSB 自然相关专项准则落地前仍是重要官方参考来源",
+      "url": "https://www.cdsb.net/biodiversity"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国企业当前编写 ESG 报告或可持续发展报告无需再单独声明「遵循 CDSB 框架」，但在落实中国财政部《企业可持续披露准则——基本准则》与港交所/ISSB 对齐披露时，CDSB 的自然资本与水/生物多样性指南仍具直接参考价值。",
+    "points": [
+      {
+        "title": "面向港交所及海外投资者（IFRS S1/S2）的合规衔接",
+        "detail": "港交所自 2025 年起分阶段实施对标 IFRS S2 的新气候规定，且国际机构投资者普遍按 IFRS S1 评估非气候议题。对于水资源密集型（化工、食品饮料、半导体、矿业）或土地/生态敏感型中国出海企业，在准备 IFRS S1 非气候披露时，直接援引 IFRS S1 第 55(b) 段认可的 CDSB 水与生物多样性应用指南，最容易通过海外审计与投资者质询。"
+      },
+      {
+        "title": "与中国财政部基本准则「财务关联」思路高度一致",
+        "detail": "CDSB 早在 2007 年便倡导将气候与环境信息以等同于财务报告的质量标准写入年报管理层讨论与分析（MD&A），这一「投资者视角 + 财务连通性」理念经由 ISSB 传递，也体现在中国财政部 2024 年发布的《企业可持续披露准则——基本准则（试行）》的「重要性」与「信息质量要求」章节中。"
+      },
+      {
+        "title": "旧报告与培训备考中的高频误区提醒",
+        "detail": "部分国内旧版 ESG 教材与报告模板仍把 CDSB 与 ISSB、TCFD、SASB 并列为「现行多套标准」。实务中应明确标注：CDSB 已于 2022-01-31 并入 IFRS Foundation，原官网 cdsb.net 仅作历史技术档案保留，新建报告框架应直接以 IFRS S1/S2（或中国基本准则）为基准。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "既有 CDSB 框架使用者向 IFRS S1 / S2 迁移 4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "将主体披露基准切换至 IFRS S1 与 IFRS S2",
+        "detail": "停止在报告索引中单独声称「依据 CDSB Framework 编制」，改为以 IFRS S1（通用可持续财务信息要求）与 IFRS S2（气候相关披露）作为主框架，并核对报告主体边界与财务报表合并范围一致。"
+      },
+      {
+        "step": 2,
+        "name": "对照映射原 CDSB 12 项报告要求（REQ-01–12）",
+        "detail": "把原 CDSB 的治理、战略、风险管理与绩效指标内容分别归入 IFRS S1/S2 四大核心支柱（治理、战略、风险管理、指标与目标），并补充 IFRS S2 新增的气候情景分析、范围三排放及转型计划量化披露。"
+      },
+      {
+        "step": 3,
+        "name": "保留 CDSB 水与生物多样性指南用于非气候议题补位",
+        "detail": "依据 IFRS S1 第 55 段指引顺序：先查阅 SASB 行业准则（必须考虑），若涉及水资源或生物多样性等尚无 IFRS 专项准则的重大议题，可正式参考 CDSB Water / Biodiversity Application Guidance（并结合 TNFD）形成披露内容。"
+      },
+      {
+        "step": 4,
+        "name": "在披露依据中规范注明参考来源",
+        "detail": "在可持续报告「编制依据」中写明：遵循 IFRS S1/S2（或本土对应准则），同时参考 IFRS S1 第 55(b) 段列明的 CDSB 水/生物多样性应用指南，确保信息可追溯且口径符合最新生效版本。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CDSB 与并入 ISSB 体系的同期核心框架分工对比",
+    "columns": [
+      "机构 / 框架",
+      "历史核心专长",
+      "并入 / 移交时间与归宿",
+      "现行有效定位与对标准则"
+    ],
+    "rows": [
+      [
+        "CDSB（气候披露准则委员会）",
+        "将环境与自然资本信息融入主流财务年报（含水与生物多样性指南）",
+        "2022-01-31 整体并入 IFRS Foundation / ISSB",
+        "框架由 IFRS S1/S2 承接；水与生物多样性指南获 IFRS S1 第 55(b) 段明文保留作可选参考"
+      ],
+      [
+        "SASB（可持续会计准则委员会）",
+        "覆盖 77 个行业的财务实质性可持续披露量化指标",
+        "2022-08 随 VRF 并入 IFRS Foundation / ISSB",
+        "IFRS S1 第 55(a) 段规定企业识别非气候风险时必须参考 SASB 行业准则"
+      ],
+      [
+        "IIRC（国际整合报告理事会）",
+        "综合报告框架（<IR> Framework）与六大资本连通性",
+        "2022-08 随 VRF 并入 IFRS Foundation",
+        "由 IASB 与 ISSB 联合维护，支撑财务报告与可持续报告连通性"
+      ],
+      [
+        "TCFD（气候相关财务信息披露工作组）",
+        "气候披露四大支柱与 11 项建议（治理/战略/风险/指标）",
+        "2024-01 监督职能由 FSB 正式移交 ISSB",
+        "全部建议已完整内嵌于 IFRS S2 气候相关披露准则"
+      ],
+      [
+        "TNFD（自然相关财务披露工作组）",
+        "自然相关风险机遇评估（LEAP 方法）与生物多样性披露",
+        "独立活跃运作（与 ISSB 深度协作）",
+        "与 CDSB 生物多样性指南互补，共同服务 ISSB 自然披露研究与实践"
+      ]
+    ],
+    "takeaway": "在 ISSB 整合的四大家族成员中，TCFD 贡献了气候四支柱骨架、SASB 贡献了分行业量化指标、IIRC 贡献了财报连通理念，而 CDSB 贡献了主流年报整合规范以及至今仍在 IFRS S1 中明确保留的水与生物多样性参考指南。"
+  },
+  "faqs": [
+    {
+      "q": "CDSB 已经并入 IFRS/ISSB 了吗？现在做 ESG 报告还要单独遵循 CDSB 吗？",
+      "a": "是的，CDSB 已于 2022 年 1 月 31 日正式并入国际财务报告准则基金会（IFRS Foundation），其团队与技术资产全部转入国际可持续准则理事会（ISSB）。企业现在编制 ESG 或可持续发展报告不需要再单独声明遵循 CDSB Framework，而应直接采用现行生效的 IFRS S1 与 IFRS S2（或所在司法辖区的对标准则，如中国财政部基本准则、港交所新气候规定）。"
+    },
+    {
+      "q": "CDSB 留下的哪些技术指南在 IFRS S1 / S2 下仍然有效？",
+      "a": "《CDSB 水相关披露应用指南》（2021 年 8 月）与《CDSB 生物多样性相关披露应用指南》（2021 年 11 月）目前依然具有官方参考效力。根据 IFRS S1 第 55(b)(i) 段，当某项重大可持续议题尚无具体 IFRS 专项准则时，企业在考虑 SASB 行业准则之外，可官方参考 CDSB 上述两份应用指南来识别影响企业前景的自然与水相关风险和机遇。"
+    },
+    {
+      "q": "CDSB 和 CDP 是同一个机构吗？两者有什么历史渊源？",
+      "a": "不是同一个机构，但历史上高度协同。CDSB 于 2007 年成立时由多位国际环保与商界机构联合发起，并长期由 CDP 托管秘书处、共享部分基础设施；分工上，CDP 侧重运营面向投资者和采购方的全球环境问卷披露平台与评级，而 CDSB 侧重制定将环境信息写入主流年度财务报告的原则与框架。2022 年 1 月 IFRS 基金会正是从 CDP 完成对 CDSB 的整体整合，而 CDP 继续独立运营并与 ISSB 保持数据问卷对齐。"
+    },
+    {
+      "q": "CDSB 官网 cdsb.net 现在还能访问吗？上面的 PDF 还能引用吗？",
+      "a": "可以访问。并入 IFRS 基金会后，cdsb.net 作为历史技术归档站点持续开放，2022 版 CDSB Framework 及水、生物多样性应用指南 PDF 均可正常下载。但在新报告中引用时，应注明其为「IFRS S1 第 55(b) 段列明的 CDSB 应用指南参考」，而非将其误写为仍在独立更新的现行准则机构。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-foundation-2001",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "sasb-6",
+    "iirc-2",
+    "tcfd-3",
+    "cdp-21",
+    "tnfd-2021"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Foundation 官方公告：正式完成从 CDP 整合 CDSB（2022-01-31）",
+      "url": "https://www.ifrs.org/news-and-events/news/2022/01/ifrs-foundation-completes-consolidation-of-cdsb-from-cdp/",
+      "type": "official-notice"
+    },
+    {
+      "title": "IFRS S1 General Requirements 官方准则页（含第 55(b) 段参考指引体系）",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "type": "official-standard"
+    },
+    {
+      "title": "CDSB Framework 2022 最终版官方归档页",
+      "url": "https://www.cdsb.net/cdsb-framework-2022",
+      "type": "official-standard"
+    },
+    {
+      "title": "CDSB 水相关披露应用指南官方归档页",
+      "url": "https://www.cdsb.net/water",
+      "type": "official-standard"
+    },
+    {
+      "title": "CDSB 生物多样性相关披露应用指南官方归档页",
+      "url": "https://www.cdsb.net/biodiversity",
+      "type": "official-standard"
+    }
+  ]
+}

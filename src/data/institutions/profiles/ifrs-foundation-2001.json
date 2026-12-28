@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "slug": "ifrs-foundation-2001",
+  "name": "IFRS Foundation",
+  "longName": "International Financial Reporting Standards Foundation",
+  "longNameZh": "国际财务报告准则基金会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "IFRS Foundation（国际财务报告准则基金会）架构与 IASB/ISSB 双理事会解析",
+  "metaDescription": "IFRS Foundation（国际财务报告准则基金会）成立于 2001 年，是服务公共利益的非营利准则治理机构，下设 IASB（会计准则）与 ISSB（可持续披露准则）两大独立理事会，2023 年 6 月设立北京办公室并整合 CDSB、SASB 与 IIRC。",
+  "tldr": "IFRS Foundation（国际财务报告准则基金会）成立于 2001 年，是全球资本市场会计与可持续披露准则的最高治理平台，下设国际会计准则理事会（IASB）与国际可持续准则理事会（ISSB），并于 2022 年整合 CDSB 与 VRF（SASB/IIRC）、2023 年设立北京办公室。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "通过 ISSB 制定全球气候（IFRS S2）及自然相关披露（2026 年实践声明征求意见稿）准则",
+      "维护 CDSB 水与生物多样性应用指南作为 IFRS S1 官方可选参考"
+    ],
+    "s": [
+      "通过 SASB 77 行业准则与 ISSB 人力资本研究项目覆盖劳工、安全与供应链社会议题"
+    ],
+    "g": [
+      "三层独立公共利益治理架构（监督委员会 Monitoring Board、受托人 Trustees、IASB/ISSB 双理事会）",
+      "通过综合报告框架（<IR>）推动财务报表与可持续披露的数据连通性（Connectivity）",
+      "严格公开透明的准则制定应循程序（Due Process）与全球数字化分类标准（IFRS Taxonomy）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IFRS 可持续披露准则体系（IFRS Sustainability Disclosure Standards）",
+      "version": "IFRS S1/S2（2023-06 发布，2024-01 生效；IFRS S2 定向修订 2025-12 发布）",
+      "scope": "由旗下 ISSB 负责制定，建立全球统一的投资者导向可持续披露基线，整合并维护原 SASB 77 行业准则、CDSB 指南及 TCFD 监督职能，截至 2026 年底已获全球近 50 个司法辖区采纳或推进对标。",
+      "mandatory": "国际基准准则，经各司法辖区采纳后成为法定强制或交易所上市规则要求",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/"
+    },
+    {
+      "name": "IFRS 会计准则体系（IFRS Accounting Standards）",
+      "version": "持续更新（全球 140+ 司法辖区采纳；含 IFRS 18 列报与披露新准则）",
+      "scope": "由旗下 IASB 负责制定，规范全球跨国公司财务报表的确认、计量与列报，与 ISSB 准则共同确保企业年度报告中“财务信息”与“可持续信息”的边界一致与逻辑连通。",
+      "mandatory": "全球超过 140 个司法辖区上市公司法定会计准则",
+      "url": "https://www.ifrs.org/about-us/who-we-are/"
+    },
+    {
+      "name": "综合报告框架与综合思维原则（Integrated Reporting Framework）",
+      "version": "2021-01 修订版（2022-08 随 VRF 并入 IFRS 基金会，由 IASB 与 ISSB 联合维护）",
+      "scope": "为企业提供连接财务资本、制造资本、智力资本、人力资本、社会与关系资本及自然资本的报告方法，作为 IFRS 基金会推动财报与可持续报告整合的底层概念桥梁。",
+      "mandatory": "自愿性连通框架，支撑 IASB 管理层评论项目与 ISSB 连通性要求",
+      "url": "https://www.ifrs.org/issued-standards/integrated-reporting/international-integrated-reporting-council/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IFRS 基金会与中国监管及资本市场渊源深厚：中国企业会计准则长期与 IFRS 保持实质趋同，2023 年 IFRS 基金会正式启用北京办公室，直接支撑中国及亚洲可持续披露准则的本土落地与国际互认。",
+    "points": [
+      {
+        "title": "ISSB 北京办公室落地与亚太能力建设枢纽",
+        "detail": "2023 年 6 月 19 日，IFRS 基金会受托人主席与中国财政部领导共同出席 ISSB 北京办公室启用仪式。北京办公室是 ISSB 全球多地协同架构的关键节点，承担亚太新兴市场调研、中国利益相关方沟通、中文官方翻译审定及可持续发展披露能力建设工作。"
+      },
+      {
+        "title": "中国财政部“会计+可持续”双轨趋同机制",
+        "detail": "中国财政部不仅是 IFRS 基金会监督与咨询机制的重要参与方，而且在 2024 年 12 月发布《企业可持续披露准则——基本准则（试行）》时，明确以 IFRS 基金会旗下的 ISSB 准则为国际基础，延续了此前中国企业会计准则（CAS）与 IFRS 会计准则持续趋同的成功路径。"
+      },
+      {
+        "title": "香港、内地与跨境资本市场的数字分类标准衔接",
+        "detail": "IFRS 基金会同步发布 IFRS 可持续披露数字化分类标准（Digital Taxonomy），支持 XBRL 机器可读披露。香港联交所及赴欧美/新加坡上市的中国企业按 IFRS 分类标准整理 ESG 数据，可直接提升被全球资管机构与 ESG 数据终端自动抓取的准确度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业跟踪与应用 IFRS 基金会双支柱资源 4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "建立财务与 ESG 团队的联合跟踪机制",
+        "detail": "打破财务部只看 IASB、可持续发展部只看 ESG 评级的割裂状态，统一在 ifrs.org 订阅 IASB 与 ISSB 会议更新、公开征求意见稿及准则生效日历。"
+      },
+      {
+        "step": 2,
+        "name": "核对官方中文译本与数字化分类标签",
+        "detail": "优先从 IFRS 官网获取官方发布的 IFRS S1/S2 及 SASB 行业准则中文译本与 XBRL 数字化分类标签，避免因民间二手翻译偏差导致披露口径失真。"
+      },
+      {
+        "step": 3,
+        "name": "打通财务报表与可持续报告的连通性审计",
+        "detail": "对照 IFRS 基金会综合思维原则与连通性指引，核验财务报表中的资产减值、预计负债、资本支出假设是否与可持续报告中的气候转型计划保持一致。"
+      },
+      {
+        "step": 4,
+        "name": "参与公开征求意见并规划能力建设",
+        "detail": "针对 ISSB 新启动的自然披露、人力资本及 SASB 行业修订征求意见，结合企业所属行业实务提交反馈，并利用 IFRS 基金会知识中心（Knowledge Hub）培训内部编制人员。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IFRS Foundation 与旗下理事会及国际同类治理平台对比",
+    "columns": [
+      "机构",
+      "核心治理定位",
+      "核心产出体系",
+      "对中国企业的主要影响"
+    ],
+    "rows": [
+      [
+        "IFRS Foundation（国际财务报告准则基金会）",
+        "全球会计与可持续披露准则最高非营利母体机构",
+        "统筹 IASB 会计准则 + ISSB 可持续准则 + <IR> 框架",
+        "北京设办公室；中国会计准则与可持续基本准则核心国际参照"
+      ],
+      [
+        "ISSB（国际可持续准则理事会）",
+        "IFRS 基金会下设的可持续准则制定理事会",
+        "IFRS S1 / IFRS S2 / SASB 行业准则 / 自然与人力资本项目",
+        "直接决定港交所与出海企业可持续披露具体条款"
+      ],
+      [
+        "GRI（全球报告倡议组织）",
+        "独立的多利益相关方可持续影响报告组织",
+        "GRI 通用准则、行业准则与议题准则（含 GRI 102/103）",
+        "中国 A 股与央国企使用最广泛的传统 ESG 报告编写参考"
+      ],
+      [
+        "EFRAG（欧洲财务报告咨询小组）",
+        "欧盟委员会法定技术咨询机构",
+        "ESRS（欧洲可持续报告准则）及 IFRS 欧盟认可咨询",
+        "直接影响在欧大型中资企业与欧盟核心供应商 CSRD 合规"
+      ]
+    ],
+    "takeaway": "理解 IFRS Foundation 的关键在于“双理事会合一”：它把 ESG 披露从边缘化的公益报告正式拉进了与国际会计准则同等级别的资本市场基础设施体系。"
+  },
+  "faqs": [
+    {
+      "q": "IFRS Foundation 和 ISSB、IASB 之间是什么隶属关系？",
+      "a": "IFRS Foundation（国际财务报告准则基金会）是母体治理机构，旗下并行设立两大独立准则制定理事会：负责财务会计准则的 IASB（国际会计准则理事会）和负责可持续披露准则的 ISSB（国际可持续准则理事会）。两者共享基金会受托人治理与应循程序，协同确保财务报表与可持续披露的逻辑连通。"
+    },
+    {
+      "q": "IFRS 基金会为什么在 2022 年一口气合并了 CDSB、SASB 和 IIRC？",
+      "a": "此前全球 ESG 披露长期存在“字母汤（Alphabet Soup）”碎片化痛点，企业面临多套重复框架、投资者难以横向比较。IFRS 基金会设立 ISSB 后，通过合并 CDSB（2022-01）与包含 SASB 和 IIRC 的价值报告基金会 VRF（2022-08），并承接 TCFD 职能（2024），将主流投资者导向框架整合为单一全球基线。"
+    },
+    {
+      "q": "IFRS 基金会的北京办公室主要负责什么？中国企业能直接联系吗？",
+      "a": "IFRS 基金会北京办公室于 2023 年 6 月正式启用，是 ISSB 全球多中心架构的重要组成部分，主要负责亚太及新兴市场调研、与中国监管部门和企业界的技术交流、支持中文译本与能力建设工作。企业可通过 ifrs.org 官方渠道参与其主办的研讨会、公开征求意见与知识中心培训。"
+    },
+    {
+      "q": "IFRS 基金会发布的准则本身具备法律强制力吗？",
+      "a": "不具备直接法律强制力。IFRS 基金会是独立的非营利公共利益组织，其发布的 IFRS 会计准则与 IFRS S1/S2 可持续披露准则须由各国家或地区的立法机关、财政部门、证券监管机构或交易所决定采纳或等效转化后，才在对应司法辖区内产生强制执行效力。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "sasb-6",
+    "cdsb-4",
+    "iirc-2",
+    "tcfd-3",
+    "efrag-2001",
+    "gri-5"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Foundation 官方简介：Who we are（组织架构与使命）",
+      "url": "https://www.ifrs.org/about-us/who-we-are/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IFRS Foundation 官方公告：正式启用 ISSB 北京办公室（2023-06-19）",
+      "url": "https://www.ifrs.org/news-and-events/news/2023/06/ifrs-foundation-opens-issb-office-in-beijing/",
+      "type": "official-notice"
+    },
+    {
+      "title": "IFRS Foundation 官方页面：国际可持续准则理事会（ISSB）",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "type": "official-portal"
+    }
+  ]
+}

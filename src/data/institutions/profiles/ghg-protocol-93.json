@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "slug": "ghg-protocol-93",
+  "name": "GHG Protocol",
+  "longName": "Greenhouse Gas Protocol",
+  "longNameZh": "温室气体核算体系",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "GHG Protocol（温室气体核算体系）范围 1/2/3 标准与 2026 ISO 联合修订",
+  "metaDescription": "GHG Protocol（温室气体核算体系）由 WRI 与 WBCSD 于 1998 年发起、2001 年发布首版企业标准，确立全球通用的范围 1/2/3 碳核算边界，是 IFRS S2、SBTi、CDP 底层方法学，2025–2026 年正推进与 ISO 14064-1 联合修订及范围 2 市场法更新。",
+  "tldr": "GHG Protocol（温室气体核算体系，Greenhouse Gas Protocol）由世界资源研究所（WRI）与世界可持续发展工商理事会（WBCSD）联合发起，确立全球通行的范围 1、范围 2、范围 3 碳排放核算标准，是 IFRS S2、SBTi 与 CDP 的核算基石，2026 年正与 ISO 联合开发统一企业碳标准。",
+  "wikidataOrSameAs": [
+    "https://ghgprotocol.org/",
+    "https://ghgprotocol.org/corporate-standard"
+  ],
+  "esgTopics": {
+    "e": [
+      "范围 1 直接温室气体排放（固定燃烧、移动燃烧、工艺过程及逸散排放）核算",
+      "范围 2 外购电力、蒸汽、供热/制冷间接排放（基于位置法 Location-based 与基于市场法 Market-based 双重核算）",
+      "范围 3 价值链上下游 15 个类别间接排放（涵盖外购商品服务、运输、售出产品使用与投融资排放）",
+      "土地部门与碳移除（Land Sector and Removals）核算及产品生命周期碳足迹"
+    ],
+    "s": [],
+    "g": [
+      "组织边界设定（股权比例法、财务控制权法、运营控制权法）与基准年重算政策",
+      "排放清单质量管理、数据不确定性评估及面向第三方核查的审计底稿治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "企业核算与报告标准（Corporate Accounting and Reporting Standard）",
+      "version": "2001 首发，2004 修订版（现行）；正与 ISO 14064-1 联合开发统一新版企业标准（2026 年持续推进）",
+      "scope": "全球企业碳盘查的奠基标准，界定组织边界（股权/财务控制/运营控制）与运营边界（范围 1 与范围 2），涵盖《京都议定书》及后续扩展的 7 类温室气体，确立相关性、完整性、一致性、透明度与准确性五大核算原则。",
+      "mandatory": "IFRS S2、SBTi、CDP、GRI 等国际主流框架默认指定的组织碳核算底层方法学",
+      "url": "https://ghgprotocol.org/corporate-standard"
+    },
+    {
+      "name": "企业价值链（范围 3）核算与报告标准（Corporate Value Chain Scope 3 Standard）",
+      "version": "2011 发布（配套 2013 计算指南；纳入 2025–2026 企业标准套组协同更新）",
+      "scope": "将企业上下游价值链间接排放系统划分为 15 个标准类别（上游 8 类、下游 7 类，含第 1 类外购商品与服务、第 11 类售出产品使用、第 15 类投资等），提供支出法、平均数据法与供应商特定法等分级核算方法。",
+      "mandatory": "IFRS S2、SBTi 净零标准及欧盟 ESRS E1 范围 3 排放分类与核算的通用基准",
+      "url": "https://ghgprotocol.org/standards/scope-3-standard"
+    },
+    {
+      "name": "范围 2 指南及 2025–2026 市场法修订进程（Scope 2 Guidance & Update）",
+      "version": "2015 现行版；2025–2026 完成公开征求意见并评估绿电小时级匹配与过渡机制",
+      "scope": "规定范围 2 电力排放须同时报告“基于位置法（电网平均因子）”与“基于市场法（购电协议 PPA、绿证 I-REC/GEC 等合同工具）”；2025–2026 修订重点讨论绿电时空匹配严格度及新旧市场法分阶段过渡安排。",
+      "mandatory": "跨国企业绿电采购减碳声明与 SBTi/CDP/IFRS S2 范围 2 披露的核心依据",
+      "url": "https://ghgprotocol.org/ghg-protocol-corporate-suite-standards-and-guidance-update-process"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国企业出口与跨境融资几乎绕不开 GHG Protocol：它是 IFRS S2、港交所新气候规定、SBTi 与 CDP 共同的底层碳语言，且其 2025–2026 范围 2 市场法更新直接牵动中国绿证（GEC）的国际认可与使用规则。",
+    "points": [
+      {
+        "title": "与生态环境部行业碳核算指南的口径差异及衔接策略",
+        "detail": "中国全国碳市场与生态环境部行业核算指南通常以独立法人/重点排放设施的直接排放与购入电力为主，而 GHG Protocol 强调集团合并边界、范围 2 双重报告及范围 3 全价值链 15 类核算。中国大型集团须在底层能源消耗台账阶段实现“一数两算”，同时满足境内履约与境外披露。"
+      },
+      {
+        "title": "范围 2 市场法更新与中国绿证（GEC）、绿电交易的国际认账",
+        "detail": "苹果、宝马等跨国链主及 SBTi/CDP 长期依据 GHG Protocol 范围 2 质量标准核验中国供应商的绿电采购凭证（绿电直购、中国绿证 GEC 或 I-REC）。2025–2026 年 GHG Protocol 针对市场法是否引入更严格的时间与区域匹配开展公开征求意见，中国绿电买家须密切跟踪最终过渡期安排。"
+      },
+      {
+        "title": "GHG Protocol 与 ISO 14064-1 联合统一对国内核查市场的利好",
+        "detail": "中国本土第三方核查机构过去常按 ISO 14064-1 出具组织碳核查证书，而欧美投资者与港交所更认 GHG Protocol 术语。两家机构正联合推进整合统一的企业碳标准（2026 年持续更新），未来将显著降低中国企业“一份盘查做两套报告”的合规摩擦。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业依据 GHG Protocol 搭建组织碳盘查体系 4 步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定组织边界、基准年与合并方法",
+        "detail": "选定运营控制权法、财务控制权法或股权比例法（如对接 IFRS S2/港交所，优先确保与财务合并报表主体边界一致），设定代表性基准年并制定并购/剥离触发基准年重算的书面规则。"
+      },
+      {
+        "step": 2,
+        "name": "盘查范围 1 直接排放与范围 2 双重法排放",
+        "detail": "采集各厂区化石燃料消耗、工艺排放、制冷剂逸散及外购电力热力数据；范围 2 同步计算基于位置法（采用中国生态环境部最新电网排放因子）与基于市场法（核验绿电合同/绿证唯一性与注销凭证）。"
+      },
+      {
+        "step": 3,
+        "name": "开展范围 3 全 15 类热点筛选与分级核算",
+        "detail": "对上下游 15 个范围 3 类别进行重要性初筛，识别占比最高的关键类别（制造业多集中在第 1 类外购商品服务与第 11 类产品使用），先用支出法/行业均值补全底数，再逐步向核心供应商采集一手实测排放因子。"
+      },
+      {
+        "step": 4,
+        "name": "沉淀排放清单质量档案并对接多方披露与核查",
+        "detail": "固化活动数据来源、排放因子出处（如 IPCC/生态环境部/Ecoinvent）与 GWP 版本，形成可审计的碳盘查报告，一键支撑 IFRS S2、CDP、SBTi、港交所及客户碳数据填报。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GHG Protocol 与 ISO 14064、PCAF、生态环境部核算指南对比",
+    "columns": [
+      "标准 / 体系",
+      "核心定位与覆盖范围",
+      "与国际资本市场衔接度",
+      "最新演进动态"
+    ],
+    "rows": [
+      [
+        "GHG Protocol（温室气体核算体系）",
+        "企业范围 1/2/3、产品与项目全套碳核算标准",
+        "最高；IFRS S2、SBTi、CDP、GRI 默认底层方法学",
+        "2025–2026 推进与 ISO 14064-1 联合企业标准及范围 2 市场法更新"
+      ],
+      [
+        "ISO 14064-1（国际标准化组织）",
+        "组织层面温室气体量化、报告与审定核查国际标准",
+        "高；国内第三方碳核查证书最常用标准，正与 GHG Protocol 融合",
+        "正与 GHG Protocol 合作共建统一企业级碳核算标准"
+      ],
+      [
+        "PCAF（金融业碳核算伙伴关系）",
+        "专注金融机构范围 3 第 15 类投融资与承保排放核算",
+        "极高；获 GHG Protocol 官方认可为第 15 类金融业操作细则",
+        "持续扩展主权债、资本市场促成排放与保险承保方法学"
+      ],
+      [
+        "中国生态环境部行业碳核算指南",
+        "服务全国碳市场（ETS）及重点行业企业法定碳报送",
+        "国内法定强制；IFRS S2 2025 修订已明确允许辖区豁免适用",
+        "逐步扩围至钢铁、水泥、电解铝等重点工业行业"
+      ]
+    ],
+    "takeaway": "GHG Protocol 是全球 ESG 气候生态的“底层会计准则”——几乎所有碳披露与净零目标验证机构都在它的范围 1/2/3 语言之上运转，且正通过与 ISO 的联合修订进一步统一全球碳核算口径。"
+  },
+  "faqs": [
+    {
+      "q": "GHG Protocol 和 ISO 14064-1 有什么区别？企业该按哪个做碳盘查？",
+      "a": "两者底层逻辑高度相通，主要差异在于分类术语与应用场景：GHG Protocol 按范围 1/2/3（共 15 类）划分，是 IFRS S2、SBTi、CDP 和跨国采购方的默认语言；ISO 14064-1 按类别 1–6 划分，更常用于第三方碳核查出证。双方已宣布联合开发统一的企业级碳标准，现阶段建议企业以 GHG Protocol 范围 1/2/3 为主台账并保留映射到 ISO 14064-1 的对照表。"
+    },
+    {
+      "q": "GHG Protocol 范围 2 的“基于位置法”和“基于市场法”必须两个都算吗？",
+      "a": "是的。根据 2015 年《范围 2 指南》，只要企业身处存在绿电、购电协议（PPA）或绿证等市场合同工具的地区，就必须实行“双重报告（Dual Reporting）”，同时披露基于位置法（按区域电网平均排放因子计算）与基于市场法（反映企业实际采购绿电/绿证后）的范围 2 排放量。"
+    },
+    {
+      "q": "GHG Protocol 2025–2026 年范围 2 修订会影响企业买绿证抵消用电碳排吗？",
+      "a": "可能带来更严格的质量与时空匹配要求。GHG Protocol 在 2025–2026 年针对范围 2 市场法开展了大规模公开征求意见，核心议题之一是是否在未来过渡期内从现行年度绿证匹配逐步引入更严格的区域/小时级匹配，同时保留过渡安排。企业签署多年期 PPA 或采购绿证时应提前关注最终定稿的过渡期条款。"
+    },
+    {
+      "q": "企业做范围 3 排放核算时，15 个类别必须全部算完吗？",
+      "a": "不需要对不适用或极微小的类别强行凑数，但必须先对全部 15 个类别完成相关性筛选（Screening）。若某类别与企业业务无关（例如非金融机构无第 15 类投融资排放）或占比极低，可说明不适用/省略理由；对占比高的核心类别（如外购原材料、运输、售出产品使用）则必须纳入核算并持续提升一手数据比例。"
+    }
+  ],
+  "relatedSlugs": [
+    "iso-86",
+    "sbti-29",
+    "ifrs-s2-2023",
+    "cdp-21",
+    "pcaf-2015",
+    "wbcsd-95",
+    "gri-5",
+    "esrs-2026"
+  ],
+  "sources": [
+    {
+      "title": "GHG Protocol 官方标准页：企业核算与报告标准（Corporate Standard）",
+      "url": "https://ghgprotocol.org/corporate-standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "GHG Protocol 官方标准页：企业价值链（范围 3）核算标准",
+      "url": "https://ghgprotocol.org/standards/scope-3-standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "GHG Protocol 官方项目页：企业标准套组更新与 ISO 联合标准进程",
+      "url": "https://ghgprotocol.org/ghg-protocol-corporate-suite-standards-and-guidance-update-process",
+      "type": "official-notice"
+    },
+    {
+      "title": "GHG Protocol 官方博客：2025–2026 范围 2 市场法公开征求意见最新进展（2026-10）",
+      "url": "https://ghgprotocol.org/blog/scope-2-market-based-method-update-2025-2026-public-consultation-current-status",
+      "type": "official-notice"
+    }
+  ]
+}

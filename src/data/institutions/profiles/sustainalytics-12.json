@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "slug": "sustainalytics-12",
+  "name": "Sustainalytics",
+  "longName": "Morningstar Sustainalytics",
+  "longNameZh": "晨星 Sustainalytics",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "晨星 Sustainalytics ESG 风险评级全解：绝对风险分与五档等级规则",
+  "metaDescription": "Morningstar Sustainalytics（晨星 Sustainalytics）成立于 1992 年，其 ESG 风险评级以财务实质性衡量企业“未受管理的 ESG 风险”，采用越低越好的绝对风险分（可忽略/低/中/高/严重五档），覆盖全球超 16,000 家分析师评估企业（含 1,700+ 中国 A/B 股）。",
+  "tldr": "Sustainalytics（晨星 Sustainalytics，Morningstar Sustainalytics）成立于 1992 年，是全球领先的 ESG 研究与评级机构。其核心产品 ESG 风险评级采用“分数越低风险越小”的绝对风险标尺（分可忽略至严重五档），衡量企业面临的未受管理财务实质性 ESG 风险。",
+  "wikidataOrSameAs": [
+    "https://www.sustainalytics.com/",
+    "https://www.sustainalytics.com/solutions/esg-risk/esg-risk-ratings"
+  ],
+  "esgTopics": {
+    "e": [
+      "碳排放与产品碳足迹、资源利用、排放废弃物及土地利用生物多样性（Material ESG Issues）",
+      "气候转型风险、物理气候风险与自然资本数据评估"
+    ],
+    "s": [
+      "人力资本、职业健康安全、数据隐私与网络安全、产品治理及社区关系",
+      "供应链人权与劳工标准及全球规范筛查（Global Standards Screening, GSS）"
+    ],
+    "g": [
+      "公司治理（所有企业必评基础模块）与商业道德（反腐败、合规、游说）",
+      "38+ 项争议事件指标（Controversy Ratings）与欧盟 SFDR/分类法监管数据支持"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "晨星 Sustainalytics ESG 风险评级方法学（ESG Risk Ratings）",
+      "version": "持续迭代（基于 1992 年以来 ESG 研究积淀，覆盖 14,000–16,000+ 分析师深度评估公司及更广扩展库）",
+      "scope": "采用两维框架拆解企业 ESG 风险：先测算细分行业与公司特异性的总风险敞口（Total Exposure），区分“不可管理风险（Unmanageable Risk）”与“可管理风险（Manageable Risk）”，再评估企业通过政策、管理体系与绩效已化解的“已管理风险”，最终剩余的“未受管理风险（Unmanaged Risk）”汇总为绝对风险分，划为可忽略（Negligible）、低（Low）、中（Medium）、高（High）、严重（Severe）五档。",
+      "mandatory": "晨星基金 ESG 地球仪评级（Morningstar Sustainability Rating）与全球资管风控的核心底层评级",
+      "url": "https://www.sustainalytics.com/solutions/esg-risk/esg-risk-ratings"
+    },
+    {
+      "name": "全球规范筛查（GSS）与争议评级（Controversy Ratings）",
+      "version": "持续实时监测（覆盖超 19,000 家企业争议与联合国全球契约/OECD 规范对齐状态）",
+      "scope": "针对企业是否涉嫌违反联合国全球契约（UNGC）十项原则、OECD 跨国企业指南及国际人权劳工规范开展独立事件评估，输出争议严重度评级，广泛用于欧洲 SFDR 与主权基金负面排除名单。",
+      "mandatory": "欧洲机构投资者与跨国银行投前负面筛查的核心合规依据",
+      "url": "https://www.sustainalytics.com/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "晨星 Sustainalytics 已覆盖超过 1,700 家中国沪深 A/B 股及大批港股与中资美元债发行人，既是外资主权基金与欧洲公募基金配置中国资产的必查风险分，也是中资企业发行境外绿色/可持续债券常用的第二方意见（SPO）机构。",
+    "points": [
+      {
+        "title": "“绝对风险分”对中国重工业与能源企业的天然结构性特征",
+        "detail": "与 MSCI 的行业相对评级不同，Sustainalytics 保留了行业固有“不可管理风险”（例如油气、煤炭或化工行业天然具有更高的固有碳与安全敞口）。因此中国能源、原材料企业在 Sustainalytics 绝对分上通常天然高于软件或金融企业，对标时应同时关注“同子行业百分位排名（Subindustry Percentile）”而非只看绝对分数。"
+      },
+      {
+        "title": "中资境外绿债与可持续挂钩融资的第二方意见（SPO）核心机构",
+        "detail": "除 ESG 风险评级外，Morningstar Sustainalytics 还是全球排名前列的绿色债券、社会责任债券及可持续发展挂钩债券（SLB）第二方意见（Second-Party Opinion）独立评估机构，广泛服务中国大型银行、新能源企业与国企赴香港、新加坡及欧洲发债。"
+      },
+      {
+        "title": "中国上市公司利用“发行人反馈机制”压降管理风险缺口",
+        "detail": "Sustainalytics 同样不发付费问卷，但每年会向被评企业开放报告审阅与发行人反馈窗口。中国企业应重点补充英文版 EHS 管理体系（ISO 14001/45001）、反贿赂审计、吹哨人机制、供应链行为准则审核与碳减排量化目标，最大化压缩“可管理但未管理”的风险差额。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国企业应对与优化 Sustainalytics ESG 风险评级 4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "拆解企业风险构成：区分不可管理风险与管理缺口",
+        "detail": "通过官网公开页面或联系发行人关系团队获取企业 ESG 风险评级报告，拆解各实质性议题（MEI）的总敞口、不可管理风险与管理缺口（Management Gap），把精力集中在管理缺口最大的 3–4 项议题上。"
+      },
+      {
+        "step": 2,
+        "name": "补齐制度文件、执行证据与量化绩效三层披露",
+        "detail": "Sustainalytics 高度看重管理体系的完备性（政策声明 → 执行项目/认证覆盖率 → 量化绩效趋势），企业应在年报、ESG 报告及英文官网公开完整制度文本、ISO 认证证书范围及近 3 年关键指标数据。"
+      },
+      {
+        "step": 3,
+        "name": "严控 38+ 项争议事件指标与全球规范筛查（GSS）红线",
+        "detail": "针对劳工权益、环境污染、反腐败、数据泄露与产品安全建立重大事件合规响应机制，在发生监管处罚或负面舆情时及时公开整改措施与第三方核查结果，避免争议等级升级推高风险分。"
+      },
+      {
+        "step": 4,
+        "name": "把握年度发行人反馈窗口提交公开证据纠偏",
+        "detail": "在 Sustainalytics 年度更新前的发行人反馈期，逐项核对分析师对公司业务敞口和管理指标的判定，附上已公开发布的中英文报告页码与官网链接以修正遗漏。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Sustainalytics 与 MSCI、S&P Global、CDP 核心评级逻辑对比",
+    "columns": [
+      "机构",
+      "评分方向与标尺",
+      "是否支持跨行业绝对比较",
+      "核心特色与延伸服务"
+    ],
+    "rows": [
+      [
+        "Morningstar Sustainalytics",
+        "风险分越低越好（可忽略/低/中/高/严重五档）",
+        "支持（绝对风险分可跨行业直比，同时提供同业百分位）",
+        "精准拆解“不可管理 vs 管理缺口”；兼具绿债 SPO 业务"
+      ],
+      [
+        "MSCI ESG 评级",
+        "字母越高越好（AAA 至 CCC 七级）",
+        "不支持（严格 GICS 同行业相对排名）",
+        "全球被动 ESG ETF 挂钩规模最大"
+      ],
+      [
+        "S&P Global（CSA / ESG Score）",
+        "分数越高越好（0–100 分）",
+        "不支持（同行业相对得分）",
+        "深度年度主动问卷（CSA），评选《可持续发展年鉴》"
+      ],
+      [
+        "CDP（全球环境信息研究中心）",
+        "字母越高越好（A 至 D-，F 为未回应）",
+        "按气候/水/森林等环境议题分别打分",
+        "同时驱动机构投资者与跨国供应链采购考核"
+      ]
+    ],
+    "takeaway": "Sustainalytics 最独特之处在于“反向风险绝对分”——分数越低代表未受管理的财务 ESG 风险越小，既方便投资组合跨行业加总风控，也让企业一眼看清哪些风险缺口可以通过完善管理降下来。"
+  },
+  "faqs": [
+    {
+      "q": "Sustainalytics 的 ESG 风险评分是分数越高越好，还是越低越好？",
+      "a": "是分数越低越好。Sustainalytics 衡量的是企业“尚未被有效管理的财务实质性 ESG 风险（Unmanaged Risk）”，因此分数越低代表风险越可控、表现越优秀；所有得分按绝对风险值划分为可忽略（Negligible）、低（Low）、中（Medium）、高（High）和严重（Severe）五个等级。"
+    },
+    {
+      "q": "为什么同一家企业，在 MSCI 拿到 AA，在 Sustainalytics 却被评为“中风险”甚至“高风险”？",
+      "a": "根源在于两者标尺逻辑不同。MSCI 是同行业相对评级，只要公司在所属行业内管理领先即可拿 AA；而 Sustainalytics 是绝对风险评级，会保留行业固有的“不可管理风险”（例如矿业、化工、油气或部分硬件制造行业天生敞口高）。因此解读 Sustainalytics 时须同时看“绝对风险档位”和“同子行业百分位”。"
+    },
+    {
+      "q": "Sustainalytics 评级需要企业填问卷吗？公开报告里没写的内容能提交吗？",
+      "a": "不需要填报问卷。Sustainalytics 主要基于企业公开年报、可持续发展报告、官网政策及外部新闻与监管数据开展评估，但在年度更新前会向发行人提供反馈核验机会；为保证客观透明，绝大部分管理指标仍要求有公开发布的文件或数据作为支撑。"
+    },
+    {
+      "q": "晨星（Morningstar）和 Sustainalytics 是什么关系？",
+      "a": "Sustainalytics 成立于 1992 年，2020 年被全球知名基金评级与投资研究机构晨星（Morningstar）全资收购，现以 Morningstar Sustainalytics 品牌运营。其 ESG 风险评级直接驱动全球数十万只公募基金的晨星可持续发展评级（地球仪评级）。"
+    }
+  ],
+  "relatedSlugs": [
+    "msci-9",
+    "s-p-24",
+    "cdp-21",
+    "iss-13",
+    "ftserussell-11",
+    "reprisk-23",
+    "ungc-1",
+    "issb-2021"
+  ],
+  "sources": [
+    {
+      "title": "Morningstar Sustainalytics 官方产品页：ESG 风险评级方法学与覆盖（ESG Risk Ratings）",
+      "url": "https://www.sustainalytics.com/solutions/esg-risk/esg-risk-ratings",
+      "type": "official-standard"
+    },
+    {
+      "title": "Morningstar Sustainalytics 官方网站（产品矩阵与全球覆盖概览）",
+      "url": "https://www.sustainalytics.com/",
+      "type": "official-portal"
+    }
+  ]
+}

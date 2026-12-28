@@ -6,14 +6,16 @@ import {
   getDistinctSubtitle,
   getInstitutionBySlug,
   getInstitutionCategory,
+  getInstitutionProfile,
   getInstitutionStatusInfo,
   getInstitutionsByCategory,
   getRelationKindLabel,
+  getSourceTypeLabel,
   institutions,
   resolveRelationNodeSlug,
   type Institution,
 } from '../../lib/institutions';
-import { BASE_PATH, u } from '../../lib/site';
+import { BASE_PATH, absUrl, u } from '../../lib/site';
 
 export function getStaticPaths() {
   return institutions.map((institution) => ({
@@ -27,6 +29,7 @@ interface Props {
 }
 
 const { institution } = Astro.props;
+const profile = getInstitutionProfile(institution.slug);
 const category = getInstitutionCategory(institution.categoryId) || {
   id: institution.categoryId,
   slug: 'other',
@@ -41,7 +44,12 @@ const category = getInstitutionCategory(institution.categoryId) || {
 };
 const status = getInstitutionStatusInfo(institution);
 const cnToolUrl = formatInstitutionCnLink(institution.cnLink);
-const distinctSub = getDistinctSubtitle(institution);
+const resolvedLongNameZh = (profile?.longNameZh || institution.longNameZh || '').trim();
+const distinctSub = getDistinctSubtitle({
+  ...institution,
+  longName: profile?.longName || institution.longName,
+  longNameZh: resolvedLongNameZh,
+});
 const group = findRelationGroupForInstitution(institution);
 
 let targetSlug: string | null = null;
@@ -75,7 +83,27 @@ const nextInst =
     : null;
 
 const relatedItems: Array<{ inst: Institution; year: string; note: string }> = [];
-if (group && group.nodes) {
+let relatedHeading = group ? '同体系关联机构' : '同分类代表机构';
+if (profile?.relatedSlugs?.length) {
+  relatedHeading = '核心关联机构';
+  for (const rSlug of profile.relatedSlugs) {
+    if (!rSlug || rSlug === institution.slug) continue;
+    const rInst = getInstitutionBySlug(rSlug);
+    if (!rInst || relatedItems.some((x) => x.inst.slug === rInst.slug)) continue;
+    const rProf = getInstitutionProfile(rSlug);
+    relatedItems.push({
+      inst: rInst,
+      year: rInst.established || '',
+      note:
+        rProf?.longNameZh ||
+        rInst.longNameZh ||
+        rInst.longName ||
+        rInst.aboutZh ||
+        '',
+    });
+  }
+}
+if (relatedItems.length === 0 && group && group.nodes) {
   for (const node of group.nodes) {
     const nSlug = resolveRelationNodeSlug(node);
     if (!nSlug || nSlug === institution.slug) continue;
@@ -99,15 +127,100 @@ if (relatedItems.length === 0) {
   }
 }
 
-const pageTitle = `${institution.name} · 机构档案 | ohESG 123`;
+const pageTitle = profile?.seoTitle
+  ? `${profile.seoTitle} | ohESG 123`
+  : `${institution.name} · 机构档案 | ohESG 123`;
 const pageDesc =
+  profile?.metaDescription ||
   institution.aboutZh ||
   `${institution.name} 国际 ESG 机构档案：生态角色、成立年份、存续状态与官方入口。`;
 
+const canonicalPath = `/institutions/${institution.slug}/`;
+const pageUrl = absUrl(canonicalPath);
+const orgSameAs = Array.from(
+  new Set(
+    [...(profile?.wikidataOrSameAs || []), institution.website].filter(
+      (v): v is string => Boolean(v && /^https:\/\//i.test(v))
+    )
+  )
+);
+const altNames = Array.from(
+  new Set(
+    [profile?.longName || institution.longName, resolvedLongNameZh].filter(
+      (v): v is string => Boolean(v && v.trim() && v.trim() !== institution.name)
+    )
+  )
+);
+
+const jsonLdGraph: Record<string, unknown>[] = [
+  {
+    '@type': 'Organization',
+    '@id': `${pageUrl}#organization`,
+    name: institution.name,
+    ...(altNames.length ? { alternateName: altNames } : {}),
+    url: institution.website || pageUrl,
+    ...(orgSameAs.length ? { sameAs: orgSameAs } : {}),
+    ...(institution.established ? { foundingDate: institution.established } : {}),
+    description: profile?.tldr || pageDesc,
+  },
+  {
+    '@type': 'WebPage',
+    '@id': pageUrl,
+    url: pageUrl,
+    name: pageTitle,
+    description: pageDesc,
+    inLanguage: 'zh-CN',
+    ...(profile?.lastVerified ? { dateModified: profile.lastVerified } : {}),
+    about: { '@id': `${pageUrl}#organization` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'ohESG 123 首页',
+        item: absUrl('/'),
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: '国际机构百科',
+        item: absUrl('/institutions/'),
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: institution.name,
+        item: pageUrl,
+      },
+    ],
+  },
+];
+
+if (profile?.faqs?.length) {
+  jsonLdGraph.push({
+    '@type': 'FAQPage',
+    mainEntity: profile.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.a,
+      },
+    })),
+  });
+}
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': jsonLdGraph,
+};
+
 const facts: Array<{ label: string; value?: string; href?: string; extLabel?: string }> = [
   { label: '机构简称', value: institution.name },
-  { label: '英文全称', value: institution.longName || '' },
-  { label: '中文全称', value: institution.longNameZh || '' },
+  { label: '英文全称', value: profile?.longName || institution.longName || '' },
+  { label: '中文全称', value: resolvedLongNameZh },
   { label: '生态角色', value: `${category.name}${category.nameEn ? `（${category.nameEn}）` : ''}` },
   { label: '存续状态', value: status.label },
   { label: '创立年份', value: institution.established || '' },
@@ -135,6 +248,7 @@ const facts: Array<{ label: string; value?: string; href?: string; extLabel?: st
   },
   { label: '评级模型 / 方法学', value: institution.ratingModelMethodology || '' },
   { label: '数据供给类型', value: institution.dataProvisionType || '' },
+  { label: '资料核验日期', value: profile?.lastVerified || '' },
 ].filter((row) => Boolean(row.value));
 
 if (institution.website) {
@@ -151,14 +265,22 @@ if (cnToolUrl) {
     extLabel: 'ohESG 实操专题 ↗',
   });
 }
+
+const hasE = Boolean(institution.e || profile?.esgTopics?.e?.length);
+const hasS = Boolean(institution.s || profile?.esgTopics?.s?.length);
+const hasG = Boolean(institution.g || profile?.esgTopics?.g?.length);
 ---
 
 <BaseLayout
   title={pageTitle}
   description={pageDesc}
-  canonicalPath={`/institutions/${institution.slug}/`}
+  canonicalPath={canonicalPath}
   activeNav="detail"
 >
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </Fragment>
+
   <main id="main-content" class="container detail-page">
     <div class="breadcrumb-bar">
       <nav class="breadcrumb" aria-label="当前位置">
@@ -232,11 +354,12 @@ if (cnToolUrl) {
         </span>
         <span class={`status-badge ${status.cls}`}>{status.label}</span>
         {institution.established && <span class="tag-pill">创立于 {institution.established}</span>}
+        {profile?.lastVerified && <span class="tag-pill tag-pill--verified">核验于 {profile.lastVerified}</span>}
       </div>
       <h1>{institution.name}</h1>
       {distinctSub && <p class="detail-long-name">{distinctSub}</p>}
       <p class="detail-summary">
-        {institution.aboutZh || '该机构已收录于 ohESG 123 国际 ESG 机构百科。'}
+        {profile?.tldr || institution.aboutZh || '该机构已收录于 ohESG 123 国际 ESG 机构百科。'}
       </p>
       <div class="detail-actions">
         {institution.website && (
@@ -258,28 +381,135 @@ if (cnToolUrl) {
       <div class="detail-main">
         <section class="card" aria-labelledby="sec-overview">
           <h2 class="card-title" id="sec-overview">
-            <span>机构定位与 ESG 覆盖维度</span>
+            <span>ESG 覆盖维度与核心议题</span>
             {category.nameEn && <span class="card-subtitle">{category.nameEn}</span>}
           </h2>
-          {institution.aboutZh && <p>{institution.aboutZh}</p>}
           <div class="esg-matrix" role="list" aria-label="E、S、G 覆盖矩阵">
-            <div class={`esg-cell${institution.e ? ' is-active' : ''}`} role="listitem">
+            <div class={`esg-cell${hasE ? ' is-active' : ''}`} role="listitem">
               <div class="esg-cell-code">E · Environment</div>
               <div class="esg-cell-label">环境与气候</div>
-              <div class="esg-cell-state">{institution.e ? '核心覆盖' : '非主要聚焦'}</div>
+              <div class="esg-cell-state">{hasE ? '核心覆盖' : '非主要聚焦'}</div>
+              {profile?.esgTopics?.e?.length ? (
+                <ul class="esg-topic-list">
+                  {profile.esgTopics.e.map((topic) => <li>{topic}</li>)}
+                </ul>
+              ) : null}
             </div>
-            <div class={`esg-cell${institution.s ? ' is-active' : ''}`} role="listitem">
+            <div class={`esg-cell${hasS ? ' is-active' : ''}`} role="listitem">
               <div class="esg-cell-code">S · Social</div>
               <div class="esg-cell-label">社会与劳工</div>
-              <div class="esg-cell-state">{institution.s ? '核心覆盖' : '非主要聚焦'}</div>
+              <div class="esg-cell-state">{hasS ? '核心覆盖' : '非主要聚焦'}</div>
+              {profile?.esgTopics?.s?.length ? (
+                <ul class="esg-topic-list">
+                  {profile.esgTopics.s.map((topic) => <li>{topic}</li>)}
+                </ul>
+              ) : null}
             </div>
-            <div class={`esg-cell${institution.g ? ' is-active' : ''}`} role="listitem">
+            <div class={`esg-cell${hasG ? ' is-active' : ''}`} role="listitem">
               <div class="esg-cell-code">G · Governance</div>
               <div class="esg-cell-label">公司治理</div>
-              <div class="esg-cell-state">{institution.g ? '核心覆盖' : '非主要聚焦'}</div>
+              <div class="esg-cell-state">{hasG ? '核心覆盖' : '非主要聚焦'}</div>
+              {profile?.esgTopics?.g?.length ? (
+                <ul class="esg-topic-list">
+                  {profile.esgTopics.g.map((topic) => <li>{topic}</li>)}
+                </ul>
+              ) : null}
             </div>
           </div>
         </section>
+
+        {profile?.coreStandards?.length ? (
+          <section class="card" id="standards" aria-labelledby="sec-standards">
+            <h2 class="card-title" id="sec-standards">
+              <span>核心标准、方法学与主要产出</span>
+              <span class="card-subtitle">{profile.coreStandards.length} 项</span>
+            </h2>
+            <div class="geo-standard-list">
+              {profile.coreStandards.map((std) => (
+                <article class="geo-standard-item">
+                  <div class="geo-standard-head">
+                    <h3 class="geo-standard-name">{std.name}</h3>
+                    <a class="geo-inline-link" href={std.url} target="_blank" rel="noopener noreferrer">
+                      官方原文 ↗
+                    </a>
+                  </div>
+                  <div class="geo-standard-meta">
+                    <span class="geo-pill geo-pill--ver">版本：{std.version}</span>
+                    <span class="geo-pill">性质：{std.mandatory}</span>
+                  </div>
+                  <p class="geo-standard-scope">{std.scope}</p>
+                </article>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {profile?.chinaRelevance ? (
+          <section class="card" id="china-relevance" aria-labelledby="sec-china">
+            <h2 class="card-title" id="sec-china">
+              <span>中国企业与出海合规衔接</span>
+              <span class="card-subtitle">实务解读</span>
+            </h2>
+            <p class="geo-lead">{profile.chinaRelevance.summary}</p>
+            <div class="geo-points-grid">
+              {profile.chinaRelevance.points.map((pt) => (
+                <div class="geo-point-card">
+                  <h3>{pt.title}</h3>
+                  <p>{pt.detail}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
+        {profile?.workflow ? (
+          <section class="card" id="workflow" aria-labelledby="sec-workflow">
+            <h2 class="card-title" id="sec-workflow">
+              <span>{profile.workflow.title}</span>
+              <span class="card-subtitle">{profile.workflow.steps.length} 步路径</span>
+            </h2>
+            <ol class="geo-steps">
+              {profile.workflow.steps.map((st) => (
+                <li class="geo-step-item">
+                  <span class="geo-step-num" aria-hidden="true">{st.step}</span>
+                  <div class="geo-step-body">
+                    <h3>{st.name}</h3>
+                    <p>{st.detail}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ) : null}
+
+        {profile?.comparison ? (
+          <section class="card" id="comparison" aria-labelledby="sec-comparison">
+            <h2 class="card-title" id="sec-comparison">
+              <span>{profile.comparison.title}</span>
+              <span class="card-subtitle">横向对比</span>
+            </h2>
+            <div class="geo-table-wrap">
+              <table class="geo-table">
+                <thead>
+                  <tr>
+                    {profile.comparison.columns.map((col) => <th scope="col">{col}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {profile.comparison.rows.map((row, idx) => (
+                    <tr class={idx === 0 ? 'is-highlight' : ''}>
+                      {row.map((cell, cIdx) => (cIdx === 0 ? <th>{cell}</th> : <td>{cell}</td>))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div class="geo-takeaway">
+              <strong>选型与定位要点：</strong>
+              <span>{profile.comparison.takeaway}</span>
+            </div>
+          </section>
+        ) : null}
 
         {group && (
           <section class="card" id="consolidation" aria-labelledby="sec-consolidation">
@@ -446,9 +676,26 @@ if (cnToolUrl) {
           </section>
         )}
 
+        {profile?.faqs?.length ? (
+          <section class="card" id="faqs" aria-labelledby="sec-faqs">
+            <h2 class="card-title" id="sec-faqs">
+              <span>常见问题解答（FAQ）</span>
+              <span class="card-subtitle">{profile.faqs.length} 组</span>
+            </h2>
+            <div class="geo-faq-list">
+              {profile.faqs.map((faq) => (
+                <details class="geo-faq-item" open>
+                  <summary>{faq.q}</summary>
+                  <p>{faq.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         <section class="card" id="related" aria-labelledby="sec-related">
           <h2 class="card-title" id="sec-related">
-            <span>{group ? '同体系关联机构' : '同分类代表机构'}</span>
+            <span>{relatedHeading}</span>
             <span class="card-subtitle">{relatedItems.length} 家</span>
           </h2>
           <div class="related-grid">
@@ -470,21 +717,33 @@ if (cnToolUrl) {
           </div>
         </section>
 
-        {(institution.website || cnToolUrl) && (
+        {(profile?.sources?.length || institution.website || cnToolUrl) && (
           <section class="card" id="sources" aria-labelledby="sec-sources">
             <h2 class="card-title" id="sec-sources">
-              <span>权威来源与中文参考</span>
-              <span class="card-subtitle">一手入口</span>
+              <span>权威来源与一手参考</span>
+              <span class="card-subtitle">{profile?.sources?.length ? `${profile.sources.length} 条一手信源` : '一手入口'}</span>
             </h2>
             <div class="related-grid">
-              {institution.website && (
-                <a class="related-card" href={institution.website} target="_blank" rel="noopener noreferrer">
-                  <div class="related-card-top">
-                    <span class="related-card-name">官方网站</span>
-                    <span class="related-card-year">外部权威源 ↗</span>
-                  </div>
-                  <div class="related-card-note">{institution.website.replace(/^https?:\/\//, '')}</div>
-                </a>
+              {profile?.sources?.length ? (
+                profile.sources.map((srcItem) => (
+                  <a class="related-card" href={srcItem.url} target="_blank" rel="noopener noreferrer">
+                    <div class="related-card-top">
+                      <span class="related-card-name">{srcItem.title}</span>
+                      <span class="related-card-year">{getSourceTypeLabel(srcItem.type)} ↗</span>
+                    </div>
+                    <div class="related-card-note">{srcItem.url.replace(/^https?:\/\//, '')}</div>
+                  </a>
+                ))
+              ) : (
+                institution.website && (
+                  <a class="related-card" href={institution.website} target="_blank" rel="noopener noreferrer">
+                    <div class="related-card-top">
+                      <span class="related-card-name">官方网站</span>
+                      <span class="related-card-year">外部权威源 ↗</span>
+                    </div>
+                    <div class="related-card-note">{institution.website.replace(/^https?:\/\//, '')}</div>
+                  </a>
+                )
               )}
               {cnToolUrl && (
                 <a class="related-card" href={cnToolUrl} target="_blank" rel="noopener noreferrer">

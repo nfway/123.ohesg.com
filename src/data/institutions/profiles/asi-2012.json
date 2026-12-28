@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "slug": "asi-2012",
+  "name": "ASI",
+  "longName": "Aluminium Stewardship Initiative",
+  "longNameZh": "铝业管理倡议",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ASI（铝业管理倡议）是什么？铝业可持续认证 PS/CoC 标准与申请指南",
+  "metaDescription": "ASI（Aluminium Stewardship Initiative，铝业管理倡议）成立于 2012 年，是全球铝业全产业链可持续认证体系，包含绩效标准 PS V3.1（11 项原则 62 项准则）与监管链标准 CoC V2.1，已被苹果、宝马、奔驰及伦敦金属交易所（LME）采信。",
+  "tldr": "ASI（铝业管理倡议，Aluminium Stewardship Initiative）成立于 2012 年，是全球铝业全产业链自愿性可持续认证体系，以绩效标准（PS V3.1，62 项准则）与监管链标准（CoC V2.1）覆盖矿山至再生铝，已获 LME 认可并被苹果、宝马、奔驰等采信。",
+  "wikidataOrSameAs": [
+    "https://aluminium-stewardship.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "电解铝矿山到铸铝（Mine-to-Metal）温室气体排放强度红线（Criterion 5.2，<11.0 t CO₂e/t Al）",
+      "1.5°C 温控对齐的实体级减排路径与五年中期目标（Criterion 5.3）",
+      "铝土矿开采生态修复、生物多样性与赤泥（Bauxite Residue）安全处置",
+      "废铝回收、再生铝掺配与水资源管理"
+    ],
+    "s": [
+      "供应链人权尽职调查与冲突影响/高风险区域负责任采购（Criterion 9.8，对齐 OECD 指南）",
+      "原住民及当地社区自由、事先和知情同意（FPIC）与社区权益保障",
+      "职业健康安全（OHS）、反强迫劳动与体面工作条件"
+    ],
+    "g": [
+      "商业诚信、反腐败与合规管理体系",
+      "负责任采购政策与供应链风险筛选机制",
+      "可持续绩效年度公开披露与独立第三方审核治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ASI 绩效标准（Performance Standard, PS）",
+      "version": "V3.1（2023-04 修订；V3 于 2023-06 强制施行；配套实施指南 Guidance V3.3 于 2024-12 生效）",
+      "scope": "按治理（原则 1–4）、环境（原则 5–8）、社会（原则 9–11）共设 11 项原则 62 项准则，覆盖铝土矿开采、氧化铝精炼、电解铝冶炼、铸造轧制挤压加工、废铝回收及下游工业使用全链条。其中 Criterion 5.2 要求 2020 年后新建电解铝厂 Mine-to-Metal 排放强度低于 11.0 t CO₂e/t Al（存量电解铝厂须低于 11.0，或近 3 个报告期降幅 ≥10% 并制定计划在 2025 年底前低于 13.0、2030 年底前低于 11.0）；Criterion 5.3 要求采用 ASI 实体温室气体路径方法（2024-02 发布）制定 1.5°C 减排路径并公开五年中期目标。",
+      "mandatory": "ASI 认证的基础核心标准；生产加工类与工业用户类会员须在入会后 2 年内完成 PS 认证",
+      "url": "https://aluminium-stewardship.org/asi-standards/asi-performance-standard"
+    },
+    {
+      "name": "ASI 监管链标准（Chain of Custody Standard, CoC）",
+      "version": "V2.1（2023-04 修订；ASI 已于 2025 年启动 2025–2027 周期 PS 与 CoC 双标准修订，2026 年完成首轮公开征求意见，第二轮预计 2027 年初启动）",
+      "scope": "规范 ASI 铝土矿、ASI 氧化铝、ASI 认证铝（ASI Aluminium）及合资格废铝（Eligible Scrap）在供应链各节点之间的物料流转与质量平衡（Mass Balance）台账核算，支持认证企业向下游出具可追溯的「ASI 认证铝」产品声明。",
+      "mandatory": "自愿性补充标准，但必须以通过 ASI 绩效标准（PS）认证为前置条件",
+      "url": "https://aluminium-stewardship.org/asi-standards/asi-chain-of-custody-standard"
+    },
+    {
+      "name": "ASI 实体温室气体路径方法与计算工具（Entity GHG Pathways Method）",
+      "version": "V1.0（2024-02 发布；2024-07 起纳入 Guidance V3.2 审核要求；另配套 Criterion 5.3/5.4 结构性障碍豁免弹性规则）",
+      "scope": "为铝产业链各环节认证实体提供统一的 1.5°C 对齐排放强度下降斜率测算工具，用于支撑 Criterion 5.3 的中期目标设定、年度复审与公开披露。",
+      "mandatory": "PS V3.1 Criterion 5.3 的 ASI 官方认可方法学",
+      "url": "https://aluminium-stewardship.org/asi-standards/asi-entity-ghg-pathways-method-and-calculation-tool"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球最大的电解铝与铝材加工生产国，中国铝企参与 ASI 认证的核心驱动力来自消费电子、汽车轻量化与食品饮料包装客户采购准入、伦敦金属交易所（LME）交割品牌合规，以及出口欧盟碳边境调节机制（CBAM）的碳数据协同。",
+    "points": [
+      {
+        "title": "消费电子、汽车与包装头部客户的供应链门槛",
+        "detail": "苹果（Apple）、宝马（BMW）、奔驰（Mercedes-Benz）、波尔（Ball）、雀巢（Nespresso）等下游品牌普遍将 ASI PS 认证（并逐步延伸至 CoC 双认证）纳入铝材供应商审核或低碳铝采购准入条件。截至 2026 年，ASI 全球会员已突破 400 家，云铝股份、中铝西南铝、中信戴卡、山东创新集团、青海百河铝业、广亚铝业、中亿丰金益等大批中国电解铝与铝加工企业已取得 PS V3/V3.1 与 CoC V2 双认证。"
+      },
+      {
+        "title": "与欧盟 CBAM（碳边境调节机制）的协同与差异",
+        "detail": "铝及其制品是欧盟 CBAM 覆盖的六大行业之一。ASI PS V3.1 要求企业按 Criterion 5.1/5.2/5.3 建立电解铝及加工环节的范围一、范围二碳排放核算与减排路径，可为 CBAM 隐含排放核算夯实原始能耗与绿电台账基础；但 ASI 认证属于自愿性行业标准，不能直接替代欧盟 CBAM 法定核查报告与清缴义务，核算边界（CBAM 聚焦 CN 编码产品隐含排放与前驱体，ASI 覆盖实体级 Mine-to-Metal 强度与 ESG 全维度）仍需分别对齐。"
+      },
+      {
+        "title": "伦敦金属交易所（LME）Track A 负责任采购互认",
+        "detail": "伦敦金属交易所（LME）已于 2026 年 9 月正式确认给予 ASI 绩效标准 V3 全面认可（Full Recognition），确认其标准本身及审核监督体系均满足 LME 负责任采购 Track A 要求（对应 Criterion 9.8 与 OECD 尽责指南），对拥有 LME 交割品牌或海外贸易需求的中国铝锭企业具备直接合规价值。"
+      },
+      {
+        "title": "中国本土审核与高频整改难点",
+        "detail": "ASI 全球 25 家认可审核机构中已有多家覆盖中国区业务，包括方圆标志认证集团（CQM）、中标合信（CSCA）、中电联（北京）认证中心、必维认证（Bureau Veritas）、SGS-CSTC 等。中国电解铝及加工企业在 PS V3.1 审核中的高频难点集中在：火电/自备电厂比例偏高导致的 Criterion 5.2 碳强度压力、1.5°C 路径公开披露（Criterion 5.3，可评估配套的结构性障碍豁免弹性规则）、高风险区域供应商尽职调查证据链及废铝溯源台账。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国铝企申请 ASI 认证 4 步实操路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "申请成为 ASI 会员并划定认证边界",
+        "detail": "按企业业务类型申请加入「生产与加工类（Production and Transformation）」或「工业用户类（Industrial Users）」会员，在 ASI 官方平台 elementAl 注册并明确拟纳入认证的厂区、产线与业务活动范围（生产加工类会员须在入会 2 年内完成 PS 认证）。"
+      },
+      {
+        "step": 2,
+        "name": "对照 PS V3.1 / CoC V2.1 开展差距评估与自评",
+        "detail": "下载官方中文/英文标准及 Guidance V3.3，重点梳理 Criterion 5.1–5.3 碳排放与 1.5°C 路径、Criterion 9.8 负责任采购尽责流程、EHS 与劳工档案；若同步申请 CoC，须搭建质量平衡（Mass Balance）出入库核算台账，并在 elementAl 完成在线自评。"
+      },
+      {
+        "step": 3,
+        "name": "委托 ASI 认可第三方审核机构现场审核",
+        "detail": "从 ASI 官网认可审核机构名录（如 CQM、CSCA、Bureau Veritas 等）选定独立第三方审核团队实施文件审查与现场审核（企业内部审核员不可替代认证审核），审核报告提交 ASI 秘书处进行独立监督复核（Oversight）。"
+      },
+      {
+        "step": 4,
+        "name": "获证公示与 3 年周期监督维护",
+        "detail": "审核通过后获颁 ASI 认证证书并在官网公开披露认证摘要（含认证范围与非敏感审核结论）。证书有效期通常为 3 年，期间须在约 18 个月节点接受监督审核，并每年按要求更新温室气体与减排目标进展披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ASI 与同类金属供应链标准及法规对比",
+    "columns": [
+      "机构 / 标准",
+      "覆盖范围",
+      "性质",
+      "核心标准与监管链",
+      "碳排与尽责亮点"
+    ],
+    "rows": [
+      [
+        "ASI（铝业管理倡议）",
+        "铝土矿、氧化铝、电解铝、铝加工及再生铝全链路",
+        "自愿性多方认证（ISEAL 合规）",
+        "PS V3.1（62 项准则）+ CoC V2.1（质量平衡）",
+        "电解铝 <11.0 t CO₂e/t Al 红线 + 1.5°C 路径；获 LME Track A 认可"
+      ],
+      [
+        "Copper Mark（铜标志）",
+        "铜矿开采、冶炼精炼及下游铜材（已扩展至钼/镍/锌）",
+        "自愿性行业鉴证框架",
+        "风险准备度评估（RRA 3.0，33 项准则）+ CoC 标准",
+        "聚焦矿业冶炼 ESG 风险与 OECD 联合尽责标准，获 LME 认可"
+      ],
+      [
+        "FSC（森林管理委员会）",
+        "木材、纸浆与林产品供应链",
+        "自愿性多方认证（ISEAL 合规）",
+        "FM（森林经营）+ CoC（产销监管链）",
+        "监管链质量平衡/百分比追溯机制与 ASI CoC 设计思路高度同源"
+      ],
+      [
+        "EU CSDDD / CBAM",
+        "欧盟市场准入与进口铝/钢/水泥等六大高碳品",
+        "欧盟强制性法律法规",
+        "法定人权环境尽责义务 + 隐含碳排申报与证书清缴",
+        "ASI 认证可作为尽责与碳台账支撑证据，但不能直接豁免欧盟法定申报"
+      ]
+    ],
+    "takeaway": "对于出口或进入跨国品牌供应链的中国铝企，ASI 是行业专属 ESG 信用与 LME/大客户采购通行证，但面对欧盟市场仍须与 EU CBAM 碳核算及 CSDDD 尽责要求并行对接。"
+  },
+  "faqs": [
+    {
+      "q": "ASI 绩效标准（PS）和监管链标准（CoC）有什么区别？企业必须两个同时认证吗？",
+      "a": "不必强制同时认证，但两者存在单向依赖关系。ASI 绩效标准（PS V3.1）审核的是工厂与企业层面的环境、社会和治理管理实践（11 项原则 62 项准则），属于强制基础项；监管链标准（CoC V2.1）审核的是「ASI 认证铝」物料在供应链中的质量平衡流转台账，属于自愿补充项，但必须以先获得或同步获得 PS 认证为前提。若下游客户仅要求供应商通过 ESG 准入审核，单做 PS 即可；若客户要求交付带「ASI 认证铝」声明的产品，则须同时通过 PS + CoC 双认证。"
+    },
+    {
+      "q": "通过 ASI 认证能否直接满足欧盟 CBAM 铝产品申报要求？",
+      "a": "不能直接替代，但能显著降低 CBAM 核算准备成本。ASI 属于自愿性行业认证，而欧盟 CBAM 是欧盟强制法规，要求按具体 CN 税则号申报产品单位隐含排放（含直接排放及前驱体排放）并由欧盟认可核查机构验证。不过，ASI PS V3.1 Criterion 5.1–5.3 已要求企业建立边界清晰的能耗、范围一/二排放与绿电/再生铝数据体系，这部分底层监测台账可直接复用于 CBAM 核算底稿。"
+    },
+    {
+      "q": "火电比例较高的中国电解铝厂，无法立刻达到 11.0 t CO₂e/t Al 红线还能申请 ASI 吗？",
+      "a": "可以，ASI PS V3.1 为存量电解铝厂设置了过渡路径与弹性机制。根据 Criterion 5.2，2020 年及以前投产的存量电解铝厂若当前 Mine-to-Metal 排放强度高于 11.0 t CO₂e/t Al，只要制定切实可行的减排计划并在 2030 年底前降至 11.0 以下（且满足阶段性降幅要求），仍可满足准则；此外，ASI 针对受限于区域电网结构等客观障碍的企业，已就 Criterion 5.3 与 5.4 发布专门的豁免与弹性审查规则（Exemption Rules）。"
+    },
+    {
+      "q": "中国企业申请 ASI 认证应找哪些审核机构？认证有效期多久？",
+      "a": "企业必须委托 ASI 官网名录（共 25 家）中的独立认可第三方审核机构（Accredited Auditing Firms）执行现场审核，不可用企业内审替代。目前覆盖中国业务的认可机构包括方圆标志认证集团（CQM）、中标合信（CSCA）、中电联（北京）认证中心、必维（Bureau Veritas）、SGS-CSTC 等。ASI 证书常规有效期为 3 年，须在约 18 个月处完成监督审核；此外 ASI 正在推进 2025–2027 周期 PS 与 CoC 双标准修订，2027 年初将开启第二轮公开征求意见。"
+    }
+  ],
+  "relatedSlugs": [
+    "copper-mark-2019",
+    "fsc-1993",
+    "rba-2004",
+    "tfs-2011",
+    "ghg-protocol-93",
+    "csddd-2024",
+    "iso-86",
+    "bureau-veritas-68"
+  ],
+  "sources": [
+    {
+      "title": "ASI Performance Standard（绩效标准 V3.1 与实施指南 V3.3 官方页）",
+      "url": "https://aluminium-stewardship.org/asi-standards/asi-performance-standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "ASI Chain of Custody Standard（监管链标准 V2.1 与 2025 修订说明）",
+      "url": "https://aluminium-stewardship.org/asi-standards/asi-chain-of-custody-standard",
+      "type": "official-standard"
+    },
+    {
+      "title": "ASI Entity GHG Pathways Method and Calculation Tool（实体温室气体路径方法）",
+      "url": "https://aluminium-stewardship.org/asi-standards/asi-entity-ghg-pathways-method-and-calculation-tool",
+      "type": "official-standard"
+    },
+    {
+      "title": "ASI Accredited Auditing Firms（官方认可第三方审核机构名录）",
+      "url": "https://aluminium-stewardship.org/asi-certification/accredited-auditing-firms",
+      "type": "official-directory"
+    }
+  ]
+}

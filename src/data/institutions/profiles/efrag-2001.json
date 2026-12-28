@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "slug": "efrag-2001",
+  "name": "EFRAG",
+  "longName": "European Financial Reporting Advisory Group",
+  "longNameZh": "欧洲财务报告咨询小组",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "EFRAG（欧洲财务报告咨询小组）是什么？ESRS 准则起草与 2026 简化进展",
+  "metaDescription": "EFRAG（欧洲财务报告咨询小组）成立于 2001 年，是欧盟委员会在财务报告（IFRS 认可）与可持续报告（ESRS 起草）领域的法定技术咨询机构；2025 年 12 月提交简化版 ESRS 技术建议，并于 2026 年配合欧盟委员会落地新版 ESRS 与自愿标准及 XBRL 数字工具。",
+  "tldr": "EFRAG（欧洲财务报告咨询小组，European Financial Reporting Advisory Group）成立于 2001 年，是服务欧盟委员会的法定技术咨询机构，设财务报告与可持续报告两大支柱，负责起草欧洲可持续报告准则（ESRS）、自愿性可持续标准及 iXBRL 数字分类标准。",
+  "wikidataOrSameAs": [
+    "https://www.efrag.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "起草并修订 ESRS 环境五大议题准则（气候 E1、污染 E2、水与海洋 E3、生物多样性 E4、循环经济 E5）"
+    ],
+    "s": [
+      "起草并修订 ESRS 社会四大议题准则（自有员工 S1、价值链工人 S2、受影响社区 S3、消费者 S4）"
+    ],
+    "g": [
+      "起草 ESRS 通用准则（ESRS 1/2）及商业行为准则（G1），主导欧盟双重重要性方法学落地",
+      "运营 EFRAG 官方 Q&A 实施解答平台、ESRS–ISSB/GRI 互操作性映射及 Inline XBRL 数字化模板",
+      "履行欧盟 IFRS 会计准则认可（Endorsement）技术评估，推动财务与可持续报告协同"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "简化版欧洲可持续报告准则（Revised ESRS）技术建议与实施支持",
+      "version": "2025-12 提交技术建议；欧盟委员会 2026-07-03 通过、2026-09-21 刊登公报（EU 2026/1563）",
+      "scope": "受欧盟委员会 Omnibus I 授权，EFRAG 对 2023 年首套 ESRS 开展全面减负修订，大幅削减强制数据点（草案削减约 61%）、移除自愿性披露项、明确全部议题受实质性原则约束，并简化双重重要性评估的实操表述。",
+      "mandatory": "EFRAG 起草技术建议，经欧盟委员会以授权条例（Delegated Regulation）通过后成为法定强制准则",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag"
+    },
+    {
+      "name": "欧盟自愿性可持续报告标准（Voluntary Sustainability Reporting Standard）与数字工具",
+      "version": "EU 2026/1560（2026-09-21 刊登公报；EFRAG 于 2026-09 发布更新指南、2026-11 发布新版数字模板与 Excel 转 XBRL 工具）",
+      "scope": "为未落入 CSRD 强制门槛的企业（尤其是员工少于 1,000 人的中小企业及供应链伙伴）提供精简标准化报告模板，构成 Omnibus I “价值链信息索取上限”的法定技术基准。",
+      "mandatory": "自愿使用，同时作为大企业向中小企业索取 ESG 信息的法定上限标尺",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-publishes-delegated-act-on-revised-esrs-and-voluntary-sustainability-reporting"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "EFRAG 是中国企业理解和应对欧盟 ESG 法规最权威的“一手技术源头”——无论是新版简化 ESRS 的口径解释、面向中小供应商的自愿标准数字模板，还是 ESRS 与 ISSB/GRI 的互操作对照表，均由 EFRAG 免费公开发布。",
+    "points": [
+      {
+        "title": "EFRAG 官方自愿标准与 Excel 转 XBRL 工具直接服务中国出海供应商",
+        "detail": "面对欧盟大客户的数据问询，员工少于 1,000 人的中国出口企业可直接下载 EFRAG 于 2026 年 9–11 月更新的自愿性可持续报告标准指南、数字化模板与免费 Excel-to-XBRL 转换器，按欧盟官方“价值链上限”一次填报即可通用回复多家欧洲买家。"
+      },
+      {
+        "title": "通过 EFRAG Q&A 平台与互操作指引降低中资欧企审计摩擦",
+        "detail": "对于在欧触发 CSRD 强制披露的中国大型集团，EFRAG 官网持续更新的 ESRS Q&A 实施解答、双重重要性实操指引以及与 ISSB 联合发布的互操作性指南，是与欧洲四大会计师事务所协调有限鉴证口径的最权威技术依据。"
+      },
+      {
+        "title": "EFRAG 与中国及国际准则制定机构的对话联动",
+        "detail": "EFRAG 长期与 IFRS 基金会（IASB/ISSB）及 GRI 保持高频技术对接。中国财政部在制定国家统一可持续披露准则并引入双重重要性概念时，亦将 EFRAG 主导的 ESRS 双重重要性方法学与 ISSB 财务基线并列作为重要国际参考。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业高效利用 EFRAG 官方技术资源 4 步实操路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "区分自身适用强制 Revised ESRS 还是自愿标准",
+        "detail": "先对照 2026 Omnibus I 新门槛确认欧盟实体是否触发 CSRD 强制披露；达标企业下载修订版 ESRS（EU 2026/1563），未达标供应链企业直接选用 EFRAG 自愿标准（EU 2026/1560）。"
+      },
+      {
+        "step": 2,
+        "name": "查阅 EFRAG 实施指南与 Q&A 平台化解口径争议",
+        "detail": "在开展双重重要性评估、价值链边界界定或范围 3 排放归集时，优先检索 EFRAG 官方实施指南与 Q&A 解答库，并将官方解释编号写入企业内部编制手册以备鉴证核查。"
+      },
+      {
+        "step": 3,
+        "name": "套用 EFRAG–ISSB / GRI 互操作映射表复用集团数据",
+        "detail": "结合 EFRAG 发布的跨标准互操作映射文件，将集团已有 IFRS S1/S2 与 GRI 数据点直接对应至简化版 ESRS 条款，仅针对欧盟特有差异项做增量采集。"
+      },
+      {
+        "step": 4,
+        "name": "采用 EFRAG 数字模板与 Excel-to-XBRL 工具输出合规模板",
+        "detail": "利用 EFRAG 于 2026 年 11 月更新的数字化模板与 Inline XBRL 转换工具完成机器可读标签校验，提前演练 2027 财年欧洲管理层报告的数字化报送流程。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "EFRAG 与 ISSB、GRI、欧盟委员会（EC）在欧盟 ESG 治理中的分工对比",
+    "columns": [
+      "机构",
+      "法律与治理角色",
+      "核心产出",
+      "与企业合规的直接关系"
+    ],
+    "rows": [
+      [
+        "EFRAG（欧洲财务报告咨询小组）",
+        "欧盟委员会法定技术咨询机构（双支柱：财务+可持续）",
+        "起草简化版 ESRS、自愿标准、Q&A 指南与 XBRL 数字工具",
+        "提供欧盟 ESG 披露全部一手技术细则与免费数字模板"
+      ],
+      [
+        "欧盟委员会（European Commission）",
+        "欧盟行政与授权立法机关",
+        "签发 CSRD/CSDDD 提案及正式通过 ESRS 授权条例（如 EU 2026/1563）",
+        "赋予 EFRAG 技术草案正式法律强制效力"
+      ],
+      [
+        "ISSB（国际可持续准则理事会）",
+        "IFRS 基金会下设全球资本市场可持续准则理事会",
+        "IFRS S1 / IFRS S2 与 SASB 行业准则",
+        "与 EFRAG 联合发布气候互操作指南，服务全球单一财务基线"
+      ],
+      [
+        "GRI（全球报告倡议组织）",
+        "全球独立多利益相关方影响报告标准组织",
+        "GRI 通用准则、行业准则及 GRI 102/103 气候能源准则",
+        "与 EFRAG 在影响实质性侧深度协作，降低双轨编报成本"
+      ]
+    ],
+    "takeaway": "理解欧盟 ESG 立法要分清“谁立法、谁写细则”：欧盟委员会通过 CSRD 立法并正式签发授权条例，而真正把准则条款、Q&A 解答和 XBRL 工具写出来并落地的技术大脑正是 EFRAG。"
+  },
+  "faqs": [
+    {
+      "q": "EFRAG 是欧盟政府部门吗？它发布的标准直接有法律效力吗？",
+      "a": "EFRAG 不是欧盟行政机关，而是成立于 2001 年、依据比利时法律设立的非营利多利益相关方技术咨询机构，获欧盟法律授权担任欧盟委员会的财务与可持续报告技术顾问。EFRAG 起草的 ESRS 草案本身不直接具法律效力，须经欧盟委员会以“授权条例（Delegated Regulation）”正式通过并在欧盟官方公报刊登后，才成为具备强制效力的欧盟法规。"
+    },
+    {
+      "q": "EFRAG 在 2025–2026 年对 ESRS 做了哪些核心简化？",
+      "a": "响应欧盟 Omnibus I 减负授权，EFRAG 于 2025 年 12 月向欧盟委员会提交修订版 ESRS 技术建议，将强制数据点大幅精简（草案削减约 61%）、删除全部自愿性披露项，并明确包括气候在内的所有议题准则均完全受双重重要性评估约束。欧盟委员会已于 2026 年 7 月通过并于 9 月正式刊登修订版 ESRS（EU 2026/1563）。"
+    },
+    {
+      "q": "除了 ESRS，EFRAG 的自愿性标准和数字工具有什么实用价值？",
+      "a": "针对不落入 CSRD 强制范围的中小企业（员工少于 1,000 人），EFRAG 配合欧盟委员会制定了自愿性可持续报告标准（EU 2026/1560），并于 2026 年 9 月和 11 月陆续发布更新指南、数字化模板及免费的 Excel 转 Inline XBRL 工具，帮助中小企业以最低成本标准化回复大客户与银行的 ESG 问询。"
+    },
+    {
+      "q": "EFRAG 除了管可持续报告（ESRS），还管财务会计准则吗？",
+      "a": "是的。EFRAG 采用“财务报告”与“可持续报告”双支柱架构：在财务报告侧，EFRAG 长期负责评估国际会计准则理事会（IASB）发布的 IFRS 会计准则是否符合欧盟公共利益，并向欧盟委员会出具欧盟认可（Endorsement）技术建议，从而在欧盟层面统筹财务与可持续报告的连通性。"
+    }
+  ],
+  "relatedSlugs": [
+    "esrs-2026",
+    "csrd-2022",
+    "csddd-2024",
+    "issb-2021",
+    "ifrs-foundation-2001",
+    "gri-5"
+  ],
+  "sources": [
+    {
+      "title": "EFRAG 官方公告：欧盟委员会通过修订版 ESRS 与自愿性标准并发布更新指南（2026-09-22）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag",
+      "type": "official-notice"
+    },
+    {
+      "title": "EFRAG 官方公告：欧盟委员会发布修订版 ESRS 授权法案（2026-07-03）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-publishes-delegated-act-on-revised-esrs-and-voluntary-sustainability-reporting",
+      "type": "official-notice"
+    },
+    {
+      "title": "欧盟委员会官方主页：CSRD 与 ESRS 法规框架",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en",
+      "type": "official-portal"
+    }
+  ]
+}

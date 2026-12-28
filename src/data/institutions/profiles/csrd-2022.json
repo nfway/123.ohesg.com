@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "csrd-2022",
+  "name": "CSRD",
+  "longName": "Corporate Sustainability Reporting Directive",
+  "longNameZh": "企业可持续报告指令",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CSRD（企业可持续报告指令）2026 Omnibus 修订后最新门槛与生效时间",
+  "metaDescription": "欧盟 CSRD（企业可持续报告指令）原为 2022/2464 号指令，经 2026 年 3 月生效的 Omnibus I（2026/470 号指令）大幅修订后，适用门槛提高至“员工超 1,000 人且净营业额超 4.5 亿欧元”，上市中小企业获豁免，配套新版简化 ESRS 自 2027 财年适用。",
+  "tldr": "CSRD（企业可持续报告指令）是欧盟强制性 ESG 披露核心立法（原 2022/2464 号指令）。经 2026 年 3 月生效的 Omnibus I（EU 2026/470）修订后，强制门槛上调为员工超 1,000 人且净营收超 4.5 亿欧元，配套简化版 ESRS 与法定有限鉴证。",
+  "wikidataOrSameAs": [
+    "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+  ],
+  "esgTopics": {
+    "e": [
+      "强制按双重重要性披露气候变化、污染、水与海洋资源、生物多样性及循环经济议题（ESRS E1–E5）",
+      "范围 1/2/3 温室气体排放与气候转型计划在管理层报告中的法定披露"
+    ],
+    "s": [
+      "自有员工、价值链工人、受影响社区及消费者/终端用户权益披露（ESRS S1–S4）"
+    ],
+    "g": [
+      "商业行为、反腐败、游说与支付实践治理披露（ESRS G1）",
+      "管理层报告内嵌发布、iXBRL 机器可读数字标记及法定第三方有限鉴证（Limited Assurance）",
+      "价值链信息索取上限（Value Chain Cap）：保护 1,000 人以下合作伙伴免受过度数据索取"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CSRD 经 Omnibus I 修订后的现行欧盟指令（Directive (EU) 2026/470）",
+      "version": "2026-02-26 刊登欧盟官方公报，2026-03-18 生效；成员国须于 2027-03-19 前完成国内法转化",
+      "scope": "重塑原 CSRD 适用范围：欧盟企业须同时满足“员工 >1,000 人”且“年净营业额 >4.5 亿欧元”方纳入强制披露，全面取消上市中小企业强制轨道；非欧盟集团门槛为欧盟净营业额 >4.5 亿欧元且在欧子公司或分支机构营业额 >2 亿欧元。同时确立价值链信息索取上限并移除合理鉴证过渡义务。",
+      "mandatory": "欧盟法定强制指令；经成员国转化后对达标大型企业及在欧大型非欧盟集团具备法律约束力",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+    },
+    {
+      "name": "Stop-the-Clock 延期指令（Directive (EU) 2025/794）与简化版 ESRS 配套授权条例",
+      "version": "2025-04 延期两年；新版简化 ESRS（EU 2026/1563）与自愿标准（EU 2026/1560）于 2026-09-21 刊登公报",
+      "scope": "Stop-the-Clock 指令将原第二、三批企业首次报告时间推迟两年，使修订后新纳入的大企业统一自 2027 财年起（2028 年发报告）直接适用简化版 ESRS；已于 2024 财年首报的原第一批企业可在 2026 财年提前适用简化版 ESRS。",
+      "mandatory": "CSRD 法定配套实施时间表与报告准则，欧盟委员会有限鉴证准则采纳期限延至 2027-07-01",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "2026 年欧盟 Omnibus I 修订虽然大幅抬高了 CSRD 直接适用门槛、使大量中小型在欧中资子公司退出直接强制范围，但对在欧营收超 4.5 亿欧元的中国大型跨国集团及进入欧盟大客户供应链的中国供应商仍具直接约束与数据传导影响。",
+    "points": [
+      {
+        "title": "在欧大型中资跨国集团的非欧盟母公司门槛核算",
+        "detail": "经 Omnibus I（EU 2026/470）修订后，中国母公司若在欧盟境内净营业额超过 4.5 亿欧元、且在欧盟设有一家净营业额超过 2 亿欧元的子公司或分支机构，将触发 CSRD 非欧盟集团强制报告义务；若欧洲子公司自身即超过 1,000 人且净营收超 4.5 亿欧元，则需自 2027 财年起按简化版 ESRS 申报。"
+      },
+      {
+        "title": "“价值链信息上限”对中国中小出海供应商的直接减负",
+        "detail": "此前中国出海零部件、纺织与化工供应商普遍担心被欧盟大客户以 CSRD 名义索要上千项 ESG 问卷数据。Omnibus I 明确建立法定“价值链信息上限（Value Chain Cap）”，规定大企业向员工少于 1,000 人的合作伙伴索取数据时不得超出欧盟自愿性标准（EU 2026/1560）范围，大幅降低了中国中小供应商的合规负担。"
+      },
+      {
+        "title": "与 IFRS S1/S2 及中国财政部准则的互操作减重",
+        "detail": "欧盟简化版 ESRS（2026）与 ISSB 准则保持气候等核心数据互操作性，且不再要求未来强制升级至“合理鉴证”（仅保留有限鉴证）。同时在港股/A 股上市且有欧洲大额业务的中国企业，可先按 ISSB/财政部准则建底座，再针对欧盟子公司补齐双重重要性与影响侧差异项。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中资企业应对 2026 修订版 CSRD 合规 4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "按 2026 Omnibus I 新门槛重新界定在欧实体适用性",
+        "detail": "摒弃 2026 年 3 月前的旧版“250 人/5,000 万欧元”标准，逐一核算欧盟各子公司人数与净营业额（>1,000 人且 >4.5 亿欧元）以及集团整体欧盟净营收（>4.5 亿欧元且单家欧企 >2 亿欧元），并跟踪所在成员国 2027 年 3 月前的国内法转化细则。"
+      },
+      {
+        "step": 2,
+        "name": "确定直接申报或自愿标准（EU 2026/1560）应对策略",
+        "detail": "达标大型在欧实体直接对标 2026 简化版 ESRS（EU 2026/1563）；未达门槛但作为欧盟大客户核心供应商的中国企业，改用欧盟自愿标准（EU 2026/1560）响应客户问询，合理援引价值链上限拒绝过度索数。"
+      },
+      {
+        "step": 3,
+        "name": "执行双重重要性评估并整合既有 ISSB/GRI 数据",
+        "detail": "简化版 ESRS 明确所有议题（含气候）均受实质性约束；企业应规范记录影响实质性与财务实质性判断底稿，并复用集团已有 GHG Protocol 碳盘查与 ISSB/GRI 指标以减少重复采集。"
+      },
+      {
+        "step": 4,
+        "name": "对接法定有限鉴证与 iXBRL 数字化报送",
+        "detail": "提前与欧洲法定审计师确认有限鉴证（Limited Assurance）底稿要求，并采用 EFRAG 发布的数字化模板与 Inline XBRL 转换工具，将可持续声明嵌入欧洲实体年度管理层报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CSRD（2026 修订版）与 CSDDD、ISSB、中国财政部准则对比",
+    "columns": [
+      "法规 / 准则",
+      "法律性质与最新适用门槛",
+      "核心义务内容",
+      "鉴证与生效节点"
+    ],
+    "rows": [
+      [
+        "CSRD（欧盟企业可持续报告指令）",
+        "欧盟强制立法；Omnibus I 后门槛 >1,000 人且 >4.5 亿欧元",
+        "强制按简化版 ESRS 在管理层报告中开展双重重要性 ESG 披露",
+        "强制有限鉴证；新版 ESRS 适用于 2027 财年（2028 首报）"
+      ],
+      [
+        "CSDDD（欧盟企业可持续尽职调查指令）",
+        "欧盟强制立法；Omnibus I 后门槛 ≥5,000 人且 >15 亿欧元",
+        "强制开展供应链人权与环境尽职调查、预防与补救",
+        "成员国 2028-07 转化，企业 2029-07 起合规，最高罚全球营收 3%"
+      ],
+      [
+        "ISSB（IFRS S1 / S2）",
+        "国际资本市场基准准则，由各司法辖区决定是否强制",
+        "单一财务实质性可持续与气候披露（含范围 1/2/3）",
+        "2024-01 生效，2025-12 发布 S2 修订；鉴证由各辖区自定"
+      ],
+      [
+        "中国财政部《企业可持续披露准则》",
+        "中国国家统一准则（2024-12 发布试行基本准则）",
+        "财务实质性 + 可持续影响信息，兼顾中国特色",
+        "鼓励第三方鉴证；2027 出台气候准则，2030 基本建成体系"
+      ]
+    ],
+    "takeaway": "2026 年 Omnibus I 把 CSRD 从“大水漫灌”精准收口为聚焦超大型跨国企业的硬披露法，但对真正达标的中国出海龙头而言，2027 财年倒计时与法定有限鉴证已成定局。"
+  },
+  "faqs": [
+    {
+      "q": "2026 年欧盟 Omnibus I 修订后，CSRD 的强制适用门槛变成了多少？",
+      "a": "根据 2026 年 3 月 18 日生效的 Omnibus I 指令（EU 2026/470），欧盟本土企业仅在同时满足“员工超过 1,000 人”且“年净营业额超过 4.5 亿欧元”两项条件时才须强制执行 CSRD，原“250 人/5,000 万欧元”旧门槛及上市中小企业强制轨道已被彻底取消。非欧盟集团门槛则调整为在欧年净营业额超 4.5 亿欧元且有一家欧盟子公司或分支机构营业额超 2 亿欧元。"
+    },
+    {
+      "q": "CSRD 和 ESRS 是什么关系？两者经常一起出现怎么区分？",
+      "a": "CSRD 是欧盟层面的“上位法律指令”，负责规定谁必须披露、什么时候披露、在哪份报告里披露以及是否需要第三方鉴证；而 ESRS（欧洲可持续报告准则）是配套的“具体技术标准”，负责规定具体要披露哪些 ESG 指标和计算口径。2026 年 9 月欧盟已正式刊登经简化修订的新版 ESRS（EU 2026/1563）。"
+    },
+    {
+      "q": "中国企业没有达到 CSRD 新门槛，欧洲客户还会拿 CSRD 来要数据吗？",
+      "a": "仍可能收到数据请求，但法律保护明显增强。Omnibus I 明确设立了“价值链信息上限（Value Chain Cap）”，规定受 CSRD 约束的欧盟大企业向员工少于 1,000 人的供应链伙伴索取数据时，不得超出欧盟自愿性可持续报告标准（EU 2026/1560）所界定的简化范围，中小供应商有权据此拒绝超出上限的繁琐问卷。"
+    },
+    {
+      "q": "CSRD 最终会强制要求“合理鉴证（Reasonable Assurance）”吗？",
+      "a": "不会了。2026 年生效的 Omnibus I 指令已正式删除欧盟委员会未来必须出台合理鉴证标准的法定要求，保留强制“有限鉴证（Limited Assurance）”定位，并将欧盟采纳有限鉴证统一标准的期限推迟至 2027 年 7 月 1 日，显著降低了大型企业的持续审计成本。"
+    }
+  ],
+  "relatedSlugs": [
+    "esrs-2026",
+    "efrag-2001",
+    "csddd-2024",
+    "issb-2021",
+    "gri-5",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "eu-gbs-2024"
+  ],
+  "sources": [
+    {
+      "title": "欧盟委员会官方主页：企业可持续报告指令（CSRD）法规框架",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en",
+      "type": "official-portal"
+    },
+    {
+      "title": "EFRAG 官方公告：欧盟委员会正式通过修订版 ESRS 与自愿性标准（2026-09-22）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag",
+      "type": "official-notice"
+    },
+    {
+      "title": "EFRAG 官方公告：欧盟委员会发布修订版 ESRS 授权法案（2026-07-03）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-publishes-delegated-act-on-revised-esrs-and-voluntary-sustainability-reporting",
+      "type": "official-notice"
+    }
+  ]
+}

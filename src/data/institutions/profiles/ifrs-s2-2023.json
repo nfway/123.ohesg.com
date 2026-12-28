@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "slug": "ifrs-s2-2023",
+  "name": "IFRS S2",
+  "longName": "Climate-related Disclosures",
+  "longNameZh": "气候相关披露",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "IFRS S2（气候相关披露）是什么？范围 3 排放与 2025 修订全解析",
+  "metaDescription": "IFRS S2 由 ISSB 于 2023 年 6 月发布、2024 年 1 月生效，全面承接 TCFD 建议，强制要求披露范围 1/2/3 排放、气候情景分析与行业指标；2025 年 12 月发布定向修订（2027 年生效），放宽投融资排放与辖区核算豁免。",
+  "tldr": "IFRS S2（《国际财务报告可持续披露准则第 2 号——气候相关披露》）由 ISSB 于 2023 年 6 月发布、2024 年 1 月生效，全面整合 TCFD 建议与 68 个行业气候指标，要求披露范围 1/2/3 温室气体排放、气候转型计划与情景韧性，并已于 2025 年 12 月发布碳披露定向修订。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/"
+  ],
+  "esgTopics": {
+    "e": [
+      "范围 1、范围 2（基于位置法）及范围 3（15 个类别）温室气体绝对总排放量核算",
+      "气候物理风险（急性/慢性）与转型风险（政策、技术、市场、声誉）资产敞口评估",
+      "气候情景分析与战略韧性测试、气候转型计划及减排目标进展",
+      "内部碳定价机制（影子价格/内部碳费）与碳信用（Carbon Credits）使用透明度"
+    ],
+    "s": [
+      "气候转型措施对员工技能重构、社区及供应链的连带财务影响（在战略与转型计划中体现）"
+    ],
+    "g": [
+      "董事会与管理层气候风险监督机制及气候指标与高管薪酬挂钩比例披露",
+      "气候相关资本配置、研发支出与资产减值假设同财务报表的一致性治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IFRS S2 气候相关披露正文准则",
+      "version": "2023-06 发布，2024-01-01 生效",
+      "scope": "围绕治理、战略、风险管理、指标与目标四支柱，规定企业披露气候物理与转型风险机遇、转型计划、气候情景分析、跨行业 7 类核心气候指标（含范围 1/2/3 排放、脆弱资产比例、资本部署、内部碳价、高管薪酬挂钩）及减排目标与碳信用核销说明。",
+      "mandatory": "与 IFRS S1 配套适用；首年提供范围 3 排放披露过渡豁免，第二年起须覆盖范围 3",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/"
+    },
+    {
+      "name": "IFRS S2 温室气体排放披露定向修订（Amendments to IFRS S2）",
+      "version": "2025-12-11 发布，2027-01-01 起生效（允许提前采用）",
+      "scope": "针对首轮实施痛点推出四项务实修订：① 允许企业将范围 3 第 15 类限定于 IFRS S2 定义的“投融资排放（Financed Emissions）”，免于强制纳入衍生品/承销促成排放；② 允许金融业采用 GICS 之外的行业分类拆分投融资排放；③ 明确集团部分主体受辖区法规要求时亦可适用 GHG Protocol 豁免；④ 新增允许采用辖区规定 GWP 值的豁免。",
+      "mandatory": "2027-01-01 及以后开始的年度报告期间强制适用，鼓励提前采纳",
+      "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/s2-targeted-amendments-at-a-glance.pdf"
+    },
+    {
+      "name": "IFRS S2 配套行业气候实施指南（Industry-based Guidance）",
+      "version": "2023-06 发布；2025-12 同步修订 3 项金融业 SASB 投融资排放指标",
+      "scope": "基于 SASB 行业准则提炼覆盖 68 个具体行业的气候相关定量指标（如商业银行投融资排放、钢铁/铝业碳强度、电网零碳发电占比、油气储量敏感性），企业须参照并考虑本行业指标的适用性。",
+      "mandatory": "IFRS S2 明确要求企业“参考并考虑”的配套行业指南",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IFRS S2 是中国企业当前感知最直接的国际 ESG 硬准则：港交所新气候规定全面对标 IFRS S2，中国财政部气候准则亦以其为核心蓝本，且 2025 年修订直接回应了中国企业采用本土碳核算方法与 GWP 参数的实务诉求。",
+    "points": [
+      {
+        "title": "港交所（HKEX）新气候披露规则的直接对标与生效节奏",
+        "detail": "香港联交所《环境、社会及管治报告守则》新气候规定已全面对齐 IFRS S2：所有发行人自 2025 年 1 月 1 日起强制披露范围 1 与范围 2 排放；恒生综合大型股指数成分股发行人自 2026 年 1 月 1 日起强制全面遵守新气候规定（含范围 3、气候情景分析与财务影响）。"
+      },
+      {
+        "title": "2025 年 12 月定向修订对中资跨国集团与金融机构的直接利好",
+        "detail": "此前中国企业在境内须按生态环境部行业碳核算指南填报，境外上市又要按 GHG Protocol 与最新 IPCC AR6 GWP 值重算，成本极高。2025 年 12 月 IFRS S2 修订明确集团部分子公司受辖区法规约束时可沿用辖区核算方法与 GWP 值，且金融机构可采用本土行业分类披露投融资排放，大幅减轻双轨核算负担。"
+      },
+      {
+        "title": "与欧盟 CBAM、中国碳市场及财政部气候准则的协同底座",
+        "detail": "中国财政部规划于 2027 年前正式出台《企业可持续披露具体准则——气候》，整体框架与 IFRS S2 高度衔接。出口欧盟的钢铁、铝、水泥、化肥及电池等中国企业提前按 IFRS S2 梳理范围 1/2/3 与转型计划，可同步支撑 CBAM 数据披露与海外大客户减碳尽调。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业落地 IFRS S2 气候披露 4 步实操路线",
+    "steps": [
+      {
+        "step": 1,
+        "name": "完成范围 1/2 核算并摸底范围 3 关键类别",
+        "detail": "按财务合并边界建立范围 1 与范围 2（基于位置法）碳盘查台账，并针对外购商品与服务、上下游运输、售出产品使用或投融资排放（第 15 类）等高占比范围 3 类别开展筛选与数据治理。"
+      },
+      {
+        "step": 2,
+        "name": "识别物理与转型气候风险并开展情景分析",
+        "detail": "结合工厂选址与供应链地理分布评估极端天气等物理风险，结合碳价与能源政策评估转型风险；按企业资源相称原则选取 2–3 个气候情景（如 IEA NZE / NGFS / IPCC SSP）评估业务模式韧性。"
+      },
+      {
+        "step": 3,
+        "name": "测算气候财务影响并核对行业指标",
+        "detail": "梳理受气候风险影响的资产账面价值、营收占比及脱碳资本开支，对照 IFRS S2 配套 68 个行业气候指南逐项判定指标实质性，并明确内部碳定价与高管薪酬挂钩情况。"
+      },
+      {
+        "step": 4,
+        "name": "明确转型计划、碳信用拆分与修订条款适用",
+        "detail": "将总减排目标与净减排目标分开披露，单独说明计划使用的碳信用类型与认证体系；如提前采用 2025 年 12 月定向修订中的投融资排放或辖区豁免条款，须在附注中清晰列明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IFRS S2 与 TCFD、ESRS E1、港交所新气候规定对比",
+    "columns": [
+      "准则 / 规则",
+      "范围 3 排放要求",
+      "气候情景分析与转型计划",
+      "行业指标与最新修订"
+    ],
+    "rows": [
+      [
+        "IFRS S2（气候相关披露）",
+        "强制要求（首年豁免）；2025 修订允许第 15 类限投融资排放",
+        "强制开展相称情景分析；有转型计划须披露关键假设",
+        "配套 68 个行业气候指南；2025-12 发布四项碳披露定向修订"
+      ],
+      [
+        "TCFD（历史建议框架）",
+        "仅在“适当情况”下建议披露，非硬性强制",
+        "建议含 2°C 或更低情景分析，无统一操作细则",
+        "2024 年已移交 ISSB，不再独立更新"
+      ],
+      [
+        "ESRS E1（欧盟气候准则）",
+        "双重重要性下要求披露全部重大范围 3 类别",
+        "强制披露与 1.5°C 兼容的气候转型计划及财务锁定排放",
+        "与欧盟 CSRD 绑定，受 Omnibus I 简化修订影响"
+      ],
+      [
+        "港交所新气候规定（2025 起）",
+        "大型股 2026 财年起强制，其他主板发行人“不遵守就解释”",
+        "与 IFRS S2 高度一致，提供分阶段比例性豁免",
+        "全面对标 IFRS S2，兼顾港股中小发行人过渡节奏"
+      ]
+    ],
+    "takeaway": "IFRS S2 在 TCFD 骨架上把范围 3、行业气候指标和财务量化变成了可审计的硬标准，而 2025 年 12 月的定向修订则解决了金融业与跨国集团最棘手的执行卡点。"
+  },
+  "faqs": [
+    {
+      "q": "IFRS S2 是否强制要求所有企业在第一年就披露范围 3 排放？",
+      "a": "不是。IFRS S2 明确提供为期一年的过渡期豁免：企业在首次适用 IFRS S2 的第一年可以豁免披露范围 3 温室气体排放，但必须披露范围 1 和范围 2 排放；从第二个报告年度起，企业须按 GHG Protocol 15 个类别评估并披露具有实质性的范围 3 排放。"
+    },
+    {
+      "q": "2025 年 12 月发布的 IFRS S2 定向修订主要改了什么？什么时候生效？",
+      "a": "ISSB 于 2025 年 12 月 11 日发布四项定向修订，自 2027 年 1 月 1 日起生效并允许提前采用：允许将范围 3 第 15 类限定为投融资排放（不含衍生品与承销促成排放）、允许金融业使用 GICS 之外的行业分类、明确集团部分主体适用辖区碳核算方法时可免用 GHG Protocol，以及新增辖区 GWP 值豁免。"
+    },
+    {
+      "q": "IFRS S2 要求必须使用 GHG Protocol 核算碳排放吗？中国企业用生态环境部指南行不行？",
+      "a": "原则上 IFRS S2 要求采用《温室气体核算体系（GHG Protocol）企业标准》，但如果企业整体或部分主体受所在司法辖区监管机构或交易所强制要求使用其他核算方法（例如中国生态环境部行业核算指南），可适用辖区豁免。2025 年 12 月修订进一步明确，即便仅集团内部分子公司受当地法规要求，也可对该部分直接适用豁免。"
+    },
+    {
+      "q": "企业购买的碳信用（如 CCER、VCS）能否直接抵减 IFRS S2 中的碳排放总量？",
+      "a": "不可以。IFRS S2 严格要求企业按“总排放量（Gross Emissions）”披露范围 1、2、3 排放，不得用碳信用净额抵减后再列报；若企业设定了净零目标并计划使用碳信用，必须单独披露总减排目标与净减排目标的区别、碳信用依赖程度、第三方核证体系及属于减排类还是移除类。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "tcfd-3",
+    "ghg-protocol-93",
+    "sbti-29",
+    "hkex-104",
+    "esrs-2026",
+    "pcaf-2015",
+    "cdp-21"
+  ],
+  "sources": [
+    {
+      "title": "IFRS S2 官方准则导航页（Climate-related Disclosures）",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IFRS Foundation 官方概览 PDF：IFRS S2 温室气体排放定向修订（2025-12）",
+      "url": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/s2-targeted-amendments-at-a-glance.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "IFRS Foundation 官方页面：国际可持续准则理事会（ISSB）",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "type": "official-portal"
+    }
+  ]
+}

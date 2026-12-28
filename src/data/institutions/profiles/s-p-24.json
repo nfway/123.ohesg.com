@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "slug": "s-p-24",
+  "name": "S&P",
+  "longName": "Standard & Poor's Global Ratings",
+  "longNameZh": "标普全球",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "S&P（标普全球）CSA 企业可持续发展评估与 ESG 评分（0–100）全解",
+  "metaDescription": "S&P（标普全球）旗下 Sustainable1 运营全球最具深度的年度企业可持续发展评估（CSA，原 RobecoSAM/DJSI 问卷体系），基于双重重要性输出 0–100 分 S&P Global ESG Score 与 CSA Score，并每年评选各行业前 15% 入选《可持续发展年鉴》。",
+  "tldr": "S&P（标普全球，S&P Global）旗下 Sustainable1 运营年度企业可持续发展评估（CSA，源自道琼斯可持续发展指数 DJSI 评估体系），融合企业主动问卷、公开披露与媒体利益相关方争议分析（MSA），采用双重重要性输出 0–100 分行业相对 ESG 评分。",
+  "wikidataOrSameAs": [
+    "https://www.spglobal.com/sustainable1/en/scores/results"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候战略、脱碳路径、范围 1/2/3 排放及物理气候风险敞口评估",
+      "能源、水资源、废弃物、生物多样性与产品全生命周期环境管理"
+    ],
+    "s": [
+      "人力资本管理、职业健康安全、劳工实践、人权尽职调查与供应链可持续管理",
+      "客户关系、数据隐私安全、社区影响与普惠产品可及性"
+    ],
+    "g": [
+      "治理与经济维度（Governance & Economic）：公司治理、商业道德、风险与危机管理、税务战略",
+      "双重重要性评估流程、透明报告及媒体与利益相关方持续争议监测（MSA）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "标普全球企业可持续发展评估（S&P Global Corporate Sustainability Assessment, CSA）",
+      "version": "年度动态迭代（每年 4 月至次年 3 月为完整方法学周期，2025–2026 持续收紧公开披露与绩效趋势要求）",
+      "scope": "面向全球各行业定制超百道深度评估题，按“治理与经济、环境、社会”三大维度衡量企业管理实质性 ESG 风险、机遇与影响的深度；企业主动参评且不引入建模估算的纯评估结果称为 CSA Score，是评选道琼斯可持续发展指数（DJSI）及《标普全球可持续发展年鉴》的核心依据。",
+      "mandatory": "受邀企业免费自主参评；入选《可持续发展年鉴》须位列所属行业前 15% 且在 12 月底前完成当年评分",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results"
+    },
+    {
+      "name": "标普全球 ESG 评分（S&P Global ESG Score）与媒体利益相关方分析（MSA）",
+      "version": "持续滚动更新（2025–2026 基准数据库同步呈现最新年度得分）",
+      "scope": "在 CSA 评估基础上结合公开信息、量化建模与全天候媒体及利益相关方争议监控（MSA），按 0–100 分输出同行业相对 ESG 评分；采用双重重要性原则，既评估环境社会影响，也评估对企业竞争力与长期股东价值的财务驱动。",
+      "mandatory": "全球主流 ESG 指数、可持续挂钩贷款（SLL）及机构投资者尽调的核心评分基准",
+      "url": "https://www.spglobal.com/sustainable1/en/scores/results"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "标普全球 CSA 评分及《标普全球可持续发展年鉴（含中国版）》已成为中国大型央国企、龙头民企与 A+H 股上市公司对标国际一流 ESG 管理体系、争取绿色银团利率优惠的重要标尺。",
+    "points": [
+      {
+        "title": "《标普全球可持续发展年鉴》及中国版的品牌背书效应",
+        "detail": "标普全球每年依据当年 CSA 得分评选各行业前 15% 企业入选全球《可持续发展年鉴》，并单独发布《可持续发展年鉴（中国版）》表彰中国内地、香港及澳门地区表现突出的企业。对于计划拓展海外市场或提升资本市场声誉的中国龙头企业，入选年鉴具备显著的第三方公信力。"
+      },
+      {
+        "title": "CSA 问卷“从纯披露转向公开披露+绩效趋势”对中企的新挑战",
+        "detail": "标普全球官方明确指出，CSA 每年迭代的核心方向是把越来越多题目从“允许提交内部非公开证明”升级为“必须公开披露才给分”，并从“有没有指标”升级为“近多年绩效趋势是否达标且挂钩高管薪酬”。中国企业仅靠闭门填问卷已难以拿高分，必须把管理证据落到公开报告中。"
+      },
+      {
+        "title": "与可持续挂钩贷款（SLL）及跨境绿色债券融资直接挂钩",
+        "detail": "外资银行与中资大行香港分行在为中资企业发放可持续挂钩银团贷款（SLL）时，常将“标普全球 CSA/ESG 评分维持或提升至指定分位”设为利率下调触发条件（SPT），同时标普全球亦通过旗下机构提供绿色债券第二方意见（SPO）与信用评级中的 ESG 风险分析。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国企业参评标普全球 CSA 问卷与提分 4 步实操路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认受邀资格、所属行业分类与当年时间窗口",
+        "detail": "每年春季关注标普全球 CSA 邀请函并在可持续报告门户（Sustainability Reporting Portal）确认公司行业分类与问卷提交窗口（须在 12 月 31 日前出分方有资格参与当年《可持续发展年鉴》评选）。"
+      },
+      {
+        "step": 2,
+        "name": "对照当年 CSA 方法学变更清单前置完善公开报告",
+        "detail": "下载标普全球当年方法学更新说明，重点锁定新增“必须公开披露（Public Disclosure Required）”的题目，在年度 ESG 报告与官网发布前把对应政策、4 年量化趋势与鉴证声明提前公开。"
+      },
+      {
+        "step": 3,
+        "name": "跨部门高标准填报 CSA 问卷并规范佐证标注",
+        "detail": "联合财务、法务、人力、采购与 EHS 部门逐题作答，对每一项勾选附上精确到页码和段落的公开文件链接或合规内部证明文件，严防因证据不完整或口径与年报冲突而被判零分。"
+      },
+      {
+        "step": 4,
+        "name": "复盘基准数据库同业分位并严防 MSA 争议扣分",
+        "detail": "出分后在门户 Benchmarking Database 中对比同行业领先者逐项找差距；日常建立合规、安全与商业道德事件预警与公开回应机制，降低媒体与利益相关方分析（MSA）造成的动态扣分风险。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "S&P Global CSA / ESG Score 与 MSCI、Sustainalytics、CDP 对比",
+    "columns": [
+      "机构 / 体系",
+      "重要性原则与覆盖维度",
+      "得分形式与核心荣誉",
+      "问卷参与要求"
+    ],
+    "rows": [
+      [
+        "S&P Global（CSA / ESG Score）",
+        "双重重要性；覆盖治理与经济、环境、社会三大维度",
+        "0–100 行业相对分；行业前 15% 入选《可持续发展年鉴》",
+        "强烈建议受邀企业主动填报深度 CSA 问卷（未参评仅用公开数据建模）"
+      ],
+      [
+        "MSCI ESG 评级",
+        "单一财务实质性；按 GICS 行业聚焦高权重议题",
+        "AAA–CCC 七级行业相对评级",
+        "不发问卷，纯公开披露 + 替代数据评估"
+      ],
+      [
+        "Morningstar Sustainalytics",
+        "单一财务实质性；衡量未受管理的 ESG 剩余风险",
+        "0–40+ 绝对风险分（越低越好），分五档严重度",
+        "不发问卷，公开披露 + 外部数据 + 发行人核验"
+      ],
+      [
+        "CDP（全球环境信息研究中心）",
+        "专注环境维度（气候/水/森林/塑料/生物多样性/海洋）",
+        "A 至 D- 八级；A-List 为最高领导力荣誉",
+        "主动填报年度 13 模块整合环境问卷"
+      ]
+    ],
+    "takeaway": "标普全球 CSA 是国际主流评级中题目最深、最考验“真管理+真公开+多年数据趋势”的综合体检，既能直接服务资本市场融资，也是倒逼企业内部 ESG 体系化建设的极佳蓝图。"
+  },
+  "faqs": [
+    {
+      "q": "S&P Global ESG Score 和 S&P Global CSA Score 有什么区别？",
+      "a": "两者的核心区别在于是否包含“建模估算”。S&P Global CSA Score 是纯粹基于企业主动填报 CSA 问卷、公开披露及媒体争议分析（MSA）得出的评估分，不含任何模型填补；而 S&P Global ESG Score 在此基础上引入了针对未披露项的建模估算方法，以便覆盖未主动参评的全球上市公司。"
+    },
+    {
+      "q": "如果企业没有填报标普全球 CSA 问卷，还会有标普 ESG 评分吗？",
+      "a": "会有，但得分通常显著偏低。对于被纳入评估范围但未主动填报 CSA 问卷的上市公司，标普全球会仅依据公开披露信息与建模方法给出非参评 ESG 评分；由于大量细节管理制度、内部风控与细分数据在公开年报中难以完整呈现，主动填报往往能显著提升评估准确度与行业分位。"
+    },
+    {
+      "q": "标普全球 CSA 评分和过去的 RobecoSAM、道琼斯可持续发展指数（DJSI）是什么关系？",
+      "a": "一脉相承。企业可持续发展评估（CSA）最早由瑞士可持续投资机构 RobecoSAM 于 1999 年创立，并长期作为筛选道琼斯可持续发展指数（DJSI）成分股的底层评分引擎。2019–2020 年标普全球收购 RobecoSAM 的 ESG 评级业务后，将其全面整合进 S&P Global Sustainable1 平台持续运营。"
+    },
+    {
+      "q": "入选《标普全球可持续发展年鉴》需要满足什么条件？",
+      "a": "根据标普全球现行规则，企业首先须在当年 12 月 31 日前取得有效年度 CSA 评分（通常须主动参评），其次得分须跻身所属行业全球排名前 15%，且达到当年规定的最低分数门槛并与行业最高分保持在规定分差以内，同时未发生足以取消资格的重大 MSA 争议事件。"
+    }
+  ],
+  "relatedSlugs": [
+    "robecosam-15",
+    "trucost-82",
+    "msci-9",
+    "sustainalytics-12",
+    "cdp-21",
+    "issb-2021",
+    "gri-5",
+    "ftserussell-11"
+  ],
+  "sources": [
+    {
+      "title": "S&P Global Sustainable1 官方页面：ESG 评分定义与查询（S&P Global ESG Scores）",
+      "url": "https://www.spglobal.com/sustainable1/en/scores/results",
+      "type": "official-portal"
+    },
+    {
+      "title": "S&P Global 官方指南：如何获取与解读 CSA 评估结果及年度迭代机制",
+      "url": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results",
+      "type": "official-standard"
+    }
+  ]
+}

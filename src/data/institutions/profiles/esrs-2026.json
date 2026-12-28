@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "esrs-2026",
+  "name": "ESRS",
+  "longName": "European Sustainability Reporting Standards",
+  "longNameZh": "欧洲可持续报告准则",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "ESRS（欧洲可持续报告准则）2026 修订版 EU 2026/1563 全解析",
+  "metaDescription": "ESRS（欧洲可持续报告准则）是欧盟 CSRD 的法定配套报告标准，首套于 2023 年通过（EU 2023/2772）；经 Omnibus I 大幅简化后，修订版 ESRS（EU 2026/1563）于 2026 年 7 月通过、9 月刊登公报、11 月生效，自 2027 财年起强制适用（2026 财年可选提前采用）。",
+  "tldr": "ESRS（欧洲可持续报告准则，European Sustainability Reporting Standards）是欧盟 CSRD 法定配套披露标准，由 EFRAG 起草、欧盟委员会以授权条例颁布。经 Omnibus I 简化后的修订版 ESRS（EU 2026/1563）于 2026 年 11 月生效，大幅削减数据点并自 2027 财年起适用。",
+  "wikidataOrSameAs": [
+    "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag"
+  ],
+  "esgTopics": {
+    "e": [
+      "ESRS E1 气候变化（减缓、适应、能源与 1.5°C 转型计划）、E2 污染与 E3 水与海洋资源",
+      "ESRS E4 生物多样性与生态系统、E5 资源利用与循环经济"
+    ],
+    "s": [
+      "ESRS S1 自有员工、S2 价值链工人、S3 受影响社区及 S4 消费者与终端用户"
+    ],
+    "g": [
+      "ESRS 1 一般要求（双重重要性评估核心规则）与 ESRS 2 一般披露（治理/战略/IRO 管理）",
+      "ESRS G1 商业行为（企业文化、反腐败、游说、供应商关系与付款期限）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "修订版欧洲可持续报告准则（Revised ESRS，Commission Delegated Regulation (EU) 2026/1563）",
+      "version": "2026-07-03 通过，2026-09-21 刊登欧盟官方公报，2026-11-10 生效；适用于 2027-01-01 及以后开始的财年",
+      "scope": "取代 2023 年首套 ESRS（EU 2023/2772），保留 2 项跨领域准则（ESRS 1/2）与 10 项 E/S/G 议题准则（E1–E5、S1–S4、G1）骨架，但大幅削减强制数据点（EFRAG 草案削减约 61%）、删除全部自愿性披露项，并明确包括气候在内的所有议题均严格以双重重要性评估为披露前提。",
+      "mandatory": "CSRD 达标企业（>1,000 人且 >4.5 亿欧元）自 2027 财年起强制适用，已首报企业可在 2026 财年提前采用",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag"
+    },
+    {
+      "name": "欧盟自愿性可持续报告标准（Commission Delegated Regulation (EU) 2026/1560）",
+      "version": "2026-07-03 通过，2026-09-21 刊登公报；EFRAG 于 2026-09 发布配套更新指南",
+      "scope": "面向 CSRD 强制范围之外的中小企业与供应链伙伴（<1,000 人），提供大幅简化的标准化 ESG 指标模块，同时充当 CSRD “价值链信息索取上限”的法定边界，防止大企业把全套 ESRS 指标层层转嫁给中小企业。",
+      "mandatory": "自愿性标准，也是欧盟大企业向中小企业合作伙伴索取数据的法定上限基准",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-publishes-delegated-act-on-revised-esrs-and-voluntary-sustainability-reporting"
+    },
+    {
+      "name": "首套 ESRS 过渡期与 Quick Fix 减负条例（EU 2023/2772 & EU 2025/1416）",
+      "version": "2023-07 通过首套；2025 年 Quick Fix 条例覆盖 2025–2026 财年过渡减负",
+      "scope": "适用于 2024 财年已率先执行 CSRD 的第一批欧盟大型公众利益实体（Wave 1），Quick Fix 条例延长了 2025–2026 财年对生物多样性（E4）、价值链工人（S2）、社区（S3）、消费者（S4）及预期财务影响的豁免，平稳衔接 2027 财年修订版 ESRS。",
+      "mandatory": "2024–2026 财年第一批企业的过渡期现行规则，2027 财年起由 EU 2026/1563 全面接替",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "修订版 ESRS（EU 2026/1563）直接决定了在欧大型中资企业的 2027 财年合规报告内容，同时其配套自愿标准（EU 2026/1560）为中国出口欧盟的制造业供应商划定了清晰的客户 ESG 问询边界。",
+    "points": [
+      {
+        "title": "2026 修订版“全议题受实质性约束”减轻中资欧企过度填报压力",
+        "detail": "2023 年旧版 ESRS 数据点过千且气候议题近乎变相强制，令不少在欧中资制造与科技子公司无所适从。2026 修订版大幅删减数据点与自愿项，并明确所有议题（含气候 E1）均须经双重重要性评估判定实质性后再披露，让企业能把有限资源集中在真正高风险的碳排、环保与用工议题上。"
+      },
+      {
+        "title": "中国出海中小供应商直接受益于自愿标准（EU 2026/1560）",
+        "detail": "面对欧洲汽车、工业品与零售大买家的年度 ESG 数据采集，员工少于 1,000 人的中国供应商不再需要被动填报动辄数百项的旧版 ESRS 问卷，可直接按欧盟自愿性标准（EU 2026/1560）准备标准化数据包，既满足合规又守住数据边界。"
+      },
+      {
+        "title": "ESRS 与 IFRS S1/S2、中国交易所“双重重要性”的跨套协同",
+        "detail": "ESRS 的双重重要性（财务重要性 + 影响重要性）框架与沪深北交易所《可持续发展报告指引》及财政部《基本准则》理念相通，而在气候指标上又与 IFRS S2 保持高度互操作。中资大型跨国集团可在底层统一碳排与用工数据字典，按不同市场规则自动拼装披露章节。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业落地 2026 修订版 ESRS（EU 2026/1563）4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "完成双重重要性评估（DMA）并留存可审计底稿",
+        "detail": "按 ESRS 1 规范同时从“影响实质性（严重性/可能性）”与“财务实质性（对现金流与融资影响）”两个维度筛查 E1–E5、S1–S4 与 G1 议题，形成书面重要性矩阵与不重要议题的简明理由底稿。"
+      },
+      {
+        "step": 2,
+        "name": "逐项对照 2026 修订版精简数据点清单做差距诊断",
+        "detail": "停用 2023 年旧版冗长数据点表，切换至 Commission Delegated Regulation (EU) 2026/1563 最新精简清单，重点核对 ESRS 2 一般披露与经 DMA 判定为实质性的核心议题指标。"
+      },
+      {
+        "step": 3,
+        "name": "复用 ISSB/GRI 数据并补齐欧盟特有影响侧口径",
+        "detail": "借助 EFRAG–ISSB 及 EFRAG–GRI 互操作映射表导入既有碳排放、能源、EHS 与治理数据，补充欧盟特有的价值链工人、转型计划或循环经济数据，避免重复盘查。"
+      },
+      {
+        "step": 4,
+        "name": "完成 iXBRL 数字标记并交付第三方有限鉴证",
+        "detail": "使用 EFRAG 更新的数字化模板与 XBRL 分类标签完成管理层报告可持续章节编排，提前邀请法定审计机构开展预审，确保 2027 财年首次报告顺利通过有限鉴证。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "修订版 ESRS（2026）与 2023 旧版 ESRS、IFRS S1/S2、GRI 对比",
+    "columns": [
+      "标准版本 / 体系",
+      "重要性原则与强制力",
+      "结构与数据颗粒度",
+      "2026–2027 关键适用节点"
+    ],
+    "rows": [
+      [
+        "修订版 ESRS（EU 2026/1563）",
+        "双重重要性；欧盟 CSRD 法定强制标准",
+        "2 项跨领域 + 10 项议题准则；数据点大幅精简、删去自愿项",
+        "2026-11-10 生效，2027 财年强制（2026 财年可选提前采用）"
+      ],
+      [
+        "旧版 ESRS（EU 2023/2772）",
+        "双重重要性；原首套欧盟法定标准",
+        "数据点超千项且含大量自愿项，企业填报负担极重",
+        "仅适用于 Wave 1 企业 2024–2026 过渡期（叠加 Quick Fix 豁免）"
+      ],
+      [
+        "ISSB（IFRS S1 / S2）",
+        "单一财务实质性；由各司法辖区采纳生效",
+        "四支柱总纲 + 气候准则 + SASB 77 行业指标",
+        "2024-01 生效，2025-12 发布 S2 修订；与 ESRS E1 高度互操作"
+      ],
+      [
+        "GRI 通用与议题准则",
+        "影响实质性；全球自愿性多利益相关方标准",
+        "模块化通用/行业/议题准则（含 GRI 102/103: 2025）",
+        "GRI 102/103 于 2027-01 生效；与 ESRS 影响侧高度衔接"
+      ]
+    ],
+    "takeaway": "2026 修订版 ESRS（EU 2026/1563）保住了欧盟“双重重要性”的制度底色，同时砍掉了最令企业头疼的冗余数据点与自愿项，成为 2027 财年起欧盟合规的唯一现行技术准绳。"
+  },
+  "faqs": [
+    {
+      "q": "2026 年修订版 ESRS（EU 2026/1563）什么时候生效？企业什么时候必须开始用？",
+      "a": "修订版 ESRS（Commission Delegated Regulation (EU) 2026/1563）已于 2026 年 7 月 3 日获欧盟委员会通过、2026 年 9 月 21 日刊登《欧盟官方公报》，并于 2026 年 11 月 10 日正式生效。它强制适用于 2027 年 1 月 1 日及以后开始的财务年度（即 2028 年发布的报告），已开展 CSRD 披露的企业也可选择在 2026 财年提前适用。"
+    },
+    {
+      "q": "2026 修订版 ESRS 相比 2023 首套版本最大的减负变化是什么？",
+      "a": "核心减负体现在三点：一是大幅削减强制数据点（EFRAG 提交的修订草案削减约 61%）；二是彻底删除所有自愿性披露要求，消除企业“怕被扣分被迫全报”的心理负担；三是明确包括气候变化（ESRS E1）在内的全部议题准则都严格以双重重要性评估结果为披露前提，不再一刀切。"
+    },
+    {
+      "q": "ESRS 的“双重重要性（Double Materiality）”具体怎么判定？",
+      "a": "企业须从“由内向外”和“由外向内”两个独立维度评估每个议题：只要某议题在“影响实质性”（企业经营及价值链对环境或人的实际/潜在重大影响）或“财务实质性”（可持续事件对企业现金流、融资成本或资产估值的重大财务影响）任意一维达到重大门槛，即须纳入披露范围。"
+    },
+    {
+      "q": "欧盟自愿性可持续报告标准（EU 2026/1560）和修订版 ESRS 有什么区别？",
+      "a": "修订版 ESRS（EU 2026/1563）面向落入 CSRD 强制范围的超大型企业（>1,000 人且 >4.5 亿欧元），包含完整的 12 项准则体系与法定鉴证要求；而自愿性标准（EU 2026/1560）面向范围外的中小企业，篇幅与指标大幅精简，并且构成法律上的“价值链信息上限”，保护中小企业不被大客户过度索数。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "efrag-2001",
+    "csddd-2024",
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "gri-5"
+  ],
+  "sources": [
+    {
+      "title": "EFRAG 官方公告：欧盟委员会正式通过修订版 ESRS（EU 2026/1563）与自愿标准（2026-09-22）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag",
+      "type": "official-notice"
+    },
+    {
+      "title": "EFRAG 官方公告：欧盟委员会发布修订版 ESRS 授权法案（2026-07-03）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-publishes-delegated-act-on-revised-esrs-and-voluntary-sustainability-reporting",
+      "type": "official-notice"
+    },
+    {
+      "title": "欧盟委员会官方主页：CSRD 与 ESRS 现行法律框架",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en",
+      "type": "official-portal"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "slug": "sasb-6",
+  "name": "SASB",
+  "longName": "Sustainability Accounting Standards Board",
+  "longNameZh": "可持续发展会计准则委员会",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "SASB（可持续发展会计准则委员会）并入 ISSB 后还有效吗？77 行业准则解析",
+  "metaDescription": "SASB（可持续发展会计准则委员会）成立于 2011 年，制定 11 产业 77 行业财务实质性 ESG 准则；2022 年 8 月随 VRF 并入 IFRS 基金会，其准则现由 ISSB 维护并获 IFRS S1 第 55(a) 段规定必须参考。",
+  "tldr": "SASB（可持续发展会计准则委员会，Sustainability Accounting Standards Board）成立于 2011 年，以覆盖 11 大产业组 77 个行业的财务实质性定量指标闻名。2022 年 8 月随 VRF 并入 IFRS 基金会后，其行业准则由 ISSB 持续维护，并在 IFRS S1 第 55(a) 段下具强制参考地位。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/issued-standards/sasb-standards/understanding-sasb-standards/",
+    "https://sasb.ifrs.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "分行业温室气体排放、能源管理、水资源与废水管理及生态影响定量指标",
+      "各行业特定环境议题（如半导体化学品管理、矿业尾矿安全、航运燃料强度）"
+    ],
+    "s": [
+      "劳工实践、员工健康与安全、产品安全与质量及数据隐私与网络安全",
+      "社区关系、普惠金融与供应链负责任采购等财务实质性社会指标"
+    ],
+    "g": [
+      "商业道德、竞争行为、系统性风险管理及关键事件风险治理",
+      "分行业活动指标（Activity Metrics），用于将 ESG 数据归一化以便跨企对比"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SASB 77 行业可持续披露准则（SASB Standards）",
+      "version": "2018-11 首发全套 77 行业；2023-12 国际化修订；2025-12 同步修订 3 项金融业准则",
+      "scope": "依据可持续行业分类系统（SICS）划分 11 大产业组、77 个具体行业，每个行业平均聚焦约 6 项最具财务实质性的披露议题与 13 项定量指标，并配套活动指标与技术计算协议，帮助投资者跨企业横向比较现金流与估值风险。",
+      "mandatory": "IFRS S1 第 55(a) 段规定企业在无专项 IFRS 准则时必须“参考并考虑”SASB 准则",
+      "url": "https://www.ifrs.org/issued-standards/sasb-standards/understanding-sasb-standards/"
+    },
+    {
+      "name": "SASB 准则第一阶段增强项目（Enhancing the SASB Standards—Phase 1）",
+      "version": "2025–2026 持续推进（2025-07 与 2026-03 发布分批修订征求意见稿）",
+      "scope": "ISSB 接管后的首次系统性行业准则大修，优先更新采掘、油气、电力、化工、食品加工等高影响行业的气候、水、能源、生物多样性与人力资本指标，并同步提升与 IFRS S1/S2 术语和结构的一致性。",
+      "mandatory": "ISSB 官方标准维护项目，修订定稿后将更新 IFRS S1/S2 的行业参考基线",
+      "url": "https://www.ifrs.org/projects/work-plan/enhancing-the-sasb-standards/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "尽管 SASB 已并入 IFRS 基金会，但其 77 行业指标体系反而在中国资本市场的重要性显著上升——无论是对标 ISSB、应对港股/美股投资者问询，还是搭建 A 股行业 ESG 指标库，SASB 都是最常用的行业定量对照表。",
+    "points": [
+      {
+        "title": "A+H 股与中概股回应国际机构投资者的“通用量化语言”",
+        "detail": "贝莱德、先锋领航、挪威主权基金等全球主流资管机构长期以 SASB 行业映射表作为投资尽调与 MSCI/S&P 评级交叉核验工具；2023 年 12 月 ISSB 删除原 SASB 中仅限美国法规（如 EPA/OSHA）的表述后，中国企业可直接按国际通用口径填报，无需再为美国法域术语困扰。"
+      },
+      {
+        "title": "对接 IFRS S1 第 55(a) 段与港交所/新加坡交易所的必修动作",
+        "detail": "凡计划按 IFRS S1/S2 编制报告的香港上市公司或海外发债中资企业，在编制非气候议题（如数据安全、产品召回、职业安全、水压力）时，按 IFRS S1 第 55(a) 段必须逐项检索所属 SICS 行业的 SASB 准则，并留存适用性判断工作底稿以备鉴证核查。"
+      },
+      {
+        "title": "为中国财政部及三大交易所行业指南提供先行实操参照",
+        "detail": "在财政部《企业可持续披露准则》具体行业应用指南全面出台前，中国制造业、互联网、新能源及金融企业普遍将 SASB 77 行业指标与沪深北交易所《可持续发展报告指引》结合使用，用来快速确定本行业最具财务相关性的核心 KPI。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "从独立 SASB 报告向 ISSB（IFRS S1/S2）体系迁移 4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "按 SICS 重新核对主营及多元化业务行业归属",
+        "detail": "在 IFRS 官网 SASB 标准库中按各业务板块营收结构匹配对应的 1 个或多个 SICS 行业（大型综合集团须分业务板块映射，不能仅套用母公司单一主业），并采用 2023 年 12 月及之后的国际化修订版。"
+      },
+      {
+        "step": 2,
+        "name": "将 SASB 气候指标迁移至 IFRS S2 行业指南",
+        "detail": "识别原 SASB 准则中的气候与能源指标，核对 IFRS S2 配套 68 个行业气候实施指南及 2025 年 12 月金融业投融资排放修订内容，避免新旧口径重复或遗漏。"
+      },
+      {
+        "step": 3,
+        "name": "按 IFRS S1 第 55(a) 段完成非气候指标实质性筛选",
+        "detail": "逐项评估所属行业其余非气候 SASB 议题对企业现金流、融资渠道和资本成本的财务实质性，对披露、豁免或不适用项目形成书面判断记录，不搞“全盘照抄”。"
+      },
+      {
+        "step": 4,
+        "name": "升级报告索引与治理结构以满足 ISSB 合规要求",
+        "detail": "将原有单纯的“SASB 指标对照表”升级为符合 IFRS S1 四支柱（治理/战略/风险管理/指标与目标）及财务合并报表同边界的完整披露，并在索引中标注“遵循 IFRS S1 并参考 SASB 行业准则”。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SASB 与 GRI、CDSB、IFRS S1/S2 行业披露体系对比",
+    "columns": [
+      "机构 / 准则",
+      "行业颗粒度与覆盖范围",
+      "现行法律/机构状态",
+      "核心差异与互补定位"
+    ],
+    "rows": [
+      [
+        "SASB（可持续发展会计准则委员会）",
+        "11 产业组 × 77 个具体行业（SICS）",
+        "2022-08 随 VRF 并入 IFRS 基金会，准则由 ISSB 维护",
+        "聚焦单一财务实质性定量指标；IFRS S1 第 55(a) 段强制参考"
+      ],
+      [
+        "GRI（全球报告倡议组织）",
+        "通用准则 + 议题准则 + 陆续发布的重点行业准则（如油气/煤炭/农业）",
+        "独立活跃运作，与 ISSB 签有协作协议",
+        "聚焦影响实质性与多利益相关方，行业准则覆盖广度小于 SASB 但影响深度强"
+      ],
+      [
+        "CDSB（气候披露准则委员会）",
+        "通用环境框架 + 水与生物多样性应用指南（不分 77 行业）",
+        "2022-01 并入 IFRS 基金会",
+        "侧重主流年报整合方法；水/生物多样性指南列于 IFRS S1 第 55(b) 段可选参考"
+      ],
+      [
+        "IFRS S2 行业实施指南",
+        "提炼自 SASB 的 68 个行业气候相关指标",
+        "ISSB 现行配套指南（2025-12 同步更新金融业）",
+        "专攻气候相关行业指标，其余非气候议题仍须回查完整 SASB 准则"
+      ]
+    ],
+    "takeaway": "SASB 虽已作为独立组织并入 IFRS 基金会，但其 77 行业定量指标库不但没有过时，反而借由 IFRS S1 第 55(a) 段升级为全球资本市场最具约束力的行业 ESG 指标词典。"
+  },
+  "faqs": [
+    {
+      "q": "SASB 并入 ISSB 后，SASB 准则是不是已经作废了？",
+      "a": "没有作废，反而地位更高了。SASB 作为独立机构已于 2022 年 8 月随价值报告基金会（VRF）并入 IFRS 基金会，但 SASB 77 行业准则由 ISSB 全面接管并持续修订（包括 2023 年底国际化修订及 2025–2026 年第一阶段增强项目）；而且 IFRS S1 第 55(a) 段明文要求企业识别非气候风险时必须参考并考虑 SASB 准则。"
+    },
+    {
+      "q": "SASB 的 77 个行业和 IFRS S2 配套的 68 个行业指南有什么区别？",
+      "a": "IFRS S2 配套的 68 个行业指南是从 SASB 77 个行业中抽取气候相关议题改编而成的（其余 9 个行业在原 SASB 中无独立气候披露指标）。因此，企业做气候披露看 IFRS S2 行业指南即可，但做水资源、劳工安全、数据隐私、产品安全等非气候议题时，仍须使用完整的 SASB 77 行业准则。"
+    },
+    {
+      "q": "中国企业使用 SASB 准则时，里面的美国法规口径（如 EPA、OSHA）怎么办？",
+      "a": "ISSB 已于 2023 年 12 月发布了 SASB 准则国际化适用性修订（International Applicability Amendments），系统性移除了原非气候指标中仅限美国或特定法域的法规引用，替换为国际通用定义或允许采用所在司法辖区等效法规。中国企业直接下载 IFRS 官网最新英文/中文版 SASB 准则即可顺畅适用。"
+    },
+    {
+      "q": "多元化集团同时涉足多个行业，该选哪一份 SASB 行业准则？",
+      "a": "不要只选母公司主营的一个行业。ISSB 官方指南建议多元化集团按业务板块或分部营收结构，分别匹配对应的 SICS 行业准则并在分部层面评估实质性；若某项辅助物流或金融业务规模独立且风险特征显著，也应将其对应行业准则纳入筛选范围并记录判断依据。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-foundation-2001",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "iirc-2",
+    "cdsb-4",
+    "tcfd-3",
+    "gri-5"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Foundation 官方指南：理解 SASB 准则（Understanding SASB Standards）",
+      "url": "https://www.ifrs.org/issued-standards/sasb-standards/understanding-sasb-standards/",
+      "type": "official-standard"
+    },
+    {
+      "title": "ISSB 官方项目页：SASB 准则第一阶段增强修订（Enhancing the SASB Standards）",
+      "url": "https://www.ifrs.org/projects/work-plan/enhancing-the-sasb-standards/",
+      "type": "official-notice"
+    },
+    {
+      "title": "IFRS S1 官方准则导航页（含第 55(a) 段 SASB 参考要求）",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "type": "official-standard"
+    }
+  ]
+}

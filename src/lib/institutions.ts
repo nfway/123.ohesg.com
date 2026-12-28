@@ -251,3 +251,87 @@ export function getRelationKindLabel(kind: string): string {
   };
   return map[kind] || '关联节点';
 }
+
+export interface InstitutionGeoProfile {
+  schemaVersion: number;
+  slug: string;
+  name: string;
+  longName: string;
+  longNameZh: string;
+  status: 'active' | 'merged-into' | 'task-transferred';
+  archetype:
+    | 'active-standard-cert'
+    | 'merged-or-transferred'
+    | 'regulator-policy'
+    | 'rating-data'
+    | 'assurance-alliance';
+  lastVerified: string;
+  seoTitle: string;
+  metaDescription: string;
+  tldr: string;
+  wikidataOrSameAs: string[];
+  esgTopics: {
+    e: string[];
+    s: string[];
+    g: string[];
+  };
+  coreStandards: Array<{
+    name: string;
+    version: string;
+    scope: string;
+    mandatory: string;
+    url: string;
+  }>;
+  chinaRelevance: {
+    summary: string;
+    points: Array<{ title: string; detail: string }>;
+  };
+  workflow: {
+    title: string;
+    steps: Array<{ step: number; name: string; detail: string }>;
+  };
+  comparison: {
+    title: string;
+    columns: string[];
+    rows: string[][];
+    takeaway: string;
+  };
+  faqs: Array<{ q: string; a: string }>;
+  relatedSlugs: string[];
+  sources: Array<{
+    title: string;
+    url: string;
+    type:
+      | 'official-standard'
+      | 'official-notice'
+      | 'official-directory'
+      | 'official-portal'
+      | 'official-report';
+  }>;
+}
+
+const profileModules = import.meta.glob<{ default: InstitutionGeoProfile }>(
+  '../data/institutions/profiles/*.json',
+  { eager: true }
+);
+
+const profileBySlug = new Map<string, InstitutionGeoProfile>();
+for (const mod of Object.values(profileModules)) {
+  const p = mod?.default;
+  if (p && p.slug) profileBySlug.set(p.slug, p);
+}
+
+export function getInstitutionProfile(slug: string): InstitutionGeoProfile | undefined {
+  return profileBySlug.get(slug);
+}
+
+export function getSourceTypeLabel(type: string): string {
+  const map: Record<string, string> = {
+    'official-standard': '官方标准',
+    'official-notice': '官方公告',
+    'official-directory': '官方名录',
+    'official-portal': '官方门户',
+    'official-report': '官方报告',
+  };
+  return map[type] || '权威来源';
+}

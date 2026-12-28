@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "slug": "copper-mark-2019",
+  "name": "Copper Mark",
+  "longName": "The Copper Mark",
+  "longNameZh": "铜标志",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "Copper Mark（铜标志）是什么？RRA 3.0 33 项准则与矿冶认证指南",
+  "metaDescription": "Copper Mark（铜标志）成立于 2019 年，是全球铜（并扩展至钼、镍、锌）产业链最具影响力的负责任生产保障体系；依托与 RMI 联合发布的 RRA 3.0（33 项 ESG 准则，2024-01 生效）及监管链标准，获 LME 负责任采购认可。",
+  "tldr": "Copper Mark（铜标志，The Copper Mark）成立于 2019 年，是全球铜及钼、镍、锌矿山与冶炼厂负责任生产保障体系。其认证以与 RMI 联合发布的风险准备度评估 RRA 3.0（33 项 ESG 准则）为核心，覆盖治理、社会与环境全维度，获 LME 负责任采购认可。",
+  "wikidataOrSameAs": [
+    "https://coppermark.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体排放与气候行动、能源效率、水资源管理与废石/尾矿库安全管理（Criterion 31）",
+      "生物多样性保护、污染防控与再生金属循环经济"
+    ],
+    "s": [
+      "职业健康安全、反强迫劳动与童工、结社自由、体面薪酬与反歧视",
+      "原住民自由、事先和知情同意（FPIC）、当地社区发展与手工/小规模采矿（ASM）影响"
+    ],
+    "g": [
+      "商业诚信、反腐败、合规管理体系与利益相关方申诉机制",
+      "冲突受影响及高风险区域（CAHRA）矿产负责任采购尽职调查（对齐 OECD 五步指南与 UNGPs）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "RMI 与 Copper Mark 联合风险准备度评估准则（Risk Readiness Assessment, RRA 3.0）",
+      "version": "RRA 3.0（2023-10-19 发布，2024-01-01 正式生效；提供官方中文版 Criteria Guide 3.0）",
+      "scope": "从旧版 RRA 2.0（32 项准则）升级为覆盖治理、社会与环境三大支柱的 33 项 ESG 准则，深度对齐 OECD 负责任商业行为指南、OECD 矿产尽责指南及联合国工商企业与人权指导原则，并在 RBA-Online 平台开展自评后接受独立第三方现场核查。",
+      "mandatory": "Copper Mark 矿山、冶炼厂与精炼厂获取认证的核心评价基准（自评报告有效期 2 年）",
+      "url": "https://www.responsiblemineralsinitiative.org/minerals-due-diligence/risk-management/risk-readiness-assessment-(rra)/"
+    },
+    {
+      "name": "Copper Mark 保障框架与监管链标准（Assurance Framework & Chain of Custody）",
+      "version": "现行保障框架（同步覆盖铜、钼、镍、锌四类关键矿产生产设施）",
+      "scope": "规范参评厂区承诺、自评、第三方独立审核、整改关闭及 3 年周期复评的完整保障流程；配套监管链（CoC）标准确保经认证的负责任铜原料在矿山、冶炼、精炼至下游加工环节之间可追溯。",
+      "mandatory": "自愿性行业认证，但已成为伦敦金属交易所（LME）交割品牌与新能源车/电网大客户的重要准入依据",
+      "url": "https://coppermark.org/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球最大的精炼铜生产国与消费国，铜也是新能源车、光伏风电、储能与特高压电网的核心关键矿产；中国大型铜企与海外矿山项目参与 Copper Mark 认证，直接服务 LME 交割品牌合规与欧美汽车及科技客户溯源要求。",
+    "points": [
+      {
+        "title": "伦敦金属交易所（LME）负责任采购 Track A 互认价值",
+        "detail": "LME 要求所有上市交割品牌证明其符合 OECD 矿产负责任采购尽责指南。Copper Mark 体系已获 LME 负责任采购框架认可，对于拥有 LME 注册阴极铜品牌的中国大型铜冶炼集团而言，通过 Copper Mark 认证可一次打通交易所合规与欧美客户 ESG 尽调。"
+      },
+      {
+        "title": "新能源车、电池与消费电子下游的负责任矿产溯源需求",
+        "detail": "随着欧盟电池法规、CSDDD 及苹果、特斯拉、大众、宝马等跨国车企与科技巨头收紧关键矿产人权与低碳溯源，铜产业链上游矿山及冶炼厂持有 Copper Mark 认证（并叠加 RRA 3.0 33 项准则第三方审核报告）正成为进入欧洲与北美高端供应链的加分项。"
+      },
+      {
+        "title": "RRA 3.0 官方中文指南降低中国矿冶企业落地门槛",
+        "detail": "RMI 与 Copper Mark 已同步发布 RRA Criteria Guide 3.0 官方中文版及尾矿管理专项指引（Criterion 31），并支持在 RBA-Online 平台开展在线自评；中国铜冶炼与海外铜矿企业在审核中需重点补强尾矿库治理、CAHRA 尽责证据链、社区申诉机制及温室气体减排路径。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "铜矿山与冶炼厂申请 Copper Mark 认证 4 步实操路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "签署参与承诺函并明确参评设施边界",
+        "detail": "以单个矿山、冶炼厂或精炼厂（Site-level）为单位向 Copper Mark 签署正式参与承诺函，公开承诺在规定周期内对照 RRA 3.0 全部 33 项 ESG 准则完成评估与改进。"
+      },
+      {
+        "step": 2,
+        "name": "在 RBA-Online 完成 RRA 3.0 自评并识别整改项",
+        "detail": "下载官方中文版 RRA 3.0 准则指南，在 RBA-Online 平台逐项填报 33 项治理、社会与环境准则自评，识别“部分符合”或“不符合”差距，提前准备尾矿安全、温室气体、劳工与供应链尽责证明材料。"
+      },
+      {
+        "step": 3,
+        "name": "委托认可第三方评估机构开展现场独立核查",
+        "detail": "在 Copper Mark 认可的独立第三方审核机构名录中选聘审核团队实施文件审查与厂区/矿区现场访谈核查，对发现的不符合项制定纠正行动计划（CAP）并在规定期限内完成关闭验证。"
+      },
+      {
+        "step": 4,
+        "name": "获颁 Copper Mark 认证标志并接受 3 年周期复评",
+        "detail": "全部适用准则达标后获准在官网公示获证状态并使用 Copper Mark 声明（如叠加 CoC 可出具监管链声明）；获证设施须持续履行年度跟踪并在 3 年周期接受重新评估。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Copper Mark 与 ASI、RMI、IRMA 等矿产金属负责任标准对比",
+    "columns": [
+      "体系 / 倡议",
+      "覆盖金属与环节",
+      "核心准则与审核机制",
+      "交易所与下游采信度"
+    ],
+    "rows": [
+      [
+        "Copper Mark（铜标志）",
+        "铜（并扩展至钼、镍、锌）矿山、冶炼与精炼设施",
+        "联合 RMI RRA 3.0（33 项 ESG 准则）+ 独立第三方现场审核",
+        "获 LME 认可，新能源车/电网/电子行业广泛采信"
+      ],
+      [
+        "ASI（铝业管理倡议）",
+        "铝全产业链（铝土矿、氧化铝、电解铝、加工与再生）",
+        "PS V3.1（62 项准则，含碳红线）+ CoC V2.1",
+        "2026-09 获 LME 全面认可，苹果/宝马/奔驰核心门槛"
+      ],
+      [
+        "RMI（负责任矿产倡议）",
+        "3TG、钴、云母及多类关键矿产冶炼与尽职调查",
+        "RMAP 审核 + RRA 3.0（与 Copper Mark 共建）+ CMRT 模板",
+        "RBA 旗下核心矿产尽责平台，全球电子与汽车业标准底座"
+      ],
+      [
+        "EITI（采掘业透明度倡议）",
+        "油气与矿产采掘业国家级政府与企业财政透明度",
+        "EITI 标准（侧重矿业税费、合同与受益所有权公开）",
+        "国家级多利益相关方倡议，非单厂区产品认证"
+      ]
+    ],
+    "takeaway": "Copper Mark 相当于铜及伴生有色金属领域的“ASI”——依托与 RMI 共建的 RRA 3.0 33 项准则和 LME 认可，把矿山与冶炼厂的 ESG 表现转化为可核验的国际通行证。"
+  },
+  "faqs": [
+    {
+      "q": "Copper Mark 认证只针对铜行业吗？镍、锌、钼企业能申请吗？",
+      "a": "不只针对铜。Copper Mark 虽于 2019 年发源于铜行业，但已将其保障框架扩展至钼（Molybdenum）、镍（Nickel）和锌（Zinc）的矿山、冶炼与精炼设施，采用同一套与 RMI 联合制定的 RRA 3.0 33 项 ESG 准则开展设施级独立审核。"
+    },
+    {
+      "q": "Copper Mark 使用的 RRA 3.0 和过去的 RRA 2.0 有什么主要区别？",
+      "a": "RRA 3.0 于 2023 年 10 月发布、2024 年 1 月 1 日正式生效，准则数量由 RRA 2.0 的 32 项增至 33 项，系统重组为治理、社会与环境三大支柱，并强化了对气候目标、循环经济、尾矿管理（Criterion 31）以及 OECD 负责任商业行为与高风险矿产尽责指南的对齐。"
+    },
+    {
+      "q": "Copper Mark 是以整个集团为单位认证，还是按单个矿山/冶炼厂认证？",
+      "a": "是以单个运营设施（Site-level，如单座矿山、单家冶炼厂或精炼厂）为单位进行评估与授证。这样可确保现场审核精准落到具体矿区和厂区的社区关系、尾矿安全、环保排放与劳工实践，避免集团层面“一证遮百丑”。"
+    },
+    {
+      "q": "Copper Mark 和 RMI（负责任矿产倡议）是什么关系？",
+      "a": "两者是深度技术合作伙伴。Copper Mark 的核心评价标准正是与 RBA 旗下的 RMI 联合开发的风险准备度评估准则（RRA 3.0），且企业的线上自评直接托管在 RBA-Online 平台；分工上，Copper Mark 专注铜/钼/镍/锌设施的综合 ESG 保障标志，而 RMI 覆盖更广泛的冲突矿产（3TG/钴等）尽职调查。"
+    }
+  ],
+  "relatedSlugs": [
+    "asi-2012",
+    "rba-2004",
+    "eiti-2003",
+    "csddd-2024",
+    "iso-86",
+    "fsc-1993"
+  ],
+  "sources": [
+    {
+      "title": "Copper Mark 官方网站（保障框架、认证名录与标准体系）",
+      "url": "https://coppermark.org/",
+      "type": "official-portal"
+    },
+    {
+      "title": "RMI 官方页面：与 Copper Mark 联合发布的风险准备度评估 RRA 3.0（33 项准则）",
+      "url": "https://www.responsiblemineralsinitiative.org/minerals-due-diligence/risk-management/risk-readiness-assessment-(rra)/",
+      "type": "official-standard"
+    },
+    {
+      "title": "RMI 官方公告：RMI 与 Copper Mark 联合发布 RRA 3.0 准则与指南",
+      "url": "https://www.responsiblemineralsinitiative.org/news/rra-3.0-launch/",
+      "type": "official-notice"
+    }
+  ]
+}

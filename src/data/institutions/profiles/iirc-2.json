@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "slug": "iirc-2",
+  "name": "IIRC",
+  "longName": "International Integrated Reporting Council",
+  "longNameZh": "国际综合报告理事会",
+  "status": "merged-into",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "IIRC（国际综合报告理事会）并入 IFRS 后现状？<IR> 六大资本框架解析",
+  "metaDescription": "IIRC（国际综合报告理事会）成立于 2010 年，创建综合报告框架（<IR> Framework）与六大资本模型；2021 年 6 月与 SASB 合并为 VRF，2022 年随 VRF 并入 IFRS 基金会后解散，<IR> 框架现由 IASB 与 ISSB 联合维护。",
+  "tldr": "IIRC（国际综合报告理事会，International Integrated Reporting Council）成立于 2010 年，提出将财务与非财务信息合一的综合报告框架（<IR>）及六大资本模型。2021 年与 SASB 合并为 VRF，2022 年随 VRF 并入 IFRS 基金会后解散，<IR> 框架现由 IASB 与 ISSB 联合维护。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/issued-standards/integrated-reporting/international-integrated-reporting-council/"
+  ],
+  "esgTopics": {
+    "e": [
+      "自然资本（Natural Capital）：空气、水、土地、矿产、森林与生态系统对价值创造的投入与损耗"
+    ],
+    "s": [
+      "人力资本（Human Capital）：员工能力、经验、创新动机与安全治理",
+      "社会与关系资本（Social and Relationship Capital）：社区信任、客户关系、供应链伙伴与社会运营许可"
+    ],
+    "g": [
+      "财务、制造与智力资本同非财务资本的跨部门连通性（Connectivity of Information）",
+      "综合思维原则（Integrated Thinking Principles）：使命、治理、文化、战略、风险机遇与绩效六大维度",
+      "董事会对年度综合报告完整性的责任声明与短期/中期/长期价值创造逻辑"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "国际综合报告框架（International <IR> Framework）",
+      "version": "2013-12 首发，2021-01 修订版（现行有效；2022 年起由 IFRS 基金会 IASB 与 ISSB 联合维护）",
+      "scope": "提出以“财务、制造、智力、人力、社会与关系、自然”六大资本为核心的价值创造商业模式框架，明确 7 项指导原则与 8 项内容要素，指导企业在一份简明报告中讲清战略、治理、绩效与前景如何跨周期创造价值。",
+      "mandatory": "自愿性原则导向框架；已被南非、日本等市场广泛采纳，现作为 IFRS 基金会连通性核心参考",
+      "url": "https://www.ifrs.org/issued-standards/integrated-reporting/international-integrated-reporting-council/"
+    },
+    {
+      "name": "综合思维原则（Integrated Thinking Principles v1.0）",
+      "version": "2022-08 发布（随 VRF 整合移交 IFRS 基金会）",
+      "scope": "围绕使命（Purpose）、治理（Governance）、文化（Culture）、战略（Strategy）、风险与机遇（Risks & Opportunities）、绩效（Performance）六大原则，指导企业打破财务与 ESG 部门墙，建立支撑综合报告的内部决策与跨部门协作机制。",
+      "mandatory": "自愿性内部管理与治理参考指南，直接衔接 IFRS S1 信息连通性要求",
+      "url": "https://www.ifrs.org/content/dam/ifrs/integrated-reporting/vrf-itp-gettingstartedguide.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IIRC 虽然已在 2022 年并入 IFRS 基金会解散，但其开创的“综合报告”与“财务—可持续连通性”理念正深刻影响中国大型央国企、金融机构及港股/A 股上市公司从孤立 CSR 报告向“价值创造型年报+ESG 报告”转型。",
+    "points": [
+      {
+        "title": "支撑中国财政部《基本准则》与 IFRS S1 的“信息连通性”硬要求",
+        "detail": "IFRS S1 与中国财政部 2024 年 12 月《基本准则（试行）》均明确要求企业揭示可持续信息与财务报表信息之间的关联。IIRC 的六大资本与价值创造商业模式图，正是中国企业向投资者解释“绿色投入如何转化为长期财务回报”的最成熟可视化工具。"
+      },
+      {
+        "title": "中国大型金融机构与央国企编制年度综合报告的实践参考",
+        "detail": "中电控股（CLP）、部分中资国有大行、保险集团及赴日/赴欧融资的中国龙头企业，已借鉴 <IR> 框架将战略、公司治理、财务绩效与碳中和路线图整合呈现，以回应主权基金和长期机构投资者对长期价值创造逻辑的关注。"
+      },
+      {
+        "title": "避免将历史 IIRC 误作现行独立准则机构引用",
+        "detail": "由于 IIRC 已于 2021 年合并进 VRF、2022 年随 VRF 并入 IFRS 基金会并解散，中国企业在报告编制依据中若沿用 <IR> 框架，应规范表述为“参考 IFRS 基金会维护的《国际综合报告框架》”，并与 IFRS S1/S2 或本土准则配合使用。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "沿用 IIRC <IR> 框架的企业向 IFRS 连通披露升级 4 步路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "更新标准引用归属至 IFRS 基金会体系",
+        "detail": "在报告编制说明与目录中，将过时的“IIRC/VRF”机构署名更新为“IFRS Foundation 维护的《国际综合报告框架（2021 版）》”，并明确其与 IFRS S1/S2 或本土准则的配合定位。"
+      },
+      {
+        "step": 2,
+        "name": "将六大资本价值模型映射到 IFRS S1 四支柱",
+        "detail": "保留 <IR> 商业模式与六大资本投入产出逻辑，把其中涉及气候与重大可持续风险的资本消耗、转型投资和供应链依赖，逐项对齐至 IFRS S1/S2 的战略与财务影响模块。"
+      },
+      {
+        "step": 3,
+        "name": "建立财务报表附注与可持续章节的交叉索引",
+        "detail": "落实综合思维原则，由财务部与 ESG 部门联合核对年报管理层讨论与分析（MD&A）、财务附注与可持续发展章节中的关键假设、资本开支与减值口径。"
+      },
+      {
+        "step": 4,
+        "name": "以量化 KPI 补强原则导向叙事的可审计性",
+        "detail": "<IR> 框架偏重原则导向与商业叙事，企业须叠加 SASB 行业定量指标、IFRS S2 碳排放数据及第三方鉴证底稿，确保报告既讲清战略价值又满足监管可核查要求。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IIRC 与 SASB、CDSB、IFRS S1 在 IFRS 基金会整合体系中的分工对比",
+    "columns": [
+      "机构 / 框架",
+      "核心专长与方法论",
+      "并入 IFRS 基金会时间与状态",
+      "现行有效作用"
+    ],
+    "rows": [
+      [
+        "IIRC（国际综合报告理事会）",
+        "<IR> 综合报告框架、六大资本与财务/非财务连通思维",
+        "2021-06 并入 VRF，2022-06/08 随 VRF 并入 IFRS 基金会后解散",
+        "由 IASB 与 ISSB 联合维护，支撑年报管理层评论与财报连通性"
+      ],
+      [
+        "SASB（可持续发展会计准则委员会）",
+        "77 个具体行业的财务实质性定量披露指标",
+        "2021-06 并入 VRF，2022-08 随 VRF 并入 IFRS 基金会",
+        "IFRS S1 第 55(a) 段强制参考的行业指标库"
+      ],
+      [
+        "CDSB（气候披露准则委员会）",
+        "将环境与自然资本信息融入主流年报的原则及水/生物多样性指南",
+        "2022-01 并入 IFRS 基金会",
+        "水与生物多样性应用指南获 IFRS S1 第 55(b) 段明文保留"
+      ],
+      [
+        "IFRS S1（一般要求）",
+        "全球投资者导向可持续披露四支柱总纲与列报规则",
+        "ISSB 现行生效核心准则（2024-01 生效）",
+        "直接吸收 <IR> 连通性理念，规定必须与财务报表同主体同周期披露"
+      ]
+    ],
+    "takeaway": "IIRC 没有给企业规定具体 ESG 指标公式，而是贡献了“把财务与 ESG 放进同一套价值创造逻辑”的顶层框架，如今作为 IFRS 基金会连接 IASB 与 ISSB 的桥梁持续发挥作用。"
+  },
+  "faqs": [
+    {
+      "q": "IIRC 已经解散了吗？综合报告框架（<IR> Framework）现在还有效吗？",
+      "a": "IIRC 作为独立组织已于 2022 年随价值报告基金会（VRF）并入 IFRS 基金会后解散，但《国际综合报告框架（2021 版）》依然有效且继续开放免费使用。IFRS 基金会明确由旗下 IASB 与 ISSB 两大理事会联合负责维护该框架，并鼓励企业借助其连接财务报表与可持续披露。"
+    },
+    {
+      "q": "IIRC 的“六大资本”具体指哪六类？对写 ESG 报告有什么用？",
+      "a": "六大资本包括：财务资本、制造资本、智力资本、人力资本、社会与关系资本、自然资本。它帮助企业跳出“只谈钱”或“只谈公益”的割裂思维，用一张商业模式图向投资者清晰展示企业如何消耗或转化自然、人力与社会资源，最终实现中长期财务价值创造。"
+    },
+    {
+      "q": "企业编制了 <IR> 综合报告，是不是就等同于满足了 IFRS S1/S2？",
+      "a": "不等同。<IR> 框架是原则导向的报告整合结构，不包含范围 1/2/3 碳排放核算细则、气候情景分析或分行业定量 KPI 要求；企业仍须按 IFRS S1/S2（或所在辖区强制准则）补齐具体定量指标与合规声明，再借助 <IR> 框架提升整份报告的战略叙事与财务连通性。"
+    },
+    {
+      "q": "IIRC、VRF 和 IFRS 基金会三次更迭的时间线是怎样的？",
+      "a": "2010 年 IIRC 正式成立，2013 年发布首版 <IR> 框架、2021 年 1 月发布修订版；2021 年 6 月 IIRC 与 SASB 合并组建价值报告基金会（VRF）；2022 年 6–8 月 VRF 整体并入 IFRS 基金会，IIRC 正式解散，原综合报告框架与综合思维原则转入 IFRS 基金会持续维护。"
+    }
+  ],
+  "relatedSlugs": [
+    "ifrs-foundation-2001",
+    "issb-2021",
+    "sasb-6",
+    "cdsb-4",
+    "ifrs-s1-2023",
+    "gri-5",
+    "crd-102"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Foundation 官方归档页：国际综合报告理事会（IIRC）与合并说明",
+      "url": "https://www.ifrs.org/issued-standards/integrated-reporting/international-integrated-reporting-council/",
+      "type": "official-notice"
+    },
+    {
+      "title": "IFRS Foundation 官方指南 PDF：向综合思维转型入门指南（Integrated Thinking Principles）",
+      "url": "https://www.ifrs.org/content/dam/ifrs/integrated-reporting/vrf-itp-gettingstartedguide.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "IFRS Foundation 官方简介：IASB 与 ISSB 双理事会架构",
+      "url": "https://www.ifrs.org/about-us/who-we-are/",
+      "type": "official-portal"
+    }
+  ]
+}

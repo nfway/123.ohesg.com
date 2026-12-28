@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "csddd-2024",
+  "name": "CSDDD",
+  "longName": "Corporate Sustainability Due Diligence Directive",
+  "longNameZh": "企业可持续尽职调查指令",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CSDDD（企业可持续尽职调查指令）2026 Omnibus 修订后门槛与罚款规则",
+  "metaDescription": "欧盟 CSDDD（企业可持续尽职调查指令）原于 2024 年生效，经 2026 年 3 月 Omnibus I（EU 2026/470）修订后，门槛上调至欧盟企业 ≥5,000 人且全球营收 >15 亿欧元、非欧盟企业在欧营收 >15 亿欧元，转置期延至 2028 年 7 月、2029 年 7 月起合规。",
+  "tldr": "CSDDD（企业可持续尽职调查指令）是欧盟强制性供应链人权与环境尽责立法。经 2026 年 3 月生效的 Omnibus I（EU 2026/470）简化后，门槛上调至全球/在欧净营收超 15 亿欧元，合规延至 2029 年 7 月，最高罚款为全球净营收的 3%。",
+  "wikidataOrSameAs": [
+    "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
+  ],
+  "esgTopics": {
+    "e": [
+      "识别、预防和减缓自身运营及活动链中的重大环境不利影响（依据国际环境公约清单）",
+      "高风险行业（能源、矿产、化工、制造）污染、生态破坏与资源滥用尽责管控"
+    ],
+    "s": [
+      "强迫劳动、童工、结社自由、职业健康安全与体面工资等人权与劳工尽职调查",
+      "受影响利益相关方申诉机制（Notification Mechanism & Complaints Procedure）与补救措施"
+    ],
+    "g": [
+      "将尽职调查政策嵌入公司治理、采购合同示范条款与风险管理体系",
+      "基于风险的两步式尽责评估（范围界定 Scoping → 最严重/高发领域深度评估）与合规监管处罚"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "欧盟 CSDDD 经 Omnibus I 修订后的现行指令（Directive (EU) 2024/1760 as amended by (EU) 2026/470）",
+      "version": "原指令 2024-07 生效；Omnibus I 修订版 2026-03-18 生效；成员国须于 2028-07-26 前转化，企业 2029-07 起合规",
+      "scope": "要求达标超大型企业对自身、子公司及活动链（Chain of Activities）中的重大人权与环境不利影响履行基于风险的尽职调查。2026 修订将门槛提高至欧盟企业 ≥5,000 人且全球净营收 >15 亿欧元（非欧盟企业在欧净营收 >15 亿欧元），删去强制气候转型计划实施义务与欧盟统一民事责任条款，罚款上限设为全球净营收 3%。",
+      "mandatory": "欧盟法定强制指令；各成员国指定监管机构执法，非欧盟达标企业须在欧盟指定授权代表",
+      "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
+    },
+    {
+      "name": "欧盟委员会 CSDDD 实施指南与自愿示范合同条款（Commission Guidelines & Model Contractual Clauses）",
+      "version": "主要指南预计 2027-07-26 前发布，补充指南预计 2028-07-26 前发布",
+      "scope": "为企业开展两步式风险识别评估（Scoping Exercise + In-Depth Assessment）、向 5,000 人以下商业伙伴设定信息索取上限、制定预防/纠正行动计划及在采购合同中嵌入负责任采购示范条款提供官方实操依据。",
+      "mandatory": "官方合规指引工具，直接决定欧盟大买家对上游中国供应商的合同条款模板",
+      "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "经 2026 年 Omnibus I 修订后，虽然直接受 CSDDD 管辖的中国跨国企业收窄至“欧盟净营收超 15 亿欧元”的头部巨头，但欧盟超大型跨国采购商仍会通过示范合同条款与高风险领域深度尽调，把人权与环境合规要求传导至中国制造与矿产供应链。",
+    "points": [
+      {
+        "title": "在欧净营收超 15 亿欧元的中国出海龙头面临 2029 年强制合规大考",
+        "detail": "汽车整车、动力电池、消费电子、跨境电商及能源装备等领域在欧年净营收超过 15 亿欧元的中国集团，将被直接纳入 CSDDD 管辖（不要求在欧雇员满 5,000 人），须于 2029 年 7 月起履行风险排查、预防纠正、申诉渠道建设及指定欧盟授权代表等法定义务，违规最高面临全球净营业额 3% 的行政罚款。"
+      },
+      {
+        "title": "“风险导向 + 5,000 人以下商业伙伴信息上限”对中资供应商的实质利好",
+        "detail": "2026 Omnibus I 修订取消了企业对全供应链无差别“地毯式排查”和强制最后手段断供（Termination as last resort）的僵化要求，改为“先基于公开合理可得信息划定高风险区，再针对最严重/最高发环节深度尽调”，并规定向 5,000 人以下商业伙伴索取信息仅限于必要且无法通过其他合理方式获取的情形。"
+      },
+      {
+        "title": "与 RBA、ASI、Copper Mark 等行业认证的协同减负",
+        "detail": "欧盟大型买家在履行 CSDDD 尽职调查时，高度认可符合 OECD 尽责指南的第三方行业审核机制。中国电子、汽车、有色金属与纺织供应商持有 RBA VAP、ASI PS V3.1、Copper Mark 或 FSC 等权威认证，可作为“预防与减缓不利影响”的关键客观证据。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国出海企业与大客户供应商应对 CSDDD 4 步实操路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核查欧盟净营收是否触发 15 亿欧元直接门槛",
+        "detail": "按合并报表口径测算集团在欧盟境内产生的年度净营业额是否超过 15 亿欧元；若达标则提前规划欧盟授权代表及 2029 年 7 月合规路线图，若未达标则聚焦承接欧盟大买家的供应链尽调传导。"
+      },
+      {
+        "step": 2,
+        "name": "开展“两步式”人权与环境高风险领域排查",
+        "detail": "依据修订后第 8 条逻辑，先基于行业、地域与业务特征完成初步范围界定（Scoping），识别最可能且最严重的不利影响环节（如高危原料开采、劳工密集型代工、危废处置），再集中资源开展深度评估。"
+      },
+      {
+        "step": 3,
+        "name": "嵌入采购示范合同条款并善用行业认证证据",
+        "detail": "跟踪欧盟委员会 2027 年 7 月发布的示范合同条款与尽责指南，将劳工权益、职业安全与环保底线写入采购协议，优先采用 RBA、ASI、Copper Mark 等成熟第三方审核体系替代重复验厂。"
+      },
+      {
+        "step": 4,
+        "name": "建立内部申诉机制与纠正行动闭环留痕",
+        "detail": "设立面向员工、工会与受影响社区的匿名可及申诉通道，制定具合理成功预期的预防与纠正行动计划（CAP）并留存整改进度底稿，防范欧盟监管审查与商业伙伴暂停合作风险。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CSDDD 与 CSRD、OECD 尽责指南、德国供应链法（LkSG）对比",
+    "columns": [
+      "法规 / 框架",
+      "法律约束力与适用门槛",
+      "核心监管对象",
+      "2026 年最新关键变化"
+    ],
+    "rows": [
+      [
+        "CSDDD（欧盟企业可持续尽职调查指令）",
+        "欧盟强制立法；欧盟 ≥5,000 人且 >15 亿欧 / 非欧盟在欧 >15 亿欧",
+        "实质行为义务：人权与环境尽调、预防、补救与申诉机制",
+        "2026 Omnibus I 大幅提门槛、删气候计划强制、延至 2029-07 合规"
+      ],
+      [
+        "CSRD（欧盟企业可持续报告指令）",
+        "欧盟强制立法；欧盟 >1,000 人且 >4.5 亿欧",
+        "信息披露义务：按简化版 ESRS 披露双重重要性 ESG 报告",
+        "2026 Omnibus I 提门槛并配套新版简化 ESRS（2027 财年适用）"
+      ],
+      [
+        "OECD 负责任商业行为尽责指南",
+        "国际软法基准（无直接行政罚款，但被欧盟立法全面吸收）",
+        "全供应链人权、劳工、环境与反腐败六步尽责框架",
+        "CSDDD 风险导向尽责流程与 LME/ASI 负责任采购的底层方法学"
+      ],
+      [
+        "RBA / ASI / Copper Mark 等行业认证",
+        "自愿性行业认证与第三方现场审核机制",
+        "具体工厂与矿山的劳工、EHS、环境与负责任采购现场合规",
+        "作为满足欧盟大买家 CSDDD 尽责核验的高效实操抓手"
+      ]
+    ],
+    "takeaway": "CSRD 管“怎么披露”，CSDDD 管“怎么整改”——尽管 2026 Omnibus I 把 CSDDD 门槛抬高至 15 亿欧元并延后至 2029 年，但它仍是全球最具域外效力的供应链人权与环保硬法。"
+  },
+  "faqs": [
+    {
+      "q": "2026 年 Omnibus I 修订后，CSDDD 还强制要求企业制定气候转型计划吗？",
+      "a": "不再通过 CSDDD 强制实施。2026 年 3 月生效的 Omnibus I 指令（EU 2026/470）已删除原 CSDDD 中要求企业“制定并实施与《巴黎协定》1.5°C 兼容的气候转型计划”的条款；但若企业同时满足 CSRD 门槛，仍须依据简化版 ESRS E1 披露其气候转型计划相关信息。"
+    },
+    {
+      "q": "非欧盟企业（如中国跨国集团）在什么条件下会直接落入 CSDDD 管辖？",
+      "a": "根据 2026 年修订后的最终门槛，非欧盟母公司（按合并报表口径）只要在欧盟境内产生的年净营业额超过 15 亿欧元，即直接纳入 CSDDD 管辖，且不以欧盟境内员工人数为前提。成员国须在 2028 年 7 月 26 日前完成国内法转化，企业正式合规起点推迟至 2029 年 7 月。"
+    },
+    {
+      "q": "CSDDD 修订后，最高罚款比例和民事赔偿责任有什么变化？",
+      "a": "行政罚款上限从原提案的 5% 下调为企业全球年净营业额的 3%；同时，Omnibus I 删除了欧盟层面统一的民事侵权赔偿责任条款，改为由各成员国依据本国既有民法制度处理违约或侵权索赔，并保留了后续评估是否恢复统一机制的复审条款。"
+    },
+    {
+      "q": "如果供应商发生人权或环保违规，CSDDD 还要求大企业必须立即断供解约吗？",
+      "a": "不再强制要求将终止商业关系作为最终手段。2026 年修订后的 CSDDD 强调基于风险的持续合作与整改：只要企业制定并执行了具备合理成功预期的加强版预防或纠正行动计划，继续与该商业伙伴合作并推进整改本身不会触发行政处罚，仅在必要时适用暂停合作机制。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "esrs-2026",
+    "efrag-2001",
+    "rba-2004",
+    "asi-2012",
+    "copper-mark-2019",
+    "fsc-1993",
+    "ungc-1"
+  ],
+  "sources": [
+    {
+      "title": "欧盟委员会官方主页：企业可持续尽职调查指令（CSDDD）最新规则与门槛",
+      "url": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
+      "type": "official-portal"
+    },
+    {
+      "title": "欧盟委员会官方主页：企业可持续报告指令（CSRD）与 Omnibus I 协同框架",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en",
+      "type": "official-portal"
+    },
+    {
+      "title": "EFRAG 官方公告：欧盟委员会通过修订版 ESRS 与自愿性标准（2026-09-22）",
+      "url": "https://www.efrag.org/en/news-and-calendar/news/european-commission-adopts-revised-esrs-and-voluntary-sustainability-reporting-standard-efrag",
+      "type": "official-notice"
+    }
+  ]
+}

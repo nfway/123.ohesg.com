@@ -2084,3 +2084,227 @@ a.related-card:hover .related-card-name { color: var(--brand); }
   display: block;
   color: #e4ece7;
 }
+
+/* ---------------- GEO Profile Sections ---------------- */
+.tag-pill--verified {
+  background: var(--brand-soft);
+  color: var(--brand-ink);
+  border-color: var(--ohesg-line);
+}
+
+.esg-topic-list {
+  margin: 10px 0 0;
+  padding-left: 16px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  display: grid;
+  gap: 6px;
+}
+
+.geo-lead {
+  margin: 0 0 14px;
+  color: var(--ink-2);
+  line-height: 1.7;
+}
+
+.geo-standard-list {
+  display: grid;
+  gap: 12px;
+}
+.geo-standard-item {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-subtle);
+}
+.geo-standard-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.geo-standard-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.geo-inline-link {
+  flex-shrink: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--brand);
+  text-decoration: none;
+}
+.geo-inline-link:hover {
+  text-decoration: underline;
+}
+.geo-standard-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.geo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+}
+.geo-pill--ver {
+  background: var(--brand-soft);
+  border-color: var(--ohesg-line);
+  color: var(--brand-ink);
+}
+.geo-standard-scope {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
+.geo-points-grid {
+  display: grid;
+  gap: 12px;
+}
+.geo-point-card {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brand);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.geo-point-card h3 {
+  margin: 0 0 6px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.geo-point-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
+.geo-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.geo-step-item {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.geo-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--brand);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+.geo-step-body h3 {
+  margin: 2px 0 4px;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.geo-step-body p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
+.geo-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.geo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.geo-table th,
+.geo-table td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.geo-table thead th {
+  background: var(--surface-subtle);
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.geo-table tbody th {
+  font-weight: 700;
+  color: var(--ink);
+  min-width: 120px;
+}
+.geo-table tbody tr:last-child th,
+.geo-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.geo-table tbody tr.is-highlight {
+  background: var(--surface-tint);
+}
+.geo-takeaway {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  background: var(--brand-soft);
+  border: 1px solid var(--ohesg-line);
+  color: var(--brand-ink);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.geo-faq-list {
+  display: grid;
+  gap: 10px;
+}
+.geo-faq-item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 12px 14px;
+}
+.geo-faq-item summary {
+  cursor: pointer;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.geo-faq-item p {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}

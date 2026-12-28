@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "slug": "cdp-21",
+  "name": "CDP",
+  "longName": "formerly Carbon Disclosure Project",
+  "longNameZh": "全球环境信息研究中心",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "CDP（全球环境信息研究中心）2026 整合问卷、IFRS S2 对齐与 A-D- 评级指南",
+  "metaDescription": "CDP（全球环境信息研究中心，原碳披露项目）成立于 2000 年，运营全球最大的企业环境披露与 A 至 D- 八级评分平台；其整合企业问卷共 13 个模块，覆盖气候、森林、水安全、塑料、生物多样性及 2026 新增海洋议题，并全面对齐 IFRS S2。",
+  "tldr": "CDP（全球环境信息研究中心，原 Carbon Disclosure Project）成立于 2000 年，运营全球规模最大的企业环境信息披露与评分平台，按 A 至 D- 八个等级评定企业气候、水安全与森林绩效。其 2026 整合企业问卷共 13 个模块，全面对齐 IFRS S2 并新纳入海洋议题。",
+  "wikidataOrSameAs": [
+    "https://www.cdp.net/en"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候变化：范围 1/2/3 排放、气候风险机遇财务影响、气候适应及 1.5°C 转型计划（全面对齐 IFRS S2）",
+      "水安全（Water Security）：取排水、水压力地区敞口与流域治理",
+      "森林（Forests）：木材、棕榈油、大豆、牛肉等毁林高风险大宗商品溯源",
+      "塑料（Plastics）、生物多样性（对齐 TNFD）及 2026 年首次引入的海洋（Oceans）议题"
+    ],
+    "s": [],
+    "g": [
+      "董事会气候与自然监督机制、高管薪酬与环境目标挂钩及供应链激励机制",
+      "外部鉴证覆盖率、SBTi 目标验证状态及政策游说一致性披露"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CDP 整合企业问卷（Full Corporate Questionnaire & SME Questionnaire）",
+      "version": "2026 版（v1.0 于 2026-04-20 发布，共 13 个模块，新增气候适应与海洋数据点）",
+      "scope": "自 2024 年起将原先分散的气候、水安全、森林三份问卷整合为单一 13 模块企业问卷，并同步纳入塑料、生物多样性及 2026 年首次开放的海洋议题（暂不计分）。员工 ≤1,000 人且年营收 ≤2.5 亿美元的企业可选用简化版 SME 问卷，大企业须填完整版。",
+      "mandatory": "自愿参与，但常受机构投资者或跨国链主客户（CDP 供应链项目）年度强制邀请",
+      "url": "https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/005/685/original/CDP_Full_Corporate_Questionnaire_Overview_2025.pdf?1749497898"
+    },
+    {
+      "name": "CDP 与 IFRS S2 映射对照体系（Mapping IFRS S2 to CDP Questionnaire）",
+      "version": "2024-04 首发，2025–2026 持续更新对照至 2026 完整问卷第 2–7、12、13 模块",
+      "scope": "将 ISSB 的 IFRS S2 气候相关披露条款逐项嵌入 CDP 问卷题目（涵盖治理、风险机遇、财务脆弱性比例、范围 1/2/3 排放与转型目标），实现企业“一次填报 CDP、同步产出 IFRS S2 核心气候数据包”，并同步映射 TNFD 与 GRI。",
+      "mandatory": "CDP 气候模块高分及对接国际投资者标准的核心基准，按披露/意识/管理/领导力四阶评定 A 至 D- 等级",
+      "url": "https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/006/016/original/Mapping_IFRS_S2_to_CDP_2025_Questionnaire.pdf?1759219678"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球 CDP 问卷填报企业增长最快的市场之一，大量中国上市公司与出口制造企业每年通过 CDP 供应链项目接受苹果、沃尔玛、宝马、耐克等跨国大客户及外资机构的直接打分。",
+    "points": [
+      {
+        "title": "跨国链主“CDP 供应链项目”倒逼中国制造业年度提分",
+        "detail": "超过数百家跨国采购巨头通过 CDP Supply Chain 项目向中国上游电子、汽车、化工、纺织与包装供应商定向发送披露邀请。能否拿到 B 级（管理级）以上甚至冲击 A/A-（领导力级），已直接关联部分欧美客户的年度绩效考核与新订单份额分配。"
+      },
+      {
+        "title": "以 CDP 问卷作为演练 IFRS S2 与港交所新气候规定的“实战模拟考”",
+        "detail": "由于 CDP 2026 整合问卷第 2–7、12、13 模块已系统性映射 IFRS S2 全部核心气候条款，A+H 股及港股大型发行人可在年度填报 CDP 的同时反向校验自身气候财务影响、范围 3 排放与情景分析的数据缺口，避免多头重复整理。"
+      },
+      {
+        "title": "冲击 CDP A-List 的核心门槛与中国企业常见失分点",
+        "detail": "CDP 评分采用“披露（D/D-）→ 意识（C/C-）→ 管理（B/B-）→ 领导力（A/A-）”四阶递进门槛，前一级不达标则无法进入下一级计分。中国企业最常见卡点在于：缺乏经第三方核查的范围 1/2/3 排放证明、未设定经 SBTi 验证的 1.5°C 目标、以及缺少量化财务影响与供应商减碳激励数据。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国企业填报 CDP 整合问卷与提分 4 步实操路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认受邀议题、问卷版本（完整版/SME）与时间节点",
+        "detail": "登录 CDP 官方门户查看当年投资者与客户发出的披露请求，核对公司是否超 1,000 人或 2.5 亿美元营收以确定适用完整版还是 SME 问卷，并锁定当年填报开放期与评分截止日。"
+      },
+      {
+        "step": 2,
+        "name": "对照当年评分方法学梳理“门槛必得分项”",
+        "detail": "下载当年 CDP Scoring Methodology 及与 IFRS S2/TNFD 对照指南，重点核对从 C 升 B 及从 B 升 A 的硬性门槛（如第三方碳核查证书比例、SBTi 目标验证状态、高管薪酬挂钩与水/森林风险评估）。"
+      },
+      {
+        "step": 3,
+        "name": "跨部门采集 13 模块数据并核验口径一致性",
+        "detail": "联合 EHS、采购、财务与法务部门汇总范围 1/2/3 排放、绿电凭证、水取排与大宗商品溯源数据，确保问卷中填报的营收、碳排放与公开年报/ESG 报告完全一致，避免前后矛盾扣分。"
+      },
+      {
+        "step": 4,
+        "name": "完成在线提交、公开授权与得分复盘改进",
+        "detail": "在评分截止日前完成门户提交（受邀企业须公开回复方有资格评定 A 级），待年底成绩与详细反馈报告公布后，逐题拆解失分模块并纳入次年减碳与鉴证预算。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CDP 与 MSCI ESG、S&P CSA、Sustainalytics 四大主流评级/披露平台对比",
+    "columns": [
+      "机构 / 平台",
+      "核心评价机制",
+      "评分标尺与重点",
+      "企业参与方式"
+    ],
+    "rows": [
+      [
+        "CDP（全球环境信息研究中心）",
+        "企业主动填报整合环境问卷 + 公开披露评分",
+        "A 至 D- 八级（F 为未回应）；专攻气候/水/森林/塑料/自然",
+        "主动填报年度 13 模块问卷（免费基础提交或付费增值服务）"
+      ],
+      [
+        "MSCI ESG 评级",
+        "公开信息 + 替代数据评估财务实质性 ESG 风险",
+        "AAA 至 CCC 七级行业相对评级（覆盖 E/S/G）",
+        "无需填问卷，企业可通过发行人门户核验公开数据"
+      ],
+      [
+        "S&P Global CSA / ESG Score",
+        "年度行业定制问卷（CSA）+ 公开数据 + 媒体争议监控",
+        "0–100 分行业相对得分（双重重要性；前 15% 入选年鉴）",
+        "受邀企业主动填报 CSA 问卷，未参与则仅据公开数据建模评分"
+      ],
+      [
+        "Morningstar Sustainalytics",
+        "衡量企业“未受管理的财务实质性 ESG 风险”敞口",
+        "绝对风险分（越低越好），分可忽略至严重五档",
+        "基于公开披露与外部数据源，提供发行人反馈核验窗口"
+      ]
+    ],
+    "takeaway": "CDP 是唯一专注环境维度且同时服务“资本市场+跨国采购供应链”的主动披露平台，其问卷深度对齐 IFRS S2 与 SBTi，是制造与出口企业最值得投入精力提分的评级抓手。"
+  },
+  "faqs": [
+    {
+      "q": "CDP 以前的气候、水、森林三份问卷现在合并了吗？",
+      "a": "是的。CDP 已将原先分散的气候变化、水安全和森林三份独立问卷整合为一份统一的《企业整合问卷（Full Corporate Questionnaire）》，2026 版共含 13 个模块，并纳入了塑料、生物多样性以及 2026 年首次引入的海洋数据点（海洋暂不计分）。企业仍会就气候、水、森林等对应议题分别获得独立评分。"
+    },
+    {
+      "q": "CDP 评分里的 A 到 D- 和 F 分别代表什么含义？",
+      "a": "CDP 采用四阶八级评分：D/D- 为披露级（Disclosure）、C/C- 为意识级（Awareness）、B/B- 为管理级（Management）、A/A- 为领导力级（Leadership），逐级设门槛，须先达到前一级最低得分才能进入下一级评定；而 F 并不代表环保绩效最差，而是表示“收到投资者或客户正式邀请但未在截止日前提交回应”。"
+    },
+    {
+      "q": "中小企业收到大客户的 CDP 供应链邀请，必须填完整 13 个模块吗？",
+      "a": "不需要。根据 CDP 2026 问卷规则，全球员工总数不超过 1,000 人且年营收不超过 2.5 亿美元的企业符合中小企业（SME）资格，可选择题目大幅精简的《SME 企业问卷》进行填报，当然也允许自愿升级填报完整问卷。"
+    },
+    {
+      "q": "企业填完 CDP 问卷后，可以把它直接当成 IFRS S2 报告使用吗？",
+      "a": "不能直接替代法定年报披露，但可复用绝大多数底层数据。CDP 已发布 2026 问卷与 IFRS S2 的逐题映射表（覆盖第 2–7、12、13 模块），企业在 CDP 中整理的气候治理、风险财务影响与范围 1/2/3 数据可直接导入 IFRS S2 或港交所气候报告，但正式法定披露仍须满足合并报表边界、交叉索引与监管鉴证要求。"
+    }
+  ],
+  "relatedSlugs": [
+    "ifrs-s2-2023",
+    "sbti-29",
+    "ghg-protocol-93",
+    "tnfd-2021",
+    "cdsb-4",
+    "msci-9",
+    "s-p-24",
+    "sustainalytics-12"
+  ],
+  "sources": [
+    {
+      "title": "CDP 官方文档 PDF：2026 整合企业问卷总览（CDP Full Corporate Questionnaire Overview）",
+      "url": "https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/005/685/original/CDP_Full_Corporate_Questionnaire_Overview_2025.pdf?1749497898",
+      "type": "official-standard"
+    },
+    {
+      "title": "CDP 官方映射文件 PDF：IFRS S2 与 CDP 2026 问卷逐题对照",
+      "url": "https://cdn.cdp.net/cdp-production/cms/guidance_docs/pdfs/000/006/016/original/Mapping_IFRS_S2_to_CDP_2025_Questionnaire.pdf?1759219678",
+      "type": "official-standard"
+    }
+  ]
+}

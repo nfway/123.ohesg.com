@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "tcfd-3",
+  "name": "TCFD",
+  "longName": "Task Force on Climate-related Financial Disclosures",
+  "longNameZh": "气候相关财务信息披露工作组",
+  "status": "task-transferred",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-27",
+  "seoTitle": "TCFD（气候相关财务信息披露工作组）解散了吗？向 ISSB 移交与过渡指南",
+  "metaDescription": "TCFD（气候相关财务信息披露工作组）由金融稳定理事会 FSB 于 2015 年设立，2017 年发布四支柱 11 项气候披露建议；2023 年 10 月完成使命解散，2024 年起监督职能正式移交 ISSB，全部建议已内嵌于 IFRS S2。",
+  "tldr": "TCFD（气候相关财务信息披露工作组）由 G20 金融稳定理事会（FSB）于 2015 年设立，2017 年发布全球通用的气候披露四支柱 11 项建议。工作组已于 2023 年 10 月正式解散，2024 年起监督职能移交 ISSB，全部建议已完整融入现行 IFRS S2 准则。",
+  "wikidataOrSameAs": [
+    "https://www.fsb-tcfd.org/",
+    "https://www.ifrs.org/news-and-events/news/2023/07/foundation-welcomes-tcfd-responsibilities-from-2024/"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候相关物理风险（急性极端天气/慢性海平面与气温变化）与转型风险（政策/技术/市场/声誉）",
+      "不同气候情景（含 2°C 及更低路径）下的企业战略与业务模式韧性测试",
+      "范围 1、范围 2 及适用情况下的范围 3 温室气体排放与减排目标进展"
+    ],
+    "s": [],
+    "g": [
+      "董事会对气候风险与机遇的监督机制及管理层评估管理职责（治理支柱）",
+      "气候风险识别评估流程与企业全面风险管理（ERM）体系的融合（风险管理支柱）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "TCFD 气候相关财务信息披露最终建议报告（Final Recommendations）",
+      "version": "2017-06 发布；2021-10 发布更新版实施指南（Annex）与指标目标及转型计划指引",
+      "scope": "确立风靡全球的“治理、战略、风险管理、指标与目标”四大支柱及 11 项具体披露建议，并针对银行、保险、资产所有者、资产管理机构及能源、交通、材料建筑、农业食品四大非金融高碳行业提供补充指引。",
+      "mandatory": "历史奠基框架（工作组已于 2023-10 解散），现行实质要求已全面升级并内嵌于 IFRS S2",
+      "url": "https://www.fsb-tcfd.org/recommendations/"
+    },
+    {
+      "name": "TCFD 职能移交 ISSB 与 IFRS S2 逐条对照体系",
+      "version": "2023-07 FSB 宣布移交，2024-01 起由 ISSB 正式接棒监督",
+      "scope": "IFRS 基金会发布的 TCFD 与 IFRS S2 映射对照确认：遵循 IFRS S2 即自动满足全部 11 项 TCFD 建议，同时 IFRS S2 在范围 3 排放强制性、行业指标、碳信用拆分与财务量化等方面提出了更细化的可审计要求。",
+      "mandatory": "自 2024 年起，企业如需对标国际气候披露基线应直接采用 IFRS S2 而非旧版 TCFD",
+      "url": "https://www.ifrs.org/news-and-events/news/2023/07/foundation-welcomes-tcfd-responsibilities-from-2024/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "TCFD 的四支柱结构已深度内化于中国监管体系：从央行金融机构环境信息披露指引、沪深北交易所可持续发展报告指引到港交所与财政部准则，全部沿用 TCFD 开创的四要素骨架并逐步向 IFRS S2 升级。",
+    "points": [
+      {
+        "title": "中国人民银行与金融监管体系的本土化承接",
+        "detail": "中国人民银行 2021 年发布的《金融机构环境信息披露指南》以及随后推进的绿色金融气候压力测试，均深度吸收了 TCFD 的治理、战略、风险管理与情景分析理念；商业银行与保险公司近年积累的 TCFD 报告经验，可直接作为向 IFRS S2 及财政部气候准则过渡的底稿基础。"
+      },
+      {
+        "title": "港交所与沪深北交易所从 TCFD 向 ISSB/IFRS S2 的全面升级",
+        "detail": "港交所原计划直接强制 TCFD，后于 2024 年定稿的新气候规定直接一步到位对标 IFRS S2（2025 年起分阶段生效）；沪深北三大交易所 2024 年发布的《可持续发展报告指引》同样采用“治理、战略、影响风险和机遇管理、指标与目标”四要素框架，实质上是 TCFD 结构在双重重要性下的本土延伸。"
+      },
+      {
+        "title": "中国企业报告实务中切忌“停留在旧 TCFD 口径”",
+        "detail": "部分中国企业在 2025–2026 年的 ESG 报告中仍单独挂名“遵循 TCFD 建议”却未覆盖范围 3、财务量化与行业气候指标，已难以满足香港联交所、海外机构投资者或欧盟客户尽调要求；应尽快在标题与实质内容上完成向 IFRS S2（或本土对应准则）的平滑升级。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "已编 TCFD 报告的企业升级至 IFRS S2 4 步迁移路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "逐条对标 TCFD 11 项建议与 IFRS S2 差距",
+        "detail": "保留原有 TCFD 四支柱架构，重点排查 IFRS S2 新增的硬性要求：合并报表同边界、当期与预期财务影响量化、转型计划关键假设、内部碳定价及高管薪酬挂钩比例。"
+      },
+      {
+        "step": 2,
+        "name": "补齐范围 3 排放核算与 68 行业气候指标",
+        "detail": "原 TCFD 仅建议“适当情况下”披露范围 3，而 IFRS S2 从第二年起强制要求覆盖重大范围 3 类别，并须核对配套的 68 个行业气候实施指南及 2025 年 12 月定向修订条款。"
+      },
+      {
+        "step": 3,
+        "name": "升级气候情景分析与财务报表连通性",
+        "detail": "将原有定性气候风险描述升级为与企业资源相称的气候情景韧性评估，核对碳减排资本开支、资产减值或寿命调整等假设与年度财务报表附注的一致性。"
+      },
+      {
+        "step": 4,
+        "name": "更新合规声明与对外披露话术",
+        "detail": "在可持续发展报告及年报中将过时的“参照 TCFD 编制”更新为“依据 IFRS S1/S2（或适用本土准则）编制”，同时可注明“已全面涵盖原 TCFD 全部建议”以方便历史对比。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "TCFD 与 IFRS S2、TNFD、ESRS E1 气候与自然框架对比",
+    "columns": [
+      "框架 / 准则",
+      "机构状态与生效时间",
+      "覆盖议题与架构",
+      "相比 TCFD 的核心演进"
+    ],
+    "rows": [
+      [
+        "TCFD（气候相关财务信息披露工作组）",
+        "2023-10 解散；2024 年监督职能移交 ISSB",
+        "专注气候；四支柱 11 项原则性建议",
+        "全球气候披露的奠基蓝本，现已由 IFRS S2 正式接替"
+      ],
+      [
+        "IFRS S2（ISSB 气候准则）",
+        "2024-01 生效；2025-12 发布定向修订",
+        "专注气候；完整内嵌 TCFD 四支柱",
+        "强制范围 3（首年豁免）、68 行业指标、碳信用拆分与财务连通"
+      ],
+      [
+        "TNFD（自然相关财务披露工作组）",
+        "独立活跃运作（2023-09 发布 v1.0 建议）",
+        "专注自然与生物多样性；沿用 TCFD 四支柱扩展至 14 项建议",
+        "将 TCFD 逻辑从气候延伸至自然资本并配套 LEAP 评估方法"
+      ],
+      [
+        "ESRS E1（欧盟气候准则）",
+        "欧盟 CSRD 法定准则（2026 经 Omnibus 简化修订）",
+        "气候缓解、适应与能源；双重重要性架构",
+        "强制披露与 1.5°C 兼容的转型计划及影响实质性数据，颗粒度高于 TCFD"
+      ]
+    ],
+    "takeaway": "TCFD 完成了统一全球气候披露语言的历史使命，现阶段所有新启动的气候披露项目都应直接对标 IFRS S2（或本土对应准则），无需再单独按 2017 版 TCFD 编报。"
+  },
+  "faqs": [
+    {
+      "q": "TCFD 已经解散了吗？2026 年以后还应该单独出具 TCFD 报告吗？",
+      "a": "是的，TCFD 工作组已于 2023 年 10 月正式解散，金融稳定理事会（FSB）已从 2024 年起将其气候披露监督职能移交 ISSB。2026 年以后企业无需再单独编制过时的 TCFD 报告，而应直接采用 IFRS S2（或港交所新气候规定、中国财政部气候准则等对标规则），因为遵循 IFRS S2 即自动覆盖原 TCFD 的全部建议。"
+    },
+    {
+      "q": "如果企业完全按照 IFRS S2 披露，还需要额外再做一份 TCFD 对照表吗？",
+      "a": "不需要。IFRS 基金会官方已发布 TCFD 与 IFRS S2 逐条比对文件，明确满足 IFRS S2 的企业即全面满足原 TCFD 的 4 大支柱和 11 项建议；企业只需在报告编制依据中说明采用 IFRS S2，即可同时满足海外投资者或客户对原 TCFD 框架的合规要求。"
+    },
+    {
+      "q": "TCFD 和 TNFD 名字这么像，两者是什么关系？",
+      "a": "TNFD（自然相关财务披露工作组）是受 TCFD 启发而设立的姐妹倡议，但两者机构独立。TNFD 在设计上刻意沿用了 TCFD 的治理、战略、风险管理、指标与目标四支柱结构，将披露范围从气候变化扩展到生物多样性、水、土地与海洋等自然相关风险，并在 2023 年发布 v1.0 建议供企业与 ISSB 自然披露研究参考。"
+    },
+    {
+      "q": "TCFD 官网 fsb-tcfd.org 还能访问吗？历史指南还有参考价值吗？",
+      "a": "fsb-tcfd.org 仍作为归档网站保持开放，2017 年最终建议报告、2021 年实施指南及气候情景分析技术手册仍可免费查阅。对于初次接触气候风险分类与情景分析的团队，其历史手册仍具学习价值，但正式对外披露的口径、边界与豁免规则务必以现行 IFRS S2 及 2025 年修订为准。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s2-2023",
+    "ifrs-s1-2023",
+    "ifrs-foundation-2001",
+    "tnfd-2021",
+    "cdsb-4",
+    "sasb-6",
+    "cdp-21",
+    "hkex-104"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Foundation 官方公告：承接 TCFD 2024 年起气候披露监督职能",
+      "url": "https://www.ifrs.org/news-and-events/news/2023/07/foundation-welcomes-tcfd-responsibilities-from-2024/",
+      "type": "official-notice"
+    },
+    {
+      "title": "TCFD 官方归档页：气候相关财务信息披露建议（Recommendations）",
+      "url": "https://www.fsb-tcfd.org/recommendations/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IFRS S2 官方准则导航页（全面承接 TCFD 建议）",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
+      "type": "official-standard"
+    }
+  ]
+}
