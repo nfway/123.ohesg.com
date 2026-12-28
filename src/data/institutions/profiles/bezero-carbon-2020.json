@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "slug": "bezero-carbon-2020",
+  "name": "BeZero Carbon",
+  "longName": "BeZero Carbon",
+  "longNameZh": "BeZero 碳信用评级机构",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "BeZero 碳信用评级机构（BeZero Carbon）AAA至D方法",
+  "metaDescription": "BeZero Carbon 碳信用评级档案：解析 AAA 至 D 八级评级体系、碳信用额外性与持久性评估、ESMA 认可申请进展与企业采购应用。",
+  "tldr": "BeZero Carbon 是 2020 年成立的全球领先碳信用独立评级机构，其 BeZero Carbon Rating（BCR）采用 AAA 至 D 八级体系评估每吨碳信用代表真实额外减排或移除的概率，覆盖林业碳汇、可再生能源及 DACCS 等工程化移除项目。评级独立分析额外性、基线、泄漏与非持久性风险，已被广泛用作国际碳信用买方尽调与定价参考。",
+  "aboutZh": "BeZero Carbon 成立于 2020 年，以 AAA 至 D 八级评级评估每吨碳信用实现真实减排或移除的可能性，服务全球碳市场买方尽调与风险管理。",
+  "esgTopics": {
+    "e": [
+      "碳信用减排与移除量真实性评估",
+      "林业碳汇逆转风险与非持久性监测",
+      "项目全生命周期碳泄漏测算"
+    ],
+    "s": [
+      "原住民与社区权益保护（共同效益）核查",
+      "项目地生物多样性协同效益与风险防范"
+    ],
+    "g": [
+      "碳信用登记机构治理与核证链完整性",
+      "评级方法论透明治理与利益冲突隔离"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "BeZero Carbon 碳信用总体评级方法（评级方法框架）",
+      "version": "Ratings Approach 官方方法学概览页",
+      "scope": "阐述 AAA 至 D 评级等级的含义，即碳信用代表真实额外减排或移除的可能性，并说明核心风险驱动因子（额外性、基线、泄漏、非持久性、量化不确定性）如何分行业组合形成最终等级。",
+      "mandatory": "评级模型规则公开框架；具体评级结果按订阅或披露授权查看",
+      "url": "https://bezerocarbon.com/ratings/approach"
+    },
+    {
+      "name": "BeZero Carbon 独立风险评级产品说明",
+      "version": "Products: Independent Risk Analysis 官方产品页",
+      "scope": "介绍评级数据交付内容、覆盖项目与信用批次粒度、评级行动（上调、下调、列入观察）机制及面向企业买方和投资组合的风险管理应用场景。",
+      "mandatory": "商业订阅服务；非强制披露产品",
+      "url": "https://bezerocarbon.com/products/ratings"
+    },
+    {
+      "name": "向 ESMA 申请碳信用评级机构认可公告",
+      "version": "BeZero Carbon applies for ESMA recognition 官方新闻稿",
+      "scope": "说明公司在欧盟碳信用评级监管框架下推进监管认可申请的进展与治理准备，体现碳信用评级行业从自律走向法定监管合规的趋势。",
+      "mandatory": "官方监管进展公告；结果以 ESMA 最终批准为准",
+      "url": "https://bezerocarbon.com/insights/bezero-carbon-applies-for-esma-recognition"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国企业在两类场景中频繁遇到 BeZero Carbon 评级：一是出海品牌为了中和剩余排放而国际采购林业碳汇、可再生能或碳移除信用，买方委员会常要求提供独立评级作为尽调凭证；二是国内碳资产开发商将海外 Verra、Gold Standard 或 CORSIA 相关项目卖给国际航司和跨国企业时，国际买家直接参照 BCR 等级谈价格。",
+    "points": [
+      {
+        "title": "解释碳信用价格分化的核心标尺",
+        "detail": "自愿碳市场同样一吨碳，BCR 为 AAA 的项目与 BCR 为 B 或 C 的项目成交价差可达数倍。采购方只看价格不看评级容易买到基线虚高或重复计算的低质量信用，反而在年报中被质疑漂绿。"
+      },
+      {
+        "title": "工程化碳移除新兴资产的早期参考",
+        "detail": "对于生物炭（Biochar）和直接空气捕集（DACCS）等中国碳科技公司也在布局的新型移除项目，BeZero Carbon 较早推出专门评级方法，项目方在融资和销售预售信用时可参考其方法要求完善监测方案。"
+      },
+      {
+        "title": "区分碳信用评级与企业自身 ESG 评级",
+        "detail": "BCR 评估的是“一吨碳信用本身的环境完整性”，不是对开发企业整体 ESG 表现的打分；中国企业对外宣传时应写明“某项目碳信用获得 BeZero 某等级”，不可简写成公司获得 AAA。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "碳信用采购方使用 BeZero 评级开展尽调的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确净零声明对信用类型的要求",
+        "detail": "先按 SBTi 等目标框架区分企业需要的是价值链内减排还是中和用碳信用，以及是否要求工程化移除或特定 CORSIA 合格标签。"
+      },
+      {
+        "step": 2,
+        "name": "调取项目与具体签发批次的 BCR 等级",
+        "detail": "核对项目 ID（如 Verra VCS 编号）、信用签发年份（vintage）与对应 BeZero 评级等级，注意同一项目不同年份批次评级可能不同。"
+      },
+      {
+        "step": 3,
+        "name": "下钻风险因子与核证状态",
+        "detail": "阅读评级报告中的额外性、非持久性和泄漏分项风险说明，并核对是否存在评级下调观察或暂停评估的公告。"
+      },
+      {
+        "step": 4,
+        "name": "留存尽调证据并持续监控组合",
+        "detail": "将购买时的评级截图、项目档案与注销（retirement）证明归档，结合平台持续监测在碳信用注销前复核等级变化。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "主流碳信用独立评级机构特点对比",
+    "columns": [
+      "对比维度",
+      "BeZero Carbon",
+      "Sylvera",
+      "ICVCM / 核心碳原则（规则标签）"
+    ],
+    "rows": [
+      [
+        "BeZero Carbon",
+        "AAA 至 D 八级碳信用风险概率评级",
+        "分析师尽调结合专有基准模型评估信用有效性",
+        "按项目与信用批次动态跟踪更新"
+      ],
+      [
+        "Sylvera",
+        "AAA 至 D 分级评级与市场情报平台",
+        "突出卫星遥感与 LiDAR 对森林碳储量的独立测算",
+        "覆盖项目评级、预发行评估与碳价数据"
+      ],
+      [
+        "ICVCM 核心碳原则（CCP）",
+        "碳信用整体质量门槛标签（非概率分数）",
+        "针对碳信用类别与方法学是否达标给出 CCP 标签",
+        "属于自愿性高完整性门槛标签而非逐个信用评级"
+      ]
+    ],
+    "takeaway": "BeZero 和 Sylvera 都是商业独立碳信用评级，但底层方法侧重点不同（BeZero 偏概率风险框架，Sylvera 偏遥感实测校准），而 ICVCM 的 CCP 是及格线标签。三者互补而非互斥。"
+  },
+  "faqs": [
+    {
+      "q": "BeZero Carbon 评级里的 AAA 具体代表什么含义？",
+      "a": "在 BeZero Carbon Rating（BCR）体系中，AAA 是八个等级中的最高等级，表示该碳信用能够代表一吨真实、额外且未重复计算的温室气体减排或移除的评估概率最高（对应模型中极高的成功概率区间）。依次往下为 AA、A、BBB、BB、B、CCC、D 等等级（按官方等级表），D 级代表信用代表真实减排的可能性极低。它不是对企业偿债能力的信用评级。"
+    },
+    {
+      "q": "中国企业能直接向 BeZero Carbon 申请给自己的项目做评级吗？",
+      "a": "项目开发商或市场参与方可以就特定项目提交评估申请或购买评级覆盖服务，但评级本身遵循独立性原则，付费方不能直接指定评级等级，评级分析师依据公开和提交的技术文件独立打分并定期复核。任何带有“付费即可得高等级”承诺的渠道都不符合评级机构独立性原则。"
+    },
+    {
+      "q": "购买了高评级碳信用就可以宣称企业实现碳中和吗？",
+      "a": "不可以简单等同。高评级碳信用只解决了“用来抵消的碳信用本身质量高”这一环节，企业能否宣称碳中和还要看自身是否遵循了先减排后中和的顺序（如 SBTi 要求优先在价值链内深度减排，中和阶段只针对难以消除的剩余排放使用高质量移除信用）。单独堆砌高评级抵消信用而不削减自身排放，仍可能被认定为漂绿。"
+    },
+    {
+      "q": "BeZero Carbon 向 ESMA 申请认可是什么意思？",
+      "a": "欧盟正在通过专门的 ESG 评级机构监管规则加强对包括碳信用评级在内的评级活动监管，防范误导性宣传和利益冲突。BeZero Carbon 公布推进向欧洲证券和市场管理局（ESMA）申请认可，意味着其正在按法定监管要求完善方法论披露、治理架构与冲突隔离机制。在正式获批前，投资者应注意区分“已提交申请”与“已获正式认可”两个不同法律阶段。"
+    }
+  ],
+  "relatedSlugs": [
+    "cdp-21",
+    "sbti-29",
+    "sylvera-2020",
+    "arabesque-14",
+    "atmf-2003"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131897744",
+    "https://bezerocarbon.com/"
+  ],
+  "sources": [
+    {
+      "title": "BeZero Carbon 官方碳信用评级方法框架说明页",
+      "url": "https://bezerocarbon.com/ratings/approach",
+      "type": "official-standard"
+    },
+    {
+      "title": "BeZero Carbon 官方：申请 ESMA 碳信用评级认可进展公告",
+      "url": "https://bezerocarbon.com/insights/bezero-carbon-applies-for-esma-recognition",
+      "type": "official-notice"
+    },
+    {
+      "title": "BeZero Carbon 独立碳信用风险评级产品说明",
+      "url": "https://bezerocarbon.com/products/ratings",
+      "type": "official-portal"
+    }
+  ]
+}

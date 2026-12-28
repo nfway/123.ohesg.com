@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "slug": "semi-scc-2022",
+  "name": "SEMI SCC",
+  "longName": "SEMI Semiconductor Climate Consortium",
+  "longNameZh": "SEMI 气候联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SEMI SCC：SEMI 气候联盟的范围 3 核算指南",
+  "metaDescription": "SEMI SCC 是 2022 年由 SEMI 主导成立的半导体全价值链气候联盟，成员超过 100 家，发布范围 3 类别 1 与类别 11 核算指南。",
+  "tldr": "SEMI SCC（SEMI 气候联盟）是 2022 年由国际半导体产业协会 SEMI 主导成立的半导体全价值链气候协作联盟，成员包括台积电、英特尔、三星、ASML 等企业，推进含氟气体减排与净零路线图，并发布范围 3 类别 1 与类别 11 温室气体核算指南。国内芯片制造、封测与设备材料企业可参照其指南对接国际供应链的碳数据要求。",
+  "aboutZh": "2022 年由 SEMI 主导成立的半导体全价值链气候联盟，成员超过 100 家，推进含氟气体减排与净零路线图，并发布半导体行业范围 3 核算指南。",
+  "wikidataOrSameAs": [
+    "https://www.semi.org/en/industry-groups/semiconductor-climate-consortium"
+  ],
+  "esgTopics": {
+    "e": [
+      "全氟化合物 PFCs 与含氟特种气体减排",
+      "范围 3 类别 1 外购商品与服务核算",
+      "范围 3 类别 11 产品使用阶段核算",
+      "半导体净零路线图与能源合作"
+    ],
+    "s": [],
+    "g": [
+      "联盟治理与工作组协作机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Scope 3 Category 11 GHG Guidance（范围 3 类别 11 温室气体核算指南）",
+      "version": "现行版本",
+      "scope": "针对半导体产品使用阶段排放的核算指南，统一行业计算口径与数据要求，帮助芯片企业评估类别 11 排放并与下游客户交换产品碳足迹信息。",
+      "mandatory": "自愿采用：供成员及半导体企业参照",
+      "url": "https://discover.semi.org/rs/320-QBB-055/images/SCC-3.11-Guidance-Final2.pdf"
+    },
+    {
+      "name": "Scope 3 Category 1 GHG Guidelines（范围 3 类别 1 温室气体核算指南）",
+      "version": "2024 年版",
+      "scope": "针对外购商品与服务的范围 3 类别 1 排放核算，为半导体企业提供数据收集与供应商信息分配方法，使供应链排放数据在不同企业间可比。",
+      "mandatory": "自愿采用：供成员及半导体企业参照",
+      "url": "https://discover.semi.org/rs/320-QBB-055/images/SCC-Scope3-Category1-GHG-Guidelines-2024-FINAL.pdf"
+    },
+    {
+      "name": "Semiconductor Climate Consortium 发布范围 3 报告行业指南（官方新闻稿）",
+      "version": "指南发布时的官方公告",
+      "scope": "宣布联盟发布范围 3 核算行业指南，说明指南的制定背景、适用范围与对半导体价值链碳数据一致性的意义，可作为了解指南动态的入口。",
+      "mandatory": "参考信息：新闻稿",
+      "url": "https://www.semi.org/en/blogs/semi-news/semiconductor-climate-consortium-releases-industry-guidelines-for-scope-3-reporting"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "半导体制造具有含氟特种气体排放与高耗电特征，联盟统一的碳核算指南对国内芯片制造、封测与设备材料企业对接国际供应链具有参考价值。",
+    "points": [
+      {
+        "title": "对接国际客户的碳数据要求",
+        "detail": "国内封测、设备与材料企业向国际芯片制造企业供货时，可按联盟类别 1 指南的口径提供产品碳数据，减少客户重复核算。"
+      },
+      {
+        "title": "含氟气体减排",
+        "detail": "国内晶圆厂可参考联盟在全氟化合物减排与净零路线图方面的实践，制定减排目标并回应客户对范围 3 排放的问询。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "半导体企业参照 SCC 指南核算范围 3 的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定核算范围",
+        "detail": "梳理价值链排放来源，确定需要核算的范围 3 类别，特别是类别 1 与类别 11。"
+      },
+      {
+        "step": 2,
+        "name": "收集活动数据",
+        "detail": "按指南要求收集外购材料、设备与产品使用阶段的能耗等活动数据，并建立数据质量记录。"
+      },
+      {
+        "step": 3,
+        "name": "按指南计算排放",
+        "detail": "采用指南规定的计算方法与排放因子，形成类别 1 与类别 11 的排放结果并记录假设条件。"
+      },
+      {
+        "step": 4,
+        "name": "披露与客户交换",
+        "detail": "将结果用于可持续发展报告与客户问卷，并随指南修订同步更新核算方法与数据口径。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SEMI SCC 与相邻核算及行业气候体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "SEMI SCC（本条目）",
+        "半导体行业气候联盟，发布范围 3 核算指南",
+        "自愿参与，面向半导体全价值链",
+        "针对类别 1 与类别 11 的行业化核算口径"
+      ],
+      [
+        "GHG Protocol",
+        "温室气体核算标准制定方",
+        "自愿采用，面向所有企业",
+        "提供范围 1、2、3 通用核算方法，SCC 指南在其基础上细化"
+      ],
+      [
+        "Catena-X",
+        "汽车行业数据空间，制定 PCF 规则",
+        "自愿加入，面向汽车供应链",
+        "侧重数据交换格式，而非半导体行业排放源"
+      ],
+      [
+        "RBA",
+        "电子行业责任商业联盟，运营行为准则审核",
+        "自愿采用，面向电子与 ICT 供应链",
+        "覆盖劳工、道德、环境与管理体系审核"
+      ]
+    ],
+    "takeaway": "半导体企业应以 GHG Protocol 为通用框架，采用 SCC 指南细化类别 1 与类别 11 的核算口径，以满足国际客户对碳数据一致性的要求。"
+  },
+  "faqs": [
+    {
+      "q": "SEMI SCC 是什么？",
+      "a": "SEMI SCC（SEMI 气候联盟）是 2022 年由国际半导体产业协会 SEMI 主导成立的半导体全价值链气候协作联盟，成员包括台积电、英特尔、三星、ASML、应用材料等 100 多家企业，推进含氟气体减排与范围 1、2、3 净零路线图。"
+    },
+    {
+      "q": "SEMI SCC 发布了哪些范围 3 核算指南？",
+      "a": "联盟发布了针对半导体行业的范围 3 类别 11 温室气体核算指南，针对产品使用阶段排放，以及 2024 年版范围 3 类别 1 核算指南，针对外购商品与服务排放，目的是统一行业计算口径。"
+    },
+    {
+      "q": "中国半导体企业为什么要关注 SEMI SCC？",
+      "a": "国内芯片制造、封装测试与设备材料企业是国际半导体供应链的重要环节，国际客户在索取范围 3 碳数据时可能参照联盟指南的口径，企业采用相同方法可减少重复核算并提高数据可比性。"
+    },
+    {
+      "q": "SEMI SCC 的指南是强制性的吗？",
+      "a": "不是。指南属于自愿采用的行业核算参考，成员企业承诺按联盟方向推进减排，但指南本身不具法律约束力，企业通常因其客户采用相同口径而选择参照执行。"
+    }
+  ],
+  "relatedSlugs": [
+    "rba-2004",
+    "gesi-2001",
+    "sbti-29",
+    "catena-x-2021",
+    "psci-2006"
+  ],
+  "sources": [
+    {
+      "title": "SEMI 半导体气候联盟（Semiconductor Climate Consortium）官网",
+      "url": "https://www.semi.org/en/industry-groups/semiconductor-climate-consortium",
+      "type": "official-portal"
+    },
+    {
+      "title": "SEMI SCC 范围 3 类别 11 温室气体核算指南（PDF）",
+      "url": "https://discover.semi.org/rs/320-QBB-055/images/SCC-3.11-Guidance-Final2.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "SEMI SCC 发布范围 3 报告行业指南（官方新闻稿）",
+      "url": "https://www.semi.org/en/blogs/semi-news/semiconductor-climate-consortium-releases-industry-guidelines-for-scope-3-reporting",
+      "type": "official-notice"
+    }
+  ]
+}

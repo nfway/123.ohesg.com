@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "aigcc-2016",
+  "name": "AIGCC",
+  "longName": "Asia Investor Group on Climate Change",
+  "longNameZh": "亚洲投资者气候变化联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "AIGCC（亚洲投资者气候变化联盟）与AUEP气候参与",
+  "metaDescription": "AIGCC（亚洲投资者气候变化联盟）成立于2016年，代表逾30万亿美元资产，牵头AUEP计划并推动亚太ISSB与碳市场政策。",
+  "tldr": "AIGCC（亚洲投资者气候变化联盟）成立于2016年，是专注亚洲能源转型与气候投资风险的机构投资者联盟，代表资产规模逾30万亿美元。AIGCC牵头亚洲电力公用事业气候参与计划（AUEP），并与Climate Action 100+及NZAM深度协作，在中国碳市场、煤电转型金融和亚太ISSB政策倡导领域表现活跃。",
+  "aboutZh": "成立于2016年、代表逾30万亿美元资产的亚洲机构投资者联盟，牵头AUEP电力气候参与计划并推动亚太ISSB与转型金融政策。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q142024237",
+    "https://www.aigcc.net/",
+    "https://aigcc.net/"
+  ],
+  "esgTopics": {
+    "e": [
+      "亚洲电力公用事业脱碳与煤电提前退役",
+      "钢铁行业转型路线与投资者参与",
+      "关键矿产与土地利用的转型风险"
+    ],
+    "s": [
+      "亚洲能源公正转型与劳工社区议题",
+      "自然与土地使用转型风险管理"
+    ],
+    "g": [
+      "亚太ISSB气候披露政策倡导",
+      "中国碳市场机制的投资者参与政策",
+      "资产所有者气候解决方案配置研究"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Asian Utilities Engagement Program (AUEP) 官方专页",
+      "version": "AIGCC核心参与项目现行主页",
+      "scope": "AIGCC牵头的亚洲电力公用事业气候参与计划（AUEP）官方专页，介绍该计划的参与目标、投资者协作机制与行业脱碳重点，是了解亚洲机构投资者如何针对电力行业开展系统性气候对话的核心文件入口。",
+      "mandatory": "投资者自愿参与项目：由加入机构共同推进",
+      "url": "https://aigcc.net/asian-utilities-engagement-program/"
+    },
+    {
+      "name": "The State of Investor Climate Transition 数据附册（第7版）",
+      "version": "2026年5月发布的第7版调查数据附册",
+      "scope": "该PDF为AIGCC于2026年5月发布的《投资者气候转型状况》报告的数据附册（第7版），属于基于成员调查的研究报告附件而非标准正文，提供了亚洲机构投资者在气候政策、组合配置和转型参与方面的量化跟踪数据。",
+      "mandatory": "调查研究报告附册：供研判区域气候投资趋势",
+      "url": "https://aigcc.net/wp-content/uploads/2026/05/The-State-of-Investor-Climate-Transition_Data-Companion_7th-edition.pdf"
+    },
+    {
+      "name": "AIGCC Energy Transition Working Group 能源转型工作组",
+      "version": "官方现行工作组介绍页",
+      "scope": "AIGCC能源转型工作组官方介绍页面，说明工作组在电力、工业脱碳、转型金融与政策研究方面的工作范畴，展示AIGCC如何通过专业委员会机制组织机构投资者开展亚洲能源议题研究。",
+      "mandatory": "内部专题工作组架构：组织成员开展议题研究",
+      "url": "https://aigcc.net/working_group/energy-transition-working-group/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "AIGCC是全球投资者气候网络（GIC）四大区域网络中直面中国和亚洲市场的核心组织，在中国碳市场、煤电转型金融、关键矿产与亚太ISSB落地政策倡导方面高度活跃，并持续发布中国机构投资者气候行动调查。",
+    "points": [
+      {
+        "title": "中国碳市场与煤电转型金融政策对话",
+        "detail": "AIGCC通过工作组和定期政策研究，与在华机构及政策制定者交流全国碳市场扩容、煤电转型金融工具设计和强制气候披露衔接问题。其在华外资产管与险资成员可利用该网络形成政策反馈共识。"
+      },
+      {
+        "title": "中国机构投资者气候实践被持续纳入区域基准",
+        "detail": "AIGCC发布的投资者气候转型调查涵盖中国资产所有者与资管机构样本，并在官网专文分析中国投资者在气候解决方案投资方面的进展。这使其成为观察国际投资者如何看待中国气候资管市场的重要窗口。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "机构参与AIGCC气候投资协作与研究的路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认区域投资敞口与行业重点",
+        "detail": "评估机构在亚洲股票、债券或项目融资中的持仓结构，识别电力、钢铁、关键矿产等AIGCC重点覆盖的高排放行业风险。"
+      },
+      {
+        "step": 2,
+        "name": "加入相关工作组或参与项目",
+        "detail": "根据机构成员资格选择加入能源转型、钢铁或公正转型等工作组，或参与AUEP等行业参与计划以共享研究方法。"
+      },
+      {
+        "step": 3,
+        "name": "运用区域基准开展组合评估",
+        "detail": "参考《投资者气候转型状况》年度调查和转型金融研究成果，对标亚太同业在气候解决方案配置上的进展，调整内部投资策略。"
+      },
+      {
+        "step": 4,
+        "name": "参与区域政策倡导与ISSB对接",
+        "detail": "借助AIGCC平台就中国碳市场规则、煤电转型政策或亚太ISSB准则实施提交联合咨询意见，向监管机构传递长线资金立场。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "AIGCC与其他区域气候投资者组织对比",
+    "columns": [
+      "对比对象",
+      "覆盖市场",
+      "标志性项目或产出",
+      "与中国市场关联"
+    ],
+    "rows": [
+      [
+        "AIGCC（本条目）",
+        "亚洲（含中国、日本、东南亚等）",
+        "AUEP计划、投资者气候转型年度报告",
+        "深度参与中国碳市场与煤电转型政策"
+      ],
+      [
+        "IIGCC",
+        "欧洲",
+        "NZIF净零投资框架、PAII",
+        "通过欧洲资金对华配置间接传导标准"
+      ],
+      [
+        "IGCC",
+        "澳大利亚与新西兰",
+        "澳新投资者气候政策调查",
+        "超级养老金配置亚太资源能源资产"
+      ],
+      [
+        "Climate Action 100+",
+        "全球跨行业股东参与网络",
+        "焦点企业气候参与与投票协调",
+        "覆盖在港上市高排放企业"
+      ]
+    ],
+    "takeaway": "若关注中国企业直接与外资股东对话，AUEP和AIGCC行业工作组提供的是亚洲本地化语境；而IIGCC更多从欧洲资金方视角输出框架要求，两者互补。"
+  },
+  "faqs": [
+    {
+      "q": "AUEP具体是什么项目？与AIGCC是什么关系？",
+      "a": "AUEP全称Asian Utilities Engagement Program（亚洲电力公用事业气候参与计划），是由AIGCC牵头的旗舰投资者参与项目。它组织亚洲及国际机构投资者共同与区域内重点电力企业对话，推动这些企业制定清晰的脱碳目标、加速煤电转型并增加可再生能源投资，是AIGCC落实电力行业气候参与的核心抓手。"
+    },
+    {
+      "q": "AIGCC代表的是多大体量的投资者？主要是哪些机构？",
+      "a": "根据AIGCC公开定位，该联盟汇聚并代表逾30万亿美元的管理资产，成员主体包括亚洲及关注亚洲市场的养老基金、主权财富基金、保险公司、资产管理公司以及捐赠基金等机构投资者。这些机构通过AIGCC协调对区域气候政策和企业转型的集体立场。"
+    },
+    {
+      "q": "AIGCC与NZAM和Climate Action 100+有竞争关系吗？",
+      "a": "三者定位不同且深度协作。AIGCC专注亚洲区域的气候投资政策、转型金融和行业参与（如电力、钢铁）；NZAM是全球资管机构的净零投资承诺倡议，AIGCC是其联合支持方之一；Climate Action 100+是全球股东气候参与协作平台，AIGCC是其在亚洲重要的区域合作伙伴。很多大型机构会同时参与这三个机制。"
+    },
+    {
+      "q": "官网链接里那份2026年PDF是AIGCC的标准文件吗？",
+      "a": "不是标准文件。链接指向的《The State of Investor Climate Transition》数据附册（第7版）是AIGCC于2026年5月发布的年度调查研究数据附件，里面主要是基于问卷调研的统计图表和区域对比数据，用于反映亚洲机构投资者的气候行动趋势，不属于任何认证或强制合规标准。"
+    }
+  ],
+  "relatedSlugs": [
+    "gic-50",
+    "climate-action-100-38",
+    "un-pri-36",
+    "iigcc-2001",
+    "igcc-2005",
+    "itpn-2024"
+  ],
+  "sources": [
+    {
+      "title": "AIGCC Asian Utilities Engagement Program (AUEP) 官方页面",
+      "url": "https://aigcc.net/asian-utilities-engagement-program/",
+      "type": "official-portal"
+    },
+    {
+      "title": "The State of Investor Climate Transition 数据附册（2026年第7版）",
+      "url": "https://aigcc.net/wp-content/uploads/2026/05/The-State-of-Investor-Climate-Transition_Data-Companion_7th-edition.pdf",
+      "type": "official-report"
+    },
+    {
+      "title": "AIGCC Energy Transition Working Group 能源转型工作组",
+      "url": "https://aigcc.net/working_group/energy-transition-working-group/",
+      "type": "official-portal"
+    }
+  ]
+}

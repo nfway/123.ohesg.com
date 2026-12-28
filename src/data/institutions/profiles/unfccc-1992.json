@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "unfccc-1992",
+  "name": "UNFCCC",
+  "longName": "United Nations Framework Convention on Climate Change",
+  "longNameZh": "联合国气候变化框架公约秘书处",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "UNFCCC（联合国气候变化框架公约秘书处）与巴黎协定",
+  "metaDescription": "UNFCCC 秘书处服务《联合国气候变化框架公约》与《巴黎协定》及 COP 大会，推进 NDC 3.0、第6.2条 ITMO 与第6.4条 PACM 碳信用机制。",
+  "tldr": "联合国气候变化框架公约秘书处（UNFCCC）成立于1992年（依公约缔结进程），是《联合国气候变化框架公约》和《巴黎协定》的常设秘书处，负责组织缔约方大会（COP）、维护国家自主贡献（NDC）登记库，并支撑《巴黎协定》第6.4条碳信用机制（PACM）及第6.2条国际合作方法与 Race to Zero 行动。",
+  "aboutZh": "《联合国气候变化框架公约》与《巴黎协定》常设秘书处，支撑 COP 谈判、NDC 登记与第6条碳信用及合作机制运行。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q208645"
+  ],
+  "esgTopics": {
+    "e": [
+      "国家自主贡献（NDC 3.0）全球盘查与透明度",
+      "《巴黎协定》第6.2条 ITMO 与第6.4条 PACM 碳信用"
+    ],
+    "s": [
+      "气候适应、损失与损害及公正转型议题"
+    ],
+    "g": [
+      "联合国气候变化大会（COP）多边治理进程",
+      "ITMO 与第6.4条机制跨境互认及对应调整规则"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "《巴黎协定》官方英文公约文本 PDF（Paris Agreement English）",
+      "version": "Paris Agreement 正式条约英文文本 PDF",
+      "scope": "该链接为 UNFCCC 官方发布的《巴黎协定》英文正式条约文本 PDF（Paris_agreement-English.pdf），属于国际法律文本本身，而非第三方解读。文本载明将全球升温控制在远低于2℃并努力限制在1.5℃以内的目标、国家自主贡献（NDC）义务以及第6条市场与非市场合作机制（第6.4条机制即 PACM 的条约依据），是核查气候与碳市场法律源头的权威文件。",
+      "mandatory": "具有法律约束力的国际条约文本；缔约方依批准程序承担义务",
+      "url": "https://unfccc.int/sites/default/files/resource/Paris_agreement-English.pdf"
+    },
+    {
+      "name": "UNFCCC 第6条决定与官方文件专页（Article 6 Decisions and Documentation）",
+      "version": "Article 6 Decisions and Documentation 现行专页",
+      "scope": "该链接为 UNFCCC 官方第6条（Article 6）决定与文件汇编专页，汇集《巴黎协定》缔约方会议（CMA）就第6.2条合作方法（ITMO 国际转让减缓成果）与第6.4条机制（PACM 碳信用机制）通过的正式决定编号、实施细则及操作手册下载入口。该页是追踪 PACM 项目注册、签发与跨境互认规则迭代的官方目录，非单一决定文件本身。",
+      "mandatory": "官方条约实施细则决定目录；CMA 决定指导机制运行",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement/article-6/article-6-decisions-and-documentation"
+    },
+    {
+      "name": "UNFCCC 国家自主贡献（NDCs）官方专页",
+      "version": "Nationally Determined Contributions 现行制度专页",
+      "scope": "该链接为 UNFCCC 国家自主贡献（NDCs）官方制度专页，说明《巴黎协定》下各国每五年提交与更新 NDC、增强雄心的制度要求、全球盘点（Global Stocktake）衔接及 NDC 登记系统入口。该页用于理解国家层面减排承诺的演进（包括新一轮 NDC 3.0 提交流程），属于官方政策说明门户而非具体某国提交的 NDC 文件。",
+      "mandatory": "国际气候治理官方制度门户；各国 NDC 义务依《巴黎协定》执行",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement/nationally-determined-contributions-ndcs"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是《联合国气候变化框架公约》缔约方和《巴黎协定》签署与批准国，UNFCCC 框架下的 NDC 更新、双碳目标国际承诺履约、透明度报告以及第6条跨境碳市场规则均与中国气候治理直接相关。中国碳排放权交易市场与 CCER 机制在设计国际衔接时，需要持续关注 PACM（第6.4条）与第6.2条 ITMO 对跨境信用互认、避免双重计算（对应调整）的规则约束。",
+    "points": [
+      {
+        "title": "NDC 3.0 与双碳目标的国际接口",
+        "detail": "各国按《巴黎协定》周期提交的 NDC 3.0 明确了2035年或下一轮减排目标方向，中国 NDC 在国际登记库的正式文本及 UNFCCC 秘书处综合报告是评估全球碳预算收紧节奏的官方来源。"
+      },
+      {
+        "title": "跨境碳信用互认的规则门槛",
+        "detail": "若中国企业未来参与跨国减排项目投资或国际碳信用采购，必须区分自愿市场碳信用与受 UNFCCC 第6条约束的 ITMO 或 PACM 信用，后者涉及东道国授权及在各自温室气体清单中的对应调整（corresponding adjustments）。"
+      },
+      {
+        "title": "碳市场标准协同风险",
+        "detail": "国内企业熟悉 CCER 或地方碳普惠机制，但 PACM 的基准线设定、额外性论证和泄漏核算方法由 UNFCCC 下设监督机构（Supervisory Body）规则决定，与国际自愿碳标准并非自动等效。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "机构跟踪 UNFCCC 第6条与 NDC 进展的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核对条约与决定法律层级",
+        "detail": "先阅读《巴黎协定》条约原文 PDF 确认第6.2条与第6.4条基础授权，再从第6条决定专页下载对应 CMA 决定编号及实施细则文本。"
+      },
+      {
+        "step": 2,
+        "name": "查询官方 NDC 登记与综合报告",
+        "detail": "通过 NDC Registry 检索目标国家提交的正式 NDC 文件版本，结合 UNFCCC 秘书处 2026 NDC Synthesis Report 评估全球减排缺口趋势。"
+      },
+      {
+        "step": 3,
+        "name": "跟踪 PACM 方法学与注册规则",
+        "detail": "关注 UNFCCC 第6.4条监督机构发布的基准线、额外性、泄漏及碳信用签发方法学文件，判断具体项目能否进入联合国机制。"
+      },
+      {
+        "step": 4,
+        "name": "落实环境完整性与披露边界",
+        "detail": "企业在 ESG 报告中声明使用碳信用抵消时，明确区分所购信用属于《巴黎协定》第6条机制信用还是独立自愿标准信用，防止作出模糊的碳中和或净零误导声明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "UNFCCC 第6.4条 PACM、ITMO 与自愿碳市场对比",
+    "columns": [
+      "机制/信用类型",
+      "治理与规则制定方",
+      "核心运行逻辑",
+      "与 NDC 履约的关系"
+    ],
+    "rows": [
+      [
+        "UNFCCC（本条目）",
+        "UNFCCC 下设第6.4条监督机构与 CMA 授权",
+        "集中式联合国碳信用机制，签发 A6.4ER 信用",
+        "可经授权用于 NDC 履约或国际减缓结果转移"
+      ],
+      [
+        "第6.2条合作方法（ITMO）",
+        "各参与国双边或多边协议，受 UNFCCC 规则框架约束",
+        "国家间自行设计转让与获得减排成果并记账",
+        "直接涉及首次转让授权与对应调整核算"
+      ],
+      [
+        "独立自愿碳市场信用（VCM）",
+        "Verra（VCS）、Gold Standard 等私营标准机构",
+        "项目开发者按私营方法学核证签发信用",
+        "一般不计入东道国正式 NDC 履约，除非获特殊授权转换"
+      ],
+      [
+        "CCER（中国核证自愿减排量）",
+        "中国生态环境部等主管机构",
+        "服务于中国全国碳市场抵销与国内自愿交易",
+        "计入中国国内温室气体控排履约与抵销机制"
+      ]
+    ],
+    "takeaway": "PACM 与 ITMO 的核心差异在于前者是联合国集中管理的第6.4条机制、后者是国家间协议驱动的第6.2条框架；二者要用于 NDC 或跨境履约，都离不开“对应调整”这一防双重计算阀门。"
+  },
+  "faqs": [
+    {
+      "q": "UNFCCC 第6.4条 PACM 碳信用与企业购买的普通自愿碳信用有什么区别？",
+      "a": "PACM（Paris Agreement Crediting Mechanism，即《巴黎协定》第6.4条机制）是由《联合国气候变化框架公约》秘书处及第6.4条监督机构在联合国多边治理框架下直接管理的碳信用机制，其项目注册、方法学审批与信用签发遵循 CMA 通过的国际规则，且可经授权在国际层面转移并与东道国 NDC 核算挂钩。普通自愿碳信用则由独立第三方标准机构（如 VCS）发行，主要在自愿抵消市场流通，除非经过特定的东道国授权与核算调整，一般不自动等同于第6条机制信用。"
+    },
+    {
+      "q": "UNFCCC 官网的 Paris Agreement PDF 是 COP 最新决议汇编吗？",
+      "a": "不是。Paris_agreement-English.pdf 是2015年通过的《巴黎协定》原始条约英文文本，具有稳定的国际条约法地位。它不包含此后每年 COP 或 CMA 大会通过的实施细则决定、资金安排或最新第6条操作规则。若需查阅关于碳市场或透明度框架的最新会议成果，应通过 UNFCCC 官网 Article 6 Decisions 专页或 COP/CMA 会议报告页检索以 CMA 或 CP 编号标识的正式决定文件。"
+    },
+    {
+      "q": "NDC Registry 与 UNFCCC 综合报告有什么区别？",
+      "a": "NDC Registry（NDC 官方登记库）是存储和公开展示各缔约方正式提交的 NDC 原始文件的官方数据库，每一份文件代表该国对国际社会作出的正式减排与适应承诺文本。而 NDC Synthesis Report（如2026 NDC Synthesis Report）是 UNFCCC 秘书处定期编写的一份技术性汇总评估报告，分析各国提交的 NDC 加总起来与《巴黎协定》温控目标的差距有多大。前者看各国承诺原文，后者看全球整体差距测算。"
+    },
+    {
+      "q": "企业使用 ITMO 或第6条碳信用做碳中和宣传，是否还需要做自身减排？",
+      "a": "《巴黎协定》第六条框架强调的是通过国际合作促进全球减排雄心，并在环境完整性原则下避免减排量双重计算（通过对应调整）。对于企业的对外 ESG 与碳中和声明，国际主流倡议（如 SBTi 科学碳目标）通常要求企业优先在自身价值链内实现深度减排，仅对剩余难以消除的排放使用高质量碳信用进行中和，且不同信用质量与声明类型受到严格区分。使用第6条信用并不豁免企业自身的绝对减排责任。"
+    }
+  ],
+  "relatedSlugs": [
+    "sbti-29",
+    "ghg-protocol-93",
+    "gfanz-2021",
+    "acra-2004",
+    "asic-1998"
+  ],
+  "sources": [
+    {
+      "title": "UNFCCC NDC Registry 国家自主贡献官方登记库",
+      "type": "official-directory",
+      "url": "https://unfccc.int/NDCREG"
+    },
+    {
+      "title": "2026 NDC Synthesis Report 官方综合报告专页",
+      "type": "official-report",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement/nationally-determined-contributions-ndcs/2026-ndc-synthesis-report"
+    },
+    {
+      "title": "Article 6.2 合作方法核算参考手册 PDF",
+      "type": "official-report",
+      "url": "https://unfccc.int/sites/default/files/resource/Article_6.2_Reference_Manual.pdf"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "wwf-1961",
+  "name": "WWF",
+  "longName": "World Wide Fund for Nature",
+  "longNameZh": "世界自然基金会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "WWF（世界自然基金会）生物多样性风险滤波器与TNFD",
+  "metaDescription": "WWF成立于1961年，是SBTi、FSC、RSPO及TNFD核心伙伴，免费提供WWF水风险与生物多样性风险滤波器（Risk Filter Suite）。",
+  "tldr": "WWF（世界自然基金会，全称World Wide Fund for Nature）成立于1961年，是全球最大的自然保护组织之一。它是SBTi、Gold Standard、FSC、RSPO、MSC及TNFD的核心发起或知识伙伴，并免费提供WWF Risk Filter Suite（水与生物多样性风险滤波器），是企业开展TNFD评估的常用工具。",
+  "aboutZh": "成立于1961年的全球大型自然保护组织，SBTi、FSC、RSPO及TNFD伙伴，免费提供水风险与生物多样性风险滤波器工具套件。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q117892",
+    "https://wwf.panda.org/",
+    "https://wwf.panda.org/discover/oceans/"
+  ],
+  "esgTopics": {
+    "e": [
+      "生物多样性丧失与栖息地依赖影响评估",
+      "淡水流域保护与水压力风险空间筛查",
+      "森林保护、渔业可持续与海洋生态系统治理"
+    ],
+    "s": [
+      "自然保护原则与社会保障政策执行",
+      "可持续农业与食品供应链生态足迹管理"
+    ],
+    "g": [
+      "自然相关财务披露（TNFD）知识伙伴支持",
+      "FSC、RSPO、MSC等可持续商品认证标准共治",
+      "可持续金融与投资组合自然风险筛查"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Sustainable Finance at WWF 可持续金融官方专页",
+      "version": "WWF官方可持续金融领域介绍页面",
+      "scope": "该页面介绍WWF在可持续金融领域的定位与工作方向，说明这一自然保护机构如何参与金融体系脱碳、自然相关风险融入投资决策以及可持续金融政策倡导，帮助投资者理解WWF在金融标准与自然信息披露中的作用。",
+      "mandatory": "官方工作领域说明：非金融强制法规",
+      "url": "https://wwf.panda.org/discover/our_focus/finance/"
+    },
+    {
+      "name": "Freshwater Practice 淡水保护官方实践专页",
+      "version": "WWF官方淡水保护领域专页",
+      "scope": "WWF淡水保护（Freshwater Practice）官方专页，介绍其在河流、湖泊与流域生态保护方面的长期研究和实践重点。WWF开发的免费Water Risk Filter水风险滤波器正是支撑淡水风险评估的重要工具，该页面为理解其水风险方法论提供了领域背景。",
+      "mandatory": "官方保护实践介绍：提供水生态风险管理背景知识",
+      "url": "https://wwf.panda.org/discover/our_focus/freshwater_practice/"
+    },
+    {
+      "name": "Forests Practice 森林保护官方实践专页",
+      "version": "WWF官方森林保护领域专页",
+      "scope": "WWF森林保护（Forests Practice）官方页面，介绍森林生态系统保护、负责任森林经营以及与FSC等森林认证标准相关的工作方向，展示WWF如何通过政策倡导、标准共治和市场工具减少毁林与生物多样性丧失。",
+      "mandatory": "官方保护实践介绍：供供应链与森林政策研究参考",
+      "url": "https://wwf.panda.org/discover/our_focus/forests_practice/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "WWF在华深耕数十年，其免费开源的WWF Water Risk Filter与Biodiversity Risk Filter是企业开展TNFD LEAP评估以及ESRS E3/E4自然与生物多样性风险筛查的标配工具，特别适合中国出海矿业、农业供应链及制造业企业。",
+    "points": [
+      {
+        "title": "快速筛查海外矿场与农场的生物多样性风险",
+        "detail": "对于在刚果（金）、南美或东南亚拥有矿山、农场、棕榈油或木材加工供应链的中国企业，TNFD LEAP方法的第一阶段（Locate，定位自然界面）要求识别资产周边的自然保护地、关键生物多样性区域（KBAs）和受威胁物种分布。WWF Biodiversity Risk Filter免费叠加了这些全球空间图层，帮助企业低成本完成初筛。"
+      },
+      {
+        "title": "与森林、水产和棕榈油可持续认证标准天然衔接",
+        "detail": "由于WWF是FSC（森林管理委员会）、RSPO（可持续棕榈油圆桌倡议）和MSC（海洋管理委员会）等认证体系的核心发起或推动伙伴，中国出口食品、纸浆纸张和木材加工企业在应对欧美客户可持续采购政策时，WWF发布的立场文件和行业指南往往与这些认证标准的演进方向一致。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业使用WWF Risk Filter开展自然风险初筛步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "收集资产坐标与行业生产活动类型",
+        "detail": "整理企业自有工厂、矿山、种植基地及主要供应商的经纬度位置，明确所处行业对应的资源开采、取水或土地利用活动类型。"
+      },
+      {
+        "step": 2,
+        "name": "使用水风险与生物多样性滤波器评分",
+        "detail": "分别登录WWF Water Risk Filter和Biodiversity Risk Filter在线工具，输入资产位置与活动参数，查看模型输出的物理风险、声誉风险及生物多样性敏感度评级。"
+      },
+      {
+        "step": 3,
+        "name": "对照保护区与热点图识别重点区域",
+        "detail": "结合工具图层检查场址是否邻近自然保护区、世界遗产地、重要生物多样性区域（KBA）或高保护价值森林，筛选出需优先开展深度调查的场址。"
+      },
+      {
+        "step": 4,
+        "name": "衔接TNFD LEAP后续评估与ESRS披露",
+        "detail": "将初筛结果纳入TNFD LEAP的Evaluate（评估影响与依赖）和Prepare（准备披露）阶段，或用于ESRS E3（水资源）与E4（生物多样性）的重要性议题判断。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "WWF与相关自然风险及认证工具机构对比",
+    "columns": [
+      "对比机构",
+      "核心领域",
+      "代表性工具或机制",
+      "免费使用情况"
+    ],
+    "rows": [
+      [
+        "WWF（本条目）",
+        "生物多样性、淡水、森林与可持续金融",
+        "WWF Risk Filter Suite（水与生物多样性滤波器）",
+        "滤波器工具免费开放"
+      ],
+      [
+        "WRI",
+        "环境与发展综合智库",
+        "Aqueduct水风险地图与Global Forest Watch",
+        "空间数据工具免费开放"
+      ],
+      [
+        "TNFD",
+        "自然相关财务披露框架制定",
+        "自然披露框架与LEAP方法论",
+        "披露建议公开免费"
+      ],
+      [
+        "FSC / RSPO",
+        "森林与棕榈油可持续认证体系",
+        "认证标准与产销监管链认证",
+        "WWF为发起伙伴，企业认证需付费"
+      ]
+    ],
+    "takeaway": "TNFD本身是披露建议而非空间数据库，企业实操TNFD的“定位（Locate）”环节时，通常直接使用WWF Biodiversity Risk Filter和WRI Aqueduct等免费工具获取底层风险指标。"
+  },
+  "faqs": [
+    {
+      "q": "WWF Risk Filter Suite具体包含哪两个工具？收费吗？",
+      "a": "WWF Risk Filter Suite（WWF风险滤波器套件）包含两个核心在线工具：Water Risk Filter（水风险滤波器）和Biodiversity Risk Filter（生物多样性风险滤波器）。这两个工具由WWF开发并免费向公众和企业开放使用，旨在帮助企业和金融机构快速识别其运营点、供应链或投资资产组合面临的水与生物多样性相关风险。"
+    },
+    {
+      "q": "WWF Risk Filter和TNFD LEAP是什么关系？",
+      "a": "TNFD LEAP是一套自然相关风险评估与披露的方法流程（定位、评估、衡量、准备披露），它本身不提供底层地理数据。WWF作为TNFD的知识伙伴，其Risk Filter Suite中的空间图层和风险评分方法非常适合嵌入LEAP流程的第一、第二阶段，帮助使用者完成自然界面定位与依赖影响重要性初筛。因此，二者是“方法框架”与“数据工具”的配合关系。"
+    },
+    {
+      "q": "WWF在FSC、RSPO、MSC和SBTi里扮演什么角色？",
+      "a": "WWF是全球多个主流可持续标准与倡议的早期发起方或核心知识伙伴。例如，它参与推动了森林认证的FSC、可持续棕榈油的RSPO和水产认证的MSC体系；在气候领域，WWF是SBTi（科学碳目标倡议）及Gold Standard（黄金标准碳减排机制）的核心发起伙伴之一。不过WWF本身不直接替企业颁发FSC或SBTi证书，具体审核和验证由独立第三方机构执行。"
+    },
+    {
+      "q": "中国内陆制造企业离海很远，还需要用生物多样性风险滤波器吗？",
+      "a": "需要，生物多样性保护绝不仅限于海洋。许多中国内陆工厂位于河流流域、湖泊湿地周边或山区森林地带，取水、废水排放和土地占用都可能影响淡水物种与陆地生态。若企业正在编制ESRS E4（生物多样性与生态系统）报告，或客户是已承诺TNFD披露的国际品牌商，使用Biodiversity Risk Filter核查场址与受保护区域的空间距离是低成本且规范的尽职调查步骤。"
+    }
+  ],
+  "relatedSlugs": [
+    "sbti-29",
+    "tnfd-2021",
+    "fsc-1993",
+    "rspo-2004",
+    "2-ii-90"
+  ],
+  "sources": [
+    {
+      "title": "Sustainable Finance at WWF 可持续金融官方专页",
+      "url": "https://wwf.panda.org/discover/our_focus/finance/",
+      "type": "official-portal"
+    },
+    {
+      "title": "WWF Freshwater Practice 淡水保护实践官方页面",
+      "url": "https://wwf.panda.org/discover/our_focus/freshwater_practice/",
+      "type": "official-portal"
+    },
+    {
+      "title": "About WWF 机构官方介绍页面",
+      "url": "https://wwf.panda.org/discover/about_wwf/",
+      "type": "official-portal"
+    }
+  ]
+}

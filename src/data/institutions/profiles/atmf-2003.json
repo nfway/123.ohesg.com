@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "atmf-2003",
+  "name": "ATMF",
+  "longName": "Access to Medicine Foundation",
+  "longNameZh": "药品可及性基金会",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ATMF 药品可及性基金会：ATMI与AMR基准方法",
+  "metaDescription": "ATMF 药品可及性基金会档案：ATMI 2026 方法学、AMR 抗菌素耐药基准、研发与定价评估口径及对中国创新药出海的影响。",
+  "tldr": "ATMF（药品可及性基金会）是 2003 年在荷兰成立的独立非营利机构，每两年发布《药品可及性指数》（ATMI）并定期发布抗微生物药物耐药性（AMR）基准，按研发、公平定价可及性、供应链保障与伦理营销等指标评估大型药企在中低收入国家的表现。其研究成果被多家主流 ESG 评级机构用作医药行业社会维度的重要输入。",
+  "aboutZh": "药品可及性基金会总部设在荷兰，专注用可核查指标衡量大型制药企业改善低收入国家患者药品可及性的实际表现，以 ATMI 和 AMR 基准影响资本市场对医药企业的社会维度评价。",
+  "esgTopics": {
+    "e": [
+      "药物研发管线可及性投入与公平创新",
+      "药品制造过程环境排放与耐药防控"
+    ],
+    "s": [
+      "中低收入国家药品可及性与可负担定价",
+      "合理用药与抗菌药物耐药治理",
+      "医药伦理营销与供应链质量保障"
+    ],
+    "g": [
+      "药企高层产品可及性治理与独立监督"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "药品可及性指数（ATMI）2026 方法学",
+      "version": "Methodology for the 2026 Access to Medicine Index",
+      "scope": "官方公布的 2026 版指数评估方法文件，界定入选企业范围、研究领域分布、指标层级与权重、证据收集以及公司核实流程，是药企预测评分结果和筹备公开披露材料的首要依据。",
+      "mandatory": "自愿披露与公开资料评估；上榜与否由入选规则确定",
+      "url": "https://accesstomedicinefoundation.org/resource/methodology-for-the-2026-access-to-medicine-index"
+    },
+    {
+      "name": "抗微生物药物耐药性（AMR）2026 基准方法学",
+      "version": "The Methodology for the 2026 AMR Benchmark",
+      "scope": "专项评估抗菌药物研发组合、现有抗生素可及与合理用药策略、生产环节抗微生物排放管理的指标体系，补充 ATMI 对公共卫生外部性的追踪。",
+      "mandatory": "自愿参与回应核实；指标方法对外公开",
+      "url": "https://accesstomedicinefoundation.org/resource/the-methodology-for-the-2026-amr-benchmark"
+    },
+    {
+      "name": "ATMF 衡量方式与评估边界说明",
+      "version": "How we measure 官方方法论总览页",
+      "scope": "解释基金会如何通过文献审查、企业问卷与公司核实三阶段形成判断，并说明评价范围聚焦中低收入国家特定疾病负担和特定企业类型的设计逻辑。",
+      "mandatory": "研究方法公开说明；不构成药品审批标准",
+      "url": "https://accesstomedicinefoundation.org/index/how-we-measure"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "随着中国创新药从 license-out 授权出海走向自建海外商业化渠道，ATMI 和 AMR 基准里强调的差异化可负担定价（equitable pricing）、专利许可策略、医疗体系能力建设和抗菌药耐药治理，正成为国内创新药企业和 CXO 供应链出海 ESG 尽调的新增关注点。",
+    "points": [
+      {
+        "title": "影响国际 ESG 评级的产品安全与社会维度",
+        "detail": "国际主流 ESG 评级在医药行业的“产品影响与药品可及性”议题中大量引用 ATMF 指标定义，中国药企若希望提升海外机构评级，应把公平定价承诺和低收入市场准入项目转化为可量化披露。"
+      },
+      {
+        "title": "创新药出海的定价与准入策略参照",
+        "detail": "ATMI 看重的不是简单慈善捐赠，而是针对不同收入水平国家的分层定价模型、本地注册进度和供应链稳定供给，这对计划在东南亚、拉美和中东商业化的中国药企具有直接借鉴意义。"
+      },
+      {
+        "title": "抗生素与原料药企业的 AMR 合规前瞻",
+        "detail": "国内抗生素原料药和制剂出口企业面临客户对工厂抗菌药物排放控制的核查要求，AMR 基准把生产端排放管理列为关键评估维度，提前对齐有助于进入跨国药企合格供应商名单。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "医药企业对接 ATMF 评估体系的准备工作流",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判定是否属于入选产品领域与范围",
+        "detail": "确认企业主营产品线是否覆盖 ATMI 关注的传染病、肿瘤、慢病或 AMR 特定类别，以及主要目标市场是否属于中低收入国家清单。"
+      },
+      {
+        "step": 2,
+        "name": "按方法学梳理公平定价与准入证据",
+        "detail": "汇总各低收入国家注册时间表、分层定价合同条款、自愿专利许可协议与非营利采购合作案例，确保信息可对外引用。"
+      },
+      {
+        "step": 3,
+        "name": "核对研发管线与制造排放披露",
+        "detail": "整理针对特定疾病负担的在研管线适应症分布，以及原料药工厂废水抗生素残留监测和第三方审计记录。"
+      },
+      {
+        "step": 4,
+        "name": "参与公司事实核实与结果发布复盘",
+        "detail": "在指定事实核查窗口内逐条回复基金会研究团队的问题并附公开出处链接，指数发布后对照同类企业得分差距修订披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ATMF 各主要评估项目对比",
+    "columns": [
+      "对比维度",
+      "ATMI 主指数",
+      "AMR 基准",
+      "一般综合 ESG 评级"
+    ],
+    "rows": [
+      [
+        "ATMF（ATMI 主指数）",
+        "大型药企中低收入国家可及性综合排名",
+        "研发、定价可及性、供应链与伦理营销指标",
+        "方法公开、公司核实、两年更新"
+      ],
+      [
+        "ATMF AMR 专项基准",
+        "抗微生物耐药议题单一深度专题评价",
+        "抗菌药研发、合理用药与生产排放控制",
+        "聚焦微生物耐药公共卫生外部性"
+      ],
+      [
+        "综合 ESG 评级中的医药模块",
+        "全行业通用的社会与产品安全打分维度",
+        "部分指标直接引用 ATMF 研究与评分结论",
+        "分数映射规则通常不完全公开"
+      ]
+    ],
+    "takeaway": "ATMF 的独特价值在于只深耕药品可及性这一高影响力社会议题，且公开方法和公司核实机制。医药企业应对国际 ESG 评级时，先把 ATMF 方法里的硬指标做实，比泛泛写慈善捐赠更有效。"
+  },
+  "faqs": [
+    {
+      "q": "ATMI 指数多久发布一次，2026 版看什么？",
+      "a": "ATMI 通常每两年发布一次完整版本，2026 版的方法学文件已在基金会官网公开。新版延续对研发可及性、定价策略与专利组合、产品供应能力以及伦理营销与管理体系的核心评价框架，并继续结合中低收入国家的实际疾病负担权重调整指标侧重点。企业应以官网发布的 2026 版方法学 PDF 为准安排披露。"
+    },
+    {
+      "q": "中国本土药企会被自动纳入 ATMI 排名吗？",
+      "a": "不一定。ATMI 主指数传统上评估在特定治疗领域拥有最大市场份额或在目标中低收入国家业务规模居前的全球大型研发型药企，并采用明确的市场规模与产品组合门槛筛选样本。多数中国本土创新药企目前不在主指数固定名单内，但其海外合作伙伴、国际采购方和评级机构仍会参考 ATMI 框架审视其社会价值表现。"
+    },
+    {
+      "q": "ATMF 的评分会被哪些 ESG 机构直接使用？",
+      "a": "ATMF 官方和研究文献长期指出，其药品可及性与 AMR 研究成果被全球多家主流投资机构与 ESG 数据提供商采纳为医药行业社会议题的重要参考输入，包括部分评级的制药业专项指标和产品责任评估。具体权重和映射方法由各家评级机构自行保密或部分公开决定。"
+    },
+    {
+      "q": "AMR 基准中的生产排放要求与工厂废水检测有什么关系？",
+      "a": "AMR 基准关注的“抗微生物排放管理”专门指向抗菌药物活性成分在原料药和制剂生产过程中的环境残留风险。要求企业披露抗生素生产工厂废水处理标准、抗生素活性浓度检测（如 PNEC 阈值对标）以及第三方审计结果，而不只是常规的化学需氧量或一般排污许可证合规。"
+    }
+  ],
+  "relatedSlugs": [
+    "wba-26",
+    "msci-9",
+    "sustainalytics-12",
+    "arabesque-14",
+    "bezero-carbon-2020"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q110723541",
+    "https://accesstomedicinefoundation.org/"
+  ],
+  "sources": [
+    {
+      "title": "ATMF 官网：2026 年药品可及性指数方法学文件",
+      "url": "https://accesstomedicinefoundation.org/resource/methodology-for-the-2026-access-to-medicine-index",
+      "type": "official-standard"
+    },
+    {
+      "title": "ATMF 官网：2026 年 AMR 抗微生物耐药基准方法学",
+      "url": "https://accesstomedicinefoundation.org/resource/the-methodology-for-the-2026-amr-benchmark",
+      "type": "official-standard"
+    },
+    {
+      "title": "ATMF 官方评估流程：研究流程与公司核实说明",
+      "url": "https://accesstomedicinefoundation.org/index/the-research-process",
+      "type": "official-portal"
+    }
+  ]
+}

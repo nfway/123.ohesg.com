@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "gcca-2018",
+  "name": "GCCA",
+  "longName": "Global Cement and Concrete Association",
+  "longNameZh": "全球水泥与混凝土协会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "GCCA 全球水泥与混凝土协会：2050 净零路线图",
+  "metaDescription": "GCCA 是 2018 年成立的全球水泥与混凝土行业组织，代表中国以外约 80% 的水泥产能并含中国头部建材集团成员，发布 2050 混凝土净零路线图。",
+  "tldr": "GCCA（全球水泥与混凝土协会）成立于 2018 年，是全球水泥与混凝土行业国际组织，成员覆盖中国以外约 80% 的水泥产能并包括中国头部建材集团，发布《2050 混凝土净零路线图》并按年报告进展，制定可持续发展宪章与碳排放核算协议。中国水泥产量占全球一半以上且已纳入全国碳市场，中国建材、华新水泥、海螺水泥等均与其在低碳水泥定义与 CCUS 方面深度互动。",
+  "aboutZh": "2018 年成立的全球水泥与混凝土行业组织，成员覆盖中国以外约 80% 的水泥产能并含中国头部建材集团，发布 2050 混凝土净零路线图、可持续发展宪章与碳排放核算协议。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q97959413",
+    "https://gccassociation.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "水泥与混凝土行业净零路线图",
+      "水泥碳排放核算协议 GNR",
+      "混凝土 EPD 碳足迹工具",
+      "低碳水泥定义与 CCUS 路径"
+    ],
+    "s": [],
+    "g": [
+      "可持续发展宪章与行业政策对话"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "GCCA Sustainability Charter and Guidelines（可持续发展宪章与指南）",
+      "version": "现行版本",
+      "scope": "规定成员企业在气候、能源、环境管理、职业健康安全与社会责任方面的原则与报告义务，是成员参与协会各项可持续发展倡议和年度数据报告的共同基础。",
+      "mandatory": "成员强制：须遵循并报告",
+      "url": "https://gccassociation.org/sustainability-innovation/sustainability-charter-and-guidelines/"
+    },
+    {
+      "name": "Cement Best Practices and Reporting（水泥最佳实践与报告框架页面）",
+      "version": "现行版本",
+      "scope": "介绍协会推动的水泥行业最佳实践与数据报告机制，包括全球水泥碳排放核算协议的口径与成员数据报告要求，为水泥企业统一碳排放数据的采集与披露提供参考。",
+      "mandatory": "成员报告义务：供成员企业使用",
+      "url": "https://gccassociation.org/sustainability-innovation/cement-best-practices-and-reporting/"
+    },
+    {
+      "name": "Net Zero Action and Progress Report（净零行动与进展报告）",
+      "version": "年度进展报告",
+      "scope": "汇总成员企业落实 2050 混凝土净零路线图的行动与年度进展数据，覆盖熟料替代、替代燃料、碳捕集利用与封存等杠杆，是了解行业减排轨迹的参考。",
+      "mandatory": "参考报告：非强制性文件",
+      "url": "https://gccassociation.org/cement-and-concrete-industry-net-zero-action-and-progress-report/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国水泥产量占全球半壁江山且已纳入全国碳市场扩围，中国建材、华新水泥、海螺水泥等均与 GCCA 在低碳水泥定义与 CCUS 路径方面深度互动。",
+    "points": [
+      {
+        "title": "碳市场履约与核算口径",
+        "detail": "水泥行业已纳入全国碳市场扩围，国内企业可对照协会的碳排放核算协议口径梳理数据体系，支持国内外双重披露。"
+      },
+      {
+        "title": "低碳水泥定义与 CCUS",
+        "detail": "中国头部建材集团与协会就低碳水泥定义与 CCUS 路径保持互动，相关定义影响下游采购与绿色建材认证。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "水泥企业参照 GCCA 框架开展净零行动的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "建立碳排放基线",
+        "detail": "按协会碳排放核算协议的口径统计熟料与水泥产量、燃料消耗与过程排放，形成可比较的基线数据。"
+      },
+      {
+        "step": 2,
+        "name": "评估减排杠杆",
+        "detail": "对照净零路线图的减排杠杆，评估熟料替代、替代燃料、能效提升与碳捕集利用的潜力与成本。"
+      },
+      {
+        "step": 3,
+        "name": "制定路线图与目标",
+        "detail": "结合全国碳市场履约与国内双碳目标，制定分阶段减排路线图并明确各阶段量化目标。"
+      },
+      {
+        "step": 4,
+        "name": "年度报告与披露",
+        "detail": "按年度统计进展数据，用于可持续发展报告、碳市场履约以及与下游客户的建材碳信息沟通。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GCCA 与相邻建材减碳机制的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "GCCA（本条目）",
+        "全球水泥与混凝土行业组织，发布净零路线图与核算协议",
+        "成员遵循，面向水泥与混凝土行业",
+        "行业路线图加年度进展报告，覆盖减排杠杆"
+      ],
+      [
+        "全国碳市场",
+        "中国对水泥等行业实施的碳排放交易机制",
+        "法定强制：适用于纳入的重点排放单位",
+        "以配额履约推动减排，核算规则由主管部门制定"
+      ],
+      [
+        "SBTi",
+        "基于科学的减排目标设定体系",
+        "自愿申请，面向各类企业",
+        "提供目标设定方法与验证，不限定行业技术路径"
+      ],
+      [
+        "GHG Protocol",
+        "通用温室气体核算标准制定方",
+        "自愿采用，面向所有企业",
+        "提供范围 1、2、3 通用核算方法"
+      ]
+    ],
+    "takeaway": "水泥企业需同时满足国内碳市场履约与行业路线图方向，采用一致口径的核算数据可减少国内外重复报告成本。"
+  },
+  "faqs": [
+    {
+      "q": "GCCA 全球水泥与混凝土协会是什么？",
+      "a": "GCCA（全球水泥与混凝土协会）成立于 2018 年，是代表全球水泥与混凝土行业的国际行业组织，成员覆盖中国以外约 80% 的水泥产能，并包括中国头部建材集团，发布《2050 混凝土净零路线图》并按年报告进展。"
+    },
+    {
+      "q": "GCCA 的净零路线图包含哪些减排杠杆？",
+      "a": "路线图围绕熟料替代、替代燃料、能效提升、混凝土配方优化以及碳捕集利用与封存等杠杆设定减排路径，并通过年度净零行动与进展报告汇总成员企业的落实情况，供行业与政策方参考。"
+    },
+    {
+      "q": "中国水泥企业与 GCCA 有何关联？",
+      "a": "中国水泥产量占全球半壁江山且已纳入全国碳市场扩围，中国建材、华新水泥、海螺水泥等头部企业与 GCCA 在低碳水泥定义与 CCUS 路径方面深度互动，其核算口径与路线图对国内外披露均有参考价值。"
+    },
+    {
+      "q": "GCCA 的可持续发展宪章对成员有何要求？",
+      "a": "可持续发展宪章与指南要求成员企业在气候、能源、环境管理、职业健康安全与社会责任方面遵循原则并履行年度报告义务，这些数据支撑协会的进展汇总和政策对话。"
+    }
+  ],
+  "relatedSlugs": [
+    "wbcsd-95",
+    "sbti-29",
+    "ghg-protocol-93",
+    "rmi-minerals-2008",
+    "gba-2017"
+  ],
+  "sources": [
+    {
+      "title": "GCCA 可持续发展宪章与指南（Sustainability Charter and Guidelines）",
+      "url": "https://gccassociation.org/sustainability-innovation/sustainability-charter-and-guidelines/",
+      "type": "official-standard"
+    },
+    {
+      "title": "GCCA 水泥最佳实践与报告（Cement Best Practices and Reporting）",
+      "url": "https://gccassociation.org/sustainability-innovation/cement-best-practices-and-reporting/",
+      "type": "official-portal"
+    },
+    {
+      "title": "GCCA 水泥与混凝土行业净零行动与进展报告",
+      "url": "https://gccassociation.org/cement-and-concrete-industry-net-zero-action-and-progress-report/",
+      "type": "official-report"
+    }
+  ]
+}

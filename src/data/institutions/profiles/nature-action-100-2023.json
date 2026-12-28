@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "nature-action-100-2023",
+  "name": "Nature Action 100",
+  "longName": "Nature Action 100",
+  "longNameZh": "自然行动 100",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Nature Action 100（自然行动 100）是什么？",
+  "metaDescription": "Nature Action 100 是 2023 年启动的全球投资者自然参与倡议，由 Ceres、IIGCC 等协调，聚焦 8 大行业 100 家重点企业并发布年度自然基准。",
+  "tldr": "Nature Action 100 是 2023 年启动的全球投资者协同参与倡议，被称为自然版 CA100+，由 Ceres、IIGCC 等机构协调，汇聚约 30 万亿美元资产的投资者，聚焦食品、化工、矿业、医药、造纸等 8 大行业中自然影响最重大的 100 家大型上市企业，通过投资者对话与年度公司自然基准评估，推动企业识别、披露并降低自然与生物多样性风险。",
+  "aboutZh": "全球投资者自然参与倡议，对标 Climate Action 100+，对 8 大行业 100 家重点企业发布年度自然基准，供机构投资者评估被投企业的自然风险应对进度。",
+  "wikidataOrSameAs": [
+    "https://www.natureaction100.org/",
+    "https://www.natureaction100.org/recap-nature-action-100-at-cbd-cop17/"
+  ],
+  "esgTopics": {
+    "e": [
+      "生物多样性与自然依赖、影响评估",
+      "土地与水资源利用",
+      "自然基准中的披露指标"
+    ],
+    "s": [],
+    "g": [
+      "投资者协同参与与股东提案",
+      "董事会对自然风险的监督"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Company Benchmark（公司自然基准）",
+      "version": "年度基准，最新一轮结果已公布",
+      "scope": "评估 100 家重点企业在自然议题上的承诺、治理、识别与评估、目标设定及披露进展，覆盖食品、化工、矿业、医药、造纸等 8 大行业，供投资者判断被投企业的行动力度与缺口。",
+      "mandatory": "自愿参与：投资者依据基准结果开展对话与投票",
+      "url": "https://www.natureaction100.org/company-benchmark/"
+    },
+    {
+      "name": "公司应对自然风险取得进展、新基准发布的官方公告",
+      "version": "最新一轮基准发布时的官方新闻稿",
+      "scope": "宣布新一轮自然基准结果，说明重点企业在自然风险治理、评估与目标设定方面的整体进展与不足，为投资者参与和企业对标提供最新年度参照。",
+      "mandatory": "参考信息：新闻稿，不构成合规要求",
+      "url": "https://www.natureaction100.org/companies-make-considerable-progress-on-nature/"
+    },
+    {
+      "name": "CBD COP17 活动回顾",
+      "version": "CBD COP17 结束后发布的会议回顾",
+      "scope": "记录倡议在昆蒙框架缔约方会议期间的活动与主张，涉及企业自然行动与投资者期望，帮助理解倡议与全球生物多样性政策进程的衔接。",
+      "mandatory": "参考信息：会议动态回顾",
+      "url": "https://www.natureaction100.org/recap-nature-action-100-at-cbd-cop17/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "重点企业名单涵盖多家亚洲及中国的化工、矿业、农食与医药跨国企业，被纳入基准的中国大型上市公司需面对境外机构投资者在自然议题上的问询与施压。",
+    "points": [
+      {
+        "title": "被纳入基准的中国企业",
+        "detail": "大型化工、矿业、农食与医药企业若在名单内，会按基准指标接受评估，结果向全球投资者公开，影响境外股东对其自然风险管理水平的判断。"
+      },
+      {
+        "title": "投资者问询与股东提案",
+        "detail": "持有中国公司股份的境外机构投资者可能依据基准结果发起对话、提交股东提案或在股东大会上投票施压，企业需准备 TNFD 口径的自然相关信息。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "被列入名单企业的应对步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认是否在名单内",
+        "detail": "查询官方公司基准页面，核对集团及上市主体是否属于 100 家重点企业，并确认所属行业分组。"
+      },
+      {
+        "step": 2,
+        "name": "研读基准指标与得分",
+        "detail": "对照基准的评估维度，梳理企业在承诺、治理、评估、目标与披露各环节的得分与缺口。"
+      },
+      {
+        "step": 3,
+        "name": "准备自然相关信息",
+        "detail": "参照 TNFD 框架整理自然依赖、影响、风险与机遇信息，形成可用于投资者沟通的数据与说明。"
+      },
+      {
+        "step": 4,
+        "name": "投资者沟通与持续改进",
+        "detail": "通过业绩说明会、ESG 专页及股东对话回应问询，制定改进计划并在下一轮基准发布前更新进展。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Nature Action 100 与相邻自然议题框架的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Nature Action 100（本条目）",
+        "投资者自然参与倡议，发布 100 家企业年度自然基准",
+        "自愿参与，聚焦 8 大行业大型上市企业",
+        "对标 CA100+，以投资者对话和基准施压推动企业行动"
+      ],
+      [
+        "Climate Action 100+",
+        "投资者气候参与倡议，发布重点排放企业净零基准",
+        "自愿参与，聚焦全球重点排放企业",
+        "关注温室气体减排与净零转型，与自然议题互补"
+      ],
+      [
+        "TNFD",
+        "自然相关披露框架制定方",
+        "自愿采用，面向各类企业",
+        "提供 LEAP 评估方法与披露建议，是基准评估的信息基础"
+      ],
+      [
+        "Business for Nature",
+        "企业自然政策倡导联盟",
+        "自愿参与，面向企业及商业组织",
+        "侧重政策倡导与行业行动指南，不做企业基准评级"
+      ]
+    ],
+    "takeaway": "被列入名单的企业应以 TNFD 披露为基础准备投资者沟通；未被列入的企业可参照基准指标自查自然风险治理水平。"
+  },
+  "faqs": [
+    {
+      "q": "Nature Action 100 是什么？",
+      "a": "Nature Action 100 是 2023 年启动的全球投资者自然参与倡议，由 Ceres、IIGCC 等机构协调，对标 Climate Action 100+，汇聚约 30 万亿美元资产的投资者，聚焦 8 大行业 100 家自然影响重大的大型上市企业，并发布年度公司自然基准。"
+    },
+    {
+      "q": "Nature Action 100 的基准具有强制性吗？",
+      "a": "不具有强制性。它是投资者自愿参与的倡议，企业不承担法定义务，但被纳入名单的企业会接受年度评估，结果向全球投资者公开，可能影响机构投资者的对话、投票与股东提案决策。"
+    },
+    {
+      "q": "哪些企业会被纳入 Nature Action 100 的名单？",
+      "a": "名单聚焦食品、化工、矿业、医药、造纸等 8 大行业中自然影响最重大的大型上市企业，共 100 家，其中涵盖多家亚洲及中国大型化工、矿业、农食与医药跨国企业。"
+    },
+    {
+      "q": "被列入名单的中国企业应如何准备？",
+      "a": "建议先在官方基准页面核对自身评估结果与缺口，再参照 TNFD 框架梳理自然依赖、影响、风险与机遇信息，形成可供投资者查阅的披露与数据，并通过股东沟通回应问询、公布改进计划。"
+    }
+  ],
+  "relatedSlugs": [
+    "climate-action-100-38",
+    "tnfd-2021",
+    "ceres-94",
+    "business-for-nature-2019",
+    "aigcc-2016"
+  ],
+  "sources": [
+    {
+      "title": "Nature Action 100 公司自然基准（Company Benchmark）",
+      "url": "https://www.natureaction100.org/company-benchmark/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Nature Action 100：企业在应对自然风险方面取得显著进展，新基准发布",
+      "url": "https://www.natureaction100.org/companies-make-considerable-progress-on-nature/",
+      "type": "official-report"
+    },
+    {
+      "title": "Nature Action 100 在 CBD COP17 的活动回顾",
+      "url": "https://www.natureaction100.org/recap-nature-action-100-at-cbd-cop17/",
+      "type": "official-portal"
+    }
+  ]
+}

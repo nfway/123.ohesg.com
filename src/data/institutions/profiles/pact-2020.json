@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "pact-2020",
+  "name": "PACT",
+  "longName": "Partnership for Carbon Transparency",
+  "longNameZh": "碳透明度伙伴关系",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "PACT 碳透明度伙伴关系：产品碳足迹核算规范",
+  "metaDescription": "PACT由WBCSD发起，发布PACT Methodology V3与开放数据交换技术规范，推动供应链实测产品碳足迹互通及Catena-X、TfS互操作。",
+  "tldr": "PACT（碳透明度伙伴关系）成立于2020年，由WBCSD发起并运营，是跨行业产品碳足迹核算与数据交换标准组织，发布PACT Methodology V3（原Pathfinder Framework）及开放数据交换规范，与TfS、Catena-X深度互操作。",
+  "aboutZh": "PACT成立于2020年，由WBCSD发起运营，制定跨行业产品碳足迹核算方法PACT Methodology V3及开放数据交换规范。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q338765",
+    "https://www.carbon-transparency.org/resources/pact-methodology-v3"
+  ],
+  "esgTopics": {
+    "e": [
+      "摇篮到大门（Cradle-to-Gate）产品碳足迹核算",
+      "供应链实测碳排放数据（Primary Data）质量与共享",
+      "范围三排放上游数据精度改进"
+    ],
+    "s": [],
+    "g": [
+      "碳数据跨平台交换的信任与治理架构",
+      "产品碳足迹数据鉴证与核查接口衔接"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "PACT Methodology V3 官方方法与专页",
+      "version": "PACT Methodology V3（现行方法版本，原 Pathfinder Framework）",
+      "scope": "该页面标题明确为PACT Methodology V3官方资源页面，说明计算和交换摇篮到大门（Cradle-to-Gate）产品碳足迹的方法规则，规定系统边界、排放因子与实测数据优先使用原则、分配规则及数据质量评估要求，并支撑PACT Methodology V3与原Pathfinder Framework的一脉相承关系。",
+      "mandatory": "跨行业自愿方法与交换规范：被供应链采购协议采纳后形成商业约束",
+      "url": "https://www.carbon-transparency.org/resources/pact-methodology-v3"
+    },
+    {
+      "name": "PACT 开发者资源与技术规范接口专页",
+      "version": "持续更新的开放技术规范与 API 资源页",
+      "scope": "该页面链接标题为Developer Resources | PACT Tech Specs & APIs，是PACT面向碳核算软件商、企业IT部门与系统集成商提供的技术规范入口，提供基于PACT Methodology的数据模型、API接口规范及交换协议技术文档，使不同软件平台之间能够按统一格式安全传输产品碳足迹数据包。",
+      "mandatory": "开放数据交换技术规范：供软件开发商与数据平台自愿集成对接",
+      "url": "https://www.carbon-transparency.org/developer-resources"
+    },
+    {
+      "name": "PCF 资源与指南目录（PCF Resources & Guides）",
+      "version": "持续更新的官方方法资源目录",
+      "scope": "该链接为PACT官方PCF资源与指南汇总页，汇集方法版本说明、在实务中使用PCF数据的可用性模型指南、案例研究及常见问题解答，帮助企业理解如何将V3方法计算出的产品碳足迹数据用于采购决策和范围三减排管理；该页面属于资源索引而非标准正文。",
+      "mandatory": "官方参考资料索引：供核算人员与采购团队学习查阅",
+      "url": "https://www.carbon-transparency.org/resources"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "PACT与化工行业TfS及汽车供应链Catena-X深度互操作，正成为跨国采购商要求中国供应商按统一接口报送实测产品碳足迹（Primary Data）的关键协议。",
+    "points": [
+      {
+        "title": "汽车零部件出口数据接口",
+        "detail": "为跨国整车厂供货的中国零部件和材料企业若被纳入Catena-X或客户主导的PACT数据试点，仅靠分摊到全厂的平均排放因子将难以满足要求，需要按PACT Methodology V3核算到具体工厂和产品的摇篮到大门碳足迹并支持系统对接。"
+      },
+      {
+        "title": "化工与材料供应链协同",
+        "detail": "在化工领域，PACT与TfS（携手可持续发展）的产品碳足迹数据规范深度互操作。向国际化工巨头供货的中国化学品及中间体厂商可优先使用PACT兼容的碳足迹计算与交换工具，减少为不同海外客户重复提交格式不一的碳数据表。"
+      },
+      {
+        "title": "碳软件与核查机构生态",
+        "detail": "PACT技术规范明确了数据包格式与传输API，国内碳管理软件商及第三方核查机构正逐步适配PACT接口。出口制造企业选型碳管理软件时，可将是否支持PACT Methodology V3及PACT API交换作为避免后期数据孤岛的重要评估维度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "制造业供应商接入PACT产品碳足迹交换流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定产品核算边界与范围",
+        "detail": "依据PACT Methodology V3界定产品摇篮到大门的生命周期边界，明确包括的原材料投入、能源消耗、生产过程排放及包装环节。"
+      },
+      {
+        "step": 2,
+        "name": "采集工厂级实测碳数据",
+        "detail": "优先收集本工厂具体产线的电耗、燃料消耗、原料采购量和运输实测数据，降低行业平均值替代比例，并记录数据时间代表性和地域匹配度。"
+      },
+      {
+        "step": 3,
+        "name": "按V3方法计算并准备数据包",
+        "detail": "结合合规的排放因子库计算产品碳足迹，生成包含数据质量指标（DQR）、透明度说明和验证状态的标准PCF数据包，避免泄露配方商业机密。"
+      },
+      {
+        "step": 4,
+        "name": "通过兼容平台对接客户系统",
+        "detail": "借助支持PACT技术规范的碳管理SaaS或企业数据空间系统，通过PACT API向客户或供应链平台传送数据包，并按客户要求提供核查声明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "PACT与GHG Protocol及行业碳规范对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "PACT（本条目）",
+        "PACT Methodology V3与开放PCF数据交换规范",
+        "自愿方法与技术规范，面向跨行业供应链",
+        "同时规定产品碳核算方法与机器可读API数据交换格式"
+      ],
+      [
+        "GHG Protocol",
+        "温室气体核算体系（企业、范围二、产品标准等）",
+        "全球广泛采用的基础核算标准",
+        "奠定温室气体核算基础概念，PACT在其基础上细化供应链交换要求"
+      ],
+      [
+        "TfS（携手可持续发展）",
+        "化工行业产品碳足迹核算指南",
+        "化工行业专项指南",
+        "聚焦化工原料分配与规则细节，与PACT实现互操作"
+      ],
+      [
+        "WBCSD",
+        "世界可持续发展工商理事会",
+        "会员制商业联盟",
+        "PACT的发起与运营母体，同时推动其他企业可持续发展议程"
+      ]
+    ],
+    "takeaway": "GHG Protocol解决温室气体核算的底层概念框架，PACT在此基础上专门解决“如何把具体产品碳足迹算准并以统一接口跨企业交换”。"
+  },
+  "faqs": [
+    {
+      "q": "PACT V3和原Pathfinder框架是什么关系？",
+      "a": "PACT Methodology V3是PACT Methodology演进至V3版本的名称，它最初源自WBCSD推出的Pathfinder Framework（探路者框架）。随着参与企业和跨行业互操作需求扩大，方法名称升级为PACT Methodology，并迭代到当前的V3版本，核心目标始终是统一产品碳足迹（摇篮到大门）的核算口径和交换规则。"
+    },
+    {
+      "q": "为什么PACT强调“实测数据”（Primary Data）？",
+      "a": "传统产品碳足迹核算往往大量使用行业平均排放因子，难以区分使用绿电或高效工艺的供应商与行业平均水平的差异。PACT Methodology V3鼓励并规范企业使用具体生产设施层面的实测数据（Primary Data）来核算产品碳足迹，使跨国采购商能够识别真正低碳的供应商，并在数据中附带数据质量与透明度指标。"
+    },
+    {
+      "q": "PACT会要求供应商公开产品配方等商业秘密吗？",
+      "a": "PACT的数据交换设计重点在于传输产品碳足迹结果值、核算边界说明、数据质量指标及相关元数据，而不是要求企业向竞争对手或所有买家公开具体的化学配方或核心工艺参数。PACT开放技术规范还涉及数据交换的信任与授权机制，帮助供应链在保护商业敏感信息的前提下传递碳足迹结果。"
+    },
+    {
+      "q": "PACT与汽车行业的Catena-X有什么联系？",
+      "a": "根据机构职责与相关性说明，PACT与汽车行业数据生态Catena-X以及化工行业倡议TfS深度互操作。Catena-X需要统一的产品碳足迹核算与数据交换语言，PACT提供了跨行业的核算规则和API接口规范，因此被众多汽车及零部件供应链项目采纳为底层数据交换基础之一。"
+    }
+  ],
+  "relatedSlugs": [
+    "wbcsd-95",
+    "ghg-protocol-93",
+    "tfs-2011",
+    "iso-86",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "PACT Methodology V3 官方方法专页",
+      "url": "https://www.carbon-transparency.org/resources/pact-methodology-v3",
+      "type": "official-standard"
+    },
+    {
+      "title": "PACT 开发者资源与技术规范（Tech Specs & APIs）专页",
+      "url": "https://www.carbon-transparency.org/developer-resources",
+      "type": "official-portal"
+    },
+    {
+      "title": "PACT PCF 资源与指南官方目录",
+      "url": "https://www.carbon-transparency.org/resources",
+      "type": "official-directory"
+    }
+  ]
+}

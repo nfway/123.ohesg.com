@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "emf-2010",
+  "name": "Ellen MacArthur Foundation",
+  "longName": "Ellen MacArthur Foundation",
+  "longNameZh": "艾伦·麦克阿瑟基金会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Ellen MacArthur Foundation 循环经济与Circulytics",
+  "metaDescription": "Ellen MacArthur Foundation成立于2010年，是循环经济权威，推出Circulytics循环度工具并联合UNEP发起新塑料经济全球承诺。",
+  "tldr": "Ellen MacArthur Foundation（艾伦·麦克阿瑟基金会）成立于2010年，是全球循环经济理论与实践的权威机构。基金会推出企业循环度评估工具Circulytics和循环性指标方法论，联合UNEP发起《新塑料经济全球承诺》，并牵头推动《全球塑料公约》商业联盟，其方法论被ESRS E5等政策讨论广泛引用。",
+  "aboutZh": "成立于2010年的全球循环经济权威基金会，推出Circulytics评估工具，联合UNEP发起新塑料经济全球承诺，推动全球塑料公约商业行动。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q5364925",
+    "https://www.ellenmacarthurfoundation.org/",
+    "https://www.ellenmacarthurfoundation.org/resources/circulytics/resources"
+  ],
+  "esgTopics": {
+    "e": [
+      "产品全生命周期材料循环度与闭环设计评估",
+      "塑料包装减量与再生塑料使用比例衡量",
+      "生物基材料循环与“蝶形图”技术代谢路径"
+    ],
+    "s": [
+      "循环经济商业模式下的就业与公平转型"
+    ],
+    "g": [
+      "企业循环经济战略治理与董事会目标设定",
+      "欧盟ESRS E5资源使用与循环经济披露衔接",
+      "全球塑料治理政策与企业承诺联盟建设"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Circulytics 循环经济表现评估工具资源页",
+      "version": "基金会官方Circulytics工具资源入口",
+      "scope": "Circulytics是Ellen MacArthur Foundation推出的企业循环度评估工具，该链接指向其官方资源页面，提供企业了解和使用Circulytics评估自身循环能力、材料流动表现及转型行动的指导材料。Circulytics属于企业自愿使用的自评估工具，并非强制披露法规。",
+      "mandatory": "自愿性企业自评估工具：用于衡量自身循环转型进度",
+      "url": "https://www.ellenmacarthurfoundation.org/resources/circulytics/resources"
+    },
+    {
+      "name": "Circularity Indicators Methodology 循环性指标方法论报告",
+      "version": "基金会官方发布的循环性指标方法论文档",
+      "scope": "该PDF文档是基金会发布的循环性指标方法论（Circularity Indicators Methodology），详细阐述如何从材料循环输入输出、资源利用效率和使用寿命等维度量化产品和公司的循环表现。这是方法论研究报告，其“材料循环度”概念为后续各类循环经济披露指标提供了理论来源。",
+      "mandatory": "公开方法论参考：供企业与研究者衡量材料循环度",
+      "url": "https://content.ellenmacarthurfoundation.org/m/77e62bc9924c20d0/original/Circularity-Indicators-Methodology.pdf"
+    },
+    {
+      "name": "Measurement and reporting for the circular economy 衡量与报告总览",
+      "version": "基金会官方衡量与报告专题页面",
+      "scope": "该专题页面系统梳理循环经济衡量与报告的框架体系，讨论如何将循环度指标与主流企业ESG报告对接，帮助企业在不同披露标准（包括欧盟CSRD/ESRS E5资源使用与循环经济要求）之间建立数据口径衔接。",
+      "mandatory": "官方知识专题页：指导企业开展循环信息披露实践",
+      "url": "https://www.ellenmacarthurfoundation.org/topics/measurement/overview"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "欧盟ESRS E5（资源使用与循环经济）、《包装与包装废弃物法规（PPWR）》以及中国循环经济政策研究，普遍引用Ellen MacArthur Foundation的“蝶形图”方法论与塑料包装减量基准。对出口欧盟的中国包装、纺织和消费品企业而言，理解其框架是合规沟通的重要基础。",
+    "points": [
+      {
+        "title": "应对欧盟ESRS E5与PPWR的循环设计逻辑",
+        "detail": "中国包装制造商、家电和消费电子出口商在面对欧盟客户或欧盟法规时，需要回答材料可再生性、再生成分含量、产品可拆解维修性及包装最小化等问题。基金会提出的“消除浪费与污染、延长产品与材料使用、促进自然再生”循环设计原则及蝶形图框架，能帮助企业用国际通行的语言描述产品的生态设计改进。"
+      },
+      {
+        "title": "塑料公约谈判与塑料减量目标参考",
+        "detail": "基金会联合UNEP发起的《新塑料经济全球承诺》及围绕《全球塑料公约》的商业联盟，汇集了全球主要快消品品牌与塑料包装生产商。国内塑料包装供应链企业跟踪其发布的塑料使用强度与回收再生目标，可以提前研判国际品牌商未来3至5年的采购标准收紧方向。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "制造企业应用Circulytics与循环设计方法的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "理解蝶形图与内外循环层级",
+        "detail": "区分生物循环（有机材料回归自然）与技术循环（产品维修、再制造、零部件回收、材料再生），明确自身产品主要处于哪个循环回路以及优先保留价值的策略。"
+      },
+      {
+        "step": 2,
+        "name": "建立材料流量与生命周期台账",
+        "detail": "统计主要产品线中原生材料与再生材料投入量、单位产品重量、预期使用寿命、维修率及废弃后的回收去向，为指标计算准备基础数据。"
+      },
+      {
+        "step": 3,
+        "name": "运行Circulytics或循环性指标测算",
+        "detail": "选用Circulytics或Circularity Indicators方法论计算材料循环指标（如循环材料使用率、终端循环输出比例），识别高损耗环节并设定改进目标。"
+      },
+      {
+        "step": 4,
+        "name": "对接ESRS E5或客户可持续采购问卷",
+        "detail": "将测算结果映射到客户问卷或ESRS E5资源流入/流出披露项，准备第三方验证所需的数据底稿与改进证明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Ellen MacArthur Foundation与相关环境框架对比",
+    "columns": [
+      "对比主体",
+      "核心领域",
+      "标志性工具或产出",
+      "主要使用者"
+    ],
+    "rows": [
+      [
+        "Ellen MacArthur Foundation（本条目）",
+        "循环经济系统转型与塑料减量",
+        "Circulytics、循环性指标方法论、新塑料经济全球承诺",
+        "制造企业、品牌商与政策制定者"
+      ],
+      [
+        "GRI",
+        "可持续发展通用与议题披露标准",
+        "GRI 306废弃物标准等系列披露准则",
+        "全球各类发布可持续发展报告的组织"
+      ],
+      [
+        "SBTi",
+        "温室气体减排科学目标设定",
+        "企业净零与近期科学碳目标验证标准",
+        "设定气候减排目标的企业与金融机构"
+      ],
+      [
+        "TNFD",
+        "自然相关财务披露框架",
+        "LEAP自然风险评估方法",
+        "开展自然风险管理与披露的企业和金融机构"
+      ]
+    ],
+    "takeaway": "如果企业目标是设计更耐用的产品、减少原生塑料使用并计算材料循环率，应以Ellen MacArthur Foundation的方法论为核心参考；ESRS E5则是需要满足的正式披露规则载体。"
+  },
+  "faqs": [
+    {
+      "q": "Circulytics和循环性指标（Circularity Indicators）是一回事吗？",
+      "a": "两者密切相关但层级不同。Circularity Indicators是基金会较早推出的循环经济衡量方法论，核心聚焦材料层面的循环利用率与使用寿命指标；而Circulytics是在此基础上发展出的更综合的企业级循环度自评估工具，不仅看产品材料指标，还评估企业的战略治理、商业模式创新、供应链合作以及品牌影响力等系统性转型能力。两者均由基金会提供公开资源。"
+    },
+    {
+      "q": "什么是循环经济里的“蝶形图”（Butterfly Diagram）？",
+      "a": "“蝶形图”是Ellen MacArthur Foundation最具代表性的循环经济系统图示，因其左右两翼形似蝴蝶翅膀而得名。左半部分代表“生物循环”，展示食物、木材等可生物降解材料如何通过堆肥或厌氧消化回归自然；右半部分代表“技术循环”，展示金属、塑料、电子元件等工业产品如何通过维修、翻新、再制造和回收保留价值。该图是ESRS E5等政策研究的重要理论来源。"
+    },
+    {
+      "q": "《新塑料经济全球承诺》是谁发起的？是法律公约吗？",
+      "a": "《新塑料经济全球承诺》（New Plastics Economy Global Commitment）由Ellen MacArthur Foundation与联合国环境规划署（UNEP）联合发起，汇聚全球数百家消费品品牌、塑料包装生产商、回收企业和政府机构作出自愿性行动承诺。它不是联合国政府间谈判达成的《全球塑料公约》本身，但基金会在全球塑料治理谈判过程中一直通过商业联盟积极推动达成有雄心的政府间塑料公约。"
+    },
+    {
+      "q": "Circulytics的评估结果需要交费认证才能对外公布吗？",
+      "a": "Circulytics本质上是企业自我评估循环转型表现的框架工具，核心价值在于帮助企业内部识别差距和设定优先级。企业可以自行使用并参考基金会提供的资源解读结果，是否需要外部第三方验证则取决于企业自身披露需求或客户、监管方（如CSRD鉴证要求）的具体规定，而非基金会强制性的收费牌照制度。"
+    }
+  ],
+  "relatedSlugs": [
+    "wbcsd-95",
+    "esrs-2026",
+    "sac-2009",
+    "2-ii-90",
+    "acga-1999"
+  ],
+  "sources": [
+    {
+      "title": "Circulytics 循环经济表现评估工具官方资源页",
+      "url": "https://www.ellenmacarthurfoundation.org/resources/circulytics/resources",
+      "type": "official-portal"
+    },
+    {
+      "title": "Circularity Indicators Methodology 循环性指标方法论报告",
+      "url": "https://content.ellenmacarthurfoundation.org/m/77e62bc9924c20d0/original/Circularity-Indicators-Methodology.pdf",
+      "type": "official-report"
+    },
+    {
+      "title": "Measurement and reporting for the circular economy 循环经济衡量与报告",
+      "url": "https://www.ellenmacarthurfoundation.org/topics/measurement/overview",
+      "type": "official-portal"
+    }
+  ]
+}

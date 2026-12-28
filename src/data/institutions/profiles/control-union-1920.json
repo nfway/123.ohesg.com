@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "control-union-1920",
+  "name": "Control Union",
+  "longName": "Control Union Certifications",
+  "longNameZh": "世优认证",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Control Union（世优认证）GRS、FSC与ISCC认证指南",
+  "metaDescription": "Control Union（世优认证）总部在荷兰，创立于1920年，主营GRS/OCS/GOTS纺织认证、FSC/PEFC、RSPO及ISCC生物质与SAF认证。",
+  "tldr": "Control Union（世优认证）创立于1920年，总部位于荷兰，是全球领先的供应链可持续发展认证机构之一。其核心发证业务覆盖GRS/RCS/OCS/GOTS纺织认证、FSC/PEFC森林认证、RSPO棕榈油认证以及欧盟可再生能源指令框架下的ISCC生物质与SAF认证，客户主要为纺织、农业食品、林纸与生物燃料出口企业。",
+  "aboutZh": "1920年创立于荷兰的供应链认证机构，主营GRS/OCS/GOTS纺织认证、FSC/PEFC、RSPO及ISCC生物质与SAF认证。",
+  "wikidataOrSameAs": [
+    "https://www.controlunion.com/",
+    "https://cucpublications.controlunion.com/",
+    "https://www.controlunion.com/service/"
+  ],
+  "esgTopics": {
+    "e": [
+      "GRS/RCS再生材料含量与产销监管链认证",
+      "FSC/PEFC负责任森林经营与产销监管链",
+      "ISCC生物质与可持续航空燃料可追溯认证",
+      "RSPO可持续棕榈油供应链认证"
+    ],
+    "s": [
+      "GOTS有机纺织品社会与环境双重标准审核",
+      "OCS有机含量声明与供应链追溯"
+    ],
+    "g": []
+  },
+  "coreStandards": [
+    {
+      "name": "Control Union Certification 认证服务总目录",
+      "version": "官方现行认证业务总览",
+      "scope": "Control Union官方认证服务页面，按行业与标准类别列出其可提供的第三方认证方案，涵盖纺织品再生与有机认证、森林与农产品可持续认证以及生物质能源认证，是企业查询可申请证书类型的官方入口。",
+      "mandatory": "自愿认证：由品牌订单、市场准入或客户采购标准驱动",
+      "url": "https://www.controlunion.com/service/certification/"
+    },
+    {
+      "name": "Control Union Certification Process 认证流程说明",
+      "version": "官方现行认证程序说明",
+      "scope": "官方认证流程专页，说明从申请提交、报价确认、审核计划制定、现场审核实施到不符合项关闭与证书签发、维持监督的完整周期与规则，帮助首次申请认证的企业安排审核准备时间。",
+      "mandatory": "认证程序要求：所有申请发证客户均须遵循的流程",
+      "url": "https://www.controlunion.com/certification-process/"
+    },
+    {
+      "name": "Control Union Publications 官方文件与规则库",
+      "version": "官方现行公开文件库（持续更新）",
+      "scope": "Control Union公开出版物与文件下载专区，汇总认证相关规则、程序文件及公开声明模板。企业可在其中查找申请认证所需遵循的程序性文件与披露模板，避免使用过期版本。",
+      "mandatory": "公开资料库：供申请方与持证客户查询下载",
+      "url": "https://www.controlunion.com/publications/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国纺织服装企业申请GRS、RCS、OCS或GOTS认证以及国内生物柴油、可持续航空燃料（SAF）生产商出口欧盟申请ISCC EU认证时，Control Union是最常选择的第三方审核发证机构之一。",
+    "points": [
+      {
+        "title": "再生纺织订单的TC交易证管理",
+        "detail": "中国面料与成衣厂取得GRS范围证书（SC）后，每批含再生成分的出货通常还需开具交易证书（TC）供品牌追溯。企业须严格核对原料采购TC与成品销售发票、批次号，确保上下游证书信息闭环。"
+      },
+      {
+        "title": "生物质与SAF出口欧盟ISCC合规",
+        "detail": "国内生物柴油及SAF生产商向欧盟供应计入可再生能源目标的燃料时，需通过ISCC EU等认可体系认证。审核重点覆盖原料可持续来源证明、温室气体减排量核算以及从农场到工厂的监管链台账。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业申请Control Union供应链认证的标准路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定目标标准与供应链边界",
+        "detail": "确认客户要求的是GRS、OCS、FSC还是ISCC EU，梳理申请主体、生产地址、外包工序以及纳入认证范围的产品类别。"
+      },
+      {
+        "step": 2,
+        "name": "提交申请与建立追溯台账",
+        "detail": "向Control Union递交申请与基本资料，按标准建立原料采购凭证、物料平衡表、隔离存放标识及供应商资质清单。"
+      },
+      {
+        "step": 3,
+        "name": "配合现场审核与整改",
+        "detail": "接受审核员现场检查生产记录、仓储分区与交易凭证，对发现的不符合项在规定期限内提交原因分析与纠正措施证据。"
+      },
+      {
+        "step": 4,
+        "name": "获取范围证书与日常开具TC",
+        "detail": "审核通过后取得范围证书（SC），在有效期内按实际出货申请交易证书（TC）并配合年度监督审核维持资质。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Control Union与供应链认证同行对比",
+    "columns": [
+      "对比对象",
+      "总部与背景",
+      "重点认证领域",
+      "典型服务对象"
+    ],
+    "rows": [
+      [
+        "Control Union（本条目）",
+        "荷兰，1920年成立的认证机构",
+        "GRS/OCS/GOTS、FSC、RSPO、ISCC",
+        "纺织再生、农林食品与生物燃料企业"
+      ],
+      [
+        "SGS",
+        "瑞士综合TIC上市集团",
+        "多领域管理体系认证与可持续审核",
+        "全行业工业与消费品企业"
+      ],
+      [
+        "Bureau Veritas",
+        "法国综合检验认证集团",
+        "纺织、林业与可持续供应链认证",
+        "出口制造与消费品供应商"
+      ],
+      [
+        "TÜV 南德",
+        "德国技术检验认证机构",
+        "产品认证、碳核查与工业体系认证",
+        "汽车、新能源与工业制造企业"
+      ]
+    ],
+    "takeaway": "若订单核心要求GRS或ISCC，应优先确认客户或欧盟认可名录对发证机构的接受度，并结合审核员对纺织追溯或生物质平衡核算的熟悉程度、TC开具效率及报价综合决定。"
+  },
+  "faqs": [
+    {
+      "q": "Control Union颁发的GRS范围证书和交易证书有什么区别？",
+      "a": "范围证书（Scope Certificate，SC）证明某企业具备按GRS标准生产特定产品的能力，包含工厂地址与核准的产品类别；交易证书（Transaction Certificate，TC）则针对具体一批货物的买卖，证明该批次原料来源与再生成分含量真实可追溯。出口品牌通常同时要求查看工厂的SC和每批货物的TC。"
+    },
+    {
+      "q": "国内SAF生产商为什么要做ISCC EU认证？",
+      "a": "可持续航空燃料（SAF）出口欧盟并希望计入欧盟可再生能源指令（RED）相关履约目标时，供应链各环节必须持有经欧盟委员会认可体系的可持续与温室气体核算证明。ISCC EU是欧盟认可的体系之一，Control Union作为其发证机构之一，可对生物质原料来源、质量平衡核算和温室气体减排进行审核。"
+    },
+    {
+      "q": "GRS、RCS和OCS认证的主要区别是什么？",
+      "a": "GRS（全球回收标准）不仅核查再生材料含量和产销监管链，还附加了环境与社会责任要求；RCS（回收声明标准）仅聚焦再生含量声明与追溯，门槛相对精简；OCS（有机含量标准）则用于追踪有机原料的含量与供应链。企业应按品牌客户指定的标准下单申请，不能相互替代。"
+    },
+    {
+      "q": "申请Control Union认证需要提前多久准备？",
+      "a": "准备周期取决于企业现有追溯体系成熟度和所选标准复杂度。首次申请ISCC EU或GRS的企业通常需要数月时间建立供应商评估、物料平衡与隔离管理制度，并完成一个完整批次的模拟追溯演练。建议在国际客户下单或投标截止日期前预留充足的审核排期、不符合项整改及证书签发时间。"
+    }
+  ],
+  "relatedSlugs": [
+    "fsc-1993",
+    "rspo-2004",
+    "bci-2009",
+    "sac-2009",
+    "sgs-1878",
+    "intertek-1885"
+  ],
+  "sources": [
+    {
+      "title": "Control Union 官方认证服务目录",
+      "url": "https://www.controlunion.com/service/certification/",
+      "type": "official-directory"
+    },
+    {
+      "title": "Control Union 官方认证流程说明页面",
+      "url": "https://www.controlunion.com/certification-process/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Control Union Publications 官方公开文件库",
+      "url": "https://www.controlunion.com/publications/",
+      "type": "official-directory"
+    }
+  ]
+}

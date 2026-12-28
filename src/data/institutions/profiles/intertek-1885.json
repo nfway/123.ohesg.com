@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "intertek-1885",
+  "name": "Intertek",
+  "longName": "Intertek Group plc",
+  "longNameZh": "天祥集团",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Intertek（天祥集团）供应链ESG审核与认证",
+  "metaDescription": "Intertek（天祥集团）创立于1885年，是英国上市TIC集团，提供SMETA、amfori BSCI、Higg FEM、ZDHC审核及绿叶认证与ESG鉴证服务。",
+  "tldr": "Intertek（天祥集团）成立于1885年，是在英国上市的全球检验、检测与认证集团。其在供应链社会责任与环境审核领域市场地位突出，覆盖SMETA、amfori BSCI、SLCP、Higg FEM及ZDHC废水检测等主流项目，并提供零碳与绿叶认证、ESG鉴证及CSRD相关解决方案，主要服务消费品、服装、玩具与电子制造供应商。",
+  "aboutZh": "创立于1885年的英国上市TIC集团，以SMETA、BSCI、Higg FEM、ZDHC等供应链社会责任与环境审核及可持续认证见长。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q1136085",
+    "https://www.intertek.com/sustainability/",
+    "https://www.intertek.com/assurance/eu-csrd/"
+  ],
+  "esgTopics": {
+    "e": [
+      "ZDHC供应链化学品与废水排放检测",
+      "Higg FEM工厂环境绩效评估",
+      "产品绿叶认证与零碳解决方案"
+    ],
+    "s": [
+      "SMETA与amfori BSCI社会责任验厂",
+      "SLCP社会劳工整合项目评估",
+      "纺织鞋服供应链劳工权益保障"
+    ],
+    "g": [
+      "供应商行为准则与商业道德合规审核",
+      "面向CSRD的企业可持续发展治理评估"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Intertek ESG Assurance 服务专页",
+      "version": "官方现行服务方案",
+      "scope": "Intertek官方ESG鉴证服务页面，说明其面向企业ESG报告、环境与社会绩效数据提供的独立鉴证与核验流程，帮助品牌方和供应商验证披露信息的一致性与证据可追溯性。",
+      "mandatory": "自愿采用：企业按客户要求或披露信誉需求委托",
+      "url": "https://www.intertek.com/sustainability/esg-assurance/"
+    },
+    {
+      "name": "Intertek Sustainability Certification Programs 认证项目目录",
+      "version": "官方现行认证项目列表",
+      "scope": "汇总Intertek提供的可持续发展相关认证项目入口，涵盖环境与社会责任维度的产品、工厂及体系认证，便于出口企业按目标市场和买家标准选择对应认证路径。",
+      "mandatory": "自愿认证：依据品牌采购标准或市场需求申请",
+      "url": "https://www.intertek.com/sustainability/certification/"
+    },
+    {
+      "name": "Intertek EU CSRD Solutions 合规解决方案",
+      "version": "面向现行欧盟CSRD框架的服务专页",
+      "scope": "Intertek针对欧盟《企业可持续发展报告指令》（CSRD）推出的专项服务页面，介绍支持企业开展ESRS披露准备、差距分析与数据核验的服务模块，适用于在欧运营并受披露规则约束的集团。",
+      "mandatory": "服务自愿采购：CSRD披露义务本身按欧盟法规适用范围执行",
+      "url": "https://www.intertek.com/assurance/eu-csrd/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Intertek是珠三角与长三角出口消费品、纺织鞋服及电子代工企业最常接触的第三方验厂与ESG供应链审核机构之一，其审核报告广泛用于满足欧美大型零售商与跨国品牌的采购准入要求。",
+    "points": [
+      {
+        "title": "出口消费品验厂与买家认可",
+        "detail": "为欧美商超和品牌供货的中国工厂通常需接受SMETA、amfori BSCI等社会责任审核。Intertek作为常见执行机构，出具的审核报告可上传至对应买家平台，企业应在接单排产前确认客户认可的审核类型与有效期。"
+      },
+      {
+        "title": "纺织染整环境数据核验",
+        "detail": "纺织面料与成衣出口企业面临Higg FEM自评验证和ZDHC废水检测要求。通过第三方现场验证与实验室检测，企业可向国际品牌证明化学品管理与废水排放达标，减少重复验厂并稳定订单关系。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "制造企业通过Intertek完成供应链ESG审核流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认客户指定审核标准",
+        "detail": "向欧美买家核实要求的审核项目（如SMETA、BSCI、Higg FEM或SLCP）、报告平台、审核通知期及最低通过等级，避免做错项目。"
+      },
+      {
+        "step": 2,
+        "name": "开展工厂差距自查与整改",
+        "detail": "对照工时工资、社保缴纳、消防安全、职业健康及废水废气排放记录进行自查，补齐考勤台账、环评批复与化学品清单等文件。"
+      },
+      {
+        "step": 3,
+        "name": "预约并配合现场审核",
+        "detail": "与Intertek确认审核日期与审核员安排，开放生产现场、宿舍与食堂，配合员工访谈和文件抽样，如实记录现场发现的不符合项。"
+      },
+      {
+        "step": 4,
+        "name": "提交纠正计划与分享报告",
+        "detail": "在约定期限内提交CAP整改证据并关闭问题点，获取正式审核报告或验证声明，按客户授权范围共享至指定采购平台。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Intertek与供应链审核主流机构对比",
+    "columns": [
+      "对比对象",
+      "机构定位",
+      "代表性审核与认证业务",
+      "主要客户驱动"
+    ],
+    "rows": [
+      [
+        "Intertek（本条目）",
+        "英国上市全球TIC集团",
+        "SMETA、BSCI、SLCP、Higg FEM、ZDHC及绿叶认证",
+        "欧美零售商与跨国品牌供应链准入"
+      ],
+      [
+        "SGS",
+        "瑞士上市综合检验检测认证集团",
+        "社会责任审核、环境与碳核查、体系认证",
+        "跨行业全球采购与贸易合规"
+      ],
+      [
+        "Bureau Veritas",
+        "法国上市检验认证集团",
+        "供应链社会责任审核与可持续认证",
+        "国际品牌验厂与产品合规"
+      ],
+      [
+        "UL Solutions",
+        "安全科学与可持续验证机构",
+        "产品环保验证、UL 2799零填埋验证",
+        "北美市场绿色采购与产品声明"
+      ]
+    ],
+    "takeaway": "出口消费品企业选择验厂机构时，首要约束是客户或品牌方指定的认可审核机构名单；在名单内可综合审核排期周期、报告跨买家互认程度及验厂费用进行比价。"
+  },
+  "faqs": [
+    {
+      "q": "Intertek的供应链社会责任审核报告能被多个买家共用吗？",
+      "a": "取决于审核项目与买家政策。SMETA（Sedex Members Ethical Trade Audit）和amfori BSCI本身就是跨买家共享的审核框架，报告可上传至Sedex或amfori平台供多家会员买家查看，从而减少重复验厂。但部分品牌仍有自己的附加条款或指定审核机构白名单，出货前应向客户确认报告有效期及整改关闭要求。"
+    },
+    {
+      "q": "Higg FEM自评与Intertek现场验证是什么关系？",
+      "a": "Higg FEM（工厂环境模块）是SAC推出的工厂环境绩效自评工具，企业先在线填报能源、水、废弃物、化学品管理等数据；品牌方常要求由认可验证机构进行post-verification（验证后评分）。Intertek可提供此类现场数据核验服务，确认企业填报数据与原始凭证一致后出具验证结果。"
+    },
+    {
+      "q": "ZDHC废水检测主要解决什么合规问题？",
+      "a": "ZDHC（有害化学物质零排放）聚焦纺织、皮革染整供应链的化学品输入与废水输出管理。Intertek的可持续检测与分析服务可承接相关废水测试，帮助企业满足国际品牌对受限物质清单的合规要求，降低因染化料超标导致的整批订单退运或品牌处罚风险。"
+    },
+    {
+      "q": "Intertek的CSRD服务适合中国境内企业直接购买吗？",
+      "a": "Intertek的CSRD Solutions主要面向受欧盟CSRD约束的报告主体。若中国企业在欧盟设有达到规模门槛的子公司，或作为欧盟大型客户的供应商被要求提供ESRS口径数据，可采购其差距评估与数据准备支持。纯境内经营且不受境外法规约束的A股企业，则应优先对照国内交易所可持续发展报告指引。"
+    }
+  ],
+  "relatedSlugs": [
+    "sac-2009",
+    "rba-2004",
+    "sgs-1878",
+    "bureau-veritas-68",
+    "ul-solutions-1894",
+    "tuv-sud-1866"
+  ],
+  "sources": [
+    {
+      "title": "Intertek ESG Assurance 可持续鉴证服务说明",
+      "url": "https://www.intertek.com/sustainability/esg-assurance/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Intertek 可持续发展认证项目官方目录",
+      "url": "https://www.intertek.com/sustainability/certification/",
+      "type": "official-directory"
+    },
+    {
+      "title": "Intertek EU CSRD Solutions 欧盟披露合规方案",
+      "url": "https://www.intertek.com/assurance/eu-csrd/",
+      "type": "official-portal"
+    }
+  ]
+}

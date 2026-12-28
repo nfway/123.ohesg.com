@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "icmm-2001",
+  "name": "ICMM",
+  "longName": "International Council on Mining and Metals",
+  "longNameZh": "国际采矿与金属理事会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ICMM 国际采矿与金属理事会：采矿原则与尾矿标准",
+  "metaDescription": "ICMM 是 2001 年成立的全球矿企行业组织，成员包括必和必拓、力拓、淡水河谷与五矿资源，制定采矿原则并联合发布全球尾矿管理标准。",
+  "tldr": "ICMM（国际采矿与金属理事会）成立于 2001 年，汇聚必和必拓、力拓、淡水河谷、五矿资源（MMG）等全球大型矿企，制定包含环境、社会与治理要求的采矿原则，并与 UNEP、PRI 联合制定《全球行业尾矿管理标准（GISTM）》。目前正与 Copper Mark、世界黄金协会、加拿大矿业协会推进综合采矿标准倡议（CMSI），统一全球矿业 ESG 审核门槛。",
+  "aboutZh": "2001 年成立的全球矿企行业组织，成员包括必和必拓、力拓、淡水河谷与五矿资源，制定采矿原则并联合发布全球行业尾矿管理标准。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q6049921",
+    "https://www.icmm.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "尾矿设施管理与 GISTM",
+      "采矿与金属行业温室气体减排",
+      "生物多样性与采矿足迹"
+    ],
+    "s": [
+      "矿工健康与安全透明报告",
+      "矿业社区健康与权益"
+    ],
+    "g": [
+      "矿业税收与矿产资源治理",
+      "采矿原则合规与第三方验证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Mining Principles（采矿原则）",
+      "version": "现行版本，成员须定期报告并接受验证",
+      "scope": "涵盖环境、社会与治理三个维度的原则与绩效要求，成员企业需按年报告执行情况并接受独立验证，是矿企加入组织与维持成员资格的基础条件。",
+      "mandatory": "成员义务：须报告绩效并接受验证",
+      "url": "https://www.icmm.com/our-principles"
+    },
+    {
+      "name": "Consolidated Mining Standard Initiative（CMSI，综合采矿标准倡议）",
+      "version": "推进中的统一标准",
+      "scope": "由 ICMM 与 Copper Mark、世界黄金协会、加拿大矿业协会等合作，整合现有矿业 ESG 标准形成统一的审核框架，供矿企以一套要求对接客户、投资者与监管方。",
+      "mandatory": "自愿采用：整合后取代多项现有标准",
+      "url": "https://www.icmm.com/our-collaborations/cmsi"
+    },
+    {
+      "name": "Global Mining and Metals Biodiversity Dataset（全球矿业生物多样性数据集）",
+      "version": "现行数据集",
+      "scope": "汇总全球矿山与金属设施分布及其与生物多样性重点区域的叠加情况，为矿企、投资者与研究者评估运营地点的自然风险提供基础数据。",
+      "mandatory": "参考工具：公开数据集",
+      "url": "https://www.icmm.com/global-datasets/biodiversity"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "五矿资源（MMG）是中国唯一的大型矿企成员，中资出海矿企正关注综合采矿标准倡议对全球矿业 ESG 审核门槛的统一影响。",
+    "points": [
+      {
+        "title": "中资矿企的成员与对标",
+        "detail": "五矿资源为成员企业，其他在海外运营的中资矿企常以采矿原则与尾矿标准作为项目融资、社区沟通与客户审核的对标依据。"
+      },
+      {
+        "title": "综合采矿标准倡议的影响",
+        "detail": "标准整合后，向国际客户销售金属的矿山可能被要求按统一框架接受审核，中国矿企需跟踪其过渡时间表与审核要求。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "矿企对标 ICMM 要求的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "梳理适用原则",
+        "detail": "对照采矿原则的绩效要求，逐项梳理矿山在环境、社会与治理方面的现状与差距。"
+      },
+      {
+        "step": 2,
+        "name": "评估尾矿设施",
+        "detail": "按全球行业尾矿管理标准评估尾矿设施的管理体系、风险分级与应急响应能力。"
+      },
+      {
+        "step": 3,
+        "name": "建立披露与验证机制",
+        "detail": "建立年度绩效数据的收集与披露流程，并安排独立验证以满足成员资格的持续要求。"
+      },
+      {
+        "step": 4,
+        "name": "跟踪标准整合进程",
+        "detail": "关注综合采矿标准倡议的进展，评估统一审核框架对现有合规体系的替代影响。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ICMM 与相邻矿业 ESG 体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "ICMM（本条目）",
+        "全球矿企行业组织，制定采矿原则并联合制定尾矿标准",
+        "成员义务，面向大型矿企",
+        "原则加绩效要求，成员年度报告与验证"
+      ],
+      [
+        "Copper Mark",
+        "铜行业负责任生产评估体系",
+        "自愿参与，面向铜生产商",
+        "针对单一矿产的现场评估，正参与标准整合"
+      ],
+      [
+        "RMI",
+        "矿产尽职调查组织，提供报告模板与冶炼厂审核",
+        "自愿采用，面向下游客户",
+        "聚焦供应链尽职调查而非矿山运营绩效"
+      ],
+      [
+        "CCCMC",
+        "中国五矿化工进出口商会，发布中国尽责管理指南",
+        "自愿采用，面向中国矿企",
+        "与 OECD 指南对齐的本土行业指南"
+      ]
+    ],
+    "takeaway": "大型矿企需以采矿原则和尾矿标准为核心合规框架，并同时关注 CMSI 对现有分散标准的整合方向。"
+  },
+  "faqs": [
+    {
+      "q": "ICMM 国际采矿与金属理事会是什么？",
+      "a": "ICMM（国际采矿与金属理事会）成立于 2001 年，是汇聚必和必拓、力拓、淡水河谷、五矿资源等全球大型矿企的行业组织，制定采矿原则，并与 UNEP、PRI 联合制定全球行业尾矿管理标准。"
+    },
+    {
+      "q": "ICMM 采矿原则对成员有何约束？",
+      "a": "采矿原则是成员义务，加入 ICMM 的矿企需承诺遵守环境、社会与治理方面的原则与绩效要求，按年度报告执行情况并接受独立验证，未达标可能影响成员资格。"
+    },
+    {
+      "q": "什么是综合采矿标准倡议（CMSI）？",
+      "a": "CMSI 由 ICMM 与 Copper Mark、世界黄金协会、加拿大矿业协会等合作推进，目标是整合现有分散的矿业 ESG 标准形成统一审核框架，使矿企以一套要求同时回应客户、投资者与监管方。"
+    },
+    {
+      "q": "中国矿企为何要关注 ICMM？",
+      "a": "五矿资源是中国的大型矿企成员，其他中资出海矿企常以采矿原则和尾矿标准作为项目融资、社区沟通与客户审核的对标依据，CMSI 推进后统一审核框架也可能被国际客户引用。"
+    }
+  ],
+  "relatedSlugs": [
+    "copper-mark-2019",
+    "asi-2012",
+    "eiti-2003",
+    "un-pri-36"
+  ],
+  "sources": [
+    {
+      "title": "ICMM 采矿原则（Mining Principles）",
+      "url": "https://www.icmm.com/our-principles",
+      "type": "official-standard"
+    },
+    {
+      "title": "ICMM 综合采矿标准倡议（CMSI）专页",
+      "url": "https://www.icmm.com/our-collaborations/cmsi",
+      "type": "official-portal"
+    },
+    {
+      "title": "ICMM 全球矿业与金属生物多样性数据集",
+      "url": "https://www.icmm.com/global-datasets/biodiversity",
+      "type": "official-report"
+    }
+  ]
+}

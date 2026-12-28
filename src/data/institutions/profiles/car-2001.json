@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "car-2001",
+  "name": "CAR",
+  "longName": "Climate Action Reserve",
+  "longNameZh": "气候行动储备",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CAR 气候行动储备：碳抵消议定书与核证规则",
+  "metaDescription": "CAR成立于2001年，是北美领先的碳抵消登记非营利组织，以严格议定书著称，获加州CARB、CORSIA与ICVCM认可。",
+  "tldr": "CAR（气候行动储备，Climate Action Reserve）成立于2001年，是北美领先的碳抵消登记与协议制定非营利组织，以严格的标准化减排议定书（Protocols）著称，获加州碳市场（CARB）、国际民航CORSIA及ICVCM认可，与ACR、Verra、Gold Standard并称国际四大传统碳标准体系。",
+  "aboutZh": "CAR成立于2001年，是北美碳抵消登记与议定书制定的非营利组织，获加州CARB、CORSIA及ICVCM认可。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q1420",
+    "https://www.climateactionreserve.org/",
+    "https://climateactionreserve.org/how/verification/"
+  ],
+  "esgTopics": {
+    "e": [
+      "标准化碳抵消议定书下的减排量核算",
+      "项目基准线设定与排放抵消真实性保障"
+    ],
+    "s": [],
+    "g": [
+      "碳信用项目第三方核查机构独立性管理",
+      "公开注册系统追踪与防止双重计算治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CAR 碳抵消议定书官方专页（Protocols）",
+      "version": "现行议定书汇总官方专页",
+      "scope": "该链接标题为Protocols，是CAR官方碳抵消议定书的汇总入口。CAR以严格的标准化减排议定书著称，这些议定书为特定项目类型规定统一的项目边界、基准线设定、额外性要求、监测参数及温室气体减排量计算方法，是项目申请在CAR登记系统注册并签发碳抵消信用的核心技术依据。",
+      "mandatory": "项目开发核心技术依据：在CAR申请碳信用签发的项目须采用对应议定书",
+      "url": "https://climateactionreserve.org/how/protocols/"
+    },
+    {
+      "name": "CAR 计划手册与政策目录（Program Manuals and Policies）",
+      "version": "持续更新的官方计划手册与政策文件目录",
+      "scope": "该链接标题为Program Manuals and Policies，汇集CAR计划运行的官方手册、治理政策及程序性规范文件，规定项目提交、登记账户管理、信用签发流程和相关合规程序的具体操作细节。该页面属于程序与政策文件目录页，与具体的减排议定书配合使用。",
+      "mandatory": "计划运行程序规范：CAR注册参与者与项目业主须遵循相关程序政策",
+      "url": "https://climateactionreserve.org/how/program-resources/program-manual/"
+    },
+    {
+      "name": "CAR 核查机制专页（Verification）",
+      "version": "现行官方核查要求说明页面",
+      "scope": "该链接专门说明CAR碳信用签发前的核查（Verification）机制，包括核查机构资质要求、项目现场或远程核查执行标准以及核查报告提交程序，确保项目报告的减排量经独立第三方验证后方可转化为登记系统中的碳抵消信用。",
+      "mandatory": "强制签发前核查要求：CAR体系内信用签发必须完成独立核查",
+      "url": "https://climateactionreserve.org/how/verification/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "CAR与ACR、Verra、Gold Standard并称国际四大传统碳标准体系，为国内碳资产开发方法学设计与海外碳抵消采购提供基准对照。",
+    "points": [
+      {
+        "title": "国内碳资产方法学对标基准",
+        "detail": "CAR的标准化议定书在基准线简化设定、项目保守性原则及核证边界处理上积累了成熟经验。国内碳资产开发机构在设计CCER新项目或改造国际碳项目方法学时，可将CAR同类议定书作为重要的国际对标参考，检验参数设定的保守合理性。"
+      },
+      {
+        "title": "北美及国际航空抵消采购",
+        "detail": "由于CAR获加州碳市场（CARB）和CORSIA认可，中国企业在涉及北美供应链碳排放管理、国际航空碳抵消采购或研究跨境碳信用流通机制时，CAR登记信用的适用资格与标签状态是需要重点核查的合规信息。"
+      },
+      {
+        "title": "四大碳标准横向风控比较",
+        "detail": "国内企业在制定海外自愿碳信用采购策略时，常将Verra、Gold Standard、ACR与CAR四家机构放在同一篮子评估。CAR的差异化优势在于其非盈利治理定位与议定书统一性，可用于平衡纯市场型标准与合规型标准之间的配置比例。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在CAR体系下开发并核证碳抵消项目的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "检索适用议定书与项目资格",
+        "detail": "在CAR官方Protocols专页查找与项目活动匹配的碳抵消议定书，核对项目开始日期资格、地理适用条件及必须满足的绩效标准或法规门槛。"
+      },
+      {
+        "step": 2,
+        "name": "按议定书计算基准线与净减排",
+        "detail": "严格套用选定议定书的标准化核算方程、排放因子和泄漏扣减规则计算净温室气体减排量，建立符合议定书频次的监测数据记录。"
+      },
+      {
+        "step": 3,
+        "name": "提交核查并出具独立核查报告",
+        "detail": "委托符合CAR资格要求的独立核查机构按照CAR核查规范对监测期减排数据进行验证，项目方针对核查发现的问题完成整改闭环。"
+      },
+      {
+        "step": 4,
+        "name": "申请信用签发与公开注册查询",
+        "detail": "经CAR审核批准后在官方注册系统中签发碳抵消信用，买家可通过CAR公开注册导航与查询工具核实信用状态及所有权转移记录。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CAR与其他三大传统碳标准横向对比",
+    "columns": [
+      "对比对象",
+      "法律与组织属性",
+      "获认可情况",
+      "核心规则文件称谓"
+    ],
+    "rows": [
+      [
+        "CAR（本条目）",
+        "2001年成立的非营利组织",
+        "获加州CARB、CORSIA及ICVCM认可",
+        "碳抵消议定书（Protocols）与计划手册"
+      ],
+      [
+        "ACR（美国碳登记处）",
+        "1996年成立，Winrock International旗下",
+        "获加州CARB、CORSIA及ICVCM CCP认可",
+        "ACR标准（The ACR Standard）与方法学"
+      ],
+      [
+        "Verra",
+        "2007年成立，私营标准运营机构",
+        "全球签发量最大，广泛接受ICVCM评估",
+        "VCS计划标准与方法学"
+      ],
+      [
+        "Gold Standard",
+        "2003年由WWF等国际组织发起",
+        "自愿碳市场高完整性知名品牌",
+        "GS4GG标准与认证规则（要求至少两项SDG）"
+      ]
+    ],
+    "takeaway": "CAR和ACR均以北美市场及CARB/CORSIA认可见长；CAR尤其突出非盈利属性与统一“议定书”规则体系。"
+  },
+  "faqs": [
+    {
+      "q": "CAR的核心技术文件为什么叫Protocols而不是Methodologies？",
+      "a": "这是CAR在术语传统上的特点。CAR自2001年成立以来以严格的标准化减排议定书（Protocols）著称，其Protocols页面专门承载针对各类项目活动制定的标准核算与监测规则。虽然其他碳标准机构（如ACR、Verra）更常使用Methodologies一词，但在实际功能上两者都属于规定项目边界、基准线、额外性与减排计算公式的方法学依据，只是CAR议定书更强调跨项目的一致性和标准化设计。"
+    },
+    {
+      "q": "CAR获得了哪些碳市场的认可？",
+      "a": "根据机构职责资料，CAR已获得三类重要机制的广泛认可：加州碳市场（加州空气资源委员会CARB相关机制）、国际民航组织碳抵消与减排计划（CORSIA）以及自愿碳市场诚信委员会（ICVCM）。这些认可使CAR签发的合规或合格碳信用在北美履约市场和特定国际航空抵消场景中具备通行证价值。"
+    },
+    {
+      "q": "CAR和ACR都是北美登记机构，有什么主要不同？",
+      "a": "两者成立时间不同（ACR为1996年，CAR为2001年），组织归属与规则称谓也有差异：ACR隶属于Winrock International旗下，核心规则文件叫The ACR Standard，在工业气体销毁、油气井封堵与林业碳汇方法学上有突出积累；CAR则是独立的非营利组织，以标准化碳抵消议定书（Protocols）著称。但两者都获得加州CARB、CORSIA等机制认可，都是北美碳抵消的重要供给体系。"
+    },
+    {
+      "q": "企业怎么核实CAR注册碳信用的真实性？",
+      "a": "CAR在其官网提供公共注册系统导航说明（How to navigate the public registry）以及Project/Program查询工具。购买方在签署采购协议前后，可要求卖方提供项目编号和碳信用序列号，通过CAR公共注册系统独立核实该信用是否确已签发、是否未被注销，并在完成付款交割后督促卖方在系统中执行转移或正式注销操作。"
+    }
+  ],
+  "relatedSlugs": [
+    "acr-1996",
+    "verra-2007",
+    "gold-standard-2003",
+    "icvcm-2021",
+    "ghg-protocol-93"
+  ],
+  "sources": [
+    {
+      "title": "CAR 碳抵消议定书官方专页（Protocols）",
+      "url": "https://climateactionreserve.org/how/protocols/",
+      "type": "official-standard"
+    },
+    {
+      "title": "CAR 计划手册与政策文件目录（Program Manuals and Policies）",
+      "url": "https://climateactionreserve.org/how/program-resources/program-manual/",
+      "type": "official-directory"
+    },
+    {
+      "title": "CAR 核查机制专页（Verification）",
+      "url": "https://climateactionreserve.org/how/verification/",
+      "type": "official-portal"
+    }
+  ]
+}

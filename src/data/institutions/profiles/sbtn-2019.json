@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "sbtn-2019",
+  "name": "SBTN",
+  "longName": "Science Based Targets Network",
+  "longNameZh": "科学碳目标网络",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SBTN 科学碳目标网络：自然科学目标方法解读",
+  "metaDescription": "SBTN成立于2019年，制定覆盖淡水、土地、海洋与生物多样性的科学自然目标方法，2026年推出SBTs for Nature 2.0。",
+  "tldr": "SBTN（科学碳目标网络，Science Based Targets Network）成立于2019年，是SBTi的姊妹机制并隶属Global Commons Alliance，专注制定覆盖淡水、土地、海洋与生物多样性的企业科学自然目标方法学，并于2026年推出2.0版本，与TNFD形成自然风险披露与自然目标设定互补的实践闭环。",
+  "aboutZh": "SBTN成立于2019年，隶属Global Commons Alliance，制定淡水、土地、海洋与生物多样性领域的科学自然目标方法，2026年推出2.0版。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q7389012",
+    "https://sciencebasedtargetsnetwork.org/resources/"
+  ],
+  "esgTopics": {
+    "e": [
+      "淡水生态阈值与流域用水目标设定",
+      "土地利用转型与无净毁林供应链目标",
+      "海洋生态系统影响与科学目标管理",
+      "生物多样性丧失减缓与企业自然目标优先排序"
+    ],
+    "s": [],
+    "g": []
+  },
+  "coreStandards": [
+    {
+      "name": "SBTs for Nature 2.0 方法与行动专页",
+      "version": "2.0 版本官方方法专页（2026年推出）",
+      "scope": "该页面为SBTN针对企业和城市的科学自然目标（SBTs for Nature）2.0版本官方专页，介绍2.0版方法体系的总体架构、跨步骤指引及目标设定行动路线，说明如何将自然评估转化为覆盖淡水、土地、海洋与生物多样性的可衡量目标。",
+      "mandatory": "自愿性科学目标方法：供企业与城市自愿对标和承诺",
+      "url": "https://sciencebasedtargetsnetwork.org/companies/take-action/sbts-for-nature-2-0/"
+    },
+    {
+      "name": "SBTN 目标设定流程第二步优先排序技术指导文件",
+      "version": "2026 年技术指导版（v2，PDF 文件）",
+      "scope": "该链接为SBTN官方技术指导PDF文件（标题TECHNICAL GUIDANCE），聚焦科学自然目标设定流程中的“优先排序”（Prioritize）步骤，指导企业综合生态紧迫性、业务影响范围、利益相关方诉求及供应链位置筛选优先行动议题、地理区域与价值链环节。",
+      "mandatory": "自愿性技术指南：配合SBTN步骤指引使用，非强制法规",
+      "url": "https://sciencebasedtargetsnetwork.org/wp-content/uploads/2026/10/Technical-Guidance-2026-Step2-Prioritize-v2.pdf"
+    },
+    {
+      "name": "淡水目标设定技术指导专页（Freshwater Targets Technical Guidance）",
+      "version": "现行淡水目标技术指导（持续维护）",
+      "scope": "该页面为SBTN淡水目标技术指南专页，聚焦企业取水、耗水及水体影响相关的科学自然目标设定方法，指导企业将流域生态阈值转化为具体的淡水削减或改善目标，并与SBTN的土地、海洋等其他自然议题技术指南及跨步骤文件协同使用。",
+      "mandatory": "自愿性领域技术指南：供设定淡水自然目标时参照执行",
+      "url": "https://sciencebasedtargetsnetwork.org/companies/take-action/set-targets/freshwater-targets/technical-guidance/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "SBTN与TNFD形成“自然风险披露（TNFD）+自然目标设定（SBTN）”闭环，其方法正逐步被跨国食品、纺织、矿业与消费品品牌纳入上游供应商要求。",
+    "points": [
+      {
+        "title": "跨国品牌供应链传导压力",
+        "detail": "为国际食品、纺织和消费品品牌供货的中国农业、食品加工、造纸及纺织印染企业，可能收到客户关于毁林、用水及生物多样性影响的减扰与目标承诺要求，需提前摸清原料产地的水土资源足迹。"
+      },
+      {
+        "title": "与TNFD披露形成联动",
+        "detail": "已按TNFD或交易所自然相关指引开展披露的中国出海企业，可将TNFD的LEAP评估结果直接用于SBTN“评估”与“优先排序”步骤，减少重复开展自然依赖与影响调查的成本。"
+      },
+      {
+        "title": "土地与毁林议题重点突破",
+        "detail": "SBTN体系中的土地目标与SBTi的FLAG（森林、土地与农业）机制在供应链零毁林领域形成衔接参考，相关出口企业可优先梳理大豆、棕榈油、木材及棉花等原料产地的土地利用风险。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业采用SBTN科学自然目标方法的基本流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "开展自然依赖与影响评估",
+        "detail": "参照SBTN评估步骤技术指导，识别企业在淡水、土地、海洋和生物多样性方面的直接运营与价值链依赖及负面影响，确定重要议题与区域。"
+      },
+      {
+        "step": 2,
+        "name": "优先排序确定行动重点",
+        "detail": "依据SBTN优先排序技术指南（2026年v2版），结合生态重要性、影响严重程度和供应链可追溯能力，筛选优先处理的流域、土地类型及议题。"
+      },
+      {
+        "step": 3,
+        "name": "设定可衡量的科学自然目标",
+        "detail": "调用淡水、土地等对应议题的技术指南，将区域生态阈值转化为企业层面的量化目标与时间表，并明确价值链上下游的责任边界。"
+      },
+      {
+        "step": 4,
+        "name": "实施转型方案并披露进展",
+        "detail": "制定供应链调整、农业实践改进或用水减量等行动方案，跟踪实施指标，并在TNFD等自然相关披露报告中呈现目标进展与治理机制。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SBTN与SBTi、TNFD等自然与气候机构对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "SBTN（本条目）",
+        "淡水、土地、海洋与生物多样性科学自然目标方法",
+        "自愿性目标设定方法，面向企业和城市",
+        "聚焦自然科学阈值与目标量化，2026年推出2.0版本"
+      ],
+      [
+        "SBTi（科学碳目标倡议）",
+        "温室气体减排科学碳目标验证与方法",
+        "自愿性气候目标倡议与独立验证服务",
+        "聚焦范围一、二、三温室气体减排及净零路径"
+      ],
+      [
+        "TNFD（自然相关财务披露工作组）",
+        "自然相关风险与机遇披露框架",
+        "自愿性披露建议框架",
+        "面向财务报告披露，提供LEAP定位与评估方法"
+      ],
+      [
+        "WBCSD（世界可持续发展工商理事会）",
+        "企业可持续发展方法合作平台",
+        "会员制商业联盟，提供多种工具指南",
+        "PACT碳透明度机制的发起与运营方"
+      ]
+    ],
+    "takeaway": "SBTN负责设定“企业要对自然做到什么目标”，TNFD负责披露“自然风险如何影响企业财务”；两者结合使用，与气候领域的SBTi和ISSB S2逻辑相似。"
+  },
+  "faqs": [
+    {
+      "q": "SBTN中文名叫“科学碳目标网络”，它只管碳目标吗？",
+      "a": "不只管碳目标。SBTN英文全称是Science Based Targets Network，其输入核心职责明确为制定覆盖淡水、土地、海洋与生物多样性的企业科学自然目标方法学（Science-Based Targets for Nature），而温室气体减排科学碳目标主要由其姊妹机制SBTi负责。中文译名中的“碳”更多是沿用的机构称谓。"
+    },
+    {
+      "q": "SBTN和SBTi有什么区别和联系？",
+      "a": "SBTN成立于2019年，隶属Global Commons Alliance，是SBTi的姊妹机制。SBTi专注于基于气候科学的温室气体减排与净零目标（包括FLAG土地农业目标）；SBTN则扩展至淡水、土地、海洋和生物多样性等更广泛的自然资本议题，两者共同为企业提供从气候到自然的科学目标工具组合。"
+    },
+    {
+      "q": "SBTN在2026年推出的2.0版本有哪些核心内容？",
+      "a": "根据SBTN官方信息，其于2026年推出SBTs for Nature 2.0版本，提供面向企业和城市的整体方法专页及更新的技术指导材料（例如2026年版目标优先排序技术指南v2 PDF）。2.0版围绕评估、优先排序、设定目标、行动和披露等连贯步骤，指导企业将自然风险转化为可衡量的自然目标。"
+    },
+    {
+      "q": "中国企业会因为TNFD披露而必须做SBTN目标吗？",
+      "a": "不会自动产生强制义务。TNFD本身是自愿性的自然相关披露框架，SBTN也是自愿性的目标设定方法，两者均非政府法规。不过在跨国食品、纺织、矿业与消费品品牌供应链中，客户可能将TNFD披露和SBTN目标设定写入采购问卷或供应商行为准则，形成商业层面的传导要求。"
+    }
+  ],
+  "relatedSlugs": [
+    "sbti-29",
+    "sbti-flag-2022",
+    "tnfd-2021",
+    "wbcsd-95",
+    "tisfd-2024"
+  ],
+  "sources": [
+    {
+      "title": "SBTN 官方 SBTs for Nature 2.0 方法与行动专页",
+      "url": "https://sciencebasedtargetsnetwork.org/companies/take-action/sbts-for-nature-2-0/",
+      "type": "official-portal"
+    },
+    {
+      "title": "SBTN 第二步优先排序技术指导 PDF（2026 年 v2 版）",
+      "url": "https://sciencebasedtargetsnetwork.org/wp-content/uploads/2026/10/Technical-Guidance-2026-Step2-Prioritize-v2.pdf",
+      "type": "official-report"
+    },
+    {
+      "title": "SBTN 淡水目标技术指南官方页面",
+      "url": "https://sciencebasedtargetsnetwork.org/companies/take-action/set-targets/freshwater-targets/technical-guidance/",
+      "type": "official-portal"
+    }
+  ]
+}

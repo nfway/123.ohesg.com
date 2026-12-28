@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "sc-my-1993",
+  "name": "SC Malaysia",
+  "longName": "Securities Commission Malaysia",
+  "longNameZh": "马来西亚证券委员会",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SC Malaysia（马来西亚证券委员会）NSRF 与 ISSB",
+  "metaDescription": "SC Malaysia 牵头 ACSR 发布 NSRF，自2025年起分阶段强制采纳 IFRS S1/S2 与 ISSA 5000 鉴证，波及在马中资半导体与新能源主体。",
+  "tldr": "马来西亚证券委员会（SC Malaysia）成立于1993年，牵头国家可持续报告咨询委员会（ACSR）发布《国家可持续报告框架》（NSRF），自2025年起分阶段强制全面采纳 IFRS S1/S2 与 ISSA 5000 鉴证。马来西亚作为中资半导体封测、光伏、数据中心与新能源汽车出海东盟的核心落脚地，大型非上市中资主体亦直接受影响。",
+  "aboutZh": "马来西亚资本市场法定监管机构，牵头制定 NSRF 国家可持续报告框架并分阶段强制推行 IFRS S1/S2 及 ISSA 5000。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q7444145"
+  ],
+  "esgTopics": {
+    "e": [
+      "IFRS S2 气候披露强制接轨",
+      "可持续挂钩债券资金用途与目标设定"
+    ],
+    "s": [
+      "可持续发展挂钩融资中的社会议题"
+    ],
+    "g": [
+      "国家可持续报告治理（ACSR 机制）",
+      "IFRS S1/S2 分阶段实施与违规处理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SC Malaysia NSRF 官方专页（国家可持续报告框架入口）",
+      "version": "NSRF 框架现行官方页面",
+      "scope": "该链接指向 SC Malaysia 官方 /nsrf 专题地址（页面标题为 SC Malaysia 官网导航标识），集中发布《国家可持续报告框架》（NSRF）文件、分阶段实施组别及配套指南。页面属于框架导航专页而非 IFRS S1/S2 准则全文本身，企业应从该页面下载 NSRF 正文与实施指引以确认组别与报告期安排。",
+      "mandatory": "法定框架官方入口；NSRF 所列分阶段义务强制适用",
+      "url": "https://www.sc.com.my/nsrf"
+    },
+    {
+      "name": "ACSR 关于不遵守可持续报告要求处理方式的新闻稿",
+      "version": "ACSR Sets Out Approach for Non-compliance 新闻稿",
+      "scope": "该链接为 ACSR 关于可持续报告要求违规（non-compliance）处理方式的新闻稿页面，属于官方政策说明公告而非标准正文。它明确了企业在偏离 NSRF 要求时报告与解释的监管态度及配套处理原则，对判断强制披露违规后果、补救程序及监管宽容边界具有直接参考价值。",
+      "mandatory": "官方监管处理口径公告；适用企业须按指引处理偏离情形",
+      "url": "https://www.sc.com.my/resources/media/media-release/acsr-sets-out-approach-for-non-compliance-to-sustainability-reporting-requirements"
+    },
+    {
+      "name": "ASEAN Sustainability-Linked Bond Standards（区域标准文件）",
+      "version": "东盟可持续挂钩债券标准官方 PDF 版本",
+      "scope": "该链接为官方托管的 ASEAN 可持续发展挂钩债券标准 PDF 文件，属于区域可持续债券发行标准文本而非 NSRF 报告格式正文。在马来西亚发行可持续发展挂钩债券（SLB）的中资企业，可将其中关于关键绩效指标（KPI）与可持续发展绩效目标（SPT）的要求与 NSRF 披露数据联动使用。",
+      "mandatory": "区域债券标准；采用该标签发债时须按标准执行",
+      "url": "https://www.sc.com.my/api/documentms/download.ashx?id=d23a8315-dd62-4aeb-bcb2-6a3e86561060"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "马来西亚是中国半导体封测、光伏制造、数据中心与新能源汽车产业链出海东盟的核心集聚地。SC Malaysia 主导的 NSRF 自2025年起分阶段强制全面采纳 IFRS S1/S2 并引入 ISSA 5000 鉴证，不仅约束在马来西亚上市的中资企业，也将大型非上市中资子公司纳入强制披露覆盖，直接影响其东盟工厂的气候数据合规。",
+    "points": [
+      {
+        "title": "非上市大型中资产能主体",
+        "detail": "在马来西亚设立大型制造工厂或数据中心的中资企业，即便母公司在中国或仅当地非上市子公司运营，达到 NSRF 非上市适用门槛后同样须编制 IFRS S1/S2 对齐的可持续报告。"
+      },
+      {
+        "title": "ISSA 5000 鉴证落地要求",
+        "detail": "NSRF 全面采纳 IFRS S1/S2 的同时明确引入 ISSA 5000 鉴证安排。企业不能停留在内部估算碳排放，须按国际可持续鉴证准则建立证据链以满足外部鉴证机构核验。"
+      },
+      {
+        "title": "违规处理与“不遵守即解释”衔接",
+        "detail": "ACSR 已就不遵守可持续报告要求的处理发表专门新闻说明。中资子公司若因数据准备不足无法按期披露特定指标，应主动按官方规定的解释机制说明，而非隐瞒不报。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在马中资企业对接 SC Malaysia NSRF 的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判定 NSRF 适用组别",
+        "detail": "根据 NSRF 专页公布的上市与非上市主体分类、营收或资本门槛，确认马来西亚子公司所属实施阶段及首个报告年度。"
+      },
+      {
+        "step": 2,
+        "name": "研读框架与过渡豁免",
+        "detail": "下载 NSRF 正式文件与 ACSR 配套问答，核对 IFRS S1/S2 在马来西亚的采纳范围、气候先行或范围三过渡救济条款及行业特定要求。"
+      },
+      {
+        "step": 3,
+        "name": "按 ISSA 5000 整理底稿",
+        "detail": "针对温室气体排放、情景分析及气候风险财务影响建立内部控制矩阵，使数据记录能够支撑 ISSA 5000 外部鉴证取证。"
+      },
+      {
+        "step": 4,
+        "name": "履行报告或偏离解释义务",
+        "detail": "按期在年报或独立可持续报告中披露；如确需援引过渡条款偏离特定要求，严格参照 ACSR 违规处理说明履行解释与审批程序。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "马来西亚 NSRF 与新加坡及英国 ISSB 落地模式对比",
+    "columns": [
+      "维度",
+      "SC Malaysia NSRF",
+      "新加坡 ACRA/SGX 体系",
+      "英国 UK SRS 体系"
+    ],
+    "rows": [
+      [
+        "SC Malaysia（本条目）",
+        "全面采纳 IFRS S1/S2（NSRF 内嵌本土安排）",
+        "本土标准与 ISSB 对齐、分步引入",
+        "正式颁布 UK SRS S1/S2 对接 IFRS"
+      ],
+      [
+        "非上市大企业覆盖",
+        "明确纳入分阶段强制披露对象",
+        "ACRA 负责大型非上市公司时间表",
+        "英国《公司法》框架推进咨询与适用"
+      ],
+      [
+        "鉴证标准定位",
+        "明确引入 ISSA 5000 鉴证框架",
+        "分阶段推进外部鉴证时间表",
+        "开展可持续报告鉴证专项咨询"
+      ],
+      [
+        "区域特色工具",
+        "衔接东盟可持续挂钩债券标准",
+        "衔接 MAS 转型分类与 M-CGT",
+        "结合 TPT 转型计划披露经验"
+      ]
+    ],
+    "takeaway": "NSRF 在东南亚的特点是“全面采纳 IFRS S1/S2 + 明确 ISSA 5000 鉴证 + 覆盖大型非上市企业”三线并进，对在马中资实体合规刚性不容低估。"
+  },
+  "faqs": [
+    {
+      "q": "NSRF 所说的“全面采纳 IFRS S1/S2”是否允许企业挑选部分条款披露？",
+      "a": "全面采纳的原则是对标 IFRS S1 和 IFRS S2 的核心披露要求，而不是企业随意只披露对自己有利的气候指标。不过，NSRF 作为国家层面实施框架，通常会对特定披露项（如范围三排放、气候情景分析或前期过渡）规定分阶段豁免、救济措施或特定解释条件。企业只能援引 NSRF 明文列出的过渡安排，并须按规定说明理由。"
+    },
+    {
+      "q": "ACSR 关于违规处理的新闻稿意味着披露偏离会被直接罚款吗？",
+      "a": "不应直接等同于统一罚款。该新闻稿阐述的是 ACSR 对不遵守可持续报告要求的整体处理方针，可能结合披露偏离的性质、是否作出充分解释、企业合规努力程度以及现有证券法规框架采取分层监管措施。具体法律责任仍取决于马来西亚资本市场相关法律和 SC 执法规则。企业最佳做法是在无法完全达标时透明披露差距与补救计划。"
+    },
+    {
+      "q": "东盟可持续发展挂钩债券标准 PDF 和 NSRF 是一回事吗？",
+      "a": "不是。ASEAN Sustainability-Linked Bond Standards 是东盟层面的债券发行标准，规范以可持续发展绩效目标触发票息调整等条款挂钩的债券如何设置 KPI 与 SPT；NSRF 是马来西亚国家层面的企业可持续报告框架，规定企业如何披露 IFRS S1/S2 信息。前者管债券产品设计，后者管企业非财务信息披露，但二者可共享底层碳排放与可持续绩效数据。"
+    },
+    {
+      "q": "在马中资半导体工厂为什么比在其他行业更关注 NSRF？",
+      "a": "半导体封测属于能源与电力消耗密集、用水与化学品管理复杂的产业，且深度嵌入跨国科技公司供应链。除 NSRF 法定披露外，国际芯片客户本身有严格的碳足迹与绿电要求。IFRS S1/S2 要求披露气候相关风险与机遇对财务和价值链的影响，迫使在马中资工厂把生产能耗、绿电采购及客户碳数据需求统一到同一套治理体系中。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "sgx-103",
+    "acra-2004"
+  ],
+  "sources": [
+    {
+      "title": "SC Malaysia NSRF 官方专页",
+      "type": "official-portal",
+      "url": "https://www.sc.com.my/nsrf"
+    },
+    {
+      "title": "SC Malaysia 2025 年度报告（Annual Report 2025）",
+      "type": "official-report",
+      "url": "https://www.sc.com.my/api/documentms/download.ashx?id=cacdc196-ba4f-4cd0-95fe-2973b99f057a"
+    },
+    {
+      "title": "SC 债券与 Sukuk 指南官方页面（Bonds and Sukuk Guidelines）",
+      "type": "official-standard",
+      "url": "https://www.sc.com.my/regulation/guidelines/bonds-and-sukuk"
+    }
+  ]
+}

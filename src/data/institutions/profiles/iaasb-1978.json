@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "iaasb-1978",
+  "name": "IAASB",
+  "longName": "International Auditing and Assurance Standards Board",
+  "longNameZh": "国际审计与鉴证准则理事会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IAASB（国际审计与鉴证准则理事会）是什么？",
+  "metaDescription": "IAASB成立于1978年，制定ISSA 5000可持续鉴证准则（2026年12月15日生效）及ISAE 3000，影响A+H与出海企业ESG鉴证。",
+  "tldr": "IAASB（国际审计与鉴证准则理事会）成立于1978年，制定全球首个独立跨框架可持续鉴证准则ISSA 5000（2026年12月15日起生效）以及传统非财务鉴证准则ISAE 3000和ISAE 3410，为有限保证与合理保证业务提供统一执业标准，是香港、新加坡、欧盟及中国鉴证准则研究的重要参照。",
+  "aboutZh": "IAASB成立于1978年，负责制定国际鉴证准则，其核心可持续鉴证成果ISSA 5000将于2026年12月15日起生效，配套衔接ISAE 3000与ISAE 3410。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q14315929",
+    "https://www.iaasb.org/focus-areas/sustainability-assurance"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体排放声明的合理保证与有限保证",
+      "气候相关披露数据鉴证证据与重要性评估"
+    ],
+    "s": [
+      "价值链社会信息披露的可持续鉴证程序",
+      "跨框架可持续报告鉴证范围界定"
+    ],
+    "g": [
+      "可持续鉴证业务质量控制与职业道德衔接",
+      "鉴证报告责任划分与内部控制缺陷沟通"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ISSA 5000《可持续鉴证业务一般要求》准则正文",
+      "version": "现行正式文本（2026年12月15日起生效）",
+      "scope": "该页面提供ISSA 5000英文准则正文下载与说明，是全球首个独立、跨框架的可持续鉴证准则，适用于各类可持续报告框架下的有限保证与合理保证业务，规范业务约定条款、重要性、风险评估、应对措施、证据收集、利用他人工作及出具鉴证报告等全流程要求。",
+      "mandatory": "专业执业准则：经各司法辖区采纳后对执业鉴证机构具有约束力",
+      "url": "https://www.iaasb.org/publications/international-standard-sustainability-assurance-5000-general-requirements-sustainability-assurance"
+    },
+    {
+      "name": "ISSA 5000 实施指南（Implementation Guide）",
+      "version": "与 ISSA 5000 配套的现行实施指引",
+      "scope": "该链接为IAASB发布的ISSA 5000官方实施指南，围绕准则执行中的重点难点提供解释、实务考量与说明性示例，帮助鉴证机构理解如何在不同报告边界和框架下收集充分适当证据，属于配套实施辅助材料而非准则正文替代文本。",
+      "mandatory": "配套实施指引：辅助鉴证人员理解和应用ISSA 5000",
+      "url": "https://www.iaasb.org/publications/issa-5000-implementation-guide"
+    },
+    {
+      "name": "可持续鉴证说明性报告示例（Illustrative Reports）",
+      "version": "现行官方报告示例文本（持续维护）",
+      "scope": "该页面提供可持续鉴证说明性报告示例，展示有限保证与合理保证业务下鉴证报告的结构、保证结论措辞、管理层与鉴证方责任段落及关键事项呈现方式，供执业机构在编制具体业务报告时参照调整，并帮助企业预判未来鉴证报告形式。",
+      "mandatory": "参考性示例文件：供编制报告参考，须结合具体业务事实调整",
+      "url": "https://www.iaasb.org/publications/sustainability-assurance-illustrative-reports"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "A+H股及出海企业ESG报告鉴证正从ISAE 3000向ISSA 5000过渡，香港、新加坡、欧盟及中国财政部可持续鉴证准则研究均将ISSA 5000作为重要参照。",
+    "points": [
+      {
+        "title": "A+H股鉴证准则过渡准备",
+        "detail": "在港上市及A+H企业过去多委托机构按ISAE 3000出具ESG报告鉴证，随着ISSA 5000于2026年12月15日起生效，企业应在委托协议、报告边界和内控准备上逐步对齐ISSA 5000的证据与重要性要求。"
+      },
+      {
+        "title": "香港准则落地与招投标衔接",
+        "detail": "香港可持续披露及鉴证路线明确对接ISSA 5000体系，赴港上市或发行债券的中资企业选聘会计师事务所或TIC机构时，需确认服务方是否已建立ISSA 5000执业能力及相应的独立性合规机制。"
+      },
+      {
+        "title": "有限保证向合理保证演进",
+        "detail": "ISSA 5000同时覆盖有限保证与合理保证，并明确了二者的证据要求差异。出海企业若面临欧盟或客户供应链更高的保证程度要求，应提前梳理底层数据追溯链条，避免在业务中途被动补证。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业衔接ISSA 5000鉴证要求的准备流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "评估鉴证范围与适用准则",
+        "detail": "结合上市地监管路线图、债券发行承诺或客户要求，确认报告披露的可持续信息范围、适用报告框架及拟采用的保证程度（有限或合理保证）。"
+      },
+      {
+        "step": 2,
+        "name": "梳理内控与数据追溯链条",
+        "detail": "对照ISSA 5000对证据充分适当性的要求，梳理各议题数据的采集口径、合并边界、计算逻辑及职责分工，补齐原始凭证与审批记录。"
+      },
+      {
+        "step": 3,
+        "name": "遴选独立鉴证机构并约定业务",
+        "detail": "核查拟聘鉴证机构是否符合IESSA独立性要求且不存在咨询编制与鉴证冲突，在业务约定书中明确保证水平、重要性基础与双方责任。"
+      },
+      {
+        "step": 4,
+        "name": "配合现场实施与报告沟通",
+        "detail": "配合鉴证方执行询问、检查、重新计算及分析程序，就发现的错报、内控缺陷或报告修饰事项及时沟通调整，取得并公开鉴证报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IAASB可持续鉴证准则与相邻标准对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "IAASB（本条目）",
+        "ISSA 5000及ISAE 3000/3410鉴证准则",
+        "专业执业准则，约束执业鉴证人员",
+        "跨报告框架统一适用，明确区分有限保证与合理保证"
+      ],
+      [
+        "IESBA",
+        "IESSA职业道德与独立性准则",
+        "职业道德准则，配套执业鉴证行为",
+        "规范鉴证人员独立性与非鉴证服务限制，与ISSA 5000同步生效"
+      ],
+      [
+        "ISSB（IFRS S1/S2）",
+        "可持续相关财务披露与气候披露准则",
+        "经各辖区采纳后构成报告披露义务",
+        "规定企业披露什么信息，不直接规定鉴证执业程序"
+      ],
+      [
+        "AccountAbility（AA1000）",
+        "AA1000鉴证标准原则体系",
+        "自愿性鉴证与利益相关方原则框架",
+        "侧重利益相关方参与及包容性原则，非IAASB式审计准则体系"
+      ]
+    ],
+    "takeaway": "ISSA 5000解决“如何鉴证”的执业技术标准问题，ISSB/ESRS解决“披露什么”的报告标准问题；选用鉴证机构时须同步核查IESBA独立性要求。"
+  },
+  "faqs": [
+    {
+      "q": "ISSA 5000什么时候正式生效，与ISAE 3000是什么关系？",
+      "a": "ISSA 5000自2026年12月15日起生效。IAASB此前制定的ISAE 3000（非历史财务信息鉴证一般准则）和ISAE 3410（温室气体声明鉴证准则）长期被用于ESG报告鉴证；ISSA 5000作为首个独立、跨框架的可持续鉴证准则，专门应对可持续信息披露的广泛议题与多样化框架，A+H及出海企业正逐步从ISAE 3000向ISSA 5000过渡。"
+    },
+    {
+      "q": "ISSA 5000是否只适用于会计师事务所？",
+      "a": "ISSA 5000作为专业鉴证执业准则，其文本规范所有执行可持续鉴证业务的执业人员；在实际采纳层面，不同司法辖区及行业监管机构会确定本地执业主体范围。IAASB与IESBA在可持续鉴证上分工衔接，IESBA制定的IESSA职业道德规范同样覆盖会计师与非会计师鉴证机构。"
+    },
+    {
+      "q": "ISSA 5000里的有限保证与合理保证有什么区别？",
+      "a": "合理保证提供较高程度的保证，鉴证人员需执行更全面的风险评估、内控测试及实质性程序以将鉴证风险降至可接受低水平；有限保证的保证程度较低，程序更多依赖询问与分析，结论表述通常采用消极式措辞。ISSA 5000为两类业务设定了统一的总体框架并区分了证据要求。"
+    },
+    {
+      "q": "ISSA 5000对企业披露标准（如ISSB准则）是否构成替代？",
+      "a": "不构成替代。ISSA 5000是可持续鉴证执业准则，规范鉴证方如何对企业已经编制的可持续信息获取证据并出具保证结论；ISSB准则、ESRS或HKFRS S1/S2则是披露准则，规定企业应当报告哪些信息。企业必须先依据适用披露准则完成报告编制，再依据ISSA 5000接受独立鉴证。"
+    }
+  ],
+  "relatedSlugs": [
+    "iesba-1977",
+    "issb-2021",
+    "accountability-81",
+    "acr-1996"
+  ],
+  "sources": [
+    {
+      "title": "IAASB 发布 ISSA 5000 准则正文官方页面",
+      "url": "https://www.iaasb.org/publications/international-standard-sustainability-assurance-5000-general-requirements-sustainability-assurance",
+      "type": "official-standard"
+    },
+    {
+      "title": "IAASB ISSA 5000 实施指南官方出版物页面",
+      "url": "https://www.iaasb.org/publications/issa-5000-implementation-guide",
+      "type": "official-report"
+    },
+    {
+      "title": "IAASB 可持续鉴证说明性报告示例官方页面",
+      "url": "https://www.iaasb.org/publications/sustainability-assurance-illustrative-reports",
+      "type": "official-portal"
+    }
+  ]
+}

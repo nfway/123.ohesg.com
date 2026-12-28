@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "forvis-mazars-2024",
+  "name": "Forvis Mazars",
+  "longName": "Forvis Mazars Group",
+  "longNameZh": "富睿玛泽",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Forvis Mazars（富睿玛泽）欧洲CSRD鉴证实力解读",
+  "metaDescription": "Forvis Mazars（富睿玛泽）于2024年6月由Mazars与FORVIS合并组建，是全球前十会计网络，专长法德CSRD/ESRS法定鉴证（OTI）。",
+  "tldr": "Forvis Mazars（富睿玛泽）于2024年6月由法国Mazars与美国FORVIS合并组建，是全球前十大会计审计网络，目前处于正常运营状态。该网络在欧洲特别是法国和德国拥有深厚的CSRD/ESRS法定可持续鉴证（OTI）业务积累，服务对象包括欧洲跨国上市公司、金融机构以及在欧洲运营的中资与欧资企业。",
+  "aboutZh": "2024年6月由法国Mazars与美国FORVIS合并组建的全球前十大网络，在欧洲CSRD/ESRS法定可持续鉴证（OTI）领域优势突出。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131884553",
+    "https://www.forvismazars.com/group/en/services/sustainability"
+  ],
+  "esgTopics": {
+    "e": [
+      "ESRS气候与碳排放披露法定鉴证",
+      "金融机构可持续组合信息披露核验"
+    ],
+    "s": [
+      "欧盟ESRS社会议题与价值链劳工披露鉴证",
+      "跨国供应链可持续尽职调查支持"
+    ],
+    "g": [
+      "CSRD法定可持续鉴证（OTI）",
+      "ESRS双重重要性评估与内部控制测试",
+      "会计师事务所质量控制与道德合规管理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Forvis Mazars Sustainability 可持续发展服务专页",
+      "version": "官方现行可持续服务门户",
+      "scope": "Forvis Mazars集团官方可持续服务页面，介绍其在可持续披露、CSRD/ESRS实施及可持续鉴证方面的专业服务能力，是了解该网络如何整合原Mazars与FORVIS两地团队提供跨大西洋鉴证服务的官方入口。",
+      "mandatory": "自愿或法定委托：按客户CSRD适用义务与需求确定",
+      "url": "https://www.forvismazars.com/group/en/services/sustainability"
+    },
+    {
+      "name": "Forvis Mazars Impact and transparency report",
+      "version": "FY24-25财年合并影响与透明度报告",
+      "scope": "该PDF为Forvis Mazars合并后发布的2024/2025财年影响与透明度报告，属于机构自身治理与经营透明度披露文件而非客户鉴证标准。报告反映合并后集团的整体治理、业务表现与社会责任实践情况。",
+      "mandatory": "官方定期披露：供公众与委托方了解合并后集团情况",
+      "url": "https://www.forvismazars.com/group/en/content/download/1288789/file/ForvisMazars_Consolidated-report-FY24-25.pdf"
+    },
+    {
+      "name": "Forvis Mazars A quality control system 质量控制体系",
+      "version": "官方现行质量管理制度说明",
+      "scope": "Forvis Mazars官方关于质量控制体系的专页，说明网络在客户承接、项目质量复核、独立性管理及技术标准执行方面的控制要求，是其承接CSRD法定鉴证等受监管业务的基础管理框架。",
+      "mandatory": "内部执业质量约束：适用于网络鉴证与审计业务",
+      "url": "https://www.forvismazars.com/group/en/who-we-are/quality-management-compliance/a-quality-control-system"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Forvis Mazars在华长期服务法资与欧资在华企业，同时重点支持在欧洲设厂、经营或上市并触发CSRD强制鉴证要求的中国制造业集团，协助其应对欧洲子公司的法定可持续鉴证义务。",
+    "points": [
+      {
+        "title": "在欧中资工厂与子公司CSRD应对",
+        "detail": "在法国、德国等欧洲国家设有生产基地并达到CSRD适用门槛的中国制造集团，需要按ESRS编制可持续报告并由具备当地资格的机构鉴证。Forvis Mazars在法德的执业根基有利于提供当地法定鉴证并与集团中国团队沟通数据口径。"
+      },
+      {
+        "title": "欧资在华企业供应链披露协同",
+        "detail": "法资和欧资在华子公司常需向欧洲总部报送ESRS数据以合并披露。其中国团队既理解本土数据收集难点，也熟悉集团总部的报告模板与鉴证证据标准，可帮助在华财务与EHS团队规范底稿留存。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "跨国集团借助Forvis Mazars应对CSRD鉴证流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判定CSRD适用范围与报告主体",
+        "detail": "根据欧盟指令及成员国转化法评估集团合并层面或在欧子公司是否纳入强制披露，明确首次报告年度与适用的ESRS披露清单。"
+      },
+      {
+        "step": 2,
+        "name": "梳理双重重要性与数据缺口",
+        "detail": "围绕财务重要性和影响重要性开展议题评估，对照ESRS条款梳理中国工厂与欧洲运营点的数据口径差异，制定跨系统采集计划。"
+      },
+      {
+        "step": 3,
+        "name": "实施鉴证预审与内控整改",
+        "detail": "由当地具备资格的成员所开展预鉴证测试，检查排放数据、社会指标和估算模型的支持性证据，在正式报告前关闭控制缺陷。"
+      },
+      {
+        "step": 4,
+        "name": "执行法定鉴证并出具报告",
+        "detail": "按ESRS和适用鉴证准则执行正式鉴证程序，与审计委员会沟通关键判断事项后出具法定可持续鉴证意见。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Forvis Mazars与其他CSRD鉴证网络对比",
+    "columns": [
+      "对比对象",
+      "成立或合并背景",
+      "欧洲CSRD鉴证优势",
+      "网络特点"
+    ],
+    "rows": [
+      [
+        "Forvis Mazars（本条目）",
+        "2024年6月由Mazars与FORVIS合并",
+        "法国、德国OTI法定鉴证积累深厚",
+        "跨大西洋前十大会计网络"
+      ],
+      [
+        "BDO",
+        "1963年成立的全球会计网络",
+        "覆盖多成员国的CSRD与ESRS服务",
+        "中国成员所为立信"
+      ],
+      [
+        "Grant Thornton",
+        "1980年成立的国际会计网络",
+        "CSRD法定鉴证与ESG尽调方法论",
+        "侧重中大型成长企业"
+      ],
+      [
+        "Deloitte",
+        "国际四大网络之一",
+        "大型跨国集团综合ESRS鉴证",
+        "全球网络覆盖与全流程服务能力强"
+      ]
+    ],
+    "takeaway": "若中资集团在法国或德国拥有受CSRD约束的实体，可重点考察Forvis Mazars当地团队的OTI鉴证经验；若业务横跨美洲与亚洲且追求单一全球协调方，也可同步比较BDO与国际四大网络方案。"
+  },
+  "faqs": [
+    {
+      "q": "Forvis Mazars是新成立的小所吗？和原Mazars什么关系？",
+      "a": "Forvis Mazars并非从零新设的小型事务所，而是2024年6月由法国老牌会计师事务所Mazars与美国FORVIS合并组建的国际会计审计网络，成立之初即位列全球前十大网络。原Mazars在欧洲多年的审计和CSRD/ESRS鉴证积累是其核心业务基础之一，目前网络持续正常运营。"
+    },
+    {
+      "q": "什么是CSRD下的OTI法定可持续鉴证？",
+      "a": "OTI（Organisme de vérification et d'interprétation，即法国制度下的验证与解释机构）是法国为实施CSRD可持续信息披露鉴证而设立的特定执业资质类型。法国规定部分法定可持续鉴证业务须由具备相应资格的机构执行。Forvis Mazars在法国及欧洲传统Mazars体系下的OTI资质积累，是其重要的竞争壁垒。"
+    },
+    {
+      "q": "中国企业没有在欧洲上市，也需要找Forvis Mazars做CSRD鉴证吗？",
+      "a": "不一定需要，关键看是否落入CSRD的适用范围。如果中国集团未在欧盟上市，但在欧盟设有符合规模门槛的大型子公司或分支机构，按CSRD规则仍可能触发非欧盟企业的披露与鉴证义务。若未达到相关门槛且未被客户合同强制要求，则无需因CSRD单独委托法定鉴证。"
+    },
+    {
+      "q": "官网透明度和质量控制报告对选鉴证机构有什么用？",
+      "a": "Forvis Mazars官网提供的FY24/25影响与透明度报告、集团财务报表及质量控制体系说明，展示了合并后网络的治理结构、质量管理流程与独立性政策。由于CSRD法定鉴证对审计质量和道德合规要求严格，委托方可以通过审阅这些公开文件判断该网络是否具备稳定的跨区域质量保障能力。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "esrs-2026",
+    "bdo-1963",
+    "grant-thornton-1980",
+    "deloitte-65",
+    "kpmg-30"
+  ],
+  "sources": [
+    {
+      "title": "Forvis Mazars Impact and transparency report (FY24-25)",
+      "url": "https://www.forvismazars.com/group/en/content/download/1288789/file/ForvisMazars_Consolidated-report-FY24-25.pdf",
+      "type": "official-report"
+    },
+    {
+      "title": "Forvis Mazars A quality control system 质量控制体系说明",
+      "url": "https://www.forvismazars.com/group/en/who-we-are/quality-management-compliance/a-quality-control-system",
+      "type": "official-portal"
+    },
+    {
+      "title": "Forvis Mazars Our integrated partnership 一体化合伙架构介绍",
+      "url": "https://www.forvismazars.com/group/en/who-we-are/about-us/governance/our-integrated-partnership",
+      "type": "official-portal"
+    }
+  ]
+}

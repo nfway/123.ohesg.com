@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "slug": "influencemap-2015",
+  "name": "InfluenceMap",
+  "longName": "InfluenceMap",
+  "longNameZh": "气候游说影响力评估组织",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "InfluenceMap 气候游说影响力评估组织 LobbyMap 评级",
+  "metaDescription": "InfluenceMap 是英国独立智库，运营 LobbyMap 气候游说评级（A+ 至 F）与 Carbon Majors 历史碳排放数据库。",
+  "tldr": "InfluenceMap 成立于 2015 年，是英国独立智库与数据机构，运营 LobbyMap 与 Carbon Majors 数据库：前者评估企业及所加入行业协会的气候政策游说立场，给出 A+ 至 F 分级；后者追溯全球化石燃料生产商的历史排放。其游说一致性指标为 Climate Action 100+ 所用，影响欧美投资者对高排放企业治理的投票立场。",
+  "aboutZh": "英国独立智库，以 LobbyMap 评级企业和行业协会的气候政策立场，并维护 Carbon Majors 化石燃料生产商历史排放数据库。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131900466",
+    "https://influencemap.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候政策游说立场一致性",
+      "化石燃料生产商历史碳排放归因"
+    ],
+    "s": [],
+    "g": [
+      "行业协会气候游说治理",
+      "企业气候承诺与实际行动一致性"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "InfluenceMap's Scoring Methodology（Appendix A）",
+      "version": "现行评分方法附录",
+      "scope": "说明 InfluenceMap 对企业气候政策参与度的评分方法：基于企业公开立场、行业协会游说活动及披露信息，评估其支持或反对与《巴黎协定》一致的气候政策的程度，并形成 A+ 至 F 分级。",
+      "mandatory": "自愿采用：独立评估方法，供投资者与研究者使用",
+      "url": "https://influencemap.org/site/data/000/021/Appendix_A._InfluenceMap's_Scoring_Methodology.pdf"
+    },
+    {
+      "name": "Assessment of Corporate Climate Policy Engagement 方法（2024-07）",
+      "version": "2024 年 7 月版方法",
+      "scope": "面向 Climate Action 100+ 等投资者协作机制的企业气候政策参与评估方法，界定游说审查的分析范围、证据来源与评级流程，用于判断企业直接与间接游说是否与其气候承诺一致。",
+      "mandatory": "自愿采用：投资者协作评估方法",
+      "url": "https://ca100.influencemap.org/site/data/000/037/Corporate-Lobbying-Reviews-Methodology_Jul24.pdf"
+    },
+    {
+      "name": "InfluenceMap Carbon Majors: 2025 Data Update 简报",
+      "version": "2025 年数据更新简报",
+      "scope": "介绍 Carbon Majors 数据库 2025 年更新内容。该数据库按生产者归因全球化石燃料历史碳排放，为投资者评估碳资产风险与企业气候责任提供基础数据。本页为数据更新简报，并非方法学全文。",
+      "mandatory": "自愿采用：公开数据库更新简报",
+      "url": "https://influencemap.org/briefing/Carbon-Majors-2025-Data-Update-40872"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "InfluenceMap 为 Climate Action 100+ 提供游说一致性指标，其评级影响欧美机构投资者对高排放行业企业治理（G）表现与气候承诺一致性的投票立场。",
+    "points": [
+      {
+        "title": "G 维度评级的外部参照",
+        "detail": "国际 ESG 评级机构在企业治理维度参照 InfluenceMap 的游说评级，中国高排放企业若被评估为气候政策立场不一致，可能在治理得分上失分。"
+      },
+      {
+        "title": "行业协会立场连带影响",
+        "detail": "LobbyMap 同时评估行业协会的游说立场，企业加入的协会若被判定为反对气候政策，可能影响企业的间接游说评分。"
+      },
+      {
+        "title": "中国企业的应对方向",
+        "detail": "在欧美市场有融资或上市布局的中国企业可梳理自身及所参加行业协会的气候政策表态，公开支持与《巴黎协定》一致的立场并披露游说活动。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业核查并改善 InfluenceMap 游说评级的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "查询现有评级",
+        "detail": "在 LobbyMap 查询本企业及所加入行业协会的气候政策参与评级与证据记录，确认评估依据的公开来源。"
+      },
+      {
+        "step": 2,
+        "name": "审查直接与间接游说",
+        "detail": "梳理企业自身的政策表态、行业协会会员身份及行业提案立场，识别与公开气候承诺不一致的表述。"
+      },
+      {
+        "step": 3,
+        "name": "调整立场与披露",
+        "detail": "对不一致的协会立场作出公开澄清或调整会员安排，在 ESG 报告中披露气候游说政策与监督机制。"
+      },
+      {
+        "step": 4,
+        "name": "通过反馈机制沟通",
+        "detail": "利用 InfluenceMap 的反馈渠道提交补充证据，跟踪下一轮评估结果并向投资者说明改进情况。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "InfluenceMap 与相邻气候评估机构对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "InfluenceMap（本条目）",
+        "独立智库，运营 LobbyMap 游说评级与 Carbon Majors 排放数据库",
+        "自愿采用：面向气候投资者、CA100+ 与研究机构",
+        "评估企业及行业协会气候政策立场，输出 A+ 至 F 分级"
+      ],
+      [
+        "TPI",
+        "学术机构运营的开源气候转型评估基准",
+        "自愿采用：面向资产所有者与高排放企业",
+        "管理质量 0–5 级与碳绩效路径对齐评估"
+      ],
+      [
+        "Climate Action 100+",
+        "投资者协作倡议，发布净零公司基准",
+        "自愿采用：面向全球重点排放企业",
+        "整合多个数据源评估企业净零进展，含游说指标"
+      ],
+      [
+        "CDP",
+        "环境信息披露平台与评级机构",
+        "自愿采用：企业应投资者要求披露并获评分",
+        "以问卷披露为基础的披露评分"
+      ]
+    ],
+    "takeaway": "若关注企业气候承诺与政策立场是否一致，InfluenceMap 提供专项评估；需要排放路径对齐判断时应结合 TPI 或 CDP 数据。"
+  },
+  "faqs": [
+    {
+      "q": "InfluenceMap 是什么机构？",
+      "a": "InfluenceMap 成立于 2015 年，是一家英国独立智库与数据机构，运营 LobbyMap 气候政策游说评级和 Carbon Majors 全球历史碳排放数据库，服务气候投资者、Climate Action 100+、研究机构与媒体。"
+    },
+    {
+      "q": "LobbyMap 评级如何划分？",
+      "a": "LobbyMap 评估企业及其所加入行业协会在气候政策上的游说立场，依据公开表态与游说活动证据形成 A+ 至 F 分级，分数越高表示越支持与《巴黎协定》一致的气候政策。评分方法在官方方法附录中公开。"
+    },
+    {
+      "q": "Carbon Majors 数据库包含什么内容？",
+      "a": "Carbon Majors 数据库按生产者归因全球化石燃料历史碳排放，2025 年发布数据更新简报。投资者可用其评估碳资产暴露与企业气候责任，研究人员可用其分析排放来源的结构性变化。"
+    },
+    {
+      "q": "中国高排放企业为何要关注 InfluenceMap？",
+      "a": "InfluenceMap 为 Climate Action 100+ 提供游说一致性指标，欧美机构投资者在评估企业治理表现和投票立场时会参考该评级。在欧美有融资布局的中国企业可通过审查自身与行业协会的政策表态、公开披露游说立场来降低治理风险。"
+    },
+    {
+      "q": "InfluenceMap 的评级是强制性的吗？",
+      "a": "InfluenceMap 是独立评估机构，评级不具有法律强制性。但由于其结果被投资者协作机制和部分 ESG 评级机构采用，企业可能在国际资本市场面对间接压力，因此常被作为治理维度的外部参照。"
+    }
+  ],
+  "relatedSlugs": [
+    "climate-action-100-38",
+    "wba-26",
+    "cdp-21",
+    "clarity-ai-2017",
+    "lseg-2007",
+    "moodys-1909",
+    "arabesque-14"
+  ],
+  "sources": [
+    {
+      "title": "Appendix A: InfluenceMap's Scoring Methodology（评分方法附录 PDF）",
+      "url": "https://influencemap.org/site/data/000/021/Appendix_A._InfluenceMap's_Scoring_Methodology.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "Assessment of Corporate Climate Policy Engagement 方法（2024 年 7 月 PDF）",
+      "url": "https://ca100.influencemap.org/site/data/000/037/Corporate-Lobbying-Reviews-Methodology_Jul24.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "InfluenceMap Carbon Majors: 2025 Data Update 数据更新简报",
+      "url": "https://influencemap.org/briefing/Carbon-Majors-2025-Data-Update-40872",
+      "type": "official-report"
+    }
+  ]
+}

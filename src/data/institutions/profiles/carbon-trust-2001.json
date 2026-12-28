@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "carbon-trust-2001",
+  "name": "Carbon Trust",
+  "longName": "The Carbon Trust",
+  "longNameZh": "碳信托",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Carbon Trust 碳信托：产品碳足迹核证标签与咨询",
+  "metaDescription": "Carbon Trust 是 2001 年成立于英国的气候咨询与碳足迹核证机构，曾联合 BSI 制定 PAS 2050，其产品碳足迹标签在欧美零售市场广泛使用。",
+  "tldr": "Carbon Trust（碳信托）是 2001 年起源于英国的气候咨询与碳足迹核证机构，曾与 BSI 联合制定全球首个产品碳足迹标准 PAS 2050，长期运营碳足迹核证标签，并为企业、政府和金融机构提供脱碳战略、能源转型、气候金融与气候风险咨询服务，在北京和上海设有团队服务中国企业。",
+  "aboutZh": "2001 年起源于英国的气候咨询机构，曾联合 BSI 制定 PAS 2050，运营产品碳足迹核证标签，并为企业提供脱碳战略与气候金融咨询。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q3658279",
+    "https://www.carbontrust.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "产品碳足迹核算与标签核证",
+      "范围 3 供应链减排与供应商参与",
+      "能源转型与工业热脱碳",
+      "避免排放核算"
+    ],
+    "s": [],
+    "g": [
+      "气候风险与适应战略咨询"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Product carbon footprint label（产品碳足迹标签）",
+      "version": "现行核证标签服务",
+      "scope": "对产品全生命周期温室气体排放进行独立核证后授予标签，向消费者与采购方传递产品碳足迹信息，适用于消费品与工业品牌，可结合减排承诺分级展示。",
+      "mandatory": "第三方核证：经独立核证后授予标签",
+      "url": "https://www.carbontrust.com/solutions/carbon-footprint-labelling/product-carbon-footprint-label"
+    },
+    {
+      "name": "Assurance and labelling（核证与标签服务总览）",
+      "version": "现行服务体系",
+      "scope": "汇总机构提供的核证与标签服务，涵盖产品、组织及减排声明等不同对象，说明核证流程、所依据的标准以及对客户数据的要求。",
+      "mandatory": "第三方核证：按服务规则核发",
+      "url": "https://www.carbontrust.com/solutions/assurance-and-labelling"
+    },
+    {
+      "name": "Reporting and beyond（报告与之后）",
+      "version": "现行洞察专题",
+      "scope": "围绕企业气候披露与报告之外的行动，探讨如何将报告转化为决策与减排执行，供编制气候披露并寻求后续行动的企业参考。",
+      "mandatory": "参考信息：机构洞察文章",
+      "url": "https://www.carbontrust.com/our-work-and-impact/guides-reports-and-tools/reporting-and-beyond"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Carbon Trust 在北京和上海设有团队，为国内光伏、电池、消费品与海上风电企业提供产品碳足迹核证标签、减排目标辅导及中英绿色低碳技术合作。",
+    "points": [
+      {
+        "title": "出口产品的碳足迹核证",
+        "detail": "光伏、电池与消费品企业面向欧美客户时，可通过其标签证明产品碳足迹经过独立核证，应对零售商与采购方的碳信息要求。"
+      },
+      {
+        "title": "目标设定与战略咨询",
+        "detail": "企业可借助其减排目标辅导、脱碳战略和供应链参与服务，建立范围 3 数据体系并推进减排行动。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业申请产品碳足迹标签的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定产品范围",
+        "detail": "选择面向出口或零售渠道的重点产品，明确产品型号、功能单位与系统边界，为后续核算与核证奠定基础。"
+      },
+      {
+        "step": 2,
+        "name": "核算产品碳足迹",
+        "detail": "依据 PAS 2050 等方法核算产品全生命周期排放，收集原材料、制造与运输环节的数据。"
+      },
+      {
+        "step": 3,
+        "name": "提交独立核证",
+        "detail": "向机构提交核算模型与支撑数据，接受独立核证，并回应核证过程中提出的补充说明与质询要求。"
+      },
+      {
+        "step": 4,
+        "name": "使用标签并持续减排",
+        "detail": "核证通过后在产品与包装上使用标签，制定减排计划并定期复核数据与标签状态。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Carbon Trust 与碳足迹核算及核证机构的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Carbon Trust（本条目）",
+        "英国气候咨询与核证机构，运营产品碳足迹标签",
+        "第三方核证，面向消费品与工业品牌",
+        "依据 PAS 2050 等方法核证产品碳足迹，兼具战略咨询"
+      ],
+      [
+        "GHG Protocol",
+        "温室气体核算标准制定方",
+        "自愿采用，面向企业与组织",
+        "提供范围 1、2、3 核算方法，不提供核证"
+      ],
+      [
+        "ISO",
+        "国际标准组织，发布碳足迹标准",
+        "自愿采用或被合同引用",
+        "ISO 14067 规定产品碳足迹量化方法"
+      ],
+      [
+        "SBTi",
+        "科学减排目标审验机构",
+        "自愿参与，面向企业",
+        "审验企业减排目标，不涉及产品标签"
+      ]
+    ],
+    "takeaway": "企业需要向客户证明产品碳足迹时可选择其核证标签，核算方法本身应以 GHG Protocol 与 ISO 标准为基础。"
+  },
+  "faqs": [
+    {
+      "q": "Carbon Trust 是什么？",
+      "a": "Carbon Trust（碳信托）是 2001 年起源于英国的气候咨询与碳足迹核证机构，曾与 BSI 联合制定全球首个产品碳足迹标准 PAS 2050，长期运营碳足迹核证标签，并为企业、政府和金融机构提供脱碳战略与气候金融咨询。"
+    },
+    {
+      "q": "Carbon Trust 的碳足迹标签是强制的吗？",
+      "a": "不是法定要求。标签属于第三方核证服务，企业自愿申请，经独立核证产品碳足迹后获得，主要用于向零售商、采购方和消费者证明产品碳足迹信息经过核证。"
+    },
+    {
+      "q": "中国企业如何申请 Carbon Trust 的产品碳足迹标签？",
+      "a": "企业需先选定产品并依据 PAS 2050 等方法核算全生命周期排放，然后提交核算模型与数据接受独立核证，通过后可在产品和包装上使用标签。Carbon Trust 在北京和上海设有团队，可提供本地化服务。"
+    },
+    {
+      "q": "Carbon Trust 与 PAS 2050 是什么关系？",
+      "a": "PAS 2050 是 Carbon Trust 与 BSI 联合制定的全球首个产品碳足迹标准，由 BSI 发布。Carbon Trust 以该标准为基础开展产品碳足迹核证与标签服务，企业核算产品碳足迹时可直接采用该标准。"
+    }
+  ],
+  "relatedSlugs": [
+    "ghg-protocol-93",
+    "sbti-29",
+    "iso-86",
+    "gcca-2018",
+    "catena-x-2021"
+  ],
+  "sources": [
+    {
+      "title": "The Carbon Trust 产品碳足迹标签（Product carbon footprint label）",
+      "url": "https://www.carbontrust.com/solutions/carbon-footprint-labelling/product-carbon-footprint-label",
+      "type": "official-portal"
+    },
+    {
+      "title": "The Carbon Trust 核证与标签服务（Assurance and labelling）",
+      "url": "https://www.carbontrust.com/solutions/assurance-and-labelling",
+      "type": "official-portal"
+    },
+    {
+      "title": "The Carbon Trust：Reporting and beyond 气候报告洞察",
+      "url": "https://www.carbontrust.com/our-work-and-impact/guides-reports-and-tools/reporting-and-beyond",
+      "type": "official-report"
+    }
+  ]
+}

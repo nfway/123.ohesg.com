@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "slug": "factset-1978",
+  "name": "FactSet ESG",
+  "longName": "FactSet Research Systems",
+  "longNameZh": "慧甚",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "FactSet ESG 慧甚 Truvalue 舆情评级方法解读",
+  "metaDescription": "FactSet ESG 2020 年收购 Truvalue Labs 后整合实时 ESG 数据平台，用 NLP 按 SASB 26 项议题动态评估企业争议风险。",
+  "tldr": "FactSet ESG 是慧甚（FactSet Research Systems）的 ESG 数据业务，2020 年收购 Truvalue Labs 后整合为 Truvalue ESG 数据平台，以自然语言处理实时抓取多语种公开信息，按 SASB 26 项实质性议题评估企业声誉与争议风险，覆盖全球上市公司及私营实体，服务资管与量化机构。",
+  "aboutZh": "慧甚旗下 ESG 数据平台，承接 Truvalue Labs 的自然语言处理技术，按 SASB 实质性议题实时追踪企业争议与声誉风险。",
+  "wikidataOrSameAs": [
+    "https://www.factset.com/solutions/business-needs/esg-solutions",
+    "https://www.factset.com/solutions/sustainable-investment"
+  ],
+  "esgTopics": {
+    "e": [
+      "SASB 环境实质性议题舆情",
+      "气候变化与污染争议事件"
+    ],
+    "s": [
+      "劳工实践与人权争议",
+      "产品安全与数据隐私舆情"
+    ],
+    "g": [
+      "商业道德与治理争议评分",
+      "SASB 一般性披露议题监测"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "FactSet ESG API 产品页",
+      "version": "现行 API 产品说明",
+      "scope": "介绍 FactSet ESG API 的数据交付方式：通过接口向资产管理机构与研究平台提供 ESG 评分、争议事件与实质性议题数据，便于嵌入量化模型与投资研究流程。该页面属于产品说明，并非评级方法学正文。",
+      "mandatory": "自愿采用：商业数据接口产品",
+      "url": "https://www.factset.com/marketplace/catalog/product/factset-esg-api"
+    },
+    {
+      "name": "FactSet 对日本 ESG 评级与数据提供机构行为准则的认可与对齐声明",
+      "version": "2024 年 4 月 16 日版声明",
+      "scope": "FactSet Research Systems 对日本金融厅《ESG 评级与数据提供机构行为准则》的认可与对齐声明，说明其在评级方法透明度、利益冲突管理与信息披露方面与该准则的对齐情况，供日本市场用户评估其作为 ESG 数据提供商的合规性。",
+      "mandatory": "行业自律声明：对日本行为准则的认可与对齐",
+      "url": "https://go.factset.com/hubfs/Website/Website_Privacy%20and%20Legal/JFSA%20code%20endorsement%20and%20alignment%20statement%202024.04.16.pdf"
+    },
+    {
+      "name": "ESG Select 产品文档",
+      "version": "现行 ESG Select 产品文档",
+      "scope": "介绍 FactSet ESG Select 产品：面向 FactSet 工作站用户整合 ESG 评分、争议事件与实质性议题数据，帮助研究与投资团队在日常流程中监测企业 ESG 风险变化。文档为产品说明，不涉及具体评分方法细节。",
+      "mandatory": "自愿采用：终端订阅产品说明",
+      "url": "https://advantage.factset.com/hubfs/CTS%20Newsletter%20Images/ESG%20Select.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "FactSet ESG 是本库 Truvalue Labs 条目的正式承接方，原 Truvalue API 已并入新版 FactSet ESG 体系。其基于公开新闻的实时争议评估覆盖中概股与港股企业，可弥补年报评级的滞后。",
+    "points": [
+      {
+        "title": "中概股舆情监测",
+        "detail": "FactSet ESG 通过自然语言处理抓取多语种公开新闻，覆盖在美中概股与港股企业的争议事件，国际资产管理机构据此评估中资企业的声誉风险与 ESG 争议。"
+      },
+      {
+        "title": "承接 Truvalue Labs 数据",
+        "detail": "原 Truvalue Labs 评分与 API 于 2020 年被 FactSet 收购后整合入 FactSet ESG 体系，此前引用 Truvalue 评分的研究需迁移至 FactSet 现行数据字段。"
+      },
+      {
+        "title": "按 SASB 议题对标争议",
+        "detail": "中国出海企业可参照 SASB 26 项实质性议题梳理可能引发境外媒体关注的争议点，如产品安全、数据隐私与劳工实践，并准备公开回应材料。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "机构投资者使用 FactSet ESG 数据的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定实质性议题范围",
+        "detail": "依据投资组合的行业分布，按 SASB 实质性议题确定需监测的环境、社会与治理议题，并设定争议事件的严重程度阈值。"
+      },
+      {
+        "step": 2,
+        "name": "接入数据与评分",
+        "detail": "通过 FactSet ESG API 或工作站订阅接入评分、争议事件与新闻原文，映射至内部证券主数据与行业分类。"
+      },
+      {
+        "step": 3,
+        "name": "构建筛查与预警规则",
+        "detail": "将实时争议事件评分纳入 ESG 筛选或风险预警规则，对触发阈值的持仓启动分析师复核，区分短期舆情与结构性风险。"
+      },
+      {
+        "step": 4,
+        "name": "与披露数据交叉验证",
+        "detail": "将实时舆情结果与企业年报、ESG 报告披露数据交叉比对，形成对持仓企业 ESG 表现的综合判断。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "FactSet ESG 与相邻 ESG 数据机构对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "FactSet ESG（本条目）",
+        "金融数据终端旗下的 ESG 数据业务，承接 Truvalue Labs 实时舆情评级",
+        "自愿采用：面向资产管理机构、量化基金与研究机构",
+        "NLP 抓取多语种公开信息，按 SASB 26 项议题动态评分"
+      ],
+      [
+        "Truvalue Labs（已并入 FactSet）",
+        "原 ESG 数据科技公司，提供基于 AI 的实时 ESG 评分与 API",
+        "历史机构：2020 年被 FactSet 收购，产品并入 FactSet ESG",
+        "以外部声誉与争议事件洞察补充年报滞后评分"
+      ],
+      [
+        "RepRisk",
+        "专注 ESG 负面舆情与争议事件的风险数据机构",
+        "自愿采用：面向银行、资管与企业合规团队",
+        "以争议事件筛查与风险暴露评估为核心"
+      ],
+      [
+        "LSEG",
+        "承接路孚特 ESG 评分，基于公开披露指标输出评级",
+        "自愿采用：覆盖全球逾 1.55 万家上市公司",
+        "以年报等公开披露指标为主，更新节奏与舆情类产品不同"
+      ]
+    ],
+    "takeaway": "需要实时捕捉中概股争议时，FactSet ESG 的舆情数据更为及时；若需与广泛披露指标对标的基础评级，可搭配 LSEG 等产品使用。"
+  },
+  "faqs": [
+    {
+      "q": "FactSet ESG 与 Truvalue Labs 是什么关系？",
+      "a": "Truvalue Labs 是一家以人工智能技术提供实时 ESG 评分的数据公司，2020 年被 FactSet 收购后整合形成 FactSet Truvalue ESG 数据平台，原 Truvalue API 已并入新版 FactSet ESG 体系。本库中的 Truvalue Labs 条目以 FactSet ESG 作为正式承接方。"
+    },
+    {
+      "q": "FactSet ESG 评级与其他 ESG 评级有何不同？",
+      "a": "FactSet ESG 以自然语言处理技术实时抓取多语种公开新闻与第三方来源，按 SASB 26 项实质性议题动态评估企业外部声誉与争议风险，强调时效性；传统评级更多依赖年报与问卷，更新频率通常为年度。"
+    },
+    {
+      "q": "FactSet ESG 数据如何获取？",
+      "a": "FactSet ESG 数据通过 FactSet ESG API 与 ESG Select 等工作站订阅产品交付，面向资产管理机构、量化基金与研究机构，需按商业订阅协议付费使用，不提供面向个人的免费查询。"
+    },
+    {
+      "q": "FactSet 是否遵循 ESG 评级行为准则？",
+      "a": "FactSet Research Systems 于 2024 年 4 月 16 日发布对日本金融厅《ESG 评级与数据提供机构行为准则》的认可与对齐声明，说明其在方法透明度与利益冲突管理方面与该准则的对齐情况。"
+    },
+    {
+      "q": "中国企业为何要关注 FactSet ESG 的争议评分？",
+      "a": "FactSet ESG 的争议评估基于多语种公开新闻，覆盖港股与中概股企业。国际资产管理机构可能据此调整对中资企业的 ESG 判断，企业可按 SASB 实质性议题梳理产品安全、数据隐私、劳工实践等敏感点，并准备公开回应。"
+    }
+  ],
+  "relatedSlugs": [
+    "truvalue-labs-101",
+    "sasb-6",
+    "reprisk-23",
+    "bloomberg-8",
+    "lseg-2007",
+    "moodys-1909",
+    "cdp-21",
+    "arabesque-14"
+  ],
+  "sources": [
+    {
+      "title": "FactSet ESG 解决方案官网（ESG Solutions）",
+      "url": "https://www.factset.com/solutions/business-needs/esg-solutions",
+      "type": "official-portal"
+    },
+    {
+      "title": "FactSet ESG API 产品页",
+      "url": "https://www.factset.com/marketplace/catalog/product/factset-esg-api",
+      "type": "official-portal"
+    },
+    {
+      "title": "FactSet 对日本金融厅 ESG 评级与数据提供机构行为准则的认可与对齐声明（2024-04-16）",
+      "url": "https://go.factset.com/hubfs/Website/Website_Privacy%20and%20Legal/JFSA%20code%20endorsement%20and%20alignment%20statement%202024.04.16.pdf",
+      "type": "official-notice"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "tpi-2017",
+  "name": "TPI",
+  "longName": "Transition Pathway Initiative",
+  "longNameZh": "转型路径倡议",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "TPI 转型路径倡议：管理质量与碳绩效评估方法",
+  "metaDescription": "TPI 转型路径倡议由英国教会与环境署养老基金发起、LSE TPI 中心运营，以管理质量 0–5 级与碳绩效对齐 1.5℃ 评估高排放企业与银行。",
+  "tldr": "转型路径倡议（TPI）成立于 2017 年，由英国教会与环境署养老基金发起，现由伦敦政经学院 TPI 中心运营，是开源的气候转型评估基准。TPI 从管理质量（MQ，0–5 级）与碳绩效（CP，是否对齐 1.5℃ 或 2℃ 路径）两个维度评估逾万家企业与主要银行，是 Climate Action 100+ 净零公司基准的核心数据源。",
+  "aboutZh": "由伦敦政经学院 TPI 中心运营的开源气候转型评估基准，以管理质量与碳绩效双重维度衡量高排放企业与银行的转型准备度。",
+  "wikidataOrSameAs": [
+    "https://www.transitionpathwayinitiative.org/knowledge-hub/methodologies/mq-and-cp-methodology-v6",
+    "https://www.transitionpathwayinitiative.org/methodologies-listing"
+  ],
+  "esgTopics": {
+    "e": [
+      "碳排放路径对齐 1.5℃ 与 2℃ 评估",
+      "管理质量中的气候风险与排放数据披露"
+    ],
+    "s": [],
+    "g": [
+      "气候政策参与与游说一致性",
+      "净零战略与转型计划管理质量"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Management Quality and Carbon Performance 方法说明 v6.0",
+      "version": "version 6.0（现行方法）",
+      "scope": "规定 TPI 管理质量与碳绩效的评估方法：管理质量按 0–5 级评估企业在气候治理、风险披露、目标设定与排放数据方面的表现；碳绩效将企业当前与预期碳排放强度与 1.5℃、2℃ 等情景路径比较，判断对齐程度。",
+      "mandatory": "自愿采用：开源评估基准，供投资者与企业对标",
+      "url": "https://www.transitionpathwayinitiative.org/asset-library/methodologies/26-12-mq-and-cp-methodology-v6.pdf"
+    },
+    {
+      "name": "Net Zero Banking Assessment Framework methodology note, version 1.1",
+      "version": "version 1.1",
+      "scope": "面向银行的净零评估框架，评估银行在净零承诺、目标设定、化石能源融资政策与披露方面的表现，扩展 TPI 对金融机构的评估维度，供投资者评估大型银行的转型进展。",
+      "mandatory": "自愿采用：投资者主导的评估框架",
+      "url": "https://www.transitionpathwayinitiative.org/knowledge-hub/methodologies/nzbaf-methodology-v1.1"
+    },
+    {
+      "name": "ASCOR framework methodology note, version 2.0",
+      "version": "version 2.0",
+      "scope": "ASCOR 框架用于评估国家层面的气候转型状况，包括减排目标、政策环境等维度，帮助投资者判断主权与政策背景对气候转型风险评估的影响，与企业和银行评估形成互补。",
+      "mandatory": "自愿采用：开源国家层面评估框架",
+      "url": "https://transitionpathwayinitiative.org/knowledge-hub/methodologies/ascor-methodology-v2.0"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "TPI 是 Climate Action 100+ 净零公司基准的核心评估数据源，已评估多家中国央国企能源、电力、钢铁、水泥、航运企业与大型商业银行的气候转型准备度。",
+    "points": [
+      {
+        "title": "中国高排放企业被纳入评估",
+        "detail": "TPI 已评估多家中国能源、电力、钢铁、水泥、航运企业及大型商业银行的气候转型表现，评估结果向全球投资者公开。"
+      },
+      {
+        "title": "支撑 CA100+ 投资者沟通",
+        "detail": "作为 Climate Action 100+ 净零公司基准的核心数据源，TPI 评估结果被全球机构投资者用于与重点排放企业开展净零对话与投票决策。"
+      },
+      {
+        "title": "国内转型披露的对照",
+        "detail": "中资企业可参考 TPI 管理质量的等级要求，检查排放数据披露、减排目标设定与气候治理安排，并与国内转型金融政策要求衔接。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业对照 TPI 方法提升评估结果的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "查阅现行评估结果",
+        "detail": "在 TPI 网站查询本企业所属行业的管理质量等级与碳绩效对齐状态，确认评估所依据的公开披露文件。"
+      },
+      {
+        "step": 2,
+        "name": "对照管理质量指标自查",
+        "detail": "按 MQ 6.0 方法逐级核对治理、风险披露、目标设定与排放数据等指标，识别限制等级提升的缺口。"
+      },
+      {
+        "step": 3,
+        "name": "对标行业脱碳路径",
+        "detail": "参考 TPI 采用的情景路径，测算本企业碳排放强度与 1.5℃、2℃ 路径的差距，形成转型计划。"
+      },
+      {
+        "step": 4,
+        "name": "改进披露并跟踪更新",
+        "detail": "在年报与气候披露中补齐缺失信息，待下一轮评估更新后跟踪等级变化，并与 CA100+ 投资者沟通。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "TPI 与相邻气候评估机构对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "TPI（本条目）",
+        "学术机构运营的开源气候转型评估基准",
+        "自愿采用：面向资产所有者、投资者与高排放企业",
+        "管理质量 0–5 级与碳绩效路径对齐双重评估"
+      ],
+      [
+        "SBTi",
+        "企业科学减排目标设定与验证机构",
+        "自愿采用：企业提交目标经验证后使用",
+        "聚焦目标设定方法，不直接评估企业当前表现"
+      ],
+      [
+        "CDP",
+        "环境信息披露平台与评级机构",
+        "自愿采用：企业应投资者要求披露并获评分",
+        "以问卷披露为基础，评分反映披露完整度与行动"
+      ],
+      [
+        "Climate Action 100+",
+        "投资者协作倡议，发布净零公司基准",
+        "自愿采用：面向全球重点排放企业",
+        "以 TPI 等数据源为基础评估企业净零进展"
+      ]
+    ],
+    "takeaway": "TPI 提供公开、可复现的转型评估，适合企业自查与投资者沟通；设定目标时可结合 SBTi 方法，披露时衔接 CDP 问卷。"
+  },
+  "faqs": [
+    {
+      "q": "TPI 是什么机构？",
+      "a": "TPI 全称 Transition Pathway Initiative，成立于 2017 年，由英国教会与环境署养老基金发起，现由伦敦政经学院 TPI 中心运营。它是开源的气候转型评估基准，从管理质量与碳绩效两个维度评估高排放企业与银行的转型准备度。"
+    },
+    {
+      "q": "TPI 的管理质量和碳绩效如何评定？",
+      "a": "管理质量（MQ）按 0–5 级评估企业在气候治理、风险披露、目标设定与排放数据方面的表现；碳绩效（CP）将企业碳排放强度与 1.5℃、2℃ 等情景路径比较，判断是否对齐。现行方法为 version 6.0。"
+    },
+    {
+      "q": "TPI 与 Climate Action 100+ 是什么关系？",
+      "a": "TPI 是 Climate Action 100+ 净零公司基准的核心评估数据源，CA100+ 投资者在与全球重点排放企业对话时使用 TPI 的评估结果，因此 TPI 等级直接影响企业面对的国际投资者压力。"
+    },
+    {
+      "q": "中国企业如何应对 TPI 评估？",
+      "a": "多家中国能源、电力、钢铁、水泥、航运企业及大型商业银行已被 TPI 评估。企业可查阅现行评估结果，对照 MQ 方法的指标补齐气候治理与排放披露，并参考情景路径调整减排目标，以提升后续评估等级。"
+    }
+  ],
+  "relatedSlugs": [
+    "climate-action-100-38",
+    "sbti-29",
+    "wba-26",
+    "cdp-21",
+    "clarity-ai-2017",
+    "influencemap-2015",
+    "bezero-carbon-2020",
+    "ecoinvent-1998"
+  ],
+  "sources": [
+    {
+      "title": "TPI Management Quality and Carbon Performance 方法说明 version 6.0（PDF）",
+      "url": "https://www.transitionpathwayinitiative.org/asset-library/methodologies/26-12-mq-and-cp-methodology-v6.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "TPI Net Zero Banking Assessment Framework 方法说明 version 1.1",
+      "url": "https://www.transitionpathwayinitiative.org/knowledge-hub/methodologies/nzbaf-methodology-v1.1",
+      "type": "official-standard"
+    },
+    {
+      "title": "TPI ASCOR framework 方法说明 version 2.0",
+      "url": "https://transitionpathwayinitiative.org/knowledge-hub/methodologies/ascor-methodology-v2.0",
+      "type": "official-standard"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "lma-1996",
+  "name": "LMA",
+  "longName": "Loan Market Association",
+  "longNameZh": "贷款市场协会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "LMA（贷款市场协会）是什么？绿色与挂钩贷款原则",
+  "metaDescription": "LMA成立于1996年，联合APLMA与LSTA制定绿色贷款GLP、社会贷款SLP及可持续发展挂钩贷款SLLP原则，规范境外银团贷款合同。",
+  "tldr": "LMA（贷款市场协会）成立于1996年，联合亚太贷款市场协会（APLMA）及美国银团与贷款交易协会（LSTA）共同制定全球通行的绿色贷款原则（GLP）、社会贷款原则（SLP）和可持续发展挂钩贷款原则（SLLP），是中国国企、港股及出海企业办理境外绿色银团与挂钩贷款时的合同依据。",
+  "aboutZh": "LMA成立于1996年，与APLMA、LSTA共同制定全球绿色贷款（GLP）、社会贷款（SLP）及可持续发展挂钩贷款（SLLP）原则。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q1867020",
+    "https://www.lma.eu.com/sustainable-lending"
+  ],
+  "esgTopics": {
+    "e": [
+      "绿色贷款资金用途环境效益追踪",
+      "借款人环境绩效指标与贷款定价联动"
+    ],
+    "s": [
+      "社会贷款目标人群与积极社会结果核验",
+      "社会影响指标在银团合同中的约定"
+    ],
+    "g": [
+      "挂钩贷款KPI选取与票息调整机制治理",
+      "银团贷款文件标准化与外部评审衔接"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "LMA 可持续贷款原则官方专页（Sustainable Lending）",
+      "version": "现行可持续贷款专页（GLP、SLP、SLLP 入口）",
+      "scope": "该页面为LMA官方可持续贷款专页（注意该链接标题简写为LMA官网），是查阅绿色贷款原则（GLP）、社会贷款原则（SLP）与可持续发展挂钩贷款原则（SLLP）的核心官方入口，体现LMA与APLMA、LSTA三方联合制定的全球信贷市场自律标准。",
+      "mandatory": "自愿性市场原则：供借款人、贷款行与银团代理行自愿对标",
+      "url": "https://www.lma.eu.com/sustainable-lending"
+    },
+    {
+      "name": "LMA 可持续贷款资源目录（Sustainable Lending Resources）",
+      "version": "持续更新的官方资源与文件目录",
+      "scope": "该链接为LMA可持续贷款资源专页（链接标题Resources :: LMA），汇集绿色、社会与可持续发展挂钩贷款相关的原则更新、操作指引、常见问题及市场配套材料，方便借款人与银团律师追踪三方原则的最新版本动态；属于资源目录页而非具体条款正文。",
+      "mandatory": "公开资源索引：供市场参与者查询配套文件",
+      "url": "https://www.lma.eu.com/sustainable-lending/resources"
+    },
+    {
+      "name": "LMA 可持续贷款治理与委员会会员专页",
+      "version": "官方治理与委员会架构说明页面",
+      "scope": "该页面介绍LMA可持续贷款业务线的治理架构及可持续与可持续监管委员会（Sustainability and Sustainability Regulatory Committees）的会员机制，说明相关贷款原则如何在会员行业机构参与下制定、审议和维护，属于组织治理说明而非贷款技术准则本身。",
+      "mandatory": "治理信息说明：供会员与行业机构了解参与和监督机制",
+      "url": "https://www.lma.eu.com/sustainable-lending/governance-membership"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国大型国企、港股及出海企业在境外办理银团绿色贷款与可持续发展挂钩贷款（SLL）时，普遍以LMA/APLMA/LSTA原则作为贷款合同与KPI设定的核心依据。",
+    "points": [
+      {
+        "title": "境外银团贷款合同起草",
+        "detail": "中资企业在伦敦、香港、新加坡等国际金融中心筹组绿色银团或SLL银团时，牵头行与借款方法务通常直接引用LMA示范文件及GLP、SLLP条款框架，明确合格资金用途、KPI偏离时的利率阶梯调整与违约处理边界。"
+      },
+      {
+        "title": "跨境三方原则一致性",
+        "detail": "LMA（欧洲/伦敦市场）、APLMA（亚太市场）与LSTA（美国市场）联合发布GLP、SLP和SLLP，意味着中资企业在亚太银团市场融资时看到的原则条款与LMA版本基本保持协同，但具体适用时应确认合同约定的版本年份及本地示范文本差异。"
+      },
+      {
+        "title": "挂钩指标与票息激励设计",
+        "detail": "在办理可持续发展挂钩贷款时，中资借款人常将碳排放强度、可再生能源占比或安全生产指标设为KPI。参照LMA/APLMA/LSTA的SLLP要求设定有挑战性的绩效目标（SPT）并安排年度独立验证，有助于避免“漂绿”争议及利率调整纠纷。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "境外银团贷款对标LMA原则的实务流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定贷款类型与适用原则",
+        "detail": "区分贷款资金专款专用于绿色/社会项目的GLP/SLP路径，还是不限资金用途但与借款人ESG表现挂钩的SLLP路径，明确合同参考的原则版本。"
+      },
+      {
+        "step": 2,
+        "name": "设计KPI、SPT与条款结构",
+        "detail": "如采用挂钩结构，筛选具备实质性且可验证的KPI并设定校准的可持续发展绩效目标（SPT），在贷款协议中写明评级或指标触发后的票息调整幅度与方向。"
+      },
+      {
+        "step": 3,
+        "name": "落实现金流追踪与资金拨付",
+        "detail": "绿色或社会贷款须设立专项账户或追踪台账管理提款与支付，确保资金投向符合约定项目池，并向银团定期提交资金使用情况报告。"
+      },
+      {
+        "step": 4,
+        "name": "执行年度外部验证与存续报告",
+        "detail": "按约定每年获取独立外部机构对KPI/SPT表现或资金分配情况的确认报告，交由银团代理行计算票息调整或维持绿色贷款贴标资格。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "LMA贷款原则与ICMA债券原则对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "LMA（本条目）",
+        "GLP、SLP、SLLP（与APLMA、LSTA联合）",
+        "自愿性信贷市场原则，面向银团贷款与双边贷款",
+        "强调贷款合同条款、银团代理行管理及KPI票息调整"
+      ],
+      [
+        "ICMA",
+        "GLP对应绿色债券GBP、SLBP等债券原则",
+        "自愿性资本市场自律原则，面向债券发行",
+        "侧重募集说明书披露、债券持有人信息对称与第二方意见"
+      ],
+      [
+        "赤道原则协会（Equator Principles）",
+        "EP4项目融资环境与社会风险管理框架",
+        "金融机构自愿采纳的项目融资基准",
+        "聚焦特定项目融资借款人的环社尽调，非资金标签定价原则"
+      ],
+      [
+        "香港品质保证局（HKQAA）",
+        "绿色与可持续金融认证计划",
+        "第三方认证服务",
+        "可对LMA原则下的绿色贷款或SLBP债券提供独立认证"
+      ]
+    ],
+    "takeaway": "企业做境外绿色/SLL银团贷款时优先使用LMA/APLMA/LSTA合同原则；发行绿色或挂钩债券则对应使用ICMA的GBP/SLBP。"
+  },
+  "faqs": [
+    {
+      "q": "LMA、APLMA和LSTA在绿色贷款原则中各扮演什么角色？",
+      "a": "三者是全球主要银团贷款市场的行业协会：LMA（贷款市场协会）主要覆盖欧洲、中东和非洲等伦敦中心的贷款市场，APLMA（亚太贷款市场协会）服务亚太银团市场，LSTA（美国银团与贷款交易协会）服务美国市场。三方联合制定绿色贷款原则（GLP）、社会贷款原则（SLP）和可持续发展挂钩贷款原则（SLLP），以确保跨区域的全球一致性和合同互认。"
+    },
+    {
+      "q": "绿色贷款（GLP）与可持续发展挂钩贷款（SLLP）有什么本质区别？",
+      "a": "核心区别在于资金用途是否受限。绿色贷款（GLP）要求贷款募集资金专款专用于符合定义的绿色项目，如可再生能源、节能建筑或清洁交通，并需跟踪资金流向；可持续发展挂钩贷款（SLLP）的资金用途通常不受限制，可用于企业一般营运，但其利率或其他经济条款会与借款人预设的可持续发展绩效目标（SPT）达成情况挂钩。"
+    },
+    {
+      "q": "LMA制定的GLP和SLLP具有法律强制力吗？",
+      "a": "GLP、SLP和SLLP属于银团贷款行业的自律性指导原则，本身不是政府法规，企业并非法律强制遵守。但在实际跨境银团融资中，国际牵头银行和银团律师普遍将这三项原则作为起草绿色贷款或挂钩贷款协议的行业标准。若企业在合同中明确约定遵循相关原则，则相关约定会通过合同条款产生约束力。"
+    },
+    {
+      "q": "中资企业在境外借SLL为什么要请独立机构做年度验证？",
+      "a": "可持续发展挂钩贷款的关键商业激励是KPI或SPT表现触发利率下调。如果没有独立第三方核查，贷款行很难确认借款人报告的减排或ESG数据是否真实准确。按照LMA等机构的SLLP指引，企业通常需要在每个观察年度结束后聘请合格的外部评审或验证机构出具独立意见，代理行据此执行票息调整，避免银团内部的“漂绿”争议。"
+    }
+  ],
+  "relatedSlugs": [
+    "icma-slbp-2020",
+    "hkqaa-1989",
+    "unep-fi-75",
+    "ifc-91",
+    "icma-1969"
+  ],
+  "sources": [
+    {
+      "title": "LMA 机构介绍官方页面（About the Loan Market Association）",
+      "url": "https://www.lma.eu.com/about-us",
+      "type": "official-portal"
+    },
+    {
+      "title": "LMA 可持续贷款资源目录（Sustainable Lending Resources）",
+      "url": "https://www.lma.eu.com/sustainable-lending/resources",
+      "type": "official-directory"
+    },
+    {
+      "title": "LMA 可持续贷款治理与委员会介绍专页",
+      "url": "https://www.lma.eu.com/sustainable-lending/governance-membership",
+      "type": "official-portal"
+    }
+  ]
+}

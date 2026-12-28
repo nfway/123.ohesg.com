@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "slug": "business-for-nature-2019",
+  "name": "Business for Nature",
+  "longName": "Business for Nature",
+  "longNameZh": "商业向善自然联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Business for Nature（商业向善自然联盟）是什么？",
+  "metaDescription": "Business for Nature 是 2019 年成立的全球自然政策倡导联盟，汇聚 90 多家商业伙伴组织，推动昆蒙框架目标 15 落地并提供分行业自然战略指南。",
+  "tldr": "Business for Nature 是 2019 年成立的全球企业自然政策倡导联盟，汇聚 90 余家商业伙伴组织与数千家企业，通过“It's Now for Nature”行动、分行业自然战略指南以及在生物多样性缔约方会议上汇聚企业声音，推动各国政府与企业将昆蒙框架目标 15 转化为具体的自然正向政策与经营行动。",
+  "aboutZh": "2019 年成立的全球企业自然政策倡导联盟，联合 90 余家商业伙伴组织推动昆蒙框架目标 15 落地，并提供免费的分行业自然战略行动指南。",
+  "wikidataOrSameAs": [
+    "https://www.businessfornature.org/",
+    "https://www.businessfornature.org/resources/sector-actions"
+  ],
+  "esgTopics": {
+    "e": [
+      "自然正向与昆蒙框架目标 15",
+      "分行业自然战略与行动指南",
+      "有害补贴与生物多样性激励政策改革"
+    ],
+    "s": [],
+    "g": [
+      "企业自然承诺与政策倡导"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Sector actions for nature（分行业自然行动指南）",
+      "version": "现行版本，覆盖 12 大重点行业",
+      "scope": "面向建筑、能源、化工、时尚、农业、金融等 12 大重点行业，提供可落地的自然行动清单与优先级，帮助企业制定自然战略，并与 TNFD、SBTN 等披露和目标设定框架衔接。",
+      "mandatory": "自愿采用：供企业制定自然战略时参考",
+      "url": "https://www.businessfornature.org/resources/sector-actions"
+    },
+    {
+      "name": "It's Now for Nature（企业自然行动）",
+      "version": "现行企业行动框架",
+      "scope": "引导企业评估对自然的依赖与影响、设定自然目标、制定并实施自然战略，配套自我评估工具与进展通报机制，供已作出自然承诺的企业系统化推进。",
+      "mandatory": "自愿参与：企业作出承诺并通报进展",
+      "url": "https://www.businessfornature.org/our-work/its-now-for-nature"
+    },
+    {
+      "name": "Biodiversity COP17 回顾：激励政策改革的转折点",
+      "version": "CBD COP17 结束后发布的官方评论",
+      "scope": "总结缔约方会议在生物多样性资金与有害补贴改革方面的决定，说明联盟对企业与政府后续行动的主张，可作为跟踪昆蒙框架实施进程的参考。",
+      "mandatory": "参考信息：会议政策评论",
+      "url": "https://www.businessfornature.org/news/biodiversity-cop17-reflections"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "分行业指南覆盖化工、能源、农业、金融等中国企业集中的行业，并与 TNFD、SBTN 衔接，可供出海企业及其供应链企业免费用于制定自然战略。",
+    "points": [
+      {
+        "title": "分行业指南的适用",
+        "detail": "中国化工、能源、建筑、农业与金融企业可直接对照所在行业的行动清单，识别与自身运营相关的自然议题，形成自然战略的初始框架。"
+      },
+      {
+        "title": "与披露和目标框架的衔接",
+        "detail": "指南与 TNFD、SBTN 衔接紧密，企业在准备自然相关披露或设定科学自然目标时，可据此确定评估范围与行动优先级。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业借助分行业指南制定自然战略的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定所属行业",
+        "detail": "在分行业行动指南中找到企业所属行业，梳理该行业对自然的主要依赖与影响。"
+      },
+      {
+        "step": 2,
+        "name": "评估自然影响与风险",
+        "detail": "结合 TNFD 的 LEAP 方法评估价值链上的自然影响与风险，确定优先议题。"
+      },
+      {
+        "step": 3,
+        "name": "设定目标与选择行动",
+        "detail": "参照行动清单选择可执行措施，设定可量化的自然目标，并明确负责部门与实施时间表。"
+      },
+      {
+        "step": 4,
+        "name": "披露与通报进展",
+        "detail": "在可持续发展报告中披露目标与进展，并可通过 It's Now for Nature 通报行动。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Business for Nature 与自然议题框架的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Business for Nature（本条目）",
+        "企业自然政策倡导联盟，发布分行业行动指南",
+        "自愿参与，面向全球企业及商业组织",
+        "侧重政策倡导与行业行动清单，不做企业评级"
+      ],
+      [
+        "TNFD",
+        "自然相关披露框架制定方",
+        "自愿采用，面向各类企业",
+        "提供 LEAP 评估方法与披露建议"
+      ],
+      [
+        "SBTN",
+        "科学自然目标设定方法制定方",
+        "自愿采用，面向企业",
+        "提供设定自然目标的科学方法与验证"
+      ],
+      [
+        "Nature Action 100",
+        "投资者自然参与倡议",
+        "自愿参与，聚焦 100 家重点企业",
+        "以年度基准和投资者对话推动企业行动"
+      ]
+    ],
+    "takeaway": "企业需要政策倡导资源与行业行动清单时可借助该联盟，需要披露口径与目标设定方法时则转向 TNFD 和 SBTN。"
+  },
+  "faqs": [
+    {
+      "q": "Business for Nature 是什么？",
+      "a": "Business for Nature 是 2019 年成立的全球企业自然政策倡导联盟，汇聚 90 余家商业伙伴组织与数千家企业，通过 It's Now for Nature 行动和分行业自然战略指南，推动昆蒙框架目标 15 在各国政策与企业经营中落地。"
+    },
+    {
+      "q": "Business for Nature 的行业指南是强制性的吗？",
+      "a": "不是。分行业自然行动指南与 It's Now for Nature 行动均为自愿参与的工具，企业可免费使用，不涉及认证或审核，但可作为回应客户、投资者自然相关问询时的行动参考。"
+    },
+    {
+      "q": "Business for Nature 的行业指南覆盖哪些行业？",
+      "a": "指南覆盖建筑、能源、化工、时尚、农业、金融等 12 大重点行业，每个行业均提供具体的自然行动清单与优先级建议，企业可结合自身运营情况直接采用，并与 TNFD、SBTN 等框架衔接使用。"
+    },
+    {
+      "q": "中国企业如何使用 Business for Nature 的指南？",
+      "a": "中国化工、能源、农业与金融企业可先找到所属行业的行动清单，识别相关自然议题，再结合 TNFD 的评估方法确定优先事项，将选定的行动纳入可持续发展战略并在报告中披露进展。"
+    }
+  ],
+  "relatedSlugs": [
+    "tnfd-2021",
+    "wbcsd-95",
+    "natural-capital-106",
+    "ceres-94",
+    "climate-action-100-38"
+  ],
+  "sources": [
+    {
+      "title": "Business for Nature 分行业自然行动指南",
+      "url": "https://www.businessfornature.org/resources/sector-actions",
+      "type": "official-portal"
+    },
+    {
+      "title": "Business for Nature：It's Now for Nature 企业自然行动",
+      "url": "https://www.businessfornature.org/our-work/its-now-for-nature",
+      "type": "official-portal"
+    },
+    {
+      "title": "Business for Nature：生物多样性 COP17 回顾——激励政策改革的转折点",
+      "url": "https://www.businessfornature.org/news/biodiversity-cop17-reflections",
+      "type": "official-report"
+    }
+  ]
+}

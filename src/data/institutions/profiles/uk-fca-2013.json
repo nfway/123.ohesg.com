@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "slug": "uk-fca-2013",
+  "name": "UK FCA",
+  "longName": "Financial Conduct Authority",
+  "longNameZh": "英国金融行为监管局",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "UK FCA（英国金融行为监管局）是什么？反漂绿规则",
+  "metaDescription": "UK FCA 监管英国 SDR 可持续披露要求、四类可持续投资标签与反漂绿规则，并推动上市规则从 TCFD 向 UK SRS 过渡（预计2027年起适用）。",
+  "tldr": "英国金融行为监管局（UK FCA）成立于2013年，负责英国零售与批发金融行为监管，其可持续议程核心包括 SDR 可持续披露要求、四类基金可持续投资标签、全面反漂绿规则，以及推动上市规则从 TCFD 过渡至 UK SRS（预计自2027年1月起适用），是全球可持续金融监管的标杆之一。",
+  "aboutZh": "英国金融行为监管机构，主导 SDR 可持续披露、四类基金可持续投资标签、全面反漂绿规则及 UK SRS 上市披露过渡。",
+  "wikidataOrSameAs": [
+    "https://www.fca.org.uk/firms/climate-change-and-sustainable-finance",
+    "https://www.fca.org.uk/firms/climate-change-sustainable-finance"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候相关披露与 UK SRS 上市规则衔接"
+    ],
+    "s": [
+      "可持续投资中的社会影响声明规范"
+    ],
+    "g": [
+      "SDR 可持续披露要求与基金治理",
+      "全面反漂绿规则与产品命名合规"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "FCA 企业气候与可持续金融专页（Climate change and sustainable finance）",
+      "version": "FCA 官方企业与可持续金融门户现行页",
+      "scope": "该链接为 FCA 面向企业机构的气候变化与可持续金融（Climate change and sustainable finance）官方专页，汇总 SDR 可持续披露要求、反漂绿规则、基金标签政策声明（PS23/16）及过渡安排的监管文件入口。该页面属于政策与规则导航门户而非 Handbook 规则条文本身，查阅具法律约束力条款须进入 FCA Handbook 对应模块。",
+      "mandatory": "官方监管专页；收录的 FCA Handbook 规则具法律约束力",
+      "url": "https://www.fca.org.uk/firms/climate-change-sustainable-finance"
+    },
+    {
+      "name": "FCA 可持续性标签使用指南页（How to use sustainability labels）",
+      "version": "Sustainability labels 现行机构指引页",
+      "scope": "该链接为 FCA 关于机构如何使用可持续性标签的官方指引页面，说明四类可持续投资标签（Focus、Improvers、Impact、Mixed Goals）的准入条件、名称使用限制及投资者披露要求。页面为监管操作说明，具体具法律约束力的条款以 FCA Handbook 的 SDR 章节原文为准。",
+      "mandatory": "官方操作指引；选用标签的基金须遵守 SDR 标签规则",
+      "url": "https://www.fca.org.uk/firms/climate-change-and-sustainable-finance/labels"
+    },
+    {
+      "name": "FCA 可持续报告要求专页（Sustainability reporting requirements）",
+      "version": "Sustainability reporting requirements 现行页",
+      "scope": "该链接为 FCA 可持续报告要求官方专页，说明上市公司 TCFD 披露向 UK SRS 过渡的监管立场、适用主体范围及英国财政部 UK SRS 法规进程对 FCA 上市规则的影响。FCA 预计自2027年1月起推动相关过渡适用，但具体强制日期须以 FCA 正式发布的 Policy Statement 与 Handbook 修订文本为准。",
+      "mandatory": "报告监管专页；过渡时间表以正式政策声明与规则修订为准",
+      "url": "https://www.fca.org.uk/firms/climate-change-sustainable-finance/reporting-requirements"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "UK FCA 的反漂绿规则、SDR 标签体系及 UK SRS 过渡，直接影响在英中资银行、资管子公司以及赴伦敦发行基金或绿债的中国机构。凡面向英国投资者推介金融产品或提供金融服务，即使宣传材料在境外制作，只要落入英国市场推广管辖，就不能随意使用“绿色”“可持续”或“ESG”等表述。",
+    "points": [
+      {
+        "title": "对英基金与资管营销约束",
+        "detail": "在英发行基金或向英国机构投资者分销资管产品的中资机构，若使用 SDR 标签，须满足对应标签的投资政策、资产比例与命名规则；不使用标签也不得误导投资者。"
+      },
+      {
+        "title": "反漂绿规则覆盖跨境宣传",
+        "detail": "FCA 全面反漂绿规则（anti-greenwashing rule）要求可持续相关陈述公平、清晰且不具误导性。中国企业向英国客户推介绿色贷款、转型债券或碳中和产品时需留存证据链。"
+      },
+      {
+        "title": "UK SRS 与 TCFD 衔接窗口",
+        "detail": "在英上市或设有英国大型受监管主体的中企，应关注 FCA 上市规则从 TCFD 向 UK SRS 的过渡安排（预计2027年1月起适用），提前评估 UK SRS S1/S2 对齐度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在英中资机构应对 FCA SDR 与反漂绿的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "界定产品与宣传管辖",
+        "detail": "核查基金是否面向英国市场发行或推介、金融促销活动是否落入 FCA 管辖，盘点产品名称及营销材料中所有可持续相关字眼。"
+      },
+      {
+        "step": 2,
+        "name": "比对四类标签条件",
+        "detail": "若基金拟使用可持续投资标签，对照 FCA Handbook 中 Sustainability Focus 等四类标签的投资政策与排除要求逐条自评。"
+      },
+      {
+        "step": 3,
+        "name": "执行反漂绿证据审查",
+        "detail": "依据 FCA 反漂绿指南审查官网、路演 PPT、社交媒体及合同披露中的 ESG 声明，确保每句定性表述均有量化指标或政策文件支撑。"
+      },
+      {
+        "step": 4,
+        "name": "跟踪 UK SRS 过渡落地",
+        "detail": "定期查看 FCA Sustainability reporting requirements 专页及 Handbook 修订，按正式政策声明确定的适用日期完成报告系统切换。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "UK FCA SDR 与欧盟 SFDR 制度对比",
+    "columns": [
+      "维度",
+      "英国 FCA SDR 体系",
+      "欧盟 SFDR 制度",
+      "共同监管目标"
+    ],
+    "rows": [
+      [
+        "UK FCA（本条目）",
+        "四类可选自愿性投资标签（Focus/Improvers/Impact/Mixed）",
+        "无同等统一产品标签，以 Article 8/9 分类披露为主",
+        "防止投资者被模糊的可持续产品名称误导"
+      ],
+      [
+        "反漂绿底线",
+        "全面反漂绿规则覆盖所有受监管企业可持续陈述",
+        "通过 RTS 披露模板与监管执法约束误导陈述",
+        "可持续声明必须清晰、公允且有证据支持"
+      ],
+      [
+        "披露过渡",
+        "上市规则从 TCFD 向 UK SRS S1/S2 过渡",
+        "通过 CSRD/ESRS 与 SFDR 联动推进披露",
+        "推动气候与可持续信息标准化"
+      ]
+    ],
+    "takeaway": "SDR 的特色是用更直观的产品标签帮助零售投资者识别基金意图，同时用反漂绿规则管住未选标签机构的宣传边界，逻辑上与欧盟分类披露路线互补。"
+  },
+  "faqs": [
+    {
+      "q": "SDR 的四类可持续投资标签是基金强制必须申请的吗？",
+      "a": "不是强制申请。在英国制度设计下，SDR 标签属于自愿采用机制，基金管理人可以根据产品策略选择不使用任何标签；但即使不使用标签，基金名称、营销传播和客户沟通仍全面受 FCA 反漂绿规则约束，不得作出含糊、夸大或缺乏证据的可持续投资暗示。一旦基金名称中使用 SDR 受保护标签词汇，就必须满足对应标签的全部规则条件。"
+    },
+    {
+      "q": "反漂绿规则只管写了“ESG”或“绿色”的宣传语吗？",
+      "a": "范围不限于几个标签词。FCA 反漂绿规则的核心标准是公平、清晰且不具误导性（fair, clear and not misleading），覆盖任何关于产品、服务或机构自身环境、社会及治理特征或影响的陈述、图像与暗示。例如宣传“低碳转型先锋”“对气候友好”或使用风车绿叶视觉暗示，都可能落入监管审查范围，需要有实质证据支撑。"
+    },
+    {
+      "q": "FCA 预计2027年1月起适用 UK SRS，现在就不用按 TCFD 披露了吗？",
+      "a": "仍需按当前有效的上市规则与报告要求履行披露义务。UK SRS 预计自2027年1月起适用是面向未来的过渡时间表，在正式规则切换生效前，现行 TCFD 相关披露要求依然有效。企业可以利用窗口期比对 UK SRS S1/S2 与 TCFD 的差异（尤其在一般可持续披露 S1、情景分析与行业指标方面），制定过渡方案，而不是提前停掉现有报告流程。"
+    },
+    {
+      "q": "英国消费者能直接依据标签判断基金一定赚钱或最环保吗？",
+      "a": "不能。SDR 标签旨在说明基金在投资策略上追求可持续目标的不同方式（如改善现有企业表现、聚焦可持续资产或追求影响力），并不是对未来投资回报的保证，也不代表不同标签之间存在绝对优劣排名。投资者仍须结合基金说明书中的投资政策、费用水平及自身风险承受能力独立判断。"
+    }
+  ],
+  "relatedSlugs": [
+    "tpt-2022",
+    "issb-2021",
+    "tcfd-3",
+    "acra-2004",
+    "asic-1998"
+  ],
+  "sources": [
+    {
+      "title": "FCA Handbook 规则与指引手册官方入口",
+      "type": "official-directory",
+      "url": "https://www.fca.org.uk/about/how-we-regulate/handbook"
+    },
+    {
+      "title": "FCA 消费者版可持续投资标签与反漂绿说明页",
+      "type": "official-portal",
+      "url": "https://www.fca.org.uk/consumers/sustainable-investment-labels-greenwashing"
+    },
+    {
+      "title": "FCA 气候与可持续金融企业专页",
+      "type": "official-portal",
+      "url": "https://www.fca.org.uk/firms/climate-change-sustainable-finance"
+    }
+  ]
+}

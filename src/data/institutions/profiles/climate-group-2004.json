@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "climate-group-2004",
+  "name": "Climate Group",
+  "longName": "The Climate Group",
+  "longNameZh": "气候组织",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Climate Group（气候组织）与RE100、EV100企业行动",
+  "metaDescription": "Climate Group成立于2004年，联合CDP发起RE100并运营EV100、SteelZero与ConcreteZero，2025年RE100无条件认可中国绿证GEC。",
+  "tldr": "Climate Group（气候组织）成立于2004年，是全球气候行动非营利组织。该机构联合CDP发起了汇聚400多家巨头的RE100（100%可再生电力）倡议，并运营EV100、EP100、SteelZero与ConcreteZero，同时主办纽约气候周。RE100于2025年无条件认可中国绿证（GEC）。",
+  "aboutZh": "成立于2004年的全球气候行动非营利组织，联合CDP发起RE100并运营EV100、SteelZero等倡议，主办纽约气候周。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q7723391",
+    "https://www.theclimategroup.org/",
+    "https://www.theclimategroup.org/247"
+  ],
+  "esgTopics": {
+    "e": [
+      "企业100%可再生电力采购与绿证机制（RE100）",
+      "车队电动化转型与充电基础设施（EV100）",
+      "净零钢铁与净零混凝土市场需求拉动"
+    ],
+    "s": [
+      "能源效率提升与就业创造（EP100）",
+      "城市与次国家政府气候合作（Under2联盟）"
+    ],
+    "g": [
+      "跨国企业气候承诺标准与技术准则制定",
+      "纽约气候周全球政商气候议程设置",
+      "供应链可再生能源目标向上游传导机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Climate Group 24/7全天候零碳电力专题页",
+      "version": "官方现行全天候无碳电力主题专页",
+      "scope": "Climate Group官网关于“全天候、本地化采购的无碳电力”（24/7碳-free电力）的专题页面，介绍超越传统年度电量抵消、追求每小时用电均匹配无碳电源的前沿电力脱碳理念，反映RE100之外企业电力消费精细化核算的最新趋势。",
+      "mandatory": "行业前瞻倡议说明：供领先企业自愿对标",
+      "url": "https://www.theclimategroup.org/247"
+    },
+    {
+      "name": "SteelZero 净零钢铁需求倡议官方页",
+      "version": "Climate Group旗下SteelZero现行项目页",
+      "scope": "SteelZero是Climate Group发起的净零钢铁市场拉动倡议官方页面，介绍如何组织钢铁采购方承诺采购具有净零路径的低碳钢材，从而向下游钢铁生产商发出明确的需求信号，属于自愿性市场需求联盟机制。",
+      "mandatory": "企业自愿采购承诺：约束加入倡议的成员机构",
+      "url": "https://www.theclimategroup.org/steelzero"
+    },
+    {
+      "name": "ConcreteZero 净零混凝土需求倡议官方页",
+      "version": "Climate Group旗下ConcreteZero现行项目页",
+      "scope": "ConcreteZero官方项目页面，介绍Climate Group如何通过汇集大型开发商、建筑商和公共采购方的需求承诺，推动净零混凝土的技术创新与市场规模化，是工业领域“买方联盟”推动脱碳的代表项目。",
+      "mandatory": "自愿采购与市场拉动机制：非强制建筑法规",
+      "url": "https://www.theclimategroup.org/concretezero"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "苹果、微软、谷歌、台积电、宁德时代、晶科、隆基、腾讯等众多企业均为RE100成员。RE100对绿电采购的高标准直接向中国制造业供应链传导绿电刚需，而2025年RE100无条件认可中国绿证（GEC）更是重塑了国内绿证市场格局。",
+    "points": [
+      {
+        "title": "RE100无条件认可中国绿证（GEC）的直接利好",
+        "detail": "RE100是跨国品牌要求其中国代工厂和零部件供应商使用100%可再生电力的核心标准依据。2025年RE100无条件认可中国绿证（GEC）后，中国出口制造企业无需再依赖昂贵的国际可再生能源证书（I-REC等）组合来证明绿电消费，可直接采购国内绿证满足国际客户审计要求，显著降低了合规成本并推高国内绿证需求。"
+      },
+      {
+        "title": "下游品牌绿电目标向上游供应商传导",
+        "detail": "加入RE100的跨国电子、科技与新能源品牌通常会把可再生电力比例要求写入供应商行为准则或采购合同。未加入RE100但服务于这些品牌的中国制造企业，仍需建立厂区绿电交易、自投屋顶光伏与绿证核销台账，以应对客户年度碳盘查。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中国供应商响应客户RE100绿电要求的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确客户的RE100目标年度与边界",
+        "detail": "向采购方客户确认其要求的可再生电力比例（如90%或100%）、覆盖范围（仅自有厂房还是含外包产线）以及是否认可绿证单独购买。"
+      },
+      {
+        "step": 2,
+        "name": "盘点现有用电结构与自有绿电资源",
+        "detail": "统计工厂年度总耗电量、已建分布式光伏自发自用电量及已签订的绿电中长期交易合同（PPA）电量，计算当前可再生电力缺口。"
+      },
+      {
+        "step": 3,
+        "name": "组合配置国内绿电交易与中国绿证（GEC）",
+        "detail": "根据2025年后RE100无条件认可GEC的规则，通过绿电交易或购买带环境权益的唯一编码GEC补足缺口，并注意避免重复计算环境权益。"
+      },
+      {
+        "step": 4,
+        "name": "留存核销凭证配合客户年度审核",
+        "detail": "保存绿证划转与注销记录、电费结算单及发电项目信息，按客户要求提交至其碳数据管理系统或第三方核查机构。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Climate Group旗下主要企业气候行动对比",
+    "columns": [
+      "行动品牌",
+      "核心目标领域",
+      "目标成员类型",
+      "核心机制"
+    ],
+    "rows": [
+      [
+        "Climate Group（本条目）",
+        "跨领域气候行动总平台与纽约气候周主办方",
+        "全球企业、城市及区域政府",
+        "发起并协调多行业需求侧气候联盟"
+      ],
+      [
+        "RE100",
+        "100%可再生电力消费",
+        "全球大型用电企业与供应链龙头",
+        "企业公开承诺与可再生电力技术准则"
+      ],
+      [
+        "EV100",
+        "车队电动化转型",
+        "拥有大型车队的企业与租赁公司",
+        "承诺特定年份前实现车队电动化"
+      ],
+      [
+        "SteelZero / ConcreteZero",
+        "低碳钢铁与混凝土采购",
+        "建材采购方与建筑开发商",
+        "汇聚采购需求以拉动重工业供给端脱碳"
+      ]
+    ],
+    "takeaway": "对大多数中国制造出口商而言，Climate Group旗下最具切身影响的是RE100及其对中国绿证（GEC）的认可规则；而关注海外重工业客户低碳转型的企业则可同步跟踪SteelZero与ConcreteZero。"
+  },
+  "faqs": [
+    {
+      "q": "Climate Group和RE100是什么关系？是同一个组织吗？",
+      "a": "不是同一个法律实体，而是“主办机构与旗下倡议品牌”的关系。Climate Group成立于2004年，是一家独立的气候行动非营利组织；RE100是Climate Group与CDP联合发起的全球100%可再生电力企业行动倡议，由Climate Group负责运营和管理。此外，EV100、EP100、SteelZero和ConcreteZero也都是Climate Group旗下的行动品牌。"
+    },
+    {
+      "q": "2025年RE100认可中国绿证（GEC）具体指什么变化？",
+      "a": "根据机构职能与行业规则动态信息，RE100于2025年对中国绿证（GEC）给予无条件认可。这意味着企业在使用中国绿证证明其可再生电力消费时，不再面临此前可能存在的额外跨国捆绑限制或附加条件。对中国境内工厂而言，这大幅简化了绿电证明流程，降低了购买境外绿证的替代成本。"
+    },
+    {
+      "q": "不加入RE100的中国工厂也需要买绿证吗？",
+      "a": "这取决于客户要求与企业自身碳目标。即使工厂本身不是RE100成员，只要它的直接客户（如苹果、微软供应链或国际电子品牌）是RE100成员，客户就可能通过合同将绿电比例要求传导给工厂。这种情况下，工厂购买中国绿证或签订绿电交易合同往往是满足客户审核最经济合规的方式之一。"
+    },
+    {
+      "q": "纽约气候周（Climate Week NYC）也是Climate Group主办的吗？",
+      "a": "是的，纽约气候周（Climate Week NYC）由Climate Group主办，是每年全球气候政策与商业行动领域最具影响力的大型政商集会之一。各国政府代表、跨国企业CEO、金融机构与投资人在此期间集中发布气候目标、净零承诺与行业合作倡议。We Mean Business等联盟伙伴也常在其官网报道参与纽约气候周的相关活动。"
+    }
+  ],
+  "relatedSlugs": [
+    "cdp-21",
+    "sbti-29",
+    "wbcsd-95",
+    "2-ii-90",
+    "acga-1999"
+  ],
+  "sources": [
+    {
+      "title": "Climate Group About us 官方机构介绍页面",
+      "url": "https://www.theclimategroup.org/about-us",
+      "type": "official-portal"
+    },
+    {
+      "title": "Climate Group Annual reports 官方年度报告库",
+      "url": "https://www.theclimategroup.org/annual-reports",
+      "type": "official-report"
+    },
+    {
+      "title": "EV100 电动交通转型倡议官方专页",
+      "url": "https://www.theclimategroup.org/ev100",
+      "type": "official-portal"
+    }
+  ]
+}

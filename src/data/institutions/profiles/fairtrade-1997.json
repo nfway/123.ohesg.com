@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "slug": "fairtrade-1997",
+  "name": "Fairtrade International",
+  "longName": "Fairtrade International",
+  "longNameZh": "国际公平贸易标签组织",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Fairtrade International（国际公平贸易标签组织）",
+  "metaDescription": "国际公平贸易标签组织1997年成立，制定公平贸易最低保护价、社区溢价及劳工与环境准入标准，保障发展中国家小农与工人的合理收益。",
+  "tldr": "国际公平贸易标签组织1997年成立，制定公平贸易核心标准、最低保护价与社区溢价机制，保障发展中国家小农与工人的合理收益，覆盖咖啡、可可、茶叶、棉花等农产品，并通过独立认证机构核查合规。中国部分茶叶、棉花合作社与出口贸易商已纳入该体系，其价格机制也是欧盟CSDDD与生计收入议题的重要参照。",
+  "aboutZh": "1997年成立的公平贸易标准组织，制定最低保护价、社区溢价及劳工与环境准入标准，通过独立认证机构核查合作社、贸易商与品牌企业合规，覆盖咖啡、可可、茶叶、棉花等。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q519711",
+    "https://www.fairtrade.net/"
+  ],
+  "esgTopics": {
+    "e": [
+      "公平贸易环境标准与气候适应",
+      "零毁林要求与农林复合经营"
+    ],
+    "s": [
+      "最低保护价与社区溢价（Fairtrade Premium）",
+      "小农与雇佣工人的劳工权益保障",
+      "生计收入（Living Income）与生活工资"
+    ],
+    "g": [
+      "独立认证机构合规核查与供应链追溯"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Fairtrade认证运作机制说明页",
+      "version": "官网现行说明页",
+      "scope": "介绍公平贸易认证的运作方式，包括生产者组织（小农合作社或雇佣工人工坊）、贸易商与品牌企业的认证要求，最低保护价与社区溢价的适用规则，以及认证机构如何依据公平贸易标准开展审核。该页面为机制说明，具体条款以公平贸易标准文本为准。",
+      "mandatory": "自愿性认证：经认证机构审核后获证，标准对获证者具约束力",
+      "url": "https://www.fairtrade.net/us-en/why-fairtrade/how-we-do-it/how-fairtrade-certification-works.html"
+    },
+    {
+      "name": "Fairtrade供应链追溯说明页",
+      "version": "官网现行说明页",
+      "scope": "说明公平贸易产品在供应链中的追溯要求，包括获认证产品交易记录、含量匹配与标识使用规则，确保带有公平贸易标签的产品确实来自获认证生产者组织并支付了约定的最低价与溢价。",
+      "mandatory": "追溯要求：对获认证贸易商与品牌企业具有约束力",
+      "url": "https://www.fairtrade.net/us-en/why-fairtrade/how-we-do-it/traceability-in-fairtrade-supply-chains.html"
+    },
+    {
+      "name": "Fairtrade企业申请认证入口页",
+      "version": "官网现行申请入口",
+      "scope": "面向贸易商与品牌企业介绍申请公平贸易认证的条件、流程与费用结构，帮助企业确定认证范围与产品线，并联系认证机构启动审核。该页面为申请指引，不包含标准条款。",
+      "mandatory": "申请指引：供拟认证企业参考",
+      "url": "https://www.fairtrade.net/us-en/for-business/get-certified/get-started.html"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "公平贸易体系覆盖中国部分茶叶、棉花及农产品合作社与出口贸易商，通过最低保护价与社区溢价改善小农收益，也是欧盟CSDDD与生计收入议题讨论的重要参照。",
+    "points": [
+      {
+        "title": "茶叶与棉花合作社的参与",
+        "detail": "中国部分茶叶与棉花合作社已取得公平贸易认证，向欧美品牌供货时可按最低保护价销售并获取社区溢价，用于生产设施改造、培训与社区项目。"
+      },
+      {
+        "title": "出口贸易商与品牌企业认证",
+        "detail": "采购公平贸易原料的中国加工与贸易企业需取得认证，建立交易记录与含量匹配台账，并在产品包装上按规则使用公平贸易标签。"
+      },
+      {
+        "title": "CSDDD与生计收入议题参照",
+        "detail": "欧盟CSDDD要求企业识别与应对供应链人权与环境不利影响，公平贸易的最低价、溢价与生产者参与机制可作为采购实践中支持小农生计收入的参照方案。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业取得公平贸易认证的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认参与角色与产品范围",
+        "detail": "确定企业作为生产者组织、贸易商还是品牌参与，核对产品是否在公平贸易标准覆盖范围内。"
+      },
+      {
+        "step": 2,
+        "name": "联系认证机构并申请",
+        "detail": "通过申请入口联系公平贸易认证机构，提交企业信息、产品与供应链资料并确认审核安排。"
+      },
+      {
+        "step": 3,
+        "name": "接受审核并建立交易记录",
+        "detail": "接受认证机构审核，建立公平贸易产品采购、最低价支付、溢价支付与含量匹配记录，整改不符合项后获证。"
+      },
+      {
+        "step": 4,
+        "name": "标签使用与持续合规",
+        "detail": "按规则在产品包装与宣传中使用公平贸易标签，定期向认证机构报告交易数据与溢价使用情况，接受后续审核并持续满足标准要求。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Fairtrade与相邻农业认证的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Fairtrade International（本条目）",
+        "公平贸易标准、最低保护价与社区溢价",
+        "自愿性认证，由品牌采购与消费者需求驱动",
+        "价格机制加劳工环境标准，强调小农与工人收益"
+      ],
+      [
+        "Rainforest Alliance",
+        "农业可持续认证与追溯平台",
+        "自愿性第三方认证",
+        "侧重环境标准、零毁林与地理定位追溯"
+      ],
+      [
+        "BCI",
+        "Better Cotton棉花可持续标准",
+        "由品牌采购要求驱动",
+        "聚焦棉花种植环节的可持续性要求"
+      ],
+      [
+        "SAI",
+        "SA8000社会责任管理体系认证",
+        "第三方认证规则",
+        "面向工厂的社会责任管理体系，不涉及价格机制"
+      ]
+    ],
+    "takeaway": "公平贸易以价格与溢价机制直接支持生产者收益，雨林联盟与BCI侧重环境与种植管理，SA8000针对工厂劳工条件；采购多种农产品的企业可按品类与客户要求组合运用。"
+  },
+  "faqs": [
+    {
+      "q": "Fairtrade International是什么组织？",
+      "a": "Fairtrade International（国际公平贸易标签组织）1997年成立，负责制定全球公平贸易体系的核心标准、最低保护价与社区溢价机制，通过独立认证机构核查生产者组织、贸易商与品牌企业的合规性，并以公平贸易标签向消费者标识产品。"
+    },
+    {
+      "q": "公平贸易最低保护价和社区溢价是如何运作的？",
+      "a": "最低保护价为获认证生产者组织提供价格下限，当市场价格高于该下限时按市场价交易；社区溢价是在成交价之外额外支付给生产者组织的资金，由其民主决定用于生产或社区项目。两者共同构成公平贸易体系保障小农收益的核心机制。"
+    },
+    {
+      "q": "中国企业如何参与公平贸易体系？",
+      "a": "中国的茶叶、棉花等农产品合作社可以申请成为获认证生产者组织，加工与出口贸易企业则可申请贸易商认证，按标准采购与交易获认证原料并保留记录。企业需通过公平贸易认证机构的审核并持续报告交易数据。"
+    },
+    {
+      "q": "公平贸易与雨林联盟认证有什么区别？",
+      "a": "公平贸易以最低保护价与社区溢价保障生产者收益，并配套劳工与环境标准；雨林联盟侧重可持续农业、零毁林与地理定位追溯，不设定价格机制。两者均为自愿性第三方认证，部分产品可同时取得。"
+    }
+  ],
+  "relatedSlugs": [
+    "bci-2009",
+    "gri-13-2022",
+    "accountability-81",
+    "sai-platform-2002",
+    "bse-2021",
+    "c2cpii-2010"
+  ],
+  "sources": [
+    {
+      "title": "Fairtrade企业申请认证页",
+      "url": "https://www.fairtrade.net/us-en/for-business/get-certified.html",
+      "type": "official-portal"
+    },
+    {
+      "title": "Fairtrade认证合规保障说明页",
+      "url": "https://www.fairtrade.net/us-en/why-fairtrade/how-we-do-it/assuring-integrity-in-checking-compliance.html",
+      "type": "official-portal"
+    },
+    {
+      "title": "Fairtrade报告与趋势栏目页",
+      "url": "https://www.fairtrade.net/us-en/why-fairtrade/impact/reports-trends.html",
+      "type": "official-report"
+    },
+    {
+      "title": "Fairtrade认证企业权益说明页",
+      "url": "https://www.fairtrade.net/us-en/for-business/benefits-of-being-certified.html",
+      "type": "official-portal"
+    }
+  ]
+}

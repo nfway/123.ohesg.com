@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "nzaoa-2019",
+  "name": "NZAOA",
+  "longName": "UN-convened Net-Zero Asset Owner Alliance",
+  "longNameZh": "联合国净零资产所有者联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "NZAOA（联合国净零资产所有者联盟）目标设定解读",
+  "metaDescription": "NZAOA（联合国净零资产所有者联盟）成立于2019年，由UNEP FI与UN PRI召集，承接PDC使命，要求成员每五年设定组合减排目标。",
+  "tldr": "NZAOA（联合国净零资产所有者联盟）成立于2019年，是由UNEP FI与UN PRI联合召集、面向全球大型机构资产所有者的净零联盟，承接原投资组合脱碳联盟（PDC）的使命。其核心机制是通过《目标设定议定书》推动成员每五年设定可核查的投资组合减排目标，主要服务养老基金、主权基金与保险资产所有者。",
+  "aboutZh": "2019年由UNEP FI与UN PRI召集的净零联盟，承接PDC使命，以《目标设定议定书》组织全球养老与保险资产所有者设定五年期组合减排目标。",
+  "wikidataOrSameAs": [
+    "https://www.unepfi.org/net-zero-alliance/",
+    "https://www.unepfi.org/net-zero-alliance/about/",
+    "https://www.unepfi.org/publications/nzaoa-2026-progress-report/"
+  ],
+  "esgTopics": {
+    "e": [
+      "资产所有者投资组合范围一、二、三排放核算",
+      "五年期可核查组合脱碳目标设定",
+      "被投企业净零转型路线图的股东参与"
+    ],
+    "s": [],
+    "g": [
+      "资产所有者气候承诺治理与问责机制",
+      "联盟政策倡导与碳定价立场协调",
+      "受托管理责任与净零目标一致性披露"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "NZAOA About 联盟介绍官方页面",
+      "version": "官方现行联盟使命与概况说明",
+      "scope": "NZAOA官方概况页面，介绍联盟的联合国召集背景、成员定位、净零承诺框架及其推动资产所有者实现2050净零排放的核心路径，是理解《目标设定议定书》运作机制的基础入口。",
+      "mandatory": "自愿性联盟承诺：约束签署成员自身设定的净零目标",
+      "url": "https://www.unepfi.org/net-zero-alliance/about/"
+    },
+    {
+      "name": "NZAOA 2026 Progress Report 年度进展报告",
+      "version": "2026年发布的联盟进展报告",
+      "scope": "该页面发布NZAOA 2026年度进展报告，汇总联盟成员在组合脱碳目标落地、行业参与及方法论实施方面的最新进展。属于联盟成员履约跟踪报告，可用于观察机构净零承诺的执行情况，而非强制性法规文本。",
+      "mandatory": "联盟成员进展披露：记录成员自愿承诺执行情况",
+      "url": "https://www.unepfi.org/publications/nzaoa-2026-progress-report/"
+    },
+    {
+      "name": "NZAOA Structure and Governance 组织架构与治理",
+      "version": "官方现行治理架构说明",
+      "scope": "官方治理专页，说明NZAOA的指导委员会、工作组、秘书处支持以及与UNEP FI、UN PRI之间的治理分工，帮助外部机构理解联盟立场文件和目标设定的决策程序与代表机制。",
+      "mandatory": "内部治理规则：规范联盟机构运作与决策",
+      "url": "https://www.unepfi.org/net-zero-alliance/about/structure-and-governance/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "NZAOA是原PDC的承接方。其成员包括安联、友邦、淡马锡系等国际大型资产所有者，这些机构在亚太及中国持有大量高排放行业资产，持续通过股东参与和组合管理向被投企业施压净零转型。",
+    "points": [
+      {
+        "title": "在华持仓企业转型路线压力",
+        "detail": "对在香港、新加坡及欧美上市的能源、电力、钢铁与水泥企业而言，若主要外资股东属于NZAOA成员，其在股东大会投票、气候提案提交和一对一沟通中将更频繁地被要求披露与2050净零对齐的中期减排目标与资本开支计划。"
+      },
+      {
+        "title": "资产所有者筛选资管机构标准",
+        "detail": "保险与养老金类NZAOA成员在委托外部资管机构管理中国或亚太组合时，会将资管机构自身的净零承诺和脱碳方法纳入尽调，间接推动在华开展业务的资管公司强化组合碳足迹监测。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "资产所有者对标NZAOA设定组合净零目标流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核算投资组合碳基线",
+        "detail": "梳理上市股权、公司债、房地产等资产类别的持仓权重，参照主流碳核算方法计算组合融资排放并确定基准年份与覆盖范围。"
+      },
+      {
+        "step": 2,
+        "name": "依据议定书设定五年目标",
+        "detail": "按照联盟《目标设定议定书》确定子组合或全组合减排目标、气候解决方案配置目标及相对参考基准的偏差控制区间。"
+      },
+      {
+        "step": 3,
+        "name": "制定资产层面的实施路径",
+        "detail": "通过资产再配置、行业参与计划、管理人委托调整以及高排放被投企业转型对话，落实组合脱碳行动而非简单剥离资产。"
+      },
+      {
+        "step": 4,
+        "name": "年度跟踪并参与联盟报告",
+        "detail": "定期复核组合碳强度变化与目标达成度，向联盟提交进展数据并纳入年度进展报告披露，按五年周期滚动更新目标。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "NZAOA与其他净零金融联盟对比",
+    "columns": [
+      "对比对象",
+      "成员主体",
+      "召集或支持机构",
+      "核心机制"
+    ],
+    "rows": [
+      [
+        "NZAOA（本条目）",
+        "养老金、保险、主权基金等资产所有者",
+        "UNEP FI与UN PRI联合召集",
+        "《目标设定议定书》五年期组合减排目标"
+      ],
+      [
+        "NZAM",
+        "全球资产管理公司与基金",
+        "IIGCC、AIGCC、PRI等支持",
+        "资管机构净零承诺声明与投资框架"
+      ],
+      [
+        "NZBA",
+        "银行机构",
+        "UNEP FI召集框架下的银行联盟",
+        "银行融资排放目标与净零银行原则"
+      ],
+      [
+        "GFANZ",
+        "跨金融行业的伞形协调联盟",
+        "全球金融净零合作平台",
+        "协调各行业联盟方法与政策倡导"
+      ]
+    ],
+    "takeaway": "区分资产所有者与资管人的角色最为关键：养老金、保险资金等最终资金方对标NZAOA的五年目标机制；受托管理组合的资管公司则主要对应NZAM的投资承诺体系。"
+  },
+  "faqs": [
+    {
+      "q": "NZAOA承接了哪个早期机构的目标？两者是什么关系？",
+      "a": "NZAOA承接的是原投资组合脱碳联盟（Portfolio Decarbonization Coalition，简称PDC）的使命。PDC是早期推动机构投资者测算和管理投资组合碳足迹的重要组织，随着净零议题升温，其相关工作与目标框架被整合进2019年成立的联合国净零资产所有者联盟（NZAOA）之中，NZAOA是这一脉络下的正式延续机制。"
+    },
+    {
+      "q": "加入NZAOA对养老基金或保险公司有法律强制力吗？",
+      "a": "加入NZAOA属于自愿性行业承诺，本身不是国家法律法规，也不产生直接的行政处罚。但成员加入时需遵循联盟《目标设定议定书》的要求，包括每五年设定可核查的组合减排目标并定期披露进展。若成员无法持续满足承诺要求，可能面临联盟治理层面的约束或退出安排。"
+    },
+    {
+      "q": "NZAOA的五年目标主要考核什么指标？",
+      "a": "根据联盟核心机制，五年目标主要围绕投资组合温室气体减排（通常以碳强度下降百分比表示）以及气候解决方案投资配置等维度设定，并要求明确覆盖的资产范围与基准情景。联盟通过《目标设定议定书》不断细化不同资产类别的核算口径，使不同资产所有者的目标具备可比性和可核查性。"
+    },
+    {
+      "q": "NZAOA和NZAM在净零金融体系中有什么区别？",
+      "a": "NZAOA的成员是资产所有者（Asset Owners），即掌握养老金、保险准备金和主权财富资金的机构，它们直接决定资产配置并委托他人管理资金；NZAM的成员是资产管理公司（Asset Managers），负责受托投资运作。两者由联合国相关机制和行业机构分别协调，并在目标传导上相互衔接：资产所有者要求资管人提供符合其净零目标的产品。"
+    }
+  ],
+  "relatedSlugs": [
+    "pdc-46",
+    "gfanz-2021",
+    "unep-fi-75",
+    "un-pri-36",
+    "nzam-2020",
+    "pcaf-2015"
+  ],
+  "sources": [
+    {
+      "title": "NZAOA 官方联盟概况与使命说明页面",
+      "url": "https://www.unepfi.org/net-zero-alliance/about/",
+      "type": "official-portal"
+    },
+    {
+      "title": "NZAOA 2026 Progress Report 联盟年度进展报告",
+      "url": "https://www.unepfi.org/publications/nzaoa-2026-progress-report/",
+      "type": "official-report"
+    },
+    {
+      "title": "NZAOA Structure and Governance 治理架构官方说明",
+      "url": "https://www.unepfi.org/net-zero-alliance/about/structure-and-governance/",
+      "type": "official-portal"
+    }
+  ]
+}

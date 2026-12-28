@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "verra-2007",
+  "name": "Verra",
+  "longName": "Verra",
+  "longNameZh": "Verra",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Verra：VCS 自愿碳标准与碳信用注册体系",
+  "metaDescription": "Verra成立于2007年，管理签发量最大的VCS标准及CCB、SD VISta、塑料减排标准，连接CORSIA与ICVCM CCP标签体系。",
+  "tldr": "Verra成立于2007年，是全球签发量最大的自愿碳标准VCS（Verified Carbon Standard）的管理方，同时运营气候社区生物多样性标准（CCB）、SD VISta可持续发展影响标准与塑料减排标准，并维护碳信用注册体系，是中国出海企业采购国际碳信用及对接CORSIA、ICVCM CCP标签时最常接触的机构。",
+  "aboutZh": "Verra成立于2007年，管理全球签发量最大的自愿碳标准VCS，并运营CCB、SD VISta与塑料减排标准及相关注册体系。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q36969446",
+    "https://verra.org/",
+    "https://verra.org/about/overview/"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体减排与清除项目量化核证",
+      "森林与土地利用碳汇（REDD+及林业）管理",
+      "塑料废弃物减排与回收信用机制"
+    ],
+    "s": [
+      "气候社区生物多样性（CCB）项目社区权益保障",
+      "SD VISta可持续发展协同效益核验"
+    ],
+    "g": []
+  },
+  "coreStandards": [
+    {
+      "name": "VCS 自愿碳标准官方计划专页（Verified Carbon Standard）",
+      "version": "现行 VCS 计划专页（含 VCS Version 5 资源导航）",
+      "scope": "该链接为Verra旗下VCS（Verified Carbon Standard）官方计划主专页，介绍VCS作为全球签发量最大自愿碳标准的定位、项目开发参与方式及注册体系入口，并提供VCS Version 5版本资源专页链接。企业和开发者可通过该页面进入VCS规则文件、方法学与注册登记说明。",
+      "mandatory": "第三方自愿碳标准：申请VCS项目注册与信用签发的开发方须遵守",
+      "url": "https://verra.org/programs/verified-carbon-standard/"
+    },
+    {
+      "name": "VCS 计划标准规则总览页（VCS Program Standard Overview）",
+      "version": "现行 VCS Program Standard 官方总览页面",
+      "scope": "该链接指向Verra官网program-methodology路径下的VCS Program Standard官方Overview页面，属于VCS核心计划规则文件的总览入口，说明项目从立项、审定、核查到签发碳信用所需遵循的程序框架与规则文档结构，供项目业主、开发者及核查机构查阅正式计划标准规则。",
+      "mandatory": "项目注册核心计划规则：VCS注册项目开发各阶段须符合",
+      "url": "https://verra.org/program-methodology/vcs-program-standard/overview/"
+    },
+    {
+      "name": "CCB 气候社区生物多样性标准计划细则专页",
+      "version": "现行 CCB Program 官方细则说明页",
+      "scope": "该页面链接标题为CCB Program Details - Verra，专门介绍Verra管理的气候、社区和生物多样性标准（CCB）计划的具体项目要求与运作细节，用于评估和核证项目在减缓气候变化之外对当地社区发展与生物多样性保护产生的协同效益。该页面是CCB计划的官方项目说明与规则入口。",
+      "mandatory": "自愿性附加认证标准：由申请CCB标签的VCS项目选择采用",
+      "url": "https://verra.org/programs/ccbs/ccbs-program-details/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国历史上拥有大量VCS注册碳减排项目，Verra体系也是出海企业采购国际碳信用、对接CORSIA航空碳抵消与ICVCM CCP标签时最常接触的国际碳登记体系。",
+    "points": [
+      {
+        "title": "存量VCS项目业主日常合规",
+        "detail": "中国国内早期开发了数量众多的风电、光伏、林业及甲烷利用VCS项目。项目业主在存量碳信用交易、核销或延续注册时，仍需遵循Verra的项目管理规则、核查周期要求及注册账户操作规范，并关注VCS规则版本迭代对方法学可用性的影响。"
+      },
+      {
+        "title": "国际航空与出海采购对接",
+        "detail": "中国航空相关服务链企业及有国际自愿抵消需求的出海买家在接触CORSIA合格排放单位或国际买家碳中和采购时，经常需要筛选Verra注册且获得特定资格（如ICVCM CCP标签）的碳信用。买家应在Verra注册系统中核对项目状态、方法学与序列号。"
+      },
+      {
+        "title": "多元议题标准拓展选择",
+        "detail": "除温室气体减排外，Verra旗下的SD VISta允许项目对非碳的可持续发展影响（如水质改善、社区福祉）进行独立核证并交易相应影响力单位，塑料减排标准则为塑料污染治理项目提供量化与信用签发路径，拓宽了中国绿色项目的国际化变现渠道。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在Verra体系开发或采购VCS碳信用的基本流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "选定方法学与项目适用边界",
+        "detail": "在Verra官网核对拟开发项目适用的现行VCS方法学及其版本状态，确认项目类型、计入期资格和地理范围符合该方法学要求。"
+      },
+      {
+        "step": 2,
+        "name": "编写项目描述文件并审定",
+        "detail": "编制项目描述文件（PDD），论证减排额外性、基准线情景与监测方案，并聘请Verra认可的独立审定/核查机构（VVB）开展项目审定。"
+      },
+      {
+        "step": 3,
+        "name": "完成注册与定期监测核查",
+        "detail": "向Verra提交审定材料申请项目注册，注册后按监测期收集实测排放与活动数据，编写监测报告并通过VVB核查后申请碳信用签发。"
+      },
+      {
+        "step": 4,
+        "name": "在注册系统完成交易与注销",
+        "detail": "买家或终端使用方在Verra注册系统核验收到的信用批次序列号、 vintage（年份）与项目标签（如CCB或CCP状态），并按用途完成注销以防止重复计算。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Verra与Gold Standard、ACR等碳标准对比",
+    "columns": [
+      "对比对象",
+      "成立年份与背景",
+      "核心标准体系",
+      "差异化特点"
+    ],
+    "rows": [
+      [
+        "Verra（本条目）",
+        "2007年成立",
+        "VCS、CCB、SD VISta、塑料减排标准",
+        "全球签发量最大的自愿碳标准体系，项目与方法学覆盖广"
+      ],
+      [
+        "Gold Standard",
+        "2003年由WWF等国际组织发起",
+        "GS4GG黄金标准",
+        "强制要求项目量化贡献至少两项SDG，强调发展协同效益溢价"
+      ],
+      [
+        "ACR（美国碳登记处）",
+        "1996年成立（Winrock旗下）",
+        "ACR标准与方法学体系",
+        "北美老牌私营登记机构，获加州CARB及CORSIA认可"
+      ],
+      [
+        "CAR（气候行动储备）",
+        "2001年成立",
+        "标准化碳抵消议定书（Protocols）",
+        "北美非营利抵消登记机构，以严格议定书设计著称"
+      ]
+    ],
+    "takeaway": "VCS覆盖面最广、流动性最强；若采购方重视SDG协同效益可叠加CCB或看Gold Standard；北美合规航空领域ACR和CAR认可度突出。"
+  },
+  "faqs": [
+    {
+      "q": "VCS和Verra是什么关系？VCUs又指什么？",
+      "a": "Verra是2007年成立的机构实体，负责管理和运营包括VCS在内的多个环境标准与注册体系；VCS（Verified Carbon Standard，自愿碳标准）是Verra管理的旗舰温室气体减排与清除标准，也是全球签发量最大的自愿碳标准。通过VCS项目注册并签发出来的温室气体碳信用单位即通常所说的VCUs（Verified Carbon Units），可在Verra注册系统中进行追踪和注销。"
+    },
+    {
+      "q": "Verra旗下除了VCS还有哪些标准？",
+      "a": "根据机构核心职责与官网链接信息，Verra除旗舰VCS标准外，还运营四类相关机制：一是气候、社区与生物多样性标准（CCB），侧重项目在气候以外的社区和生物多样性效益；二是SD VISta（可持续发展核证影响标准），用于核证非碳类的可持续发展影响成果；三是塑料废弃物减排标准（Plastic Waste Reduction Standard），聚焦塑料回收与减量信用；此外还提供范围三标准、JNR（管辖级REDD+框架）等专项计划入口。"
+    },
+    {
+      "q": "中国早期开发的Verra VCS项目现在还能交易吗？",
+      "a": "项目能否正常签发和交易取决于具体项目注册状态、监测报告是否按期完成核查、所采用方法学是否在Verra现行规则下持续有效，以及买家所在市场对该项目类型和年份的接受度。部分早期可再生能源方法学在国际市场面临额外性争议或买家限制。业主与买方都应先在Verra公开注册系统中核实项目与信用的实时状态，并结合ICVCM CCP审批情况评估市场价值。"
+    },
+    {
+      "q": "购买Verra碳信用时如何避免买到“漂绿”或重复计算的信用？",
+      "a": "首先应在Verra官方注册系统验证信用序列号和当前持有人状态，确保交易后完成正式注销（retirement）而非仅在私人合同层面转让。其次关注碳信用的年份、方法学和项目额外性，优先选择已通过ICVCM的CCP计划与方法学评估的信用批次。最后买方自身的对外宣传需符合VCMI等需求侧声明规则，不要把碳抵消写成自身直接减排。"
+    }
+  ],
+  "relatedSlugs": [
+    "icvcm-2021",
+    "gold-standard-2003",
+    "acr-1996",
+    "car-2001",
+    "ghg-protocol-93"
+  ],
+  "sources": [
+    {
+      "title": "Verra 官方 VCS（Verified Carbon Standard）计划专页",
+      "url": "https://verra.org/programs/verified-carbon-standard/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Verra VCS Program Standard 规则总览页面",
+      "url": "https://verra.org/program-methodology/vcs-program-standard/overview/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Verra CCB 气候社区生物多样性计划细则专页",
+      "url": "https://verra.org/programs/ccbs/ccbs-program-details/",
+      "type": "official-portal"
+    }
+  ]
+}

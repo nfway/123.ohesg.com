@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "slug": "rainforest-alliance-1987",
+  "name": "Rainforest Alliance",
+  "longName": "Rainforest Alliance",
+  "longNameZh": "雨林联盟",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Rainforest Alliance（雨林联盟）认证与EUDR追溯",
+  "metaDescription": "雨林联盟1987年成立，是2018年合并UTZ后的全球农业可持续认证组织，以绿青蛙标签闻名，提供零毁林、再生农业与欧盟EUDR地理定位追溯方案。",
+  "tldr": "雨林联盟1987年成立，2018年合并UTZ后成为全球农业可持续认证与热带雨林保护标准组织，以绿青蛙标签覆盖茶叶、咖啡、可可等农产品。现行可持续农业标准包含农场与供应链要求，配套追溯附件和MultiTrace追溯平台，支持欧盟零毁林法案（EUDR）的地理定位数据需求。中国云南、浙江、福建等产区的出口茶叶与咖啡供应链广泛采用该认证。",
+  "aboutZh": "1987年成立、2018年合并UTZ的农业可持续认证组织，以绿青蛙标签覆盖茶叶、咖啡、可可等农产品，提供农场与供应链标准、追溯平台及EUDR地理定位方案。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q2034373",
+    "https://www.rainforest-alliance.org/",
+    "https://www.rainforest-alliance.org/for-business/certification/sustainable-agriculture-certification/"
+  ],
+  "esgTopics": {
+    "e": [
+      "农业零毁林与地理定位追溯（EUDR）",
+      "再生农业与土壤、水资源管理",
+      "农药使用与生物多样性保护"
+    ],
+    "s": [
+      "农场工人权益、职业健康安全与生活收入"
+    ],
+    "g": [
+      "供应链参与者认证与MultiTrace追溯平台"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "雨林联盟可持续农业标准（现行版本）",
+      "version": "官网现行版本（知识中心持续更新）",
+      "scope": "规定获认证农场与管理组在环境、社会和经济方面的要求，涵盖生态系统保护、水资源与土壤管理、农药使用、工人权益与职业健康安全，并按不同规模与风险等级设定要求适用方式。该页面为现行标准入口，具体条款以标准正文与附件为准。",
+      "mandatory": "自愿性第三方认证：农场与供应链企业经审核后获证",
+      "url": "https://knowledge.rainforest-alliance.org/docs/certification-standard-current"
+    },
+    {
+      "name": "雨林联盟追溯附件（Traceability Annex v1.4）",
+      "version": "v1.4",
+      "scope": "规定获认证产品在供应链中的追溯要求，包括地理定位信息收集、批次识别、认证含量计算与交易记录保存，是供应链企业使用MultiTrace平台传递获认证产品信息、并向欧盟进口商提供EUDR尽职调查数据的依据。",
+      "mandatory": "标准附件：对获认证供应链参与者具有约束力",
+      "url": "https://knowledge.rainforest-alliance.org/docs/traceability-annex-v14"
+    },
+    {
+      "name": "雨林联盟供应链参与者认证指引页",
+      "version": "官网现行指引",
+      "scope": "面向贸易商、加工商与品牌企业，说明申请雨林联盟认证的条件、流程与所需文件，包括认证范围界定、认证机构选择与审核安排。该页面为申请指引，不包含标准条款。",
+      "mandatory": "申请指引：供供应链企业参考",
+      "url": "https://knowledge.rainforest-alliance.org/docs/getting-certified-as-a-supply-chain-organization"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "雨林联盟认证广泛覆盖云南、浙江、福建等产区的中国出口茶叶与咖啡供应链，是雀巢、联合利华、星巴克等跨国食品饮料企业的核心上游认证之一，追溯附件与平台可支持EUDR地理定位要求。",
+    "points": [
+      {
+        "title": "茶叶与咖啡产区的认证",
+        "detail": "中国茶叶与咖啡种植基地及加工企业向跨国品牌供货时，通常被要求取得雨林联盟认证，农场需按可持续农业标准管理农药使用、生态保护与工人权益。"
+      },
+      {
+        "title": "出口贸易商的供应链认证",
+        "detail": "茶叶、咖啡出口贸易商需取得供应链参与者认证，建立获认证产品的采购、批次与含量记录，并通过MultiTrace平台向客户传递追溯信息。"
+      },
+      {
+        "title": "EUDR合规的数据准备",
+        "detail": "向欧盟出口咖啡、可可、茶叶等产品的企业需提供生产地块地理定位与零毁林证据，雨林联盟追溯体系可作为数据收集与传递的工具之一。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "农产品供应链企业取得雨林联盟认证的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认认证范围与客户要求",
+        "detail": "界定申请认证的农场、加工厂或贸易环节，核对产品是否在标准覆盖范围内及客户对认证等级的要求。"
+      },
+      {
+        "step": 2,
+        "name": "对照标准开展差距评估",
+        "detail": "对照可持续农业标准的农场要求或供应链要求开展自评，重点核查地理定位记录、农药使用、工人权益与追溯台账。"
+      },
+      {
+        "step": 3,
+        "name": "整改并选择认证机构审核",
+        "detail": "完成整改后选择雨林联盟认可的认证机构，接受文件与现场审核，整改不符合项后取得证书。"
+      },
+      {
+        "step": 4,
+        "name": "追溯平台记录与年度审核",
+        "detail": "在MultiTrace平台登记获认证产品交易，保留追溯记录，并在证书有效期内接受年度监督审核。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "雨林联盟与相邻农业可持续认证的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Rainforest Alliance（本条目）",
+        "农业可持续认证与追溯平台",
+        "自愿性第三方认证，由品牌采购要求驱动",
+        "农场要求加供应链要求，配套追溯附件与地理定位"
+      ],
+      [
+        "Fairtrade International",
+        "公平贸易最低价与溢价认证",
+        "自愿性第三方认证",
+        "以最低保护价与社区溢价保障小农与工人收益"
+      ],
+      [
+        "BCI",
+        "Better Cotton棉花可持续标准",
+        "由品牌采购要求驱动",
+        "聚焦棉花种植，采用许可与能力建设模式"
+      ],
+      [
+        "PEFC",
+        "森林认证体系认可计划",
+        "自愿性第三方认证",
+        "针对森林经营与木制品监管链，不覆盖农产品"
+      ]
+    ],
+    "takeaway": "雨林联盟以环境与社会标准加追溯平台覆盖多种农产品，Fairtrade侧重收益保障，BCI专注棉花；茶叶与咖啡出口企业通常需按客户要求组合采用，并提前准备EUDR地理定位数据。"
+  },
+  "faqs": [
+    {
+      "q": "雨林联盟是什么组织？",
+      "a": "Rainforest Alliance（雨林联盟）1987年成立，2018年合并UTZ后成为全球农业可持续认证与热带雨林保护标准组织，以绿青蛙标签标识符合其可持续农业标准的农产品，覆盖茶叶、咖啡、可可、香蕉等品类。"
+    },
+    {
+      "q": "雨林联盟认证对中国茶叶和咖啡出口企业有什么作用？",
+      "a": "雀巢、联合利华、星巴克等跨国食品饮料企业将雨林联盟认证作为上游采购的重要条件，中国云南、浙江、福建等产区的种植基地与出口贸易商取得认证后，可进入其供应链并向欧盟客户提供追溯数据。"
+    },
+    {
+      "q": "雨林联盟追溯平台如何支持欧盟EUDR合规？",
+      "a": "雨林联盟追溯附件要求收集获认证产品的地理定位与批次信息，并通过MultiTrace平台在供应链中传递。向欧盟出口咖啡、可可、茶叶等产品的企业可利用这些记录履行零毁林尽职调查义务。"
+    },
+    {
+      "q": "雨林联盟与UTZ合并后标准有什么变化？",
+      "a": "2018年雨林联盟与UTZ合并后，原UTZ认证逐步并入统一的雨林联盟可持续农业标准与认证体系，原UTZ获证农场与供应链参与者按过渡安排转入新标准，现由同一认证机构网络实施审核。"
+    }
+  ],
+  "relatedSlugs": [
+    "fairtrade-1997",
+    "pefc-1999",
+    "bci-2009",
+    "rspo-2004",
+    "gri-13-2022",
+    "fsc-1993"
+  ],
+  "sources": [
+    {
+      "title": "雨林联盟可持续农业认证入门页",
+      "url": "https://www.rainforest-alliance.org/for-business/certification/sustainable-agriculture-certification/",
+      "type": "official-portal"
+    },
+    {
+      "title": "雨林联盟MultiTrace追溯平台用户指引手册",
+      "url": "https://knowledge.rainforest-alliance.org/docs/multitrace-traceability-user-manual-guidance",
+      "type": "official-standard"
+    },
+    {
+      "title": "雨林联盟追溯指引（Traceability Guidance）PDF",
+      "url": "https://www.rainforest-alliance.org/wp-content/uploads/2022/01/RA-Traceability-Guidance.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "雨林联盟认证概览页",
+      "url": "https://knowledge.rainforest-alliance.org/docs/overview-of-the-rainforest-alliance-certification",
+      "type": "official-portal"
+    }
+  ]
+}

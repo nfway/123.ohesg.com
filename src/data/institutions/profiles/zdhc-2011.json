@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "zdhc-2011",
+  "name": "ZDHC",
+  "longName": "Zero Discharge of Hazardous Chemicals Foundation",
+  "longNameZh": "有害化学物质零排放基金会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ZDHC（有害化学物质零排放基金会）MRSL与废水指南",
+  "metaDescription": "有害化学物质零排放基金会2011年由全球鞋服品牌发起，发布生产限用物质清单（MRSL）、废水与污泥排放指南及Gateway化学品合规数据库。",
+  "tldr": "ZDHC全称有害化学物质零排放基金会，2011年由全球头部鞋服品牌发起，是供应链化学品管理标准组织，发布生产限用物质清单（MRSL）、废水与污泥排放指南，并运营Gateway化学品合规数据库与认可解决方案提供商体系。国内印染、制革、鞋材与助剂化工企业进入耐克、阿迪达斯、H&M等国际品牌供应链时，需满足MRSL Level 1至3符合性及废水检测数据上传要求。",
+  "aboutZh": "由全球鞋服品牌发起的供应链化学品管理标准组织，发布生产限用物质清单（MRSL）与废水指南，运营Gateway化学品合规数据库，服务于印染、制革与鞋服供应商。",
+  "wikidataOrSameAs": [
+    "https://www.roadmaptozero.com/",
+    "https://www.roadmaptozero.com/landingpage/lab-certifier-accreditation"
+  ],
+  "esgTopics": {
+    "e": [
+      "生产限用物质清单（MRSL）化学品准入",
+      "废水与污泥排放指南及检测数据",
+      "纤维碎片在生产废水中的释放"
+    ],
+    "s": [
+      "化学品安全与工人健康保护"
+    ],
+    "g": [
+      "Gateway化学品合规数据库与供应商透明度"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ZDHC生产限用物质清单（MRSL）专页",
+      "version": "官网现行MRSL页面（持续更新）",
+      "scope": "ZDHC MRSL规定纺织、服装与鞋类生产过程中有意禁用或限制使用的化学物质及其在商品化学品中的浓度限值，按Level 1至3的符合性评估路径供化学供应商证明产品合规，是印染、制革与鞋材供应商选择助剂的基础依据。",
+      "mandatory": "供应链标准：由品牌采购要求驱动",
+      "url": "https://www.roadmaptozero.com/mrsl"
+    },
+    {
+      "name": "ZDHC废水指南文件",
+      "version": "官网现行废水指南版本",
+      "scope": "规定湿法处理工厂（印染、洗涤、后整理等）废水与污泥的常规参数、限用物质限值、取样与检测报告要求，工厂需将检测数据上传至ZDHC平台供品牌查看，用于证明生产过程排放符合统一要求。",
+      "mandatory": "供应链标准：湿处理工厂须按品牌要求执行",
+      "url": "https://downloads.roadmaptozero.com/output/ZDHC-Wastewater-Guidelines"
+    },
+    {
+      "name": "ZDHC供应商项目专页",
+      "version": "官网现行供应商页面",
+      "scope": "面向供应商介绍ZDHC项目的参与方式，包括化学品采购管理、MRSL符合性验证、废水检测数据上传、审核培训与等级认可，帮助供应商系统化建立化学品管理体系以满足品牌要求。",
+      "mandatory": "项目说明：供应商参与路径与工具",
+      "url": "https://programme.roadmaptozero.com/suppliers"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "国内大量印染、制革、鞋材与助剂化工企业进入耐克、阿迪达斯、H&M等国际品牌供应链时，需满足ZDHC MRSL Level 1至3符合性要求，并按废水指南完成检测与数据上传。",
+    "points": [
+      {
+        "title": "MRSL符合性与化学品采购",
+        "detail": "工厂需确保所用染料、助剂等商品化学品符合MRSL限值，通常通过供应商提供符合Level 1至3的证明文件或在Gateway数据库中查证，并建立化学品清单与采购审批流程。"
+      },
+      {
+        "title": "废水检测与数据上传",
+        "detail": "印染、制革等湿处理工厂需按废水指南对废水与污泥取样检测，将报告上传至ZDHC平台，品牌据此评估供应商表现；检测异常需提交整改计划。"
+      },
+      {
+        "title": "认可解决方案与培训资源",
+        "detail": "中国企业可使用ZDHC认可的化学品检测机构、培训提供方与合规软件，参加ZDHC区域活动了解MRSL更新与新兴议题，如纤维碎片在废水中的释放。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "供应商建立ZDHC化学品合规体系的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "建立化学品清单",
+        "detail": "盘点生产环节使用的全部商品化学品，核对供应商是否提供MRSL符合性证明，并在Gateway数据库中验证。"
+      },
+      {
+        "step": 2,
+        "name": "替换不合规化学品",
+        "detail": "对无法证明MRSL符合性的化学品制定替换计划，优先选择ZDHC认可的化学供应商产品。"
+      },
+      {
+        "step": 3,
+        "name": "废水检测与数据上传",
+        "detail": "湿处理工厂按废水指南取样检测，将报告上传至ZDHC平台，并对超标指标分析原因、落实整改。"
+      },
+      {
+        "step": 4,
+        "name": "审核与持续更新",
+        "detail": "配合品牌或第三方审核，保留化学品采购与检测记录，跟踪MRSL与指南版本更新并调整采购要求。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ZDHC与纺织供应链相邻化学品与材料标准的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "ZDHC（本条目）",
+        "供应链化学品管理标准与Gateway数据库",
+        "由品牌供应链要求驱动",
+        "MRSL清单、废水指南、化学品合规数据库"
+      ],
+      [
+        "Textile Exchange",
+        "优选纤维与材料标准及监管链认证",
+        "第三方认证规则",
+        "材料含量与来源认证，关注纤维与再生材料"
+      ],
+      [
+        "LWG",
+        "皮革工作组，制革厂环境审核协议",
+        "第三方审核，由品牌采购要求驱动",
+        "制革厂环境管理与可追溯性审核"
+      ],
+      [
+        "TfS",
+        "Together for Sustainability，化工行业供应商评估",
+        "化工行业联合倡议，成员共同采用",
+        "化工供应商可持续评估问卷与审核"
+      ]
+    ],
+    "takeaway": "ZDHC聚焦生产过程中的化学品投入与废水排放，Textile Exchange关注材料本身，LWG与TfS分别覆盖制革厂与化工供应商评估；纺织供应商应按品牌要求组合运用，避免重复检测。"
+  },
+  "faqs": [
+    {
+      "q": "ZDHC是什么组织？",
+      "a": "ZDHC全称有害化学物质零排放基金会，2011年由全球头部鞋服品牌发起，制定供应链化学品管理标准，发布生产限用物质清单（MRSL）、废水与污泥排放指南，并运营Gateway化学品合规数据库。"
+    },
+    {
+      "q": "ZDHC MRSL的Level 1至3是什么意思？",
+      "a": "MRSL符合性分为三个层级：Level 1由化学品供应商自我声明，Level 2由供应商提供第三方检测报告支持，Level 3则需要经ZDHC认可的机构出具评估。品牌可根据供应商等级决定采购认可程度，工厂应尽量采购高等级证明的化学品。"
+    },
+    {
+      "q": "中国印染企业如何满足ZDHC废水指南？",
+      "a": "企业需按废水指南对废水与污泥进行取样检测，检测参数包括常规指标与限用物质，报告需上传至ZDHC平台供品牌查看。检测超标时应分析原因并提交整改计划，持续跟踪以确保后续检测合格。"
+    },
+    {
+      "q": "ZDHC与bluesign等化学品认证有什么区别？",
+      "a": "ZDHC是品牌联合发起的供应链标准体系，提供MRSL清单、废水指南与Gateway数据库，本身不发放产品认证；bluesign等第三方体系对化学品和工厂进行系统评估。ZDHC认可的部分解决方案可与这些体系衔接，企业可按品牌要求选择。"
+    }
+  ],
+  "relatedSlugs": [
+    "textile-exchange-2002",
+    "lwg-2005",
+    "tfs-2011",
+    "sac-2009",
+    "irma-2006",
+    "responsiblesteel-2016"
+  ],
+  "sources": [
+    {
+      "title": "ZDHC项目介绍页（Roadmap to Zero）",
+      "url": "https://www.roadmaptozero.com/programme",
+      "type": "official-portal"
+    },
+    {
+      "title": "ZDHC认可解决方案提供商页面",
+      "url": "https://www.roadmaptozero.com/landingpage/lab-certifier-accreditation",
+      "type": "official-directory"
+    },
+    {
+      "title": "ZDHC与Quantis联合报告：更安全化学品保护供应链与自然资本（2025）",
+      "url": "https://www.roadmaptozero.com/zdhc-quantis-report-2025",
+      "type": "official-report"
+    }
+  ]
+}

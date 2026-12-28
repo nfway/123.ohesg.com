@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "acra-2004",
+  "name": "新加坡 ACRA",
+  "longName": "Accounting and Corporate Regulatory Authority",
+  "longNameZh": "新加坡会计与企业管制局",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "新加坡 ACRA（新加坡会计与企业管制局）披露要求",
+  "metaDescription": "新加坡 ACRA 与 SGX RegCo 推进 ISSB 气候强制披露，制定大型非上市公司报告与鉴证时间表，官网公布延长多数披露要求时间线公告。",
+  "tldr": "新加坡会计与企业管制局（新加坡 ACRA）成立于2004年，与新加坡交易所监管公司（SGX RegCo）联合推进 ISSB 对齐气候强制披露路线图，负责制定大型非上市公司气候报告及外部鉴证法定时间表。官网发布延长多数气候报告要求时间线的公告，企业应以最新要求与时间线专页核对适用节点。",
+  "aboutZh": "新加坡公司注册与企业监管法定机构，与 SGX RegCo 协同制定气候强制披露及外部鉴证的法定实施时间表。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q4672781"
+  ],
+  "esgTopics": {
+    "e": [
+      "非上市公司气候相关披露",
+      "范围一至三温室气体盘查"
+    ],
+    "s": [
+      "外部鉴证对利益相关方的信息保障"
+    ],
+    "g": [
+      "大型非上市公司董事会气候监督",
+      "法定可持续报告鉴证安排"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ACRA 气候报告与鉴证要求及时间线专页",
+      "version": "官网现行要求与时间表版本",
+      "scope": "该链接为 ACRA 官方 Sustainability reporting and assurance requirements 专页，集中说明哪些公司须编制可持续发展报告、气候披露适用门槛、外部鉴证要求及分阶段时间表。该页面是法定要求与执行日历的权威汇总页，并非 IFRS S1/S2 准则全文本身，企业应据此判断自身适用组别。",
+      "mandatory": "法定要求汇总页面；适用企业须按所列时间线履行义务",
+      "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/"
+    },
+    {
+      "name": "ACRA 关于延长多数气候报告要求时间线的新闻公告",
+      "version": "官方新闻公告 887 号链接版本",
+      "scope": "该链接为 ACRA 官网新闻公告页面，标题为 Extended Timelines for Most Climate Reporting Requirements to Support Companies，内容是就多数气候报告要求时间线的延长安排向企业作出说明。公告反映监管实施节奏调整，引用具体生效日期与过渡安排时应阅读公告原文，不宜沿用旧时间表。",
+      "mandatory": "官方政策调整公告；适用时间以公告及配套法令为准",
+      "url": "https://www.acra.gov.sg/news-events/news-announcements/887/"
+    },
+    {
+      "name": "ACRA 临时可持续发展标准委员会专页",
+      "version": "Interim Sustainability Standards Committee 现行页面",
+      "scope": "该链接为 ACRA 临时可持续发展标准委员会官方介绍页，说明委员会在推动新加坡可持续披露标准制定、技术咨询及与 ISSB 准则衔接方面的角色。对于跟踪新加坡本土可持续报告标准技术细节如何细化 ISSB 要求的机构，该页面是了解标准治理架构的官方窗口。",
+      "mandatory": "标准治理机构介绍页；不直接设定企业法定报告日期",
+      "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/interim-sustainability-standards-committee/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "大量中国出海企业在新加坡设立大型区域控股公司、贸易中心或运营总部。一旦这些新加坡注册的非上市主体达到 ACRA 规定的营收或资产规模门槛，即可能被纳入强制气候报告与外部鉴证范围；同时 SGX 上市的中资关联公司也须关注两地披露口径协调及时间线延长政策。",
+    "points": [
+      {
+        "title": "非上市区域总部门槛判断",
+        "detail": "中国母公司的新加坡子公司即便不在新交所上市，只要属于 ACRA 定义的大型非上市公司范畴并满足适用门槛，就不能以非上市为由豁免法定气候报告及后续鉴证义务。"
+      },
+      {
+        "title": "时间线延长下的规划取舍",
+        "detail": "ACRA 官方发布延长多数气候报告要求时间线的公告，缓解企业合规准备压力。中资集团可借此争取数据体系建设时间，但不宜将延期误读为义务取消，应按最新专页日期倒排系统改造。"
+      },
+      {
+        "title": "集团合并报表与数据贯通",
+        "detail": "新加坡非上市主体需与母公司合并碳数据及气候风险情景分析衔接。中国总部若尚未建立集团级温室气体核算底座，需为新加坡子公司配置可追溯的本地能耗与排放数据链条。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中资新加坡主体应对 ACRA 披露的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "测算法定适用门槛",
+        "detail": "对照 ACRA 要求与时间表专页列示的营收、资产或其他适用条件，确认新加坡子公司是否落入强制气候报告范围及对应批次。"
+      },
+      {
+        "step": 2,
+        "name": "确认最新时间线版本",
+        "detail": "阅读 ACRA 延长气候报告时间线公告原文与专页更新说明，核对本集团适用组别在延长后的报告年度和外部鉴证起始节点。"
+      },
+      {
+        "step": 3,
+        "name": "建立 ISSB 对齐底稿",
+        "detail": "围绕治理、战略、风险管理及指标目标四个支柱收集数据，明确范围一、二及适用范围内范围三排放的计算边界与排放因子来源。"
+      },
+      {
+        "step": 4,
+        "name": "准备外部鉴证与报送",
+        "detail": "提前按鉴证准则要求整理内部控制与原始凭证，预留外部鉴证机构现场工作与整改周期，并按法定渠道完成报告提交。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ACRA 与新加坡及区域其他披露监管主体对比",
+    "columns": [
+      "机构",
+      "法定管辖范围",
+      "披露准则方向",
+      "非上市大型企业是否适用"
+    ],
+    "rows": [
+      [
+        "新加坡 ACRA（本条目）",
+        "新加坡注册企业及会计报告监管",
+        "ISSB 对齐气候披露、外部鉴证时间表",
+        "核心适用对象，依门槛分阶段纳入"
+      ],
+      [
+        "SGX RegCo",
+        "新交所上市发行人",
+        "上市规则可持续报告与气候披露",
+        "不适用，主要针对上市主体"
+      ],
+      [
+        "MAS",
+        "持牌金融机构与银行体系",
+        "转型规划、ESG 风险与分类目录监管",
+        "主要约束金融机构客户与投资组合"
+      ],
+      [
+        "马来西亚 SC（NSRF）",
+        "马来西亚上市与非上市合规主体",
+        "NSRF 框架下分阶段采纳 IFRS S1/S2",
+        "在马来西亚满足门槛的主体适用"
+      ]
+    ],
+    "takeaway": "在新加坡，上市公司主要看 SGX RegCo，非上市大型企业主要看 ACRA；两者均向 ISSB 准则靠拢，但门槛、时间表与报送渠道各自独立。"
+  },
+  "faqs": [
+    {
+      "q": "ACRA 延长气候报告时间线后，原来的强制披露义务被取消了吗？",
+      "a": "没有。从官方公告标题和定位看，该安排是为支持企业合规而调整实施时间线，属于节奏优化而非废止气候披露法规。企业仍需承担法定披露与后续鉴证义务，只是具体首个适用报告年度、鉴证启动时间或过渡要求发生变化。务必以 ACRA 最新要求与时间表专页和公告原文为准重新制定项目计划。"
+    },
+    {
+      "q": "新加坡非上市公司达到什么条件需要关注 ACRA 气候报告？",
+      "a": "输入资料明确 ACRA 负责制定大型非上市公司气候报告及外部鉴证法定时间表，具体营收或资产门槛、是否需合并计算集团规模等细则以 ACRA 官方要求专页列示为准。中国企业在评估新加坡子公司时，不能只看子公司单体报表，还应核对当地法规是否参考集团合并口径或关联公司认定。"
+    },
+    {
+      "q": "新加坡 ACRA 披露准则和 IFRS S1/S2 完全一致吗？",
+      "a": "新加坡路线图的总体方向是 ISSB 对齐（ISSB-aligned），但本土实施通常会结合新加坡气候披露环境设定本土标准的适用范围、分阶段引入范围三排放、提供特定过渡豁免或引入本国可持续披露标准文本。因此企业在编制报告时，应使用 ACRA 及本土标准机制发布的正式文本，而非直接照搬 IFRS 原文。"
+    },
+    {
+      "q": "外部鉴证要求意味着什么额外准备工作？",
+      "a": "外部鉴证要求独立第三方对气候或可持续报告提供有限或合理保证，企业必须建立比自愿 ESG 报告更严格的内部控制，包括排放数据归集审批、因子版本管理、边界变更记录及管理层声明。若历史底稿依赖手工表格且缺乏复核痕迹，往往在鉴证阶段产生重大调整或无法获取预期保证结论的风险。"
+    }
+  ],
+  "relatedSlugs": [
+    "sgx-103",
+    "issb-2021",
+    "ifrs-s2-2023",
+    "mas-1971",
+    "sfc-hk-1989"
+  ],
+  "sources": [
+    {
+      "title": "ACRA 气候报告与鉴证要求及时间线专页",
+      "type": "official-portal",
+      "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/"
+    },
+    {
+      "title": "ACRA 关于延长多数气候报告要求时间线的公告",
+      "type": "official-notice",
+      "url": "https://www.acra.gov.sg/news-events/news-announcements/887/"
+    },
+    {
+      "title": "ACRA 可持续报告与鉴证官方总览页",
+      "type": "official-portal",
+      "url": "https://www.acra.gov.sg/regulations/sustainability-reporting/"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "fit-2024",
+  "name": "FIT",
+  "longName": "Forum for Insurance Transition to Net Zero",
+  "longNameZh": "保险净零转型论坛",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "FIT（保险净零转型论坛）是什么？保险转型协作解读",
+  "metaDescription": "FIT（保险净零转型论坛）由UNEP FI于2024年4月发起，正式替代已解散的NZIA，聚焦承保组合排放核算（PCAF）与转型保险产品创新。",
+  "tldr": "FIT（保险净零转型论坛）是联合国环境规划署金融倡议（UNEP FI）于2024年4月发起的多方对话与结构化协作平台，正式替代了因反垄断诉讼风险而解散的原净零保险联盟（NZIA）。FIT聚焦承保组合排放核算（PCAF）与转型保险产品创新，为保险机构在合规与竞争边界内参与净零转型提供协作机制。",
+  "aboutZh": "由UNEP FI于2024年4月发起、正式替代因反垄断诉讼风险解散的原NZIA的多方对话平台，聚焦承保碳排放核算与转型保险创新。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q37290457",
+    "https://www.unepfi.org/insurance/fit/",
+    "https://www.unepfi.org/insurance/fitknowledgehub/fit-advancing-transition-frameworks/"
+  ],
+  "esgTopics": {
+    "e": [
+      "保险承保组合温室气体排放核算",
+      "转型保险产品与再保险创新",
+      "保险业气候转型框架制定"
+    ],
+    "s": [
+      "公正转型背景下的保险可负担性与韧性",
+      "气候物理风险与社会韧性保险保障"
+    ],
+    "g": [
+      "反垄断合规边界下的行业多方对话治理",
+      "保险公司转型计划与披露框架对齐",
+      "UNEP FI框架下的保险行业协作结构"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Advancing transition frameworks 保险转型框架专页",
+      "version": "FIT Knowledge Hub 现行专题资源页",
+      "scope": "FIT知识库（FIT Knowledge Hub）下设的保险转型框架专题页面，汇集与保险公司净零转型框架设计、方法论讨论及行业对齐相关的知识资源，反映FIT作为对话与知识平台的工作产出。",
+      "mandatory": "行业知识与对话资源：非强制保险监管法规",
+      "url": "https://www.unepfi.org/insurance/fitknowledgehub/fit-advancing-transition-frameworks/"
+    },
+    {
+      "name": "Insuring the transition 保险支持转型专题页",
+      "version": "FIT Knowledge Hub 现行专题资源页",
+      "scope": "FIT知识库中聚焦“保险如何支持经济转型”的专题页面，围绕转型保险产品、风险保障缺口及承保创新展开内容组织，对应FIT推动转型保险产品创新的核心职责。",
+      "mandatory": "专题研究与交流入口：供保险机构参考",
+      "url": "https://www.unepfi.org/insurance/fitknowledgehub/insuring-the-transition/"
+    },
+    {
+      "name": "Developing insurance transition plans 保险转型计划专题页",
+      "version": "FIT Knowledge Hub 现行专题资源页",
+      "scope": "该页面属于FIT Knowledge Hub关于保险转型计划制定的专题资源，说明保险机构如何结合自身业务规划与风险组合制定可执行的转型路径，并连接披露与实施议题。",
+      "mandatory": "专题参考材料：供保险公司制定内部计划使用",
+      "url": "https://www.unepfi.org/insurance/fitknowledgehub/developing-insurance-transition-plans/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "原净零保险联盟（NZIA）因反垄断诉讼风险解散后，FIT成为其在UNEP FI体系内的正式承接与替代机制。这一沿革为中国保险机构参与国际保险净零讨论提供了合规敏感度更低的新路径。",
+    "points": [
+      {
+        "title": "避免将旧NZIA状态误用于现行合规",
+        "detail": "国内部分绿色保险研究报告仍引用已解散的NZIA及其原则作为现行国际保险联盟标准，容易与FIT混淆。研究和出海保险机构在引用国际保险净零承诺机制时，应明确NZIA已解散，FIT是其正式替代平台。"
+      },
+      {
+        "title": "承保碳核算与转型保险产品的国际参照",
+        "detail": "中国财产险与再保险机构在开展承保组合碳排放核算（如对标PCAF方法）以及设计面向高碳行业低碳改造的责任险、财产险时，FIT知识库关于转型框架与保险转型计划的材料可作为国际同业方法参考。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "保险机构利用FIT平台资源开展转型实践步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "区分FIT与已解散NZIA的关系",
+        "detail": "梳理内部政策文件中对NZIA的引用，确认该联盟已因反垄断诉讼风险解散，将现行行业协作参照切换至2024年成立的FIT。"
+      },
+      {
+        "step": 2,
+        "name": "查阅FIT转型框架与核算资料",
+        "detail": "通过FIT Knowledge Hub了解承保组合排放核算的方法讨论、行业转型框架差异及反垄断合规前提下的对话规则。"
+      },
+      {
+        "step": 3,
+        "name": "设计转型保险产品与组合策略",
+        "detail": "结合本机构风险偏好，探索支持高排放客户低碳转型的保险产品形态，并将物理风险与社会韧性因素纳入核保考量。"
+      },
+      {
+        "step": 4,
+        "name": "制定机构层面保险转型计划",
+        "detail": "参考FIT转型计划专题资源，将承保、投资与理赔韧性政策整合为内部转型计划，并按监管要求做好信息披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "FIT与原NZIA及相关金融机制对比",
+    "columns": [
+      "对比对象",
+      "发起或召集方",
+      "当前状态",
+      "核心定位与差异"
+    ],
+    "rows": [
+      [
+        "FIT（本条目）",
+        "UNEP FI（2024年4月）",
+        "现行活跃运行",
+        "多方对话与协作平台，聚焦承保碳核算与转型保险"
+      ],
+      [
+        "原NZIA（已解散）",
+        "原保险行业联盟",
+        "已解散，不再独立运营",
+        "曾因反垄断诉讼风险解散，由FIT正式替代"
+      ],
+      [
+        "NZBA",
+        "UNEP FI体系下的银行联盟",
+        "现行运作",
+        "面向银行融资排放与净零银行业务"
+      ],
+      [
+        "PCAF",
+        "碳核算金融伙伴关系",
+        "持续运作的方法学机构",
+        "提供金融与保险相关排放核算方法基础"
+      ]
+    ],
+    "takeaway": "FIT与NZIA不是同一机构的更名延续，而是UNEP FI在原NZIA解散后另行发起的对话协作机制。引用材料中应避免把NZIA的解散年份写成FIT的成立年份，FIT成立于2024年4月。"
+  },
+  "faqs": [
+    {
+      "q": "FIT为什么会替代NZIA？NZIA还在运营吗？",
+      "a": "原净零保险联盟（NZIA）因面临反垄断诉讼风险而解散，已不再独立运营。为在符合竞争法和反垄断边界的框架下继续推动保险行业净零转型对话，UNEP FI于2024年4月发起了FIT（保险净零转型论坛）作为正式替代机制，聚焦行业共同方法讨论和知识共享而非具有法律约束色彩的统一减排强制承诺。"
+    },
+    {
+      "q": "FIT的运作方式与NZAM、NZBA有何不同？",
+      "a": "FIT的定位是由UNEP FI发起的多方对话与结构化协作平台，强调保险机构、监管者及其他利益相关方之间的知识与经验交流，核心议题是承保组合排放核算（PCAF）和转型保险产品创新。相比之下，NZAM主要围绕资管机构的净零投资承诺声明运作，NZBA则聚焦银行机构的净零承诺与融资排放目标。"
+    },
+    {
+      "q": "中国保险公司为什么要关注承保组合排放（PCAF）？",
+      "a": "保险公司不仅通过投资资产组合产生碳排放敞口，其承保财产险、责任险等业务所覆盖的企业活动也伴随着可观的范围外排放。FIT聚焦的承保组合排放核算（PCAF）方法，有助于保险公司评估其核保政策是否与高排放行业的转型目标一致，并为开发支持客户低碳改造的保险产品提供量化依据。"
+    },
+    {
+      "q": "FIT Knowledge Hub上的材料是强制性标准吗？",
+      "a": "不是。FIT官网下的FIT Knowledge Hub提供的是转型框架、保险转型计划和转型保险等主题的研究与交流材料，属于行业公共知识与对话成果，不构成各国保险监管机构的强制性法规，也不替代当地偿付能力、气候风险监管或ESG披露法规的要求。"
+    }
+  ],
+  "relatedSlugs": [
+    "unep-fi-75",
+    "pcaf-2015",
+    "gfanz-2021",
+    "nzba-2021",
+    "nzam-2020",
+    "nzaoa-2019"
+  ],
+  "sources": [
+    {
+      "title": "FIT Advancing transition frameworks 转型框架知识库",
+      "url": "https://www.unepfi.org/insurance/fitknowledgehub/fit-advancing-transition-frameworks/",
+      "type": "official-portal"
+    },
+    {
+      "title": "FIT Insuring the transition 转型保险专题资源",
+      "url": "https://www.unepfi.org/insurance/fitknowledgehub/insuring-the-transition/",
+      "type": "official-portal"
+    },
+    {
+      "title": "FIT Developing insurance transition plans 转型计划专题资源",
+      "url": "https://www.unepfi.org/insurance/fitknowledgehub/developing-insurance-transition-plans/",
+      "type": "official-portal"
+    }
+  ]
+}

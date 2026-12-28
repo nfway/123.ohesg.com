@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "smart-freight-centre-2013",
+  "name": "Smart Freight Centre",
+  "longName": "Smart Freight Centre",
+  "longNameZh": "智慧货运中心",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Smart Freight Centre（智慧货运中心）GLEC框架解读",
+  "metaDescription": "智慧货运中心2013年成立，是全球货运物流脱碳非营利组织，制定全球物流排放理事会（GLEC）框架，是ISO 14083运输链碳核算标准的技术基础。",
+  "tldr": "Smart Freight Centre（智慧货运中心）2013年成立，是专注于全球货运物流脱碳的国际非营利组织，通过全球物流排放理事会制定GLEC框架（现行v3.x版本），统一公路、铁路、航空、海运等多式联运的排放核算与报告口径，该框架是ISO 14083国际运输链温室气体核算标准的直接技术基础。组织设有中国项目，服务承运商与货主核算范围3运输排放。",
+  "aboutZh": "全球货运物流脱碳非营利组织，制定GLEC物流排放核算框架并作为ISO 14083的技术基础，为承运商与货主统一多式联运范围3运输排放口径。",
+  "wikidataOrSameAs": [
+    "https://smartfreightcentre.org/page/about"
+  ],
+  "esgTopics": {
+    "e": [
+      "多式联运运输排放核算（GLEC框架）",
+      "范围3类别4与类别9运输排放",
+      "中国道路货运本土排放因子应用",
+      "物流脱碳目标与减排路径评估"
+    ],
+    "s": [],
+    "g": []
+  },
+  "coreStandards": [
+    {
+      "name": "Smart Freight Centre排放核算专页（GLEC框架）",
+      "version": "官网现行专页（GLEC框架v3.x）",
+      "scope": "介绍GLEC物流排放核算框架的体系结构、适用运输模式与核算原则，覆盖公路、铁路、航空、海运及多式联运的排放分配与报告方法，是承运商和货主计算范围3类别4、类别9运输排放的方法来源，并与ISO 14083衔接。",
+      "mandatory": "自愿采用：供承运商与货主核算运输排放",
+      "url": "https://smartfreightcentre.org/page/emissions-accounting"
+    },
+    {
+      "name": "Smart Freight Centre中国项目专页",
+      "version": "官网现行专页",
+      "scope": "介绍智慧货运中心在华业务，包括针对中国道路货运的本土排放因子指南、物流企业减排合作项目及培训活动，帮助中国货主、承运商和跨境电商企业按本地化参数核算运输排放并设定减排目标。",
+      "mandatory": "自愿参考：中国本土排放因子与项目资源",
+      "url": "https://smartfreightcentre.org/page/smart-freight-centre-china"
+    },
+    {
+      "name": "Smart Freight Centre 2025年度报告页",
+      "version": "2025年度报告",
+      "scope": "机构年度报告页面，回顾当年在GLEC框架推广、行业合作、区域项目及会员发展方面的进展，可用于了解框架应用范围与中国项目的最新动态。该页面为机构年度总结，不包含核算方法条款，具体计算要求应以GLEC框架文本为准。",
+      "mandatory": "机构报告：了解框架应用动态",
+      "url": "https://smartfreightcentre.org/page/annual-report"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "智慧货运中心已发布针对中国道路货运的本土排放因子指南，帮助中国跨境电商、制造货主及航运物流企业按GLEC框架规范核算范围3类别4与类别9的上下游运输排放，并与国际买家的数据要求对接。",
+    "points": [
+      {
+        "title": "货主企业的范围3核算",
+        "detail": "中国制造企业与跨境电商平台向国际客户披露范围3排放时，可按GLEC框架将采购运输（类别4）与销售配送（类别9）分配到各运输环节，并向承运商索取基于同一口径的排放数据。"
+      },
+      {
+        "title": "承运商与物流企业",
+        "detail": "航运、快递与道路货运企业可采用GLEC框架向客户提供分航线、分批次的排放报告，并通过智慧货运中心中国项目获取本土道路货运排放因子，减少对欧洲缺省因子的依赖。"
+      },
+      {
+        "title": "与ISO 14083及买家要求的衔接",
+        "detail": "GLEC框架是ISO 14083的技术基础，国际品牌与货主普遍要求供应商按两者之一提供运输排放数据；中国企业采用GLEC口径可同时满足多份客户问卷，减少重复核算。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业采用GLEC框架核算运输排放的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "界定运输活动边界",
+        "detail": "梳理采购、内部流转与销售配送涉及的运输模式、航线和承运商，按范围3类别4与类别9划分核算边界。"
+      },
+      {
+        "step": 2,
+        "name": "收集活动数据与排放因子",
+        "detail": "收集运量、距离、燃料或承运商提供的排放数据，优先采用中国本土道路货运排放因子，缺失时使用GLEC缺省因子。"
+      },
+      {
+        "step": 3,
+        "name": "按GLEC框架计算排放",
+        "detail": "依据GLEC框架的分配规则计算各运输环节排放，形成分运输模式、分航线的排放清单并与财务数据关联。"
+      },
+      {
+        "step": 4,
+        "name": "披露与减排目标设定",
+        "detail": "将结果纳入范围3披露与客户问卷，并基于核算结果评估运输结构调整、新能源车辆等减排路径的潜力。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Smart Freight Centre与相邻碳核算框架的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Smart Freight Centre（本条目）",
+        "货运物流脱碳非营利组织，制定GLEC框架",
+        "自愿采用，被国际货主广泛要求",
+        "覆盖多式联运的物流排放核算与报告框架"
+      ],
+      [
+        "GHG Protocol",
+        "企业温室气体核算标准体系",
+        "自愿采用，被披露准则广泛援引",
+        "范围一至三通则，运输排放归入类别4、类别9"
+      ],
+      [
+        "ISO",
+        "ISO 14083运输链温室气体排放标准发布方",
+        "自愿采用或由合同、法规引用",
+        "以GLEC框架为技术基础的国际标准文本"
+      ],
+      [
+        "SBTi",
+        "科学碳目标验证机构",
+        "企业自愿提交目标并接受验证",
+        "目标设定与验证，范围3目标需基于可靠核算数据"
+      ]
+    ],
+    "takeaway": "GLEC框架提供运输排放的具体核算方法，GHG Protocol规定其在范围3中的位置，ISO 14083将方法标准化，SBTi则要求企业据此设定目标；中国企业核算运输排放可直接从GLEC框架与中国本土因子入手。"
+  },
+  "faqs": [
+    {
+      "q": "Smart Freight Centre是什么机构？",
+      "a": "Smart Freight Centre（智慧货运中心）2013年成立，是专注于全球货运物流脱碳的国际非营利组织，通过全球物流排放理事会制定GLEC框架，统一公路、铁路、航空、海运及多式联运的排放核算口径，并在多地设有区域项目，包括中国项目。"
+    },
+    {
+      "q": "GLEC框架与ISO 14083是什么关系？",
+      "a": "GLEC框架是ISO 14083国际运输链温室气体核算标准的直接技术基础。ISO 14083将GLEC的核算原则转化为正式国际标准文本，企业在选择方法时可参照两者，核心计算逻辑保持一致。"
+    },
+    {
+      "q": "中国企业如何使用GLEC框架核算运输排放？",
+      "a": "中国货主可按GLEC框架将采购运输与销售配送分别归入范围3类别4和类别9，收集运量、距离与承运商数据后按分配规则计算排放。智慧货运中心已发布中国道路货运本土排放因子指南，可用于替代欧洲缺省因子。"
+    },
+    {
+      "q": "物流企业为什么要加入智慧货运中心的倡议？",
+      "a": "承运商与货主加入后可获得GLEC框架的技术支持、方法更新与行业合作机会，向客户提供符合统一口径的排放报告，并参与物流脱碳项目。中国航运与道路货运企业可借此对接国际客户的碳数据要求。"
+    }
+  ],
+  "relatedSlugs": [
+    "ghg-protocol-93",
+    "iso-86",
+    "sbti-29",
+    "irma-2006",
+    "responsiblesteel-2016",
+    "textile-exchange-2002"
+  ],
+  "sources": [
+    {
+      "title": "Smart Freight Centre排放核算专页",
+      "url": "https://smartfreightcentre.org/page/emissions-accounting",
+      "type": "official-portal"
+    },
+    {
+      "title": "Smart Freight Centre中国项目专页",
+      "url": "https://smartfreightcentre.org/page/smart-freight-centre-china",
+      "type": "official-portal"
+    },
+    {
+      "title": "Smart Freight Centre公路货运项目专页",
+      "url": "https://smartfreightcentre.org/page/road-freight",
+      "type": "official-portal"
+    }
+  ]
+}

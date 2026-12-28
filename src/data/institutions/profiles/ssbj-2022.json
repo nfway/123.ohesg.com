@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "slug": "ssbj-2022",
+  "name": "SSBJ",
+  "longName": "Sustainability Standards Board of Japan",
+  "longNameZh": "日本可持续准则委员会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SSBJ 日本可持续准则委员会：披露准则与适用",
+  "metaDescription": "SSBJ成立于2022年，隶属日本FASF，2025年3月发布对标IFRS S1/S2的SSBJ Standards，为2027财年起东证Prime强制披露提供依据。",
+  "tldr": "SSBJ（日本可持续准则委员会）成立于2022年，隶属日本财务会计准则基金会（FASF），于2025年3月发布对标IFRS S1/S2的日本可持续披露准则（SSBJ Standards），为2027财年起东证Prime大市值企业强制披露提供依据，是亚洲首批完成ISSB本土化定稿并进入强制实施阶段的准则机构之一。",
+  "aboutZh": "SSBJ成立于2022年，隶属日本FASF，2025年3月发布对标IFRS S1/S2的SSBJ Standards，服务日本强制可持续披露落地。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q110712156",
+    "https://www.ssb-j.jp/en/",
+    "https://www.ssb-j.jp/en/about.html"
+  ],
+  "esgTopics": {
+    "e": [
+      "日本企业气候相关风险机遇与范围三排放披露",
+      "对标IFRS S2的气候情景分析与转型计划披露"
+    ],
+    "s": [
+      "对标IFRS S1的社会相关可持续议题一般披露",
+      "日本企业供应链人权与劳工风险管理信息呈现"
+    ],
+    "g": [
+      "董事会可持续信息治理与内部控制披露要求",
+      "与ISSB保持互操作及本土差异调整机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SSBJ Standards 官方准则发布专页",
+      "version": "现行 SSBJ Standards 官方专页（2025 年 3 月发布体系）",
+      "scope": "该链接标题为SSBJ Standards｜Sustainability Standards Board of Japan，是SSBJ官方发布日本可持续披露准则的核心专页，集中提供2025年3月正式发布、对标IFRS S1/S2的SSBJ Standards正式准则文件及关联说明材料。该页面是日本本土可持续披露准则文本的权威官方获取入口。",
+      "mandatory": "日本本土可持续披露准则：供日本监管机构及适用企业采纳执行",
+      "url": "https://www.ssb-j.jp/en/ssbj_standards.html"
+    },
+    {
+      "name": "About SSBJ Standards 官方准则导读专页",
+      "version": "现行官方准则定位说明页面",
+      "scope": "该链接标题为About SSBJ Standards，是SSBJ针对其可持续披露准则编写的官方介绍页面，说明SSBJ Standards的定位、与IFRS S1/S2的对应关系以及准则整体框架特点，帮助在日本的上市企业和跨国企业快速理解SSBJ本土化准则的核心思路。该页面属于导读介绍材料，不替代具体条款文本。",
+      "mandatory": "官方框架导读资料：供准则使用者理解制定背景与结构",
+      "url": "https://www.ssb-j.jp/en/about.html"
+    },
+    {
+      "name": "SSBJ 实务可持续披露标准发布公告页",
+      "version": "2026 年官方准则发布公告（具体准则名以原页为准）",
+      "scope": "该链接位于SSBJ官网ssbj_standards目录下（URL含2026-0611日期标识），标题显示SSBJ发布一项关于披露使用的实务可持续披露标准（Practical Sustainability Disclosure Standard）。该页面属于某项具体实务准则发布的官方公告或新闻说明页面，发布与生效细节应以页面所附正式文件为准，不能将其等同于2025年3月发布的全套基础SSBJ Standards正文。",
+      "mandatory": "单项准则发布公告：具体适用规则取决于该公告所附正式文本及监管采纳",
+      "url": "https://www.ssb-j.jp/en/ssbj_standards/2026-0611.html"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "SSBJ是亚洲首批完成ISSB本土化定稿并进入强制实施的准则机构，为中日供应链企业及在日上市或运营的中资机构提供直接合规参照。",
+    "points": [
+      {
+        "title": "对日出口供应链数据传导",
+        "detail": "SSBJ规则明确为2027财年起东证Prime大市值企业强制披露提供依据。东证Prime大型日本企业为满足自身价值链排放与社会风险披露义务，将向上游中国零部件、电子及材料供应商索取更细化的温室气体与气候风险数据，中日跨境供应商应尽早建立日文或英文披露包。"
+      },
+      {
+        "title": "在日上市与并购中资主体合规",
+        "detail": "在日本证券交易所主板（Prime市场）上市或计划通过并购进入日本资本市场、且属于大市值披露范围的中国背景企业，需要直接评估SSBJ Standards的适用时间表，并协调其母公司在华或香港披露口径，避免多法域气候数据冲突。"
+      },
+      {
+        "title": "与ISSB互操作的跨境映射经验",
+        "detail": "SSBJ官网设有专门页面披露其与ISSB确认准则保持一致（Maintained Alignment）的动态，并积极开展与EFRAG、ISSB的国际对接。中国企业可通过研究SSBJ在保留ISSB可比性的同时如何做本土调整，预判ISSB规则在东亚不同司法辖区的落地差异。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "对日企业及供应链对标SSBJ准则的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判断主体是否落入Prime强制范围",
+        "detail": "核查企业在东京证券交易所Prime市场的上市状态、市值规模及日本政府/金融厅最终法规的生效日程，确认2027财年起的强制披露义务适用主体。"
+      },
+      {
+        "step": 2,
+        "name": "下载核对SSBJ正式准则版本",
+        "detail": "从ssb-j.jp的SSBJ Standards官方专页下载2025年3月发布的正式准则及后续修订、实务标准文本，核对日文原文与英文参考译本的术语一致性。"
+      },
+      {
+        "step": 3,
+        "name": "对照IFRS S1/S2开展差异映射",
+        "detail": "利用SSBJ发布的About及国际互操作说明材料，将SSBJ Standards条款与企业已有的IFRS S1/S2或ISSB披露底稿做逐条映射，识别日本本土化调整点。"
+      },
+      {
+        "step": 4,
+        "name": "推动上游中日供应商数据对接",
+        "detail": "日本母公司或链主企业制定面向中国供应商的气候数据收集模板与时间表，将范围三排放核算和气候转型信息纳入采购协同与内控审计流程。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SSBJ与其他亚太ISSB本土化准则机构对比",
+    "columns": [
+      "对比对象",
+      "成立与隶属关系",
+      "核心准则与发布时间",
+      "强制披露安排特点"
+    ],
+    "rows": [
+      [
+        "SSBJ（本条目）",
+        "2022年成立，隶属日本FASF",
+        "SSBJ Standards，2025年3月发布",
+        "为2027财年起东证Prime大市值企业强制披露提供依据"
+      ],
+      [
+        "HKICPA",
+        "1973年成立，香港法定准则机构",
+        "HKFRS S1与S2，2025年8月1日起生效",
+        "配合香港路线图，2028年前大型公众责任实体全面采用"
+      ],
+      [
+        "KSSB",
+        "2022年成立，隶属韩国KASB",
+        "KSDS 1、2及KSDS 101，2026年发布最终稿",
+        "面向韩国本土强制披露体系推进"
+      ],
+      [
+        "ASSB（澳大利亚）",
+        "2026年12月1日随ERA运行设立",
+        "承接更名后的ASSB S1/S2",
+        "澳洲强制气候报告三组规模自2025年起分批实施"
+      ]
+    ],
+    "takeaway": "SSBJ在亚洲ISSB本土化中推进节奏较快且与东证Prime市场强制时间表直接挂钩；对日供应链需以2027财年节点倒排数据准备。"
+  },
+  "faqs": [
+    {
+      "q": "SSBJ Standards什么时候发布？对标的是哪套国际标准？",
+      "a": "SSBJ（日本可持续准则委员会）于2022年成立，隶属日本财务会计准则基金会（FASF）。根据核心职责资料，SSBJ于2025年3月正式发布了对标IFRS S1和IFRS S2的日本可持续披露准则——SSBJ Standards。该套准则旨在与ISSB国际标准保持互操作与一致性，同时结合日本本土披露和法律环境制定。"
+    },
+    {
+      "q": "哪些日本企业需要强制采用SSBJ Standards？时间表是什么？",
+      "a": "根据输入资料，SSBJ发布的SSBJ Standards是为2027财年起东京证券交易所Prime市场的大市值企业强制披露提供准则依据。具体的适用企业市值门槛、分阶段生效细则以及法律强制力来源，将由日本政府主管部门（如金融厅相关法令修订）正式规定。相关企业应以金融厅和东证官方规则公告作为最终合规依据。"
+    },
+    {
+      "q": "SSBJ官网的链接都是具体准则全文吗？",
+      "a": "需要区分页面性质。例如ssbj_standards.html是SSBJ Standards的正式专页，提供核心准则文本入口；而about.html是“About SSBJ Standards”导读说明页；另外官网还存在针对单项实务标准（Practical Sustainability Disclosure Standard）或征求意见稿（Exposure Draft）的新闻发布与公告页面。使用者在引用条款时，应优先下载正式准则专页内的准则文本PDF，并留意发布日期与版本修订状态。"
+    },
+    {
+      "q": "向日本东证Prime企业供货的中国供应商会受到什么影响？",
+      "a": "SSBJ准则为日本大市值企业2027财年起的强制披露提供依据，其中对标IFRS S2的气候披露不可避免涉及范围三（价值链）温室气体排放以及供应链气候转型风险信息。日本大客户为准确汇总自身价值链排放数据并满足披露可审计要求，会逐步向中国供应商提出按季度或年度填报实测能耗、碳排放及减排计划的合同或问卷要求。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "hkicpa-1973",
+    "kssb-2022"
+  ],
+  "sources": [
+    {
+      "title": "SSBJ Standards 官方准则专页（日本可持续披露准则）",
+      "url": "https://www.ssb-j.jp/en/ssbj_standards.html",
+      "type": "official-standard"
+    },
+    {
+      "title": "About SSBJ Standards 官方介绍页面",
+      "url": "https://www.ssb-j.jp/en/about.html",
+      "type": "official-portal"
+    },
+    {
+      "title": "SSBJ 与 ISSB 确认准则保持一致官方新闻发布页",
+      "url": "https://www.ssb-j.jp/en/news_release/400926.html",
+      "type": "official-notice"
+    }
+  ]
+}

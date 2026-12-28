@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "rmi-minerals-2008",
+  "name": "Responsible Minerals Initiative",
+  "longName": "Responsible Minerals Initiative",
+  "longNameZh": "责任矿产倡议",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Responsible Minerals Initiative：CMRT 与 RMAP",
+  "metaDescription": "Responsible Minerals Initiative 隶属责任商业联盟，提供冲突矿产报告模板 CMRT、扩展矿产模板 EMRT 及冶炼厂 RMAP 独立审核。",
+  "tldr": "Responsible Minerals Initiative（责任矿产倡议）成立于 2008 年，隶属责任商业联盟（RBA），拥有 500 多家成员企业，提供冲突矿产报告模板（CMRT）、扩展矿产报告模板（EMRT，覆盖钴、云母、锂、镍等），并通过责任矿产保证流程（RMAP）对冶炼厂开展独立审核，是中国电子与电池企业回应欧美客户尽调要求时最常引用的体系。",
+  "aboutZh": "2008 年成立、隶属责任商业联盟的矿产尽职调查组织，提供 CMRT/EMRT 报告模板与冶炼厂 RMAP 独立审核，被欧美客户广泛用于供应链尽职调查。",
+  "wikidataOrSameAs": [
+    "https://www.responsiblemineralsinitiative.org/",
+    "https://www.responsiblemineralsinitiative.org/reporting-templates/cmrt/"
+  ],
+  "esgTopics": {
+    "e": [
+      "矿产开采与加工的环境影响评估"
+    ],
+    "s": [
+      "冲突矿产与 3TG 供应链尽职调查",
+      "钴、锂、镍等扩展矿产的人权风险",
+      "冶炼厂劳工与职业健康安全审核"
+    ],
+    "g": [
+      "供应链尽职调查治理",
+      "RMAP 独立审核与合格名单管理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Conflict Minerals Reporting Template（CMRT，冲突矿产报告模板）",
+      "version": "现行版本，定期更新",
+      "scope": "标准化问卷，用于收集锡、钽、钨、金冶炼厂与精炼厂信息及尽职调查情况，供企业向客户说明矿产来源，是欧美客户最常见的冲突矿产信息索取工具。",
+      "mandatory": "自愿采用：多由客户合同或法规合规要求引用",
+      "url": "https://www.responsiblemineralsinitiative.org/reporting-templates/cmrt/"
+    },
+    {
+      "name": "Extended Minerals Reporting Template（EMRT，扩展矿产报告模板）",
+      "version": "现行版本，定期更新",
+      "scope": "将报告范围扩展至钴、云母、锂、镍等矿产，收集供应链上游的冶炼厂与尽职调查信息，适用于电池与电子行业客户对非 3TG 矿产的信息要求。",
+      "mandatory": "自愿采用：由客户要求时填报",
+      "url": "https://www.responsiblemineralsinitiative.org/reporting-templates/emrt/"
+    },
+    {
+      "name": "Standards（矿产尽职调查标准）",
+      "version": "现行标准集，含新发布的社会、环境、职业健康安全与治理标准",
+      "scope": "汇总用于矿产供应链尽职调查与审核的标准，涵盖责任矿产保证流程及新标准套件，供冶炼厂审核与下游评估项目使用，并由欧盟委员会认可用于冲突矿产法规。",
+      "mandatory": "审核依据：参与 RMAP 审核的冶炼厂须符合",
+      "url": "https://www.responsiblemineralsinitiative.org/minerals-due-diligence/standards/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国电子代工、新能源电池与有色金属冶炼企业出口欧美客户时，普遍被要求填报 CMRT/EMRT 问卷，或确保上游冶炼厂位列 RMI 合格名单。",
+    "points": [
+      {
+        "title": "问卷填报与客户审核",
+        "detail": "出口企业需按模板收集并核实冶炼厂信息，提交客户或其指定的审核机构，数据缺口或不合格冶炼厂会影响订单。"
+      },
+      {
+        "title": "冶炼厂 RMAP 审核",
+        "detail": "中国冶炼厂可通过 RMAP 独立审核进入合格名单，提升被下游客户采购的资格，该审核方案已获欧盟委员会认可。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "出口企业回应矿产尽职调查要求的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "识别产品中的矿产",
+        "detail": "确定产品所含锡、钽、钨、金及钴、锂、镍等矿产，明确客户要求使用的模板类型。"
+      },
+      {
+        "step": 2,
+        "name": "梳理供应链至冶炼厂",
+        "detail": "追溯至冶炼厂与精炼厂，核对冶炼厂名称与所在地，并确认是否在 RMAP 合格名单内。"
+      },
+      {
+        "step": 3,
+        "name": "填报 CMRT 或 EMRT",
+        "detail": "按模板填写冶炼厂信息，附上企业尽职调查政策、内部管控措施与供应商沟通记录。"
+      },
+      {
+        "step": 4,
+        "name": "应对差距并定期更新",
+        "detail": "对不合格冶炼厂制定并落实风险管理措施，并按客户要求或年度周期更新填报内容。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Responsible Minerals Initiative 与相邻矿产尽调体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Responsible Minerals Initiative（本条目）",
+        "矿产尽职调查组织，提供报告模板与冶炼厂审核",
+        "自愿采用，被欧美客户与法规广泛引用",
+        "CMRT/EMRT 问卷加 RMAP 冶炼厂独立审核"
+      ],
+      [
+        "CCCMC",
+        "中国五矿化工进出口商会，发布中国尽责管理指南",
+        "自愿采用，面向中国矿企与出口商",
+        "与 OECD 指南对齐，并与 RMI 等体系开展互认"
+      ],
+      [
+        "Copper Mark",
+        "铜行业负责任生产评估体系",
+        "自愿参与，面向铜生产商",
+        "针对单一矿产的现场评估与验证"
+      ],
+      [
+        "EU Conflict Minerals Regulation",
+        "欧盟冲突矿产法规",
+        "法定强制：适用于欧盟进口商",
+        "RMAP 为其认可的审核方案"
+      ]
+    ],
+    "takeaway": "出口企业应以 CMRT/EMRT 填报为基础，配合上游冶炼厂的 RMAP 审核；中国矿企可同时参照 CCCMC 指南对接国际体系。"
+  },
+  "faqs": [
+    {
+      "q": "Responsible Minerals Initiative 是什么？",
+      "a": "Responsible Minerals Initiative（责任矿产倡议）成立于 2008 年，隶属责任商业联盟（RBA），拥有 500 多家成员企业，提供 CMRT、EMRT 等矿产报告模板，并通过责任矿产保证流程（RMAP）对冶炼厂开展独立审核。"
+    },
+    {
+      "q": "CMRT 和 EMRT 有什么区别？",
+      "a": "CMRT 是冲突矿产报告模板，聚焦锡、钽、钨、金四类矿产；EMRT 是扩展矿产报告模板，将范围扩展至钴、云母、锂、镍等矿产。两者都是标准化问卷，供企业向客户说明冶炼厂信息与尽职调查情况。"
+    },
+    {
+      "q": "填写 CMRT/EMRT 是强制的吗？",
+      "a": "模板本身属于自愿工具，但欧美客户通常在采购合同中要求供应商填报，欧盟冲突矿产法规也使欧盟进口商必须开展尽职调查，因此对中国出口企业而言实际上是回应客户要求的必要环节。"
+    },
+    {
+      "q": "中国冶炼厂如何进入 RMI 合格名单？",
+      "a": "冶炼厂需接受责任矿产保证流程（RMAP）的独立审核，证明其矿产采购符合 OECD 尽职调查指引及 RMAP 要求，审核通过后被列入合格名单，该名单可供下游客户查询。"
+    }
+  ],
+  "relatedSlugs": [
+    "rba-2004",
+    "copper-mark-2019",
+    "asi-2012",
+    "eiti-2003",
+    "cccmc-1988"
+  ],
+  "sources": [
+    {
+      "title": "RMI 冲突矿产报告模板（CMRT）",
+      "url": "https://www.responsiblemineralsinitiative.org/reporting-templates/cmrt/",
+      "type": "official-standard"
+    },
+    {
+      "title": "RMI 扩展矿产报告模板（EMRT）",
+      "url": "https://www.responsiblemineralsinitiative.org/reporting-templates/emrt/",
+      "type": "official-standard"
+    },
+    {
+      "title": "RMI 矿产尽职调查标准（Standards）目录",
+      "url": "https://www.responsiblemineralsinitiative.org/minerals-due-diligence/standards/",
+      "type": "official-directory"
+    }
+  ]
+}

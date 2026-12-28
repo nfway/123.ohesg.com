@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "wind-esg-1994",
+  "name": "Wind",
+  "longName": "Wind Information Co., Ltd.",
+  "longNameZh": "万得信息技术股份有限公司",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Wind（万得信息技术股份有限公司）ESG评级方法",
+  "metaDescription": "Wind 万得 ESG 评级档案：AAA 至 CCC 评级框架、管理实践得分与争议事件扣分机制、方法学 PDF 下载与金融机构应用。",
+  "tldr": "Wind（万得）1994 年成立，是中国领先的金融数据与终端服务商，旗下 Wind ESG 评级面向大中华区上市与发债主体提供 AAA 至 CCC 评价。该体系结合管理实践得分与争议事件动态扣分，跟踪环保处罚、安全事故与监管违规等舆情，并深度集成在 Wind 金融终端中，是国内公募基金、银行资管与券商投研使用频率最高的本土 ESG 评级工具之一。",
+  "aboutZh": "Wind ESG 评级是中国金融终端龙头万得推出的机构 ESG 评级体系，覆盖大中华区上万上市与发债企业。它以管理实践得分和实时争议事件监测相结合，更新频率较高。",
+  "esgTopics": {
+    "e": [
+      "碳排放与能耗数据披露质量",
+      "污染物减排与环保投入评估",
+      "环境行政处罚与突发污染事件监测"
+    ],
+    "s": [
+      "员工薪酬福利与职业安全记录",
+      "产品质量与消费者权益保护表现",
+      "重大劳资纠纷与安全事故扣分"
+    ],
+    "g": [
+      "股权结构与董事会运作规范性",
+      "财务造假与内幕交易等诚信事件",
+      "反商业贿赂及内部控制有效性"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Wind ESG 评级方法学（官方中文 PDF）",
+      "version": "WindESGRatingMethodologyZH.pdf 官方方法学文档",
+      "scope": "系统阐述 Wind ESG 评级的行业实质性议题矩阵、指标层级与打分规则、AAA 至 CCC 等级划分标准，以及管理实践得分与争议事件扣分如何汇总成综合评级分数，是理解其评级口径的第一手文件。",
+      "mandatory": "评级方法公开文件；模型与参数更新以官网最新 PDF 为准",
+      "url": "https://esg.wind.com.cn/WindESGRating/assets/doc/WindESGRatingMethodologyZH.pdf"
+    },
+    {
+      "name": "Wind ESG 评级方法学摘要页",
+      "version": "评级框架、等级、更新机制与反馈沟通官方网页",
+      "scope": "以网页形式简明展示评级等级符号、核心评估维度、评级更新周期以及被评企业的沟通反馈渠道，适合无需下载 PDF 时快速查阅评级规则要点。",
+      "mandatory": "公开规则说明网页",
+      "url": "https://esg.wind.com.cn/WindESGRating/methodology.html"
+    },
+    {
+      "name": "Wind ESG 评级常见问题解答（官方中文 PDF）",
+      "version": "WindESGRatingsFAQsZH.pdf 官方答疑文档",
+      "scope": "解答 Wind ESG 评级在数据抓取来源、缺失值处理、企业申诉与反馈机制、评级复核流程以及数据更新频率等方面的常见实务问题。",
+      "mandatory": "官方方法答疑文件",
+      "url": "https://esg.wind.com.cn/WindESGRating/assets/doc/WindESGRatingsFAQsZH.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在本土投研实务中，Wind 终端是研究员和基金经理日常高频使用的平台，Wind ESG 评级直接影响 A 股和港股中资企业的机构可见度。该体系对每日舆情与监管处罚扣分反应敏感，要求企业既优化年报期披露，又建立实时的环境与社会负面事件预警机制。",
+    "points": [
+      {
+        "title": "直接嵌入本土投研采购白名单筛选",
+        "detail": "众多国内公募基金在设计 ESG 股票池或行业中性组合时，直接在 Wind 终端设定“Wind ESG 评级不低于 A”或“剔除评级下调标的”条件，评级波动会立刻影响可投标的池。"
+      },
+      {
+        "title": "舆情与处罚扣分对企业风控提出实时要求",
+        "detail": "子公司或生产基地发生环保处罚、欠薪纠纷或生产安全事故时，相关公告一旦进入 Wind 争议事件库，企业可能面临分数扣减与评级下调，因此集团层面的合规信息归集速度尤为关键。"
+      },
+      {
+        "title": "企业拥有官方反馈与异议沟通渠道",
+        "detail": "Wind ESG 官网提供明确的方法学摘要和 FAQ 页面，说明企业如何对数据归属错误（如母子公司混同、非本主体处罚）进行反馈更正，这给了被评企业纠错的正式路径。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "上市公司维护 Wind ESG 评级表现的日常管理流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "查阅本企业当前评级与行业排名",
+        "detail": "通过 Wind 终端或官方评级查询入口确认公司现行等级（AAA–CCC）、综合得分及所属 GICS/中信等行业分组位置。"
+      },
+      {
+        "step": 2,
+        "name": "下载最新方法学 PDF 对照行业权重",
+        "detail": "核对本公司所属行业的环境、社会、治理议题权重表，找出高权重但公司披露薄弱的二级指标。"
+      },
+      {
+        "step": 3,
+        "name": "规范披露非财务报告并避免口径断层",
+        "detail": "在年度报告、ESG 报告及官网投资者关系专栏同步发布带结构化表格的环境和社会绩效数据，降低爬虫解析遗漏。"
+      },
+      {
+        "step": 4,
+        "name": "定期排查争议事件库并提交异议材料",
+        "detail": "安排专人按月核对终端内争议事件明细，对非本公司事项或已撤销处罚提交正式官方证明文件申请复核。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Wind ESG 与万得终端内常见国际评级来源对比",
+    "columns": [
+      "对比维度",
+      "Wind ESG 评级",
+      "MSCI ESG 评级",
+      "Sustainalytics ESG 风险评级"
+    ],
+    "rows": [
+      [
+        "Wind ESG（本土金融终端）",
+        "AAA 至 CCC 七档等级",
+        "管理实践得分加每日争议事件动态扣分",
+        "覆盖 A 股、港股、中概股与发债主体广泛"
+      ],
+      [
+        "MSCI ESG 评级",
+        "AAA 至 CCC 七档字母评级",
+        "按全球同业相对表现和行业特定风险暴露打分",
+        "国际资管被动与主动配置跟踪度高"
+      ],
+      [
+        "Sustainalytics（晨星旗下）",
+        "0–100 分风险数值（分数越低风险越低）",
+        "聚焦未管理 ESG 风险（Unmanaged Risk）评估",
+        "与 MSCI 方向相反的高分高风险逻辑需注意区分"
+      ]
+    ],
+    "takeaway": "本土机构最常用 Wind ESG 做快速筛查，外资机构更常看 MSCI 或 Sustainalytics，且 Sustainalytics 是“分越低越好”。企业内部做对标表时千万不要把不同量纲和方向混在一起排序。"
+  },
+  "faqs": [
+    {
+      "q": "Wind ESG 评级的最高档是 AAA 还是 AAAAA？",
+      "a": "Wind ESG 评级采用 AAA 至 CCC 的七档分级体系（从高到低通常为 AAA、AA、A、BBB、BB、B、CCC），并非中证 ESG 的十档制，也不是国内部分商业机构使用的五档或三档体系。具体各等级对应的分数区间以及是否对相邻等级做细分（如 AA+ 等符号），应以官网最新《Wind ESG 评级方法学》PDF 正文表述为准。"
+    },
+    {
+      "q": "Wind ESG 评级多久更新一次？",
+      "a": "Wind ESG 评级采用定期评估与动态跟踪相结合的更新机制。定期评估通常伴随企业年报和社会责任/ESG 报告的披露季集中更新基础管理实践得分，而争议事件与负面舆情监控则保持高频日常跟踪，一旦确认重大风险事件发生会对相关指标进行扣分或触发评级调整。因此同一家公司在一年内的评级结果可能出现多次变动。"
+    },
+    {
+      "q": "为什么有些 Wind ESG 评级分数我们查不到非上市公司的数据？",
+      "a": "Wind ESG 评级主要覆盖公开披露义务较强、数据来源相对标准化的上市及发债主体，非上市非发债民营企业由于公开披露数据稀缺，通常不在常规公开评级样本内。对于非上市企业提供自身碳足迹或 ESG 报告，Wind 数据服务可结合公开渠道数据进行处理，但不能直接把上市公司的评级逻辑简单套用在信息完全不透明的非公开主体上。"
+    },
+    {
+      "q": "发现 Wind 把我们子公司的环保处罚记到母公司名下怎么办？",
+      "a": "如果争议事件确实由控股子公司产生，在合并报表和集团 ESG 管理口径下通常应归属于母公司合并范围内主体；但如果处罚对象是完全无股权关联的同名企业、已出售剥离多年的子公司或供应商（非并表范围），则属于归属错误。企业应按照官网“沟通常见问题/反馈渠道”说明提交营业执照、股权变更证明或处罚撤销决定书，向 Wind ESG 研究团队申请核实更正。"
+    }
+  ],
+  "relatedSlugs": [
+    "msci-9",
+    "bloomberg-8",
+    "s-p-24",
+    "chindices-2017",
+    "syntaogf-2015"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q37232157"
+  ],
+  "sources": [
+    {
+      "title": "Wind ESG 评级方法学官方中文 PDF 文件",
+      "url": "https://esg.wind.com.cn/WindESGRating/assets/doc/WindESGRatingMethodologyZH.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "Wind ESG 评级方法学摘要与更新机制官方网页",
+      "url": "https://esg.wind.com.cn/WindESGRating/methodology.html",
+      "type": "official-portal"
+    },
+    {
+      "title": "Wind ESG 评级沟通与反馈常见问题官方说明",
+      "url": "https://esg.wind.com.cn/WindESGRating/faq.html",
+      "type": "official-portal"
+    }
+  ]
+}

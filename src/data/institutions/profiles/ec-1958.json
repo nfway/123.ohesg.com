@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "ec-1958",
+  "name": "European Commission",
+  "longName": "European Commission",
+  "longNameZh": "欧盟委员会",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "European Commission（欧盟委员会）是什么？CSRD",
+  "metaDescription": "European Commission（欧盟委员会）统筹欧洲绿色新政及 CSRD、CSDDD、EU Taxonomy、SFDR、CBAM 与 Omnibus 简化法案等立法提案。",
+  "tldr": "欧盟委员会（European Commission）成立于1958年（依欧洲经济共同体委员会沿革计），是欧盟《绿色新政》与可持续立法提案及执行核心机关，统筹 CSRD、CSDDD、EU Taxonomy、SFDR、CBAM、EUDR、《新电池法》、ESPR 以及2025–2026 Omnibus 简化法案，是中国企业出海欧洲最核心的立法源头。",
+  "aboutZh": "欧盟行政与立法提案核心机关，统筹欧洲绿色新政下企业披露、尽责管理、分类法、碳边境调节与电池等法规谱系。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q8880"
+  ],
+  "esgTopics": {
+    "e": [
+      "欧盟分类法与绿色债券标准",
+      "碳边境调节机制（CBAM）与电池法规"
+    ],
+    "s": [
+      "企业可持续发展尽责管理（CSDDD）",
+      "森林砍伐条例（EUDR）与产品环境足迹"
+    ],
+    "g": [
+      "CSRD 与 Omnibus 可持续披露立法",
+      "可持续金融信息披露条例（SFDR）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "欧盟委员会企业可持续报告（CSRD）官方专页",
+      "version": "Corporate sustainability reporting 现行页面",
+      "scope": "该链接为欧盟委员会官网 CSRD 政策专页，介绍企业可持续报告指令的适用范围、披露逻辑、与 ESRS 的关系以及立法修订进程，属于官方政策门户而非指令或条例法律正文。鉴于欧盟推进简化调整，企业判断自身是否落入最新 CSRD 义务时，须跳转核对欧盟官方公报正式生效的修订条文。",
+      "mandatory": "官方政策专页；CSRD 强制义务以欧盟公报生效法律为准",
+      "url": "https://finance.ec.europa.eu/financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+    },
+    {
+      "name": "欧盟可持续活动分类法（EU Taxonomy）官方专页",
+      "version": "EU taxonomy for sustainable activities 现行页",
+      "scope": "该链接为 EU Taxonomy 官方政策页面，说明欧盟可持续经济活动分类法的六大环境目标、技术筛选标准及授权法案体系，并提供相关文件入口。该页面用于理解分类法框架与政策更新（如简化报告讨论），具体行业活动技术阈值须查阅对应的授权条例（Delegated Regulation）正式文本。",
+      "mandatory": "分类法政策入口；适用报告主体须依授权条例执行",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en"
+    },
+    {
+      "name": "欧盟委员会 ESG 评级活动（ESG rating activities）专页",
+      "version": "ESG Rating Activities 官方立法政策页",
+      "scope": "该链接为欧盟委员会关于 ESG 评级活动的官方政策专页，承载欧盟《ESG 评级活动监管条例》的立法提案、议会与理事会立法进程及政策说明。页面本身不是条例最终法律文本，但其反映的立法状态是判断 ESMA 何时接管全欧 ESG 评级机构直接牌照监管的直接依据。",
+      "mandatory": "立法与政策专页；最终强制义务以欧盟公报条例为准",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/esg-rating-activities_en"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "欧盟委员会是中国企业出海欧洲最核心的立法与监管源头。CSRD 与 CSDDD 影响在欧经营规模较大的中国子公司及对欧出口供应商，CBAM 与《新电池法》直接约束钢铁、铝、电池等产品的碳足迹申报，而2025–2026 Omnibus 简化法案则试图重新校准部分报告与尽责负担，企业须动态跟踪立法折中结果。",
+    "points": [
+      {
+        "title": "对欧出口碳与产品规则",
+        "detail": "CBAM 碳边境调节、《新电池法》碳足迹与尽职调查以及 ESPR 生态设计规则均由欧委会体系推动，中国制造商出口欧洲不能只看企业层面 ESG 报告，还需核算产品级碳排放与材料溯源。"
+      },
+      {
+        "title": "在欧子公司 CSRD 适用",
+        "detail": "在欧盟设有大型子公司或分支机构的跨国集团，需按 CSRD 修订后的门槛与成员国转化法判断是否在欧主体须按 ESRS 编制可持续报告。Omnibus 调整可能改变非欧盟母公司的集团报告义务。"
+      },
+      {
+        "title": "法规谱系联动阅读",
+        "detail": "EU Taxonomy、SFDR、欧盟绿色债券标准（EuGB）与 CSRD 相互引用，构成“活动分类—企业披露—金融产品标签”闭环。中资企业发行欧洲绿色债券或争取欧洲贷款时，常需同时满足多套规则。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "出海企业应对欧盟可持续立法谱系的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "建立适用法规矩阵",
+        "detail": "按业务形态（在欧制造、对欧出口、在欧发债、基金管理）梳理涉及 CSRD、CBAM、CSDDD、电池法或分类法的具体主体与产品线。"
+      },
+      {
+        "step": 2,
+        "name": "核对正式法律版本",
+        "detail": "在欧委会政策专页获取背景说明后，转至 EUR-Lex 或欧盟公报检索最新合并版法律文本，确认 Omnibus 等修订案的最终生效范围。"
+      },
+      {
+        "step": 3,
+        "name": "识别价值链数据义务",
+        "detail": "区分企业直接报告义务与来自欧盟客户合同的数据索取（如范围三排放、原材料溯源、尽职调查问卷），制定差异化数据共享方案。"
+      },
+      {
+        "step": 4,
+        "name": "设置欧盟法规预警机制",
+        "detail": "跟踪欧委会 Platform on Sustainable Finance、ESMA 技术建议及欧盟理事会/议会审议动态，按季度更新内部合规路线图与预算。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "欧委会核心可持续法规工具分工对比",
+    "columns": [
+      "法规工具",
+      "主要监管对象",
+      "核心义务性质",
+      "与其他规则的关系"
+    ],
+    "rows": [
+      [
+        "European Commission（本条目）",
+        "符合门槛的欧盟及特定非欧盟企业",
+        "强制可持续信息与气候转型披露",
+        "披露内容依 ESRS，引用 EU Taxonomy"
+      ],
+      [
+        "EU Taxonomy",
+        "受 CSRD 约束企业、金融产品与政策工具",
+        "经济活动环境可持续性的分类基准",
+        "为 CSRD 披露和绿色债券提供活动定义"
+      ],
+      [
+        "CBAM",
+        "进口特定高碳商品至欧盟的申报人",
+        "进口隐含碳排放申报与凭证清缴",
+        "产品级碳成本机制，影响出口报价"
+      ],
+      [
+        "SFDR",
+        "金融市场参与者与财务顾问",
+        "可持续金融产品透明度与披露",
+        "依赖 EU Taxonomy 环境目标口径"
+      ]
+    ],
+    "takeaway": "理解欧盟规则不能孤立看 CSRD：欧委会通过分类法统一“什么是绿色”，再通过企业披露、金融披露和产品边境措施把标准传导至供应链。"
+  },
+  "faqs": [
+    {
+      "q": "欧委会官网专题页面能不能直接当作 CSRD 或分类法法律条文引用？",
+      "a": "不建议。欧委会官网专题页是政策介绍与文件导航工具，便于非法律专业人士理解立法目标与最新政策讨论，但页面文字不构成有法律约束力的精确条文。在审计、诉讼或正式合规意见中，应引用《欧盟官方公报》（Official Journal）公布的指令、条例及其授权条例的具体条款编号，并使用 EUR-Lex 最新合并文本核对修订状态。"
+    },
+    {
+      "q": "Omnibus 简化法案通过后，中国企业的欧盟合规负担会减少吗？",
+      "a": "方向上有减轻部分行政负担的目标，但具体受益取决于最终立法文本如何调整门槛、价值链信息传递上限及尽责调查范围。简化通常针对处于临界规模或价值链末端的企业，在欧盟拥有大规模业务或属于特定受规管产品（如电池、CBAM 商品）的中资企业仍须承担实质义务。企业不宜在法案完全定稿前直接停用数据系统。"
+    },
+    {
+      "q": "CSRD 与 CSDDD 的主要区别是什么？",
+      "a": "CSRD 是“披露与报告”规则，要求符合条件的公司按照 ESRS 公开披露其对环境社会的影响以及可持续议题对公司的财务风险；CSDDD 是“行为与尽责”规则，要求符合条件的公司对自身及价值链的人权与环境负面影响开展识别、预防、减轻与补救。前者重在透明，后者重在管理过程与实际行动，违规后果机制也不同。"
+    },
+    {
+      "q": "ESRS 和欧盟委员会是什么关系？",
+      "a": "EFRAG 受欧盟委员会委托制定欧洲可持续报告准则（ESRS）的技术草案，欧盟委员会负责审查并通过授权条例形式正式颁布 ESRS（含后续修订或简化授权标准）。因此企业看到的 ESRS 正式法律版本以欧委会授权条例为准，而 ESRS 内的特定技术解释和 EFRAG 问答材料可作为实务参考。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "csddd-2024",
+    "esrs-2026",
+    "efrag-2001",
+    "eu-gbs-2024"
+  ],
+  "sources": [
+    {
+      "title": "欧盟委员会可持续金融官方总入口",
+      "type": "official-portal",
+      "url": "https://finance.ec.europa.eu/sustainable-finance_en"
+    },
+    {
+      "title": "欧盟可持续金融概览（Overview of sustainable finance）",
+      "type": "official-portal",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/overview-sustainable-finance_en"
+    },
+    {
+      "title": "欧盟绿色债券标准官方专页（EU green bond standard）",
+      "type": "official-portal",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/european-green-bond-standard-supporting-transition_en"
+    }
+  ]
+}

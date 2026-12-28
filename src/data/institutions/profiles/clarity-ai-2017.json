@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "slug": "clarity-ai-2017",
+  "name": "Clarity AI",
+  "longName": "Clarity AI",
+  "longNameZh": "Clarity AI",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Clarity AI 是什么？SFDR PAI 与欧盟分类法对齐测算",
+  "metaDescription": "Clarity AI 是 2017 年成立的 AI 可持续数据平台，专注欧盟 SFDR 主要不利影响、EU Taxonomy 对齐度测算与气候净零轨迹评估。",
+  "tldr": "Clarity AI 成立于 2017 年，是一家 AI 驱动的可持续数据与合规技术平台，专注欧盟 SFDR 主要不利影响（PAI）指标、EU Taxonomy 对齐度测算、气候净零轨迹与企业 ESG 影响力评分，覆盖全球 7 万余家企业与主权主体。其数据被贝莱德 Aladdin、德意志银行等机构嵌入，用于筛查包括中国股票与债券在内的投资标的的欧盟合规指标。",
+  "aboutZh": "欧洲 AI 可持续数据与合规技术平台，以 SFDR 主要不利影响、EU Taxonomy 对齐测算和气候净零轨迹数据服务资管机构与银行。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131892537",
+    "https://clarity.ai/"
+  ],
+  "esgTopics": {
+    "e": [
+      "EU Taxonomy 经济活动对齐度",
+      "组合碳足迹与净零轨迹",
+      "物理气候风险与情景分析"
+    ],
+    "s": [
+      "SFDR 主要不利影响社会指标",
+      "自然与生物多样性风险数据"
+    ],
+    "g": [
+      "SFDR PAI 合规披露支持",
+      "ESMA 基金命名规则核查"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ESG Ratings 产品页",
+      "version": "现行 ESG 评级产品说明",
+      "scope": "介绍 Clarity AI 企业 ESG 评分产品：基于公开数据与机器学习技术对企业环境、社会与治理表现进行评估，支持按投资框架定制评分口径，覆盖全球 7 万余家企业与主权主体，主要服务欧洲资管机构与银行。",
+      "mandatory": "自愿采用：商业 ESG 数据产品",
+      "url": "https://clarity.ai/esg-risk/esg-ratings/"
+    },
+    {
+      "name": "Pillar 3 ESG Reporting 合规方案页",
+      "version": "现行 SFDR 定期报告合规方案页",
+      "scope": "面向受 SFDR 约束的金融市场参与者，提供实体与产品层面的主要不利影响指标数据、可持续投资比例计算与定期报告支持，帮助资管机构按 SFDR 要求完成实体层面与产品层面的披露。",
+      "mandatory": "法规关联：服务受 SFDR 约束的欧盟金融市场参与者",
+      "url": "https://clarity.ai/regulatory-compliance/pillar-3-esg-reporting/"
+    },
+    {
+      "name": "ESMA Fund Naming 合规方案页",
+      "version": "现行基金命名合规方案页",
+      "scope": "针对 ESMA 关于可持续基金命名使用的指导，提供基金名称中可持续术语与持仓实际比例的一致性核查，帮助资管机构避免基金名称误导，并支持面向监管与投资者的说明材料。",
+      "mandatory": "监管关联：服务受 ESMA 命名指导约束的基金管理人",
+      "url": "https://clarity.ai/regulatory-compliance/esma-fund-naming/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Clarity AI 的数据被贝莱德 Aladdin、德意志银行等机构嵌入，用于筛查全球投资标的（含中国股票与债券）的欧盟 SFDR 与反漂绿合规指标。",
+    "points": [
+      {
+        "title": "中资标的的欧盟合规筛查",
+        "detail": "持有中国股票与债券的欧盟资管机构需按 SFDR 披露主要不利影响并测算 EU Taxonomy 对齐度，Clarity AI 提供的实体层数据因此间接影响中资企业在欧洲资金链中的 ESG 画像。"
+      },
+      {
+        "title": "反漂绿压力传导",
+        "detail": "在 ESMA 基金命名指导与 SFDR 披露要求下，欧洲基金需证明名称与持仓一致，被测算为对齐度低的中国发行人可能被排除在可持续基金之外。"
+      },
+      {
+        "title": "数据口径差异",
+        "detail": "EU Taxonomy 对齐度与国内绿色信贷、绿色债券标准的行业口径不同，中资企业若面向欧洲投资者披露，需说明两套口径下的分类差异。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "资管机构使用 Clarity AI 完成 SFDR 合规的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定报告义务范围",
+        "detail": "识别机构是否属于 SFDR 约束的金融市场参与者，明确实体层面与产品层面需要披露的主要不利影响指标及欧盟分类法对齐比例。"
+      },
+      {
+        "step": 2,
+        "name": "接入实体层数据",
+        "detail": "通过 Clarity AI 接入投资标的的 PAI 指标、EU Taxonomy 对齐度与碳排放数据，映射至组合持仓并识别数据缺口。"
+      },
+      {
+        "step": 3,
+        "name": "计算与核查基金指标",
+        "detail": "汇总产品层面的 PAI 指标与可持续投资比例，并按 ESMA 命名指导核查基金名称中的可持续术语与持仓是否一致。"
+      },
+      {
+        "step": 4,
+        "name": "形成报告并留痕",
+        "detail": "导出定期报告所需数据，保留数据来源与估算方法说明，支持内部合规审核与外部审阅。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Clarity AI 与相邻 ESG 数据机构及准则对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Clarity AI（本条目）",
+        "AI 驱动的可持续数据与合规技术平台，提供 SFDR PAI、EU Taxonomy 与气候数据",
+        "自愿采用：服务受欧盟规则约束的资管、银行与企业",
+        "以机器学习规模化处理公开数据，强调监管合规定制"
+      ],
+      [
+        "MSCI",
+        "国际主流 ESG 评级与指数机构，输出 AAA 至 CCC 评级",
+        "自愿采用：面向全球机构投资者",
+        "以行业实质性权重与争议事件扣分相结合"
+      ],
+      [
+        "Sustainalytics",
+        "晨星旗下 ESG 风险评级机构，输出 ESG 风险分数",
+        "自愿采用：面向资产管理人与机构投资者",
+        "以风险暴露与管理程度测算剩余风险"
+      ],
+      [
+        "CSRD 与 ESRS",
+        "欧盟法定可持续报告指令及配套披露准则",
+        "法定强制：适用于符合规模门槛的欧盟报告主体",
+        "规定企业层面双重实质性披露要求，而非评级产品"
+      ]
+    ],
+    "takeaway": "需要满足 SFDR 或欧盟分类法披露的机构，Clarity AI 提供合规导向的数据；仅需通用 ESG 等级评分时，MSCI 或 Sustainalytics 的产品更为直接。"
+  },
+  "faqs": [
+    {
+      "q": "Clarity AI 是什么公司？",
+      "a": "Clarity AI 成立于 2017 年，是一家 AI 驱动的可持续数据与合规技术平台，专注欧盟 SFDR 主要不利影响指标、EU Taxonomy 对齐度测算、气候净零轨迹与企业 ESG 影响力评分，覆盖全球 7 万余家企业与主权主体，主要服务欧洲资管机构、银行与监管合规团队。"
+    },
+    {
+      "q": "Clarity AI 与 SFDR 有什么关系？",
+      "a": "SFDR 要求欧盟金融市场参与者披露投资标的主要不利影响与可持续投资比例。Clarity AI 提供 PAI 指标数据与定期报告方案，帮助资管机构计算并完成实体与产品层面披露，但它本身是数据服务商，不是监管机构。"
+    },
+    {
+      "q": "Clarity AI 的数据如何影响中国企业？",
+      "a": "贝莱德 Aladdin、德意志银行等机构将 Clarity AI 数据嵌入投资流程，用于筛查包括中国股票与债券在内的标的。中资企业若被测算出较低的 EU Taxonomy 对齐度或较高的不利影响指标，可能在欧洲可持续基金的投资范围内受限。"
+    },
+    {
+      "q": "Clarity AI 的 ESG 评级与 MSCI、Sustainalytics 有何区别？",
+      "a": "Clarity AI 的评分强调按客户投资框架定制口径，并与 SFDR、EU Taxonomy 等欧盟监管概念直接衔接；MSCI 与 Sustainalytics 以标准化 ESG 等级或风险分数为主。选择取决于机构是需要合规数据还是通用评级。"
+    }
+  ],
+  "relatedSlugs": [
+    "msci-9",
+    "sustainalytics-12",
+    "csrd-2022",
+    "esrs-2026",
+    "factset-1978",
+    "ethifinance-2004",
+    "cdp-21",
+    "arabesque-14"
+  ],
+  "sources": [
+    {
+      "title": "Clarity AI ESG Ratings 产品页",
+      "url": "https://clarity.ai/esg-risk/esg-ratings/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Clarity AI Pillar 3 ESG Reporting 合规方案页",
+      "url": "https://clarity.ai/regulatory-compliance/pillar-3-esg-reporting/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Clarity AI ESMA Fund Naming 合规方案页",
+      "url": "https://clarity.ai/regulatory-compliance/esma-fund-naming/",
+      "type": "official-portal"
+    }
+  ]
+}

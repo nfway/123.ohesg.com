@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "uk-dbt-2023",
+  "name": "UK DBT",
+  "longName": "UK Department for Business and Trade",
+  "longNameZh": "英国商业贸易部",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "UK DBT（英国商业贸易部）UK SRS S1/S2 准则解读",
+  "metaDescription": "UK DBT（英国商业贸易部）2026年2月定稿颁布 UK SRS S1/S2（对标 IFRS S1/S2），并推进公司法下非上市大型企业披露与转型计划咨询。",
+  "tldr": "英国商业贸易部（UK DBT）成立于2023年，负责英国公司报告与企业治理立法政策，于2026年2月定稿颁布 UK SRS S1/S2 可持续披露准则（对标 IFRS S1/S2），并牵头推进公司法框架下非上市大型企业的可持续披露义务及气候转型计划监管要求咨询。",
+  "aboutZh": "英国商业与治理立法主管部门，负责 UK SRS S1/S2 背书颁布、公司法可持续披露及转型计划监管咨询。",
+  "wikidataOrSameAs": [
+    "https://www.gov.uk/guidance/uk-sustainability-reporting-standards",
+    "https://www.gov.uk/search/guidance-and-regulation"
+  ],
+  "esgTopics": {
+    "e": [
+      "UK SRS S2 气候相关披露与转型计划"
+    ],
+    "s": [
+      "UK SRS S1 一般可持续相关信息披露范围"
+    ],
+    "g": [
+      "英国公司法可持续报告立法",
+      "可持续报告外部鉴证（Assurance）政策咨询"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "UK SRS S1 和 UK SRS S2 准则正式发布页面（GOV.UK）",
+      "version": "UK SRS S1 and UK SRS S2 2026年2月定稿发布版",
+      "scope": "该链接为 GOV.UK 官方发布的《UK Sustainability Reporting Standards: UK SRS S1 and UK SRS S2》文件页面，是 UK DBT 颁布英国可持续披露准则 S1（一般要求）与 S2（气候相关披露）正文的正式政府发布入口。企业下载准则 PDF 时应以本页及 UK SRS guidance and documents 合集列明的最新定稿版本为准。",
+      "mandatory": "官方准则正式发布页；准则文本强制效力取决于公司法纳入立法进程",
+      "url": "https://www.gov.uk/government/publications/uk-sustainability-reporting-standards-uk-srs-s1-and-uk-srs-s2"
+    },
+    {
+      "name": "英国可持续披露准则开发框架（Framework for developing UK SRS）",
+      "version": "Framework for developing UK SRS 官方政策文件",
+      "scope": "该链接为 UK DBT 发布的英国可持续报告准则制定框架官方文件页，阐述英国评估、修订与采纳 ISSB 准则的治理原则、公共利益考量及与国际准则保持一致的政策边界。该框架用于解释 UK SRS 为何在 IFRS S1/S2 基础上有特定英国本地化调整，属于准则制定治理文件而非披露准则条文本身。",
+      "mandatory": "准则制定框架文件；规定 UK SRS 本地化的政策程序",
+      "url": "https://www.gov.uk/government/publications/framework-for-developing-uk-sustainability-reporting-standards"
+    },
+    {
+      "name": "可持续报告外部鉴证政策咨询（Assurance of sustainability reporting）",
+      "version": "GOV.UK 官方政策咨询文件（Consultation）",
+      "scope": "该链接为 GOV.UK 上关于英国可持续报告外部鉴证的政府咨询文件页，讨论鉴证服务市场准入、监管框架及第三方鉴证机构监督等政策选项。文件性质为立法前的政策咨询（Consultation），所列方案与时间表处于征求意见或后续评估阶段，不能当作已经生效的强制鉴证法律条文引用。",
+      "mandatory": "立法前政策咨询；是否强制及生效时间以最终立法为准",
+      "url": "https://www.gov.uk/government/consultations/assurance-of-sustainability-reporting"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "UK DBT 定稿 UK SRS S1/S2 标志着继 ISSB 之后又一主要经济体确立本国气候披露基准。对在英设有非上市大型子公司或运营实体的中国企业，未来英国《公司法》下的非上市大型企业披露义务一旦落地，将直接要求按 UK SRS 编制可持续报告；同时 UK SRS 与 IFRS S1/S2 高度对标，可降低跨国集团多地披露的重复成本。",
+    "points": [
+      {
+        "title": "非上市英国子公司披露预期",
+        "detail": "英国公司法下的可持续披露义务主要针对符合条件的非上市大型企业。在英国设有大型制造、贸易或研发子公司的中国企业集团，应关注 UK DBT 后续公司法修订咨询及纳入门槛。"
+      },
+      {
+        "title": "转型计划监管的政策走向",
+        "detail": "UK DBT 就气候相关转型计划要求开展政策咨询，反映英国监管不只关注静态排放数据，更关注企业净零或减排路径的可信度与行动方案。在英中企可提前对照 TPT 框架评估自身转型计划。"
+      },
+      {
+        "title": "一套数据对接多地准则",
+        "detail": "UK SRS S1/S2 对标 IFRS S1/S2，企业若在集团层面已按 IFRS S1/S2 建立治理、战略、风险管理与指标披露架构，再通过差异核对即可适配英国子公司报告要求。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在英企业跟踪 UK DBT 披露立法的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "获取定稿准则与制定框架",
+        "detail": "从 UK DBT 官方 UK SRS S1/S2 发布页下载定稿准则文本，并阅读 Framework for developing UK SRS 了解与 IFRS S1/S2 的差异来源。"
+      },
+      {
+        "step": 2,
+        "name": "跟踪公司法转化立法",
+        "detail": "区分准则文本颁布与公司强制适用之间的法律环节，持续跟踪英国《公司法》（Companies Act 2006）报告条例的修订咨询与议会进程。"
+      },
+      {
+        "step": 3,
+        "name": "评估鉴证与转型计划政策",
+        "detail": "阅读可持续鉴证及转型计划咨询文件的最终政府响应（Government Response），判断未来是否强制鉴证及适用企业范围。"
+      },
+      {
+        "step": 4,
+        "name": "预建英国主体数据底稿",
+        "detail": "针对在英非上市子公司建立涵盖范围一二排放、气候治理职责与风险清单的报告底稿，为立法生效后的首年报告预留测试周期。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "UK SRS S1/S2 与 IFRS S1/S2 及 FCA 规则关系",
+    "columns": [
+      "主体/文件",
+      "制定或颁布机关",
+      "法律定位",
+      "适用落地方式"
+    ],
+    "rows": [
+      [
+        "UK DBT（本条目）",
+        "英国商业贸易部（UK DBT）",
+        "国家层面可持续披露准则文本（2026年2月定稿）",
+        "需经英国公司法或监管规则纳入后才产生具体强制报告义务"
+      ],
+      [
+        "IFRS S1/S2",
+        "ISSB / IFRS Foundation",
+        "全球可持续与气候披露基准标准",
+        "由各司法辖区决定采纳、修订或等效转化"
+      ],
+      [
+        "FCA 上市披露规则",
+        "英国金融行为监管局（UK FCA）",
+        "适用于英国上市公司的证券上市规则",
+        "直接约束在英上市发行人，预计自2027年1月起过渡"
+      ],
+      [
+        "公司法报告条例",
+        "英国议会/UK DBT",
+        "约束符合条件非上市企业的一般法律义务",
+        "按公司规模与门槛分阶段纳入法定年报体系"
+      ]
+    ],
+    "takeaway": "UK DBT 负责把国际标准转化为英国本土“国家标准”并推动公司立法，FCA 则把规则落到上市公司监管；两者配合才形成完整的英国强制披露闭环。"
+  },
+  "faqs": [
+    {
+      "q": "UK DBT 颁布了 UK SRS S1/S2，是否所有英国企业明年都要强制报告？",
+      "a": "不是。UK SRS S1/S2 是准则文本的定稿颁布，而企业是否必须编制报告、哪些企业属于强制范围，取决于英国《公司法》下的配套报告条例以及 FCA 对上市公司的上市规则修订。UK DBT 正通过立法咨询和公司法程序分步推进非上市大型企业的披露要求，不同规模企业的适用时间存在差异，须以正式生效的法规命令为准。"
+    },
+    {
+      "q": "UK SRS S1/S2 和 IFRS S1/S2 完全一致吗？",
+      "a": "UK DBT 明确 UK SRS 对标 IFRS S1/S2，同时依照《Framework for developing UK SRS》的制定框架进行英国本地化评估，因此可能在适用时间、部分术语或特定监管衔接条款上保留英国特色调整。企业不应简单假设两套文本逐字相同，若用于法定合规申报，应直接引用 UK DBT 发布的 UK SRS 正式定稿文本进行差异比对。"
+    },
+    {
+      "q": "鉴证咨询和转型计划咨询文件能作为当前强制合规依据吗？",
+      "a": "不能直接作为当前已生效的强制法律依据。GOV.UK 标注为 Consultation 的文件属于政府向公众和业界征求政策意见的阶段文件，其中列出的监管选项、时间表和门槛都是提案而非最终法律。只有当政府发布咨询结果响应（Government Response）并完成相应法规制定或议会程序后，提案内容才会转化为具有法律约束力的义务。"
+    },
+    {
+      "q": "UK DBT 与英国环境部门或 FCA 在气候政策上如何分工？",
+      "a": "UK DBT（商业贸易部）主要从企业治理、公司法与公司报告制度角度负责 UK SRS 准则背书颁布及非上市企业报告立法；FCA 作为独立金融监管机构，负责上市规则、金融机构与基金产品的披露监管；能源安全与净零部（DESNZ）等部门则负责国家净零战略与碳预算政策。企业看到 UK SRS 文件时，主体立法归口通常是 UK DBT。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "tpt-2022",
+    "acra-2004"
+  ],
+  "sources": [
+    {
+      "title": "UK DBT UK SRS 官方指引与说明入口",
+      "type": "official-portal",
+      "url": "https://www.gov.uk/guidance/uk-sustainability-reporting-standards"
+    },
+    {
+      "title": "UK Sustainability Reporting Standards 官方文件合集",
+      "type": "official-directory",
+      "url": "https://www.gov.uk/government/collections/uk-sustainability-reporting-standards-guidance-and-documents"
+    },
+    {
+      "title": "英国气候相关转型计划监管要求咨询文件页",
+      "type": "official-notice",
+      "url": "https://www.gov.uk/government/consultations/climate-related-transition-plan-requirements"
+    }
+  ]
+}

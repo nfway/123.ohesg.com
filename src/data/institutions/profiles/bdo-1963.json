@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "bdo-1963",
+  "name": "BDO",
+  "longName": "BDO International",
+  "longNameZh": "德豪国际",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "BDO（德豪国际）CSRD与ISSA 5000可持续鉴证解读",
+  "metaDescription": "BDO（德豪国际）成立于1963年，为全球第五大会计网络，中国成员所为立信，提供CSRD/ESRS、ISSB评估及ISAE 3000/ISSA 5000鉴证。",
+  "tldr": "BDO（德豪国际）成立于1963年，是全球第五大会计、审计与咨询网络，其中国成员所为立信会计师事务所。网络全面布局欧盟CSRD/ESRS披露对接、ISSB准则准备度评估以及ISAE 3000与ISSA 5000可持续鉴证业务，服务对象以中大型上市公司和跨国企业为主，为资本市场提供“四大”之外的独立鉴证选择。",
+  "aboutZh": "成立于1963年的全球第五大会计网络（中国成员所为立信），主营CSRD/ESRS咨询、ISSB准备度评估与ISAE 3000/ISSA 5000可持续鉴证。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q701027",
+    "https://www.bdo.global/en-gb/home",
+    "https://www.bdo.global/en-gb/about/global-network"
+  ],
+  "esgTopics": {
+    "e": [
+      "企业温室气体排放与气候指标鉴证",
+      "ESRS环境维度披露数据核验"
+    ],
+    "s": [
+      "价值链劳工与社会绩效指标核查",
+      "供应链尽职调查数据可追溯性评估"
+    ],
+    "g": [
+      "CSRD双重重要性评估流程审验",
+      "ISSA 5000可持续信息有限与合理保证",
+      "企业可持续发展治理与内部控制评估"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "BDO Sustainability Home 全球可持续业务专页",
+      "version": "官方现行可持续服务总门户",
+      "scope": "BDO全球官方可持续发展业务门户，汇总网络在可持续披露准则对接、CSRD/ESRS实施支持、可持续鉴证与转型咨询方面的服务框架，说明全球各成员所如何协同为客户提供跨区域合规与报告支持。",
+      "mandatory": "自愿采购服务：企业按法定披露鉴证要求或自愿需求委托",
+      "url": "https://www.bdo.global/en-gb/microsites/sustainability/sustainability-home"
+    },
+    {
+      "name": "BDO Our global network 全球网络与成员所介绍",
+      "version": "官方现行全球网络名录页",
+      "scope": "BDO官方全球网络介绍页面，说明其国际会计网络的组织架构与各地成员所分布。企业可通过该入口识别不同司法辖区的BDO成员所，确认拟聘请鉴证机构与报告主体之间的地域匹配关系。",
+      "mandatory": "官方信息页面：用于查询成员所归属与网络覆盖范围",
+      "url": "https://www.bdo.global/en-gb/about/global-network"
+    },
+    {
+      "name": "BDO Global reports revenues of US$12 bn 新闻稿",
+      "version": "2026年发布的集团经营新闻稿",
+      "scope": "这是BDO于2026年发布的官方集团营收新闻稿，标题披露集团全球营收达120亿美元。该链接属于机构经营动态公告而非可持续鉴证标准文本，可用于了解其网络规模与经营近况。",
+      "mandatory": "新闻公告：仅作集团经营规模参考，非合规准则",
+      "url": "https://www.bdo.global/en-gb/news/2026/bdo-global-reports-revenues-of-us$12-bn"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国本土规模领先的立信会计师事务所是BDO的中国成员所。对于需要独立ESG报告鉴证的A股、H股及中资出海企业，立信可依托BDO国际网络的方法论与跨境协同，提供区别于“四大”的专业服务选择。",
+    "points": [
+      {
+        "title": "A股与H股上市公司独立鉴证",
+        "detail": "随着境内交易所可持续发展报告指引逐步推进强制或自愿披露，部分上市公司倾向于聘请具有审计背景的会计师事务所出具鉴证意见。通过立信与BDO网络的协同，企业可兼顾本土监管口径与国际投资者熟悉的鉴证方法。"
+      },
+      {
+        "title": "中资出海欧洲的CSRD衔接",
+        "detail": "在欧盟设有子公司、分支机构并触发CSRD披露义务的中资集团，往往需要按ESRS整理价值链数据并接受当地法定鉴证。借助BDO在不同欧盟成员国的成员所网络，集团可协调中国总部数据口径与欧洲当地报告要求。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业聘请BDO成员所开展可持续鉴证流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认披露准则与鉴证要求",
+        "detail": "明确企业适用的是CSRD/ESRS、ISSB准则还是交易所ESG指引，确认法规或利益相关方要求的是有限保证还是合理保证，并核查审计独立性限制。"
+      },
+      {
+        "step": 2,
+        "name": "开展披露准备度差距评估",
+        "detail": "由鉴证团队对照目标准则条款检查指标口径、边界设定、估算方法与内控流程，形成差距清单并指导企业补充原始凭证与审批记录。"
+      },
+      {
+        "step": 3,
+        "name": "执行现场与数据验证程序",
+        "detail": "依据ISAE 3000或ISSA 5000框架执行询问、穿行测试、重新计算与外部证据核对，对排放因子选取和范围三估算假设进行重点复核。"
+      },
+      {
+        "step": 4,
+        "name": "出具独立鉴证报告与后续沟通",
+        "detail": "汇总鉴证发现并与管理层及审计委员会沟通，按约定保证程度出具独立鉴证报告，为企业下一年度数据内控改进提出建议。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "BDO与主要会计网络可持续鉴证业务对比",
+    "columns": [
+      "对比对象",
+      "网络定位",
+      "中国相关成员所",
+      "可持续鉴证特点"
+    ],
+    "rows": [
+      [
+        "BDO（本条目）",
+        "全球第五大会计审计网络",
+        "立信会计师事务所",
+        "布局CSRD/ESRS、ISSB准备度与ISSA 5000鉴证"
+      ],
+      [
+        "Deloitte",
+        "国际四大会计网络之一",
+        "德勤中国",
+        "全球跨国上市公司综合审计与ESG鉴证"
+      ],
+      [
+        "Grant Thornton",
+        "国际主流会计网络",
+        "致同中国",
+        "CSRD法定鉴证与ESG尽职调查"
+      ],
+      [
+        "Forvis Mazars",
+        "2024年合并组建的全球前十网络",
+        "在华设有成员机构",
+        "法国与德国CSRD法定鉴证（OTI）积累较深"
+      ]
+    ],
+    "takeaway": "选型时应先核查拟签约成员所的法定审计与可持续鉴证资质及与财务报表审计的独立性规则；对于已聘请立信做财报审计且独立性允许的企业，对接BDO体系较为顺畅。"
+  },
+  "faqs": [
+    {
+      "q": "BDO与立信会计师事务所在中国是什么关系？",
+      "a": "立信会计师事务所是BDO国际网络在中国的成员所。BDO作为国际会计网络品牌，其会员或成员所保持各自法律实体的独立性，同时在技术标准、质量管理和跨境业务协同上遵循网络统一安排。中国企业在委托BDO相关鉴证服务时，实际签约和出具报告的通常是立信等当地成员所。"
+    },
+    {
+      "q": "ISSA 5000与ISAE 3000在可持续鉴证中有何区别？",
+      "a": "ISAE 3000是国际审计与鉴证准则理事会（IAASB）制定的非财务信息鉴证通用准则，长期被广泛用于可持续报告鉴证；ISSA 5000则是专门面向可持续性信息鉴证制定的专项准则，对可持续议题的治理、重要性评估、证据收集及与其他鉴证标准的衔接作出了更系统的规定。BDO相关业务同时布局这两个框架。"
+    },
+    {
+      "q": "聘请BDO做ESG鉴证前为什么要核查独立性？",
+      "a": "如果企业已经聘请同一家会计师事务所审计年度财务报表，其同时提供可持续鉴证或前期ESRS咨询服务的范围会受到注册会计师职业道德与独立性规则的约束。特别是在欧盟CSRD框架下，法定可持续鉴证的主体资格和可兼任的非鉴证服务边界有明确规定，因此签约前必须先完成独立性评估。"
+    },
+    {
+      "q": "BDO能否同时帮助中国出海企业做ISSB与CSRD对接？",
+      "a": "可以。根据BDO的业务布局，其可持续服务同时覆盖ISSB准备度评估与欧盟CSRD/ESRS对接。对于既在适用ISSB规则的资本市场上市、又在欧洲拥有受CSRD约束子公司的中国跨国集团，BDO各成员所可协助梳理两套准则在气候披露与通用可持续发展披露上的共性与差异，减少重复建账。"
+    }
+  ],
+  "relatedSlugs": [
+    "deloitte-65",
+    "pwc-31",
+    "ey-32",
+    "kpmg-30",
+    "grant-thornton-1980",
+    "forvis-mazars-2024"
+  ],
+  "sources": [
+    {
+      "title": "BDO 全球可持续发展服务官方门户",
+      "url": "https://www.bdo.global/en-gb/microsites/sustainability/sustainability-home",
+      "type": "official-portal"
+    },
+    {
+      "title": "BDO Our global network 全球成员所网络介绍",
+      "url": "https://www.bdo.global/en-gb/about/global-network",
+      "type": "official-directory"
+    },
+    {
+      "title": "BDO Global 2026年集团营收规模官方新闻稿",
+      "url": "https://www.bdo.global/en-gb/news/2026/bdo-global-reports-revenues-of-us$12-bn",
+      "type": "official-notice"
+    }
+  ]
+}

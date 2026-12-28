@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "acr-1996",
+  "name": "ACR",
+  "longName": "American Carbon Registry",
+  "longNameZh": "美国碳登记处",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ACR（美国碳登记处）是什么？碳信用标准方法学",
+  "metaDescription": "ACR成立于1996年，隶属Winrock International，运营ACR标准与注册系统，获加州CARB、CORSIA及ICVCM CCP认可。",
+  "tldr": "ACR（美国碳登记处，American Carbon Registry）成立于1996年，是Winrock International旗下的全球最早私营自愿温室气体登记机构，运营ACR标准及方法学体系，获加州CARB合规碳市场、国际民航CORSIA与ICVCM CCP认可，在工业气体销毁、油气井封堵与林业碳汇方法学方面具有标杆地位。",
+  "aboutZh": "ACR成立于1996年，是Winrock International旗下的全球最早私营温室气体登记机构，获加州CARB、CORSIA与ICVCM CCP认可。",
+  "wikidataOrSameAs": [
+    "https://acrcarbon.org/",
+    "https://acrcarbon.org/acr-program/acr-standard/"
+  ],
+  "esgTopics": {
+    "e": [
+      "工业温室气体销毁与碳减排方法学应用",
+      "油气废弃井封堵甲烷减排量化核算",
+      "林业碳汇与森林保护项目碳信用开发",
+      "甲烷排放监测与泄漏减排项目开发"
+    ],
+    "s": [],
+    "g": []
+  },
+  "coreStandards": [
+    {
+      "name": "ACR 标准官方专页（The ACR Standard）",
+      "version": "现行 The ACR Standard 官方专页",
+      "scope": "该链接为ACR核心认证与登记规则The ACR Standard的官方专页（链接标题The ACR Standard - ACR），说明项目依据ACR标准开发温室气体减排或碳移除信用所需遵循的总体要求、项目资格、额外性及注册登记规则，是连接ACR具体方法学与项目审定核查程序的上位标准入口。",
+      "mandatory": "机构核心碳信用标准：申请ACR项目注册与信用签发的项目须遵守",
+      "url": "https://acrcarbon.org/acr-program/acr-standard/"
+    },
+    {
+      "name": "ACR 获批方法学目录页（Methodologies）",
+      "version": "持续更新的官方获批方法学名录",
+      "scope": "该页面标题为Methodologies - ACR（URL路径为approved-methodologies），汇总展示经ACR批准可供项目开发者选用的现行方法学及其专题领域，例如工业气体销毁、废弃油气井封堵及林业碳汇等方向。该页面是方法学检索目录入口，各具体项目的核算边界与监测公式应以所选用具体方法学的对应文本为准。",
+      "mandatory": "官方方法学目录索引：供项目开发者选定适用方法学依据",
+      "url": "https://acrcarbon.org/methodologies/approved-methodologies/"
+    },
+    {
+      "name": "ACR 审定与核查要求专页（Validation and Verification）",
+      "version": "现行官方审定核查程序说明页面",
+      "scope": "该链接专门介绍ACR项目的审定（Validation）与核查（Verification）机制，说明独立核查机构参与项目评估、监测报告核查及签发信用前审查的程序要求。该页面属于ACR标准配套的程序性规则说明页，而非具体方法学量化公式文本或单一标准全文PDF。",
+      "mandatory": "注册信用签发的必经程序：ACR注册项目须接受合格第三方审定核查",
+      "url": "https://acrcarbon.org/acr-program/validation-and-verification/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "ACR在工业气体销毁、油气井封堵与林业碳汇方法学方面具有标杆地位，供涉及北美合规及国际航空碳抵消的中国企业参考。",
+    "points": [
+      {
+        "title": "北美合规与航空碳抵消衔接",
+        "detail": "ACR同时获得加州碳市场（CARB）和国际民航CORSIA相关机制的认可。中国企业在研究加州碳信用抵消规则、或评估国际民航碳抵消所需的合格排放单位（EEUs）来源时，ACR方法学及项目签发资格是重要研究样本。"
+      },
+      {
+        "title": "甲烷与工业气体技术对标",
+        "detail": "ACR在废弃油气井封堵（甲烷防逸散）和工业气体销毁领域的方法学设计起步早、精细度高。中国油气企业或环境治理机构在开发甲烷减排碳资产、设计CCER或海外项目MRV方案时，可对照ACR方法学的基准线设定与监测参数。"
+      },
+      {
+        "title": "林业碳汇方法学借鉴",
+        "detail": "ACR针对退化土地造林再造林及美国森林经营保护等场景发布了专门方法学页面。中国林业碳汇项目方和研究者在比较国际不同造林、森林经营碳计量模型时，可将ACR与Verra、CAR的林业方法学作为横向基准对照。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "ACR标准下开发与核查碳信用的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "选定获批方法学与资格路径",
+        "detail": "在ACR获批方法学目录中确认项目所属类别（如工业气体、油气井封堵或林业碳汇）对应的方法学版本，核实项目所在地及市场（自愿或加州合规/CORSIA）准入条件。"
+      },
+      {
+        "step": 2,
+        "name": "提交项目提案与监测计划",
+        "detail": "依据The ACR Standard要求编写项目提案，论证基准线情景和额外性，明确减排量计量边界、泄漏评估方式及监测数据采集方案。"
+      },
+      {
+        "step": 3,
+        "name": "接受独立审定与现场核查",
+        "detail": "聘请ACR认可的独立审定核查机构对项目设计实施审定，并在产生减排量的报告期内执行核查程序、出具核查报告。"
+      },
+      {
+        "step": 4,
+        "name": "完成ACR登记签发与市场注销",
+        "detail": "通过ACR审核后碳信用在ACR登记系统中签发分配唯一序列号，买家完成交易后按最终用途在系统中执行正式注销，实现唯一追溯。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ACR与CAR、Verra、Gold Standard对比",
+    "columns": [
+      "对比对象",
+      "成立背景与定位",
+      "认可与市场渠道",
+      "方法学特色"
+    ],
+    "rows": [
+      [
+        "ACR（本条目）",
+        "1996年成立，Winrock International旗下",
+        "获加州CARB、CORSIA与ICVCM CCP认可",
+        "工业气体销毁、油气井封堵与林业碳汇标杆"
+      ],
+      [
+        "CAR（气候行动储备）",
+        "2001年成立的北美非营利登记机构",
+        "获加州CARB、CORSIA与ICVCM认可",
+        "以严格的标准化减排议定书（Protocols）著称"
+      ],
+      [
+        "Verra",
+        "2007年成立，管理VCS体系",
+        "全球签发量最大，广泛对接ICVCM评估",
+        "跨行业方法学库庞大，附带CCB、SD VISta标签"
+      ],
+      [
+        "Gold Standard",
+        "2003年由WWF等国际组织发起",
+        "国际自愿碳市场高溢价采购渠道",
+        "GS4GG强制量化至少两项SDG协同效益"
+      ]
+    ],
+    "takeaway": "面向北美加州合规、CORSIA航空抵消或油气甲烷减排细分场景时，ACR的资质与方法学积累尤为突出。"
+  },
+  "faqs": [
+    {
+      "q": "ACR的全称是什么？它和Winrock International是什么关系？",
+      "a": "ACR全称American Carbon Registry，中文译作美国碳登记处，成立于1996年，是全球最早的私营自愿温室气体登记机构。根据机构职责资料，ACR隶属于Winrock International（温洛克国际）旗下，由其运营ACR标准、项目注册系统及方法学审批体系。"
+    },
+    {
+      "q": "ACR获得哪些权威机制的认可？",
+      "a": "输入资料明确列示ACR同时获得三类重要机制的认可：一是美国加州合规碳市场（加州空气资源委员会CARB）相关机制，二是国际民航领域的CORSIA碳抵消机制，三是自愿碳市场诚信委员会ICVCM的CCP核心碳原则相关认可。这些认可是ACR碳信用能够跨自愿与合规边界流通的重要基础。"
+    },
+    {
+      "q": "中国企业在什么情况下会接触ACR标准或信用？",
+      "a": "主要有三类场景：第一，中国项目业主或投资方在北美等地开发林业碳汇、油气井封堵或工业气体销毁项目并申请ACR注册；第二，涉及国际航空CORSIA履约链条的航空相关企业或服务机构，研究合格碳信用来源时会接触ACR；第三，国内方法学设计人员在做甲烷减排或林业碳汇MRV（监测、报告与核查）研究时参考ACR的方法学文本。"
+    },
+    {
+      "q": "ACR的Methodologies网页就是某一个具体方法学的正文吗？",
+      "a": "不是。链接https://acrcarbon.org/methodologies/approved-methodologies/的标题是Methodologies（路径含approved-methodologies），属于ACR获批方法学的汇总目录页。项目开发者应先在该目录中选定适合自己项目活动类型的具体方法学，再查阅该方法学对应的正式文本和版本说明，不能只凭目录页做碳减排量计算。"
+    }
+  ],
+  "relatedSlugs": [
+    "car-2001",
+    "verra-2007",
+    "gold-standard-2003",
+    "icvcm-2021",
+    "ghg-protocol-93"
+  ],
+  "sources": [
+    {
+      "title": "ACR 标准官方专页（The ACR Standard）",
+      "url": "https://acrcarbon.org/acr-program/acr-standard/",
+      "type": "official-standard"
+    },
+    {
+      "title": "ACR 获批方法学官方目录（Approved Methodologies）",
+      "url": "https://acrcarbon.org/methodologies/approved-methodologies/",
+      "type": "official-directory"
+    },
+    {
+      "title": "ACR 审定与核查官方说明页（Validation and Verification）",
+      "url": "https://acrcarbon.org/acr-program/validation-and-verification/",
+      "type": "official-portal"
+    }
+  ]
+}

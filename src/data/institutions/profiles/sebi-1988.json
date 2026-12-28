@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "sebi-1988",
+  "name": "SEBI",
+  "longName": "Securities and Exchange Board of India",
+  "longNameZh": "印度证券交易委员会",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "SEBI（印度证券交易委员会）BRSR 鉴证与评级监管",
+  "metaDescription": "SEBI 推行 BRSR 与 BRSR Core 价值链核心指标强制鉴证制度，对前1000家上市公司披露提出要求，并对 ESG 评级机构（ERPs）实施牌照监管。",
+  "tldr": "印度证券交易委员会（SEBI）成立于1988年，推行《商业责任与可持续发展报告》（BRSR）制度，要求前1000家上市公司披露，并以 BRSR Core 落地价值链核心量化指标强制鉴证。同时，SEBI 率先对 ESG 评级机构（ERPs）实施牌照监管，是新兴市场 ESG 强制披露与中介监管的典型代表。",
+  "aboutZh": "印度资本市场法定监管机构，主管 BRSR/BRSR Core 披露与鉴证制度及 ESG 评级机构（ERPs）牌照监管。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q2615692"
+  ],
+  "esgTopics": {
+    "e": [
+      "BRSR 环境维度核心指标",
+      "价值链范围三排放核算"
+    ],
+    "s": [
+      "商业责任与劳工权益披露",
+      "BRSR Core 社会指标鉴证"
+    ],
+    "g": [
+      "ESG 评级机构牌照监管",
+      "上市公司可持续披露内控"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SEBI 市场监管部（MRD）专页（BRSR 披露规则归口入口）",
+      "version": "Market Regulation Department 现行页面",
+      "scope": "该链接为 SEBI 市场监管部（MRD）官方部门职能页面，并非 BRSR 格式正文。BRSR 及 BRSR Core 披露框架通过 SEBI 上市义务与披露要求规章（LODR）体系实施，MRD 承担上市公司信息披露政策制定与修订职能。企业应通过本页理解监管归口，并进一步跳转至 LODR 规章正文核对指标表。",
+      "mandatory": "部门职能入口；BRSR/BRSR Core 义务依 LODR 强制适用",
+      "url": "https://www.sebi.gov.in/department/market-regulation-department-15/overview.html"
+    },
+    {
+      "name": "SEBI 市场中介监管司（MIRSD）专页（ESG 评级牌照监管）",
+      "version": "MIRSD 现行部门概览页面",
+      "scope": "该链接为 SEBI 市场中介监管与监督司（MIRSD）官方页面，属于部门职能介绍而非 ESG 评级机构监管条例原文。MIRSD 负责市场中介机构的注册与监督，SEBI 对 ESG 评级机构（ERPs）的牌照监管制度亦属中介监管范畴。申请 ERP 牌照的机构需在本页找到监管归口后查阅正式注册条例。",
+      "mandatory": "中介监管职能页；ERP 牌照注册要求具法定强制性",
+      "url": "https://www.sebi.gov.in/department/market-intermediaries-regulation-and-supervision-department-14/overview.html"
+    },
+    {
+      "name": "SEBI 执法部专页（Enforcement Department - 1）",
+      "version": "EFD1 现行执法机构页面",
+      "scope": "该链接为 SEBI 第一执法部官方部门页面，说明其负责证券法规违规调查与执法职能。对于 BRSR 披露虚假陈述、违反 ESG 中介监管规定或市场操纵行为，该部门代表执法链条的一环。页面本身不规定披露指标阈值，但提示企业将 BRSR Core 鉴证与数据真实性置于与财务合规同等的法律风险层级。",
+      "mandatory": "执法机构职能页；违规查处依 SEBI 法定授权执行",
+      "url": "https://www.sebi.gov.in/department/enforcement-department-1-6/overview.html"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "SEBI 代表大型新兴市场强制 ESG 披露与本土评级监管的典型范式。在印度设厂、投资或与印度大型供应商合作的中资企业，可能因印度交易伙伴进入前1000家披露名单而被要求提供 BRSR Core 价值链指标数据；同时 SEBI 对 ESG 评级机构的牌照化管理，为研究新兴市场 ESG 数据服务商准入提供了重要对照。",
+    "points": [
+      {
+        "title": "在印供应链价值链数据压力",
+        "detail": "BRSR Core 将核心量化指标鉴证延伸至价值链，中国供应商若被印度大客户纳入重要价值链伙伴范围，需提供经过鉴证或核验的环境与社会指标，不能只靠自填问卷应付。"
+      },
+      {
+        "title": "在印子公司 BRSR 适用判断",
+        "detail": "在印度上市的合资公司或子公司若市值排名进入前1000家，须编制 BRSR；集团内其他非上市印度主体虽不受同一上市披露义务约束，仍需协助集团价值链数据归集。"
+      },
+      {
+        "title": "ESG 评级机构牌照化趋势",
+        "detail": "SEBI 将 ESG 评级机构（ERPs）纳入牌照监管，要求注册、合规治理与方法披露。中国评级机构或碳数据服务商若在印度开展业务，须先评估是否落入 ERP 牌照监管定义。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业应对 SEBI BRSR Core 与 ERP 监管的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认披露或牌照身份",
+        "detail": "区分企业是作为上市公司承担 BRSR/BRSR Core 义务、作为价值链伙伴被收集数据，还是作为服务提供方申请 ERP 牌照。"
+      },
+      {
+        "step": 2,
+        "name": "检索 LODR 与配套通函",
+        "detail": "从 SEBI 法规与部门页面进入 LODR 规章及 SEBI 通函库，下载 BRSR Core 指标定义、鉴证标准与价值链覆盖比例的最新规定文本。"
+      },
+      {
+        "step": 3,
+        "name": "建立核心指标数据链",
+        "detail": "针对温室气体强度、水资源、员工安全与薪酬等核心量化指标建立可审计的计算公式、原始凭证及价值链供应商数据确认函。"
+      },
+      {
+        "step": 4,
+        "name": "完成独立鉴证与报送",
+        "detail": "按印度监管允许的鉴证机构资质与业务标准聘请外部机构出具 BRSR Core 鉴证报告，并在年度报告中同步披露鉴证结论与局限。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "SEBI BRSR 与 ISSB 及 GRI 披露框架对比",
+    "columns": [
+      "框架/机构",
+      "制定与监管主体",
+      "价值链要求特色",
+      "外部鉴证定位"
+    ],
+    "rows": [
+      [
+        "SEBI（本条目）",
+        "印度证券监管机构 SEBI",
+        "将核心量化指标强制延伸至价值链并分阶段推进",
+        "核心指标强制外部鉴证"
+      ],
+      [
+        "ISSB（IFRS S1/S2）",
+        "IFRS 基金会国际可持续准则理事会",
+        "要求披露重大可持续与气候风险全价值链信息",
+        "准则本身定披露，鉴证由各国监管决定"
+      ],
+      [
+        "GRI 标准",
+        "全球报告倡议组织（GRI）",
+        "广泛社会影响与利益相关方重要性披露",
+        "不强制统一鉴证，鼓励外部核验"
+      ],
+      [
+        "CSRD/ESRS（欧盟）",
+        "欧盟立法与 EFRAG 技术标准",
+        "双重重要性下的价值链影响与风险披露",
+        "法定可持续报告鉴证分阶段引入"
+      ]
+    ],
+    "takeaway": "SEBI BRSR Core 的差异化优势在于较早将量化核心指标与强制鉴证、价值链延伸结合，新兴市场监管层对“可审计数据”的重视程度非常高。"
+  },
+  "faqs": [
+    {
+      "q": "BRSR 和 BRSR Core 有什么区别？",
+      "a": "BRSR（商业责任与可持续发展报告）是 SEBI 面向规定上市公司推行的整体报告框架，涵盖环境、社会与治理的广泛披露章节，替代原有的商业责任报告格式。BRSR Core 则是从 BRSR 中提炼的一组关键量化指标子集，并附加更严格的外部鉴证要求及价值链延伸披露要求。简言之，BRSR 管披露广度，BRSR Core 管核心数据的可验证性与鉴证刚性。"
+    },
+    {
+      "q": "为什么本档案链接的是 SEBI 部门页面而不是 BRSR 正文？",
+      "a": "本批输入为 SEBI 提供的经验证非根域名链接集中为部门职能、法规审查与统计入口，未直接给出 BRSR 规章 PDF。为避免把部门概览冒充标准正文，本档案如实按部门页面命名并在范围说明中交代职能关联。实务编制报告时，应进一步通过 SEBI 法规栏目检索上市义务与披露要求规章（LODR）及最新通函获取完整 BRSR 表格。"
+    },
+    {
+      "q": "SEBI 对 ESG 评级机构实施牌照监管具体管什么？",
+      "a": "牌照监管意味着在印度提供 ESG 评级服务并落入 ERP 定义的主体，须向 SEBI 申请注册并遵守持续监管要求，涵盖股权与治理独立性、评级方法学披露、利益冲突防范、内控与投诉处理机制。其监管逻辑与信用评级机构监管有一定渊源，但针对 ESG 评级主观性和数据依赖特点作了专门规则设计。"
+    },
+    {
+      "q": "中国供应商如何满足印度客户的 BRSR Core 价值链鉴证要求？",
+      "a": "首先向印度客户确认自身是否被界定为其价值链核算范围内的核心供应商，以及鉴证边界与抽样规则。其次按照客户提供的 BRSR Core 指标映射表准备可追溯数据，例如经核验的电费账单、燃料消耗记录及员工花名册。由于跨境审计协调复杂，建议尽早与客户指定或认可的印度本地鉴证机构沟通数据格式。"
+    }
+  ],
+  "relatedSlugs": [
+    "gri-5",
+    "issb-2021",
+    "mas-1971",
+    "acra-2004",
+    "asic-1998"
+  ],
+  "sources": [
+    {
+      "title": "SEBI 监管审查科（RRC）官方部门页面",
+      "type": "official-portal",
+      "url": "https://www.sebi.gov.in/department/regulatory-review-cell-88/overview.html"
+    },
+    {
+      "title": "SEBI 官方统计数据栏目（Statistics）",
+      "type": "official-portal",
+      "url": "https://www.sebi.gov.in/statistics/statistics.html"
+    },
+    {
+      "title": "SEBI 官方新闻公告列表（News List All）",
+      "type": "official-portal",
+      "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes&cid=21"
+    }
+  ]
+}

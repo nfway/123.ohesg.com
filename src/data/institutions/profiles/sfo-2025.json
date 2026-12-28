@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "sfo-2025",
+  "name": "Sustainable Finance Observatory",
+  "longName": "Sustainable Finance Observatory",
+  "longNameZh": "可持续金融观察站",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Sustainable Finance Observatory 净零与反漂绿监测",
+  "metaDescription": "Sustainable Finance Observatory由2°ii与法国观察站于2025年合并组建，专注可持续金融透明度、反漂绿与净零追踪。",
+  "tldr": "Sustainable Finance Observatory（可持续金融观察站）于2025年由原2°投资倡议（2°ii / 2DII）与法国可持续金融观察站合并组建而成。该机构专注可持续金融透明度监测、反漂绿评估以及金融机构净零承诺追踪，是原2°ii在研究和监测职能上的正式合并承接主体。",
+  "aboutZh": "2025年由2°投资倡议（2°ii/2DII）与法国可持续金融观察站合并组建的新机构，聚焦透明度、反漂绿与净零追踪。",
+  "wikidataOrSameAs": [
+    "https://sustainablefinanceobservatory.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "金融机构净零承诺执行进展追踪",
+      "低碳转型投融资真实度评估"
+    ],
+    "s": [],
+    "g": [
+      "可持续金融透明度与漂绿风险监测",
+      "机构投资者投票与尽责管理行为评估",
+      "金融机构净零目标与金融组合对齐研究"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "About us 机构合并背景与使命介绍",
+      "version": "官方现行机构介绍页面",
+      "scope": "Sustainable Finance Observatory官方机构介绍页面，说明该观察站由2°投资倡议（2°ii / 2DII）与法国可持续金融观察站合并组建的背景、研究使命及团队定位，是核实原2°ii承接去向的直接官方依据。",
+      "mandatory": "机构公开信息：说明合并沿革与职责定位",
+      "url": "https://sustainablefinanceobservatory.org/about-us/"
+    },
+    {
+      "name": "Reports 官方研究报告库",
+      "version": "官方现行研究报告归档页面",
+      "scope": "该页面汇集Sustainable Finance Observatory发布的各类专题研究报告与监测成果，涵盖反漂绿、金融机构气候承诺、低碳转型与透明度等议题。研究报告属于独立分析成果，可供市场参与者参考，不是监管法规。",
+      "mandatory": "公开研究成果库：供读者免费或按页面指引查阅",
+      "url": "https://sustainablefinanceobservatory.org/reports/"
+    },
+    {
+      "name": "The Net-Zero Donut 净零甜甜圈方法论专页",
+      "version": "官方发布的净零评估方法论说明页",
+      "scope": "Net-Zero Donut（净零甜甜圈）方法论专页介绍了观察站用于评估金融机构净零承诺与行动的特定研究框架。该方法论聚焦如何将气候雄心转化为实际投资、投票和治理行动，属于机构自研评估工具而非国际强制标准。",
+      "mandatory": "研究方法论说明：供评估研究引用参考",
+      "url": "https://sustainablefinanceobservatory.org/the-net-zero-donut-methodology/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Sustainable Finance Observatory是原2°投资倡议（2°ii）的正式合并承接方。原2°ii以分析德国及全球大型资管机构和银行的气候承诺著称，合并后新主体继续追踪欧洲及全球金融机构的净零言行一致性。",
+    "points": [
+      {
+        "title": "避免继续向已合并的2°ii主体对接",
+        "detail": "国内研究者或金融机构若曾与2°ii（2DII）合作开展资产组合气候评估或引用其资管气候追踪榜单，后续查找新报告、数据库和联系窗口时应转向Sustainable Finance Observatory，并在文献引用中注明2°ii已于2025年与法国同行合并。"
+      },
+      {
+        "title": "中欧资管漂绿评估方法的外部参照",
+        "detail": "随着香港、新加坡及欧盟对ESG基金命名和披露反漂绿监管趋严，该观察站关于基金标签、气候承诺兑现度与低碳转型评估的研究，可为中国出海资管机构理解欧洲非政府机构的监督视角提供样本。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "研究机构与投资者使用观察站成果的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认目标主题与历史项目归属",
+        "detail": "明确所需内容属于原2°ii的投资组合对齐传统议题，还是法国观察站原擅长的零售可持续金融与透明度议题，以便在新站检索。"
+      },
+      {
+        "step": 2,
+        "name": "检索专题报告与方法论原文",
+        "detail": "通过官网Reports页面或低碳转型、透明度等主题入口获取完整研究报告PDF，核对样本覆盖的金融机构名单与观察时间窗口。"
+      },
+      {
+        "step": 3,
+        "name": "比对自身气候承诺与实际业务数据",
+        "detail": "参照净零承诺追踪或Net-Zero Donut等方法论维度，对照机构自身的投票记录、行业配置和气候目标进展开展内部自查。"
+      },
+      {
+        "step": 4,
+        "name": "持续跟踪年度更新与监管议题关联",
+        "detail": "定期查看观察站发布的年度更新与政策简报，关注其对SFDR、ESRS或欧盟零售投资战略等反漂绿政策的研究解读。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Sustainable Finance Observatory与其他可持续金融机制对比",
+    "columns": [
+      "对比对象",
+      "成立或合并时间",
+      "机构性质",
+      "核心关注方向"
+    ],
+    "rows": [
+      [
+        "Sustainable Finance Observatory（本条目）",
+        "2025年由2°ii与法国观察站合并",
+        "非盈利研究观察机构",
+        "透明度监测、反漂绿与净零承诺追踪"
+      ],
+      [
+        "原2°ii（2DII）",
+        "合并前的独立投资倡议",
+        "已合并入新观察站",
+        "投资组合气候对齐工具开发与机构气候评估"
+      ],
+      [
+        "UN SSEI",
+        "2009年发起的联合国伙伴项目",
+        "多边机构联合倡议",
+        "证券交易所ESG披露指引与能力建设"
+      ],
+      [
+        "IPSF",
+        "2019年成立的多边政府平台",
+        "政府间政策合作平台",
+        "跨境绿色分类目录互认（如CGT）"
+      ]
+    ],
+    "takeaway": "Sustainable Finance Observatory继承了2°ii对机构气候承诺的监督基因，但更强调“观察与透明度监测”而非资管业务联盟，引用数据时应优先查阅其官网最新报告库。"
+  },
+  "faqs": [
+    {
+      "q": "Sustainable Finance Observatory与2°ii（2DII）是什么关系？",
+      "a": "2025年，原2°投资倡议（2°ii，亦称2DII）与法国可持续金融观察站（Observatoire de la finance durable / 相关法国观察主体）合并组建了新的Sustainable Finance Observatory。因此，2°ii不再作为原独立品牌单独对外开展主体运营，其原有气候金融研究成果和监测职能由合并后的新机构正式承接。"
+    },
+    {
+      "q": "Sustainable Finance Observatory是政府机构还是金融监管机构？",
+      "a": "从其定位来看，它是一家专注于可持续金融研究的独立观察与研究机构，而非政府执法机关或法定金融监管部门。它通过发布研究报告、透明度数据库和反漂绿评估方法来影响政策讨论与公众监督，其结论不具有监管处罚的直接法律效力。"
+    },
+    {
+      "q": "什么是观察站关注的“反漂绿”与“净零追踪”？",
+      "a": "反漂绿（anti-greenwashing）是指核查金融产品的可持续标签、营销宣传与实际资产配置或环境效益是否一致，防止夸大绿色表现；净零承诺追踪则是对银行、资管机构公开宣布的净零目标进行持续记录和比对，检验其在目标年份前的中期行动（如减排、撤资、股东投票和资本支出方向）是否兑现承诺。"
+    },
+    {
+      "q": "Net-Zero Donut是金融行业必须遵守的标准吗？",
+      "a": "不是。Net-Zero Donut是该观察站开发的一种净零表现评估研究方法论，用于分析和比较金融机构的净零承诺及其实际转型行动维度。它是一种独立的学术与政策分析工具，企业和机构可以借鉴其视角进行自查，但它不属于具有强制约束力的法律标准或官方监管框架。"
+    }
+  ],
+  "relatedSlugs": [
+    "2-ii-90",
+    "gfanz-2021",
+    "unep-fi-75",
+    "iigcc-2001",
+    "igcc-2005",
+    "rmi-1982"
+  ],
+  "sources": [
+    {
+      "title": "Sustainable Finance Observatory About us 机构介绍",
+      "url": "https://sustainablefinanceobservatory.org/about-us/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Sustainable Finance Observatory Reports 官方报告库",
+      "url": "https://sustainablefinanceobservatory.org/reports/",
+      "type": "official-report"
+    },
+    {
+      "title": "The Net-Zero Donut 净零甜甜圈方法论官方专页",
+      "url": "https://sustainablefinanceobservatory.org/the-net-zero-donut-methodology/",
+      "type": "official-portal"
+    }
+  ]
+}

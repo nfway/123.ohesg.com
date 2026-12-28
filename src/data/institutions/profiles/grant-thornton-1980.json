@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "grant-thornton-1980",
+  "name": "Grant Thornton",
+  "longName": "Grant Thornton International Ltd",
+  "longNameZh": "致同国际",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Grant Thornton（致同国际）是什么？ESG与CSRD鉴证",
+  "metaDescription": "Grant Thornton（致同国际）成立于1980年，提供欧盟CSRD法定鉴证、ISSB披露对接、ESG尽职调查及可持续鉴证服务。",
+  "tldr": "Grant Thornton（致同国际）成立于1980年，是全球独立的审计、税务与咨询国际网络。其在可持续领域的核心能力包括欧盟CSRD法定鉴证、ISSB披露对接、ESG尽职调查与可持续信息鉴证，并依托全球审计质量监控与审计技术体系保障交付质量，主要服务上市公司、中大型成长企业、投资者与董事会。",
+  "aboutZh": "创立于1980年的国际会计与咨询网络，提供CSRD法定鉴证、ISSB披露对接、ESG尽职调查及可持续鉴证服务。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q3115410",
+    "https://www.grantthornton.global/en/",
+    "https://www.grantthornton.global/en/service/Assurance/"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候相关披露与温室气体数据核验",
+      "ESRS环境议题指标鉴证"
+    ],
+    "s": [
+      "并购交易中的ESG劳工与社会风险评估",
+      "价值链社会影响披露审验"
+    ],
+    "g": [
+      "欧盟CSRD法定可持续信息鉴证",
+      "ISSB气候与可持续披露治理评估",
+      "董事会可持续发展监督与内控审计"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Grant Thornton Assurance Services 鉴证服务专页",
+      "version": "官方现行鉴证服务说明",
+      "scope": "Grant Thornton国际网络的官方鉴证服务入口，说明其提供的审计与独立鉴证业务框架、服务对象与质量控制要求，是企业了解其可持续报告鉴证、合规鉴证等专业服务的官方窗口。",
+      "mandatory": "自愿或法定委托：视客户适用的披露法规与委托目的而定",
+      "url": "https://www.grantthornton.global/en/service/Assurance/"
+    },
+    {
+      "name": "Grant Thornton Global transparency report 2025",
+      "version": "2025年发布的全球透明度报告",
+      "scope": "该PDF为致同国际2025年度全球透明度报告，属于机构定期披露的治理与质量报告而非可持续标准正文，内容围绕网络治理架构、审计质量管理及相关透明度信息展开，供委托方评估其执业质量水平。",
+      "mandatory": "机构透明度披露：供客户与利益相关方查阅",
+      "url": "https://www.grantthornton.global/globalassets/1.-member-firms/global/global-assets/pdf/gra.transparency-report-2025.pdf"
+    },
+    {
+      "name": "Grant Thornton Audit quality monitoring 审计质量监控",
+      "version": "官方现行质量监控制度说明",
+      "scope": "官方审计质量监控专页，介绍网络对成员所审计与鉴证项目执行的内部检查、质量复核与持续改进机制，反映其对包括可持续鉴证在内的非财务信息鉴证业务实施质量管控的制度基础。",
+      "mandatory": "内部质量管理机制：约束网络成员所执业质量",
+      "url": "https://www.grantthornton.global/en/service/Assurance/audit-quality-monitoring/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "致同中国是Grant Thornton网络的中国成员所，长期承接A+H上市公司与央国企的ESG报告鉴证及可持续发展咨询，是国内资本市场“四大”之外高频出现的独立鉴证机构之一。",
+    "points": [
+      {
+        "title": "A+H与央国企ESG报告鉴证",
+        "detail": "在内地与香港两地上市的公司及中央国有企业，面临境内外投资者和监管对ESG报告可信度的双重要求。致同中国可在本土审计执业框架下提供独立鉴证，兼顾国内披露规范与港交所ESG守则的披露逻辑。"
+      },
+      {
+        "title": "出海并购与供应链ESG尽调",
+        "detail": "中国制造业在欧美进行跨境并购或评估海外供应商时，目标企业的环境负债、碳排放合规与劳工风险可能影响交易估值。Grant Thornton的ESG尽职调查方法可协助投资方识别重大可持续风险并纳入交易条款。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业委托Grant Thornton开展ESG鉴证步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确鉴证对象与适用标准",
+        "detail": "确定鉴证范围是整本ESG报告、气候专项信息还是特定可持续指标，确认采用ISSB、ESRS还是上市地披露规则作为评价标准。"
+      },
+      {
+        "step": 2,
+        "name": "评估治理与数据内部控制",
+        "detail": "了解董事会和管理层对可持续议题的监督职责，评估数据采集、跨部门复核及信息系统控制的有效性，识别重大错报风险。"
+      },
+      {
+        "step": 3,
+        "name": "执行抽样与实质性验证程序",
+        "detail": "借助全球审计技术与质量监控流程，对碳排放活动数据、社会指标计算及价值链信息进行抽样核对和重新计算，评估估计不确定性。"
+      },
+      {
+        "step": 4,
+        "name": "出具独立意见并支持披露沟通",
+        "detail": "根据发现的问题与管理层沟通调整，形成符合约定保证水平的独立鉴证报告，供随可持续发展报告一并对外披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Grant Thornton与其他会计网络鉴证服务对比",
+    "columns": [
+      "对比对象",
+      "核心定位",
+      "代表性可持续服务",
+      "本土协同主体"
+    ],
+    "rows": [
+      [
+        "Grant Thornton（本条目）",
+        "全球主流独立会计网络",
+        "CSRD法定鉴证、ISSB对接与ESG尽调",
+        "致同中国"
+      ],
+      [
+        "BDO",
+        "全球第五大会计网络",
+        "ISSA 5000/ISAE 3000鉴证与ISSB准备度评估",
+        "立信会计师事务所"
+      ],
+      [
+        "EY",
+        "国际四大网络之一",
+        "大型跨国集团综合可持续鉴证与气候咨询",
+        "安永华明等本土机构"
+      ],
+      [
+        "KPMG",
+        "国际四大网络之一",
+        "可持续发展报告鉴证与ESG合规咨询",
+        "毕马威中国"
+      ]
+    ],
+    "takeaway": "企业在“四大”之外比选会计网络鉴证服务时，可重点比较致同与BDO在本土成员所行业经验、跨境成员所协作响应速度以及报价与审计排期的匹配度。"
+  },
+  "faqs": [
+    {
+      "q": "Grant Thornton与致同中国是什么关系？",
+      "a": "Grant Thornton International Ltd（致同国际）是全球性会计网络组织，致同中国是其在中国境内的成员所。各成员所为独立法律实体，遵循网络统一的专业标准和质量监控要求。中国企业委托Grant Thornton品牌下的鉴证服务时，需明确具体签约的成员所主体及其执业资质。"
+    },
+    {
+      "q": "ESG尽职调查与ESG报告鉴证有什么不同？",
+      "a": "ESG尽职调查通常发生在并购交易、战略投资或重大供应链准入场景中，目的是识别目标资产或交易对手在环境、社会与治理方面的潜在负债、合规风险和估值影响，报告主要供内部决策参考。ESG报告鉴证则是由独立第三方对企业对外发布的可持续信息提供保证，报告面向公众投资者或监管机构。"
+    },
+    {
+      "q": "Grant Thornton可以承接欧盟CSRD法定鉴证吗？",
+      "a": "根据其机构职责介绍，Grant Thornton在欧盟CSRD法定鉴证领域具备成熟方法论。不过，欧盟各成员国对法定可持续信息鉴证（statutory assurance）的执业主体资格、注册要求及独立性有具体规定，出海企业应在拟聘用时向当地成员所确认其在本国的法定鉴证资格。"
+    },
+    {
+      "q": "为什么官网链接里有透明度报告和审计质量监控？",
+      "a": "可持续鉴证属于高度依赖专业判断和独立性的业务，委托方在选择事务所时不仅要看其宣传的服务目录，还需要考察其审计质量管理机制。Grant Thornton发布的年度全球透明度报告和审计质量监控专页，正是其对外说明治理结构、质量复核与执业标准的官方材料，有助于评估其鉴证公信力。"
+    }
+  ],
+  "relatedSlugs": [
+    "bdo-1963",
+    "deloitte-65",
+    "pwc-31",
+    "ey-32",
+    "kpmg-30",
+    "forvis-mazars-2024"
+  ],
+  "sources": [
+    {
+      "title": "Grant Thornton 官方鉴证服务介绍页面",
+      "url": "https://www.grantthornton.global/en/service/Assurance/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Grant Thornton Global transparency report 2025",
+      "url": "https://www.grantthornton.global/globalassets/1.-member-firms/global/global-assets/pdf/gra.transparency-report-2025.pdf",
+      "type": "official-report"
+    },
+    {
+      "title": "Grant Thornton 审计质量监控官方说明",
+      "url": "https://www.grantthornton.global/en/service/Assurance/audit-quality-monitoring/",
+      "type": "official-portal"
+    }
+  ]
+}

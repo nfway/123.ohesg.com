@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "giin-2009",
+  "name": "GIIN",
+  "longName": "Global Impact Investing Network",
+  "longNameZh": "全球影响力投资网络",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "GIIN（全球影响力投资网络）与IRIS+指标库",
+  "metaDescription": "GIIN成立于2009年，是全球影响力投资权威网络，免费维护IRIS+指标库、COMPASS影响力核算方法与年度市场调查报告。",
+  "tldr": "GIIN（全球影响力投资网络）成立于2009年，是全球影响力投资领域最具权威性的国际组织。该网络免费维护被广泛采用的IRIS+影响力指标库与COMPASS影响力核算方法，并每年发布《全球影响力投资市场调查报告》。它连接一级市场影响力投资机构、开发性金融机构与资产管理者，推动影响力投资的规模化与标准化。",
+  "aboutZh": "成立于2009年的全球影响力投资权威组织，免费维护IRIS+指标库与COMPASS核算方法，发布年度全球影响力投资市场调查报告。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q20001634",
+    "https://iris.thegiin.org/standards/",
+    "https://thegiin.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "清洁能源、可持续农业与气候适应影响力指标",
+      "环境绩效在IRIS+中的量化衡量方法"
+    ],
+    "s": [
+      "普惠金融、可负担住房与基本医疗服务影响力指标",
+      "就业创造、性别平等与社区发展量化评估",
+      "乡村振兴与社会企业社会影响测量"
+    ],
+    "g": [
+      "影响力投资IMM（影响力衡量与管理）治理实践",
+      "IRIS+指标库的标准制定与维护流程",
+      "投资者向受益人披露影响力绩效的透明机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IRIS+ Standards 影响力指标标准库",
+      "version": "IRIS+现行官方指标与目录标准库",
+      "scope": "IRIS+是GIIN免费维护的全球通用影响力指标标准库，该链接指向其Standards官方标准目录页面，提供按行业、议题和联合国可持续发展目标（SDGs）组织的标准化影响力指标定义、计算方式与引用元数据，是投资机构衡量社会与环境绩效的基础工具。",
+      "mandatory": "自愿采用的行业指标标准：供影响力投资机构与基金管理人使用",
+      "url": "https://iris.thegiin.org/standards/"
+    },
+    {
+      "name": "IRIS+ Core Metrics Sets 核心指标集",
+      "version": "IRIS+官方核心指标集文档",
+      "scope": "该页面发布IRIS+核心指标集（Core Metrics Sets），针对能源、金融包容、农业、教育、医疗等特定影响力主题筛选出相对精简且最具共识的核心指标组合，帮助投资者避免在海量指标中迷失或陷入选择性披露的“指标樱桃采摘”误区。",
+      "mandatory": "推荐性核心指标组合：引导披露一致性与可比性",
+      "url": "https://iris.thegiin.org/document/iris-core-metrics-sets/"
+    },
+    {
+      "name": "COMPASS: The Methodology for Comparing and Assessing Impact 核算方法",
+      "version": "GIIN官方发布的影响力比较与评估方法报告",
+      "scope": "该链接是GIIN发布的COMPASS方法论官方报告页面，介绍如何将单一影响力指标值与基准表现进行比较，并综合影响的发生可能性、规模、深度和持续时间等维度对整体影响力进行系统评估。这是研究报告型方法论，不是会计审计准则。",
+      "mandatory": "自愿采用的影响力评估方法：用于投资绩效比较分析",
+      "url": "https://thegiin.org/publication/research/compass-the-methodology-for-comparing-and-assessing-impact/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "GIIN补齐了传统二级市场ESG投资之外的一级市场“影响力投资”版图。对于中国的ESG创投基金、乡村振兴基金、普惠金融机构以及社会企业而言，IRIS+提供了国际通用且免费获取的社会与环境绩效量化指标库。",
+    "points": [
+      {
+        "title": "ESG创投与私募股权基金的投后影响力管理",
+        "detail": "中国一级市场基金管理人在面对希望看到“财务回报之外的明确社会价值”的LP（如地方政府引导基金、慈善基金会或国际开发性金融资本）时，可借助IRIS+核心指标集建立标准化的投后数据收集表，量化被投企业在就业、普惠服务或减排方面的实际贡献。"
+      },
+      {
+        "title": "区分GIIN与全球可持续披露准则的差异",
+        "detail": "国内部分机构容易将GIIN的IRIS+指标库与ISSB或GRI披露标准混为一谈。实际上IRIS+更强调投资活动产生的“正面结果”（Outcome）衡量，非常适合一级股权投资和影响力债券的投后绩效追踪，而非上市公司通用财务报告附注。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "投资基金建立IRIS+影响力衡量体系的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确基金的影响力主题与理论变革路径",
+        "detail": "界定基金的核心目标（如普惠养老、清洁能源或乡村振兴），画出从投资活动到预期社会与环境结果的因果链条（影响力路径图）。"
+      },
+      {
+        "step": 2,
+        "name": "从IRIS+筛选核心与自选指标",
+        "detail": "优先在对应主题的IRIS+ Core Metrics Sets中选择3至8个高度匹配的核心指标，再按被投项目特殊业务补充少量自选指标，避免指标冗余。"
+      },
+      {
+        "step": 3,
+        "name": "制定投后数据收集与核验规则",
+        "detail": "在被投企业股东协议或投后管理SOP中明确数据报送频率、指标计算边界与证明文件要求，指定专人复核异常波动数据。"
+      },
+      {
+        "step": 4,
+        "name": "应用COMPASS逻辑开展组合比较",
+        "detail": "将各项目年度影响力指标表现与行业基准或目标值对比，评估“风险调整后”的影响力达成度，并在LP年度报告中用IRIS+标准编号清晰披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "GIIN（IRIS+）与主要可持续标准机构对比",
+    "columns": [
+      "对比对象",
+      "核心工具或标准",
+      "主要应用场景",
+      "是否免费公开"
+    ],
+    "rows": [
+      [
+        "GIIN（本条目）",
+        "IRIS+指标库、COMPASS影响力核算方法",
+        "一级市场影响力投资、投后影响力衡量",
+        "IRIS+标准库免费开放查阅"
+      ],
+      [
+        "Impact Management Platform",
+        "跨框架术语库与系统映射图谱",
+        "理解不同标准机构间的概念与框架映射",
+        "公开免费访问"
+      ],
+      [
+        "GRI",
+        "GRI标准（议题专项披露准则）",
+        "企业层面公开可持续发展报告披露",
+        "GRI标准文本免费下载"
+      ],
+      [
+        "IFC",
+        "国际金融公司相关环境社会绩效标准",
+        "项目融资环境与社会风险管理",
+        "绩效标准公开，PSOP工具多元"
+      ]
+    ],
+    "takeaway": "IRIS+和COMPASS是影响力投资圈衡量结果与影响的专用工具，可与其他披露标准互补使用；在LP沟通中注明具体IRIS+指标代码更能体现专业度，但引用前务必在官网核对准确指标代码与版本。"
+  },
+  "faqs": [
+    {
+      "q": "IRIS+指标库真的完全免费吗？使用它需要加入GIIN会员吗？",
+      "a": "IRIS+指标库本身是免费开放给全球投资者、企业和研究人员查阅与使用的，这是GIIN推动影响力投资行业标准化的核心公益承诺。即使不付费加入GIIN会员，基金也可以下载和使用IRIS+指标定义与计算说明。GIIN付费会员则额外享有研究报告优先获取、政策倡导参与和行业活动对接等会员权益。"
+    },
+    {
+      "q": "IRIS+指标和传统的ESG评级指标有什么区别？",
+      "a": "传统ESG评级主要衡量企业面临的环境、社会与治理“风险敞口”以及管理层如何应对这些风险（即风险与机遇视角）；而IRIS+衡量的是企业产品、服务或运营活动为外部社会和环境带来的“实际正面影响与结果”（如为多少人提供了可负担信贷、减少了多少吨二氧化碳排放）。两者视角互补，不可简单替代。"
+    },
+    {
+      "q": "COMPASS方法是做什么的？和IRIS+有什么关系？",
+      "a": "IRIS+提供的是标准化的“指标尺子”（如单位减排量、受益人数），而COMPASS是GIIN开发的“综合评估方法论”，用来回答“单个指标表现算好还是算坏”以及“整个项目或组合的影响力有多大”。COMPASS把指标表现与基准情景比较，并结合影响概率、规模、深度和持续时间等维度做综合研判，二者配套使用。"
+    },
+    {
+      "q": "中国乡村振兴基金如何借鉴IRIS+而不落入形式主义？",
+      "a": "关键是先明确因果逻辑再选指标，而不是堆砌上百个指标。乡村振兴基金可以先锁定一两个核心业务结果（例如带动小农户增收或提升农村冷链覆盖率），选用IRIS+中对应的客户收入、就业或农产品产量核心指标，再结合本地土地和收益分配规则设定核验凭证。保持指标少而精、数据可审计，远比填满复杂问卷更有公信力。"
+    }
+  ],
+  "relatedSlugs": [
+    "imp-45",
+    "ifc-91",
+    "un-pri-36",
+    "b-lab-100",
+    "2-ii-90",
+    "acga-1999"
+  ],
+  "sources": [
+    {
+      "title": "IRIS+ Standards 官方指标标准库",
+      "url": "https://iris.thegiin.org/standards/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IRIS+ Core Metrics Sets 核心指标集官方文档",
+      "url": "https://iris.thegiin.org/document/iris-core-metrics-sets/",
+      "type": "official-standard"
+    },
+    {
+      "title": "GIIN COMPASS 影响力比较与评估方法官方报告页",
+      "url": "https://thegiin.org/publication/research/compass-the-methodology-for-comparing-and-assessing-impact/",
+      "type": "official-report"
+    }
+  ]
+}

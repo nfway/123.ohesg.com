@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "asic-1998",
+  "name": "澳大利亚 ASIC",
+  "longName": "Australian Securities and Investments Commission",
+  "longNameZh": "澳大利亚证券和投资委员会",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "澳大利亚 ASIC 澳大利亚证券和投资委员会：RG 280",
+  "metaDescription": "澳大利亚 ASIC 是强制气候报告法定监管与执法机构，发布 RG 280 监管指南并严格执法反漂绿。中资在澳子公司达标后须向 ASIC 报送气候报告。",
+  "tldr": "澳大利亚证券和投资委员会（澳大利亚 ASIC）成立于1998年，是澳大利亚强制气候报告（ASRS，准则原称 AASB S2，2026年底可持续准则职能整合后承接为 ASSB 体系）的法定监管与执法机构。ASIC 发布 RG 280 可持续报告监管指南，负责审查报告合规与报送，并以严厉的反漂绿行政执法著称。",
+  "aboutZh": "澳大利亚证券与金融市场监管执法机构，负责强制气候报告监管执法、RG 280 指南实施及反漂绿查处。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q4056092"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候相关财务强制披露",
+      "温室气体排放与转型风险报告"
+    ],
+    "s": [
+      "可持续报告中的社会与人权声明核验"
+    ],
+    "g": [
+      "气候披露董事责任与高管监督",
+      "反漂绿市场监管执法"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ASIC RG 280 可持续报告监管指南官方专页",
+      "version": "Regulatory Guide 280 现行网页版",
+      "scope": "该链接为 ASIC 官方 Regulatory Guide 280（RG 280 Sustainability reporting）网页入口，属于监管机构执法指南而非会计准则正文。指南说明 ASIC 将如何监督强制气候报告制度、审查企业声明真实性及处理不合规行为，企业法务与合规团队应结合 AASB/ASSB S2 准则文本一并阅读。",
+      "mandatory": "监管执法指南；明确 ASIC 对法定气候报告义务的执法立场",
+      "url": "https://www.asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-280-sustainability-reporting"
+    },
+    {
+      "name": "AASB S2 气候相关披露准则汇编页面（2025年12月汇编版）",
+      "version": "AASB S2 Dec 2025 汇编文本（后续由 ASSB 承接）",
+      "scope": "该链接指向澳大利亚会计准则网站 AASB S2 汇编版页面（URL 为 aasb-s2-dec-2025）。页面标题保留 AASB S2 历史名称；自2026年12月1日起澳大利亚可持续披露准则管理职能整合至 ASSB（ERA 体系）并承接原 AASB S1/S2 命名。页面用于查阅技术准则正文，法定报告义务另依公司法及 ASIC 规则判定。",
+      "mandatory": "会计准则文本；落入法定范围主体强制适用",
+      "url": "https://standards.aasb.gov.au/aasb-s2-dec-2025"
+    },
+    {
+      "name": "ASIC 强制气候报告适用主体判定专页",
+      "version": "Who must prepare a sustainability report 现行页面",
+      "scope": "该链接为 ASIC 官方判定谁须编制可持续报告的业务指引页面，解释 Group 1/2/3 适用组别、报告门槛及不同报告年度的适用安排。该页面帮助集团财务与法务团队对照大型集团或金融机构的合并规模指标判断是否在澳子公司被纳入强制披露，不替代公司法条文。",
+      "mandatory": "官方法定范围说明页；达标主体须依法履行报告义务",
+      "url": "https://www.asic.gov.au/regulatory-resources/sustainability-reporting/for-preparers-of-sustainability-reports/who-must-prepare-a-sustainability-report"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在澳从事矿业、新能源、金融及贸易的中国企业集团，若其澳大利亚子公司达到 Group 1/2/3 报告门槛，须直接向 ASIC 体系报送年度气候报告并接受反漂绿审查。ASIC 对未经证实的减排宣传、碳中和声明及基金 ESG 标签采取积极执法态度，中资企业中文宣传稿与英文法定报告不一致也可能触发监管风险。",
+    "points": [
+      {
+        "title": "在澳子公司强制报送义务",
+        "detail": "中资集团应核对澳大利亚子公司的合并营收、资产及员工等指标是否触及 Group 1/2/3 门槛，不能以集团总部位于中国或未在澳上市为由排除强制气候报告。"
+      },
+      {
+        "title": "反漂绿执法高压线",
+        "detail": "ASIC 将夸大环保绩效、误导性碳中和宣称或缺乏依据的转型计划视为反漂绿执法重点。中资企业在澳官网、债券募集文件及产品手册中的绿色声明须具备可核验证据。"
+      },
+      {
+        "title": "准则更名承接的版本管理",
+        "detail": "随着2026年12月1日可持续准则职能向 ASSB（ERA 体系）整合，企业引用准则编号时需区分历史 AASB S1/S2 版本与新 ASSB 命名，确保审计底稿引用版本一致。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "中资在澳主体满足 ASIC 气候报告监管的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判定 Group 适用批次",
+        "detail": "按 ASIC 适用主体专页核对集团在澳合并规模指标与集团报告年度，确定所属 Group 1、2 或 3 及首个强制报告期。"
+      },
+      {
+        "step": 2,
+        "name": "对照准则与 RG 280",
+        "detail": "以适用的 AASB/ASSB S2 准则正文为披露框架，同时对照 RG 280 理解 ASIC 对重大性判断、前瞻性陈述和范围三数据的监管预期。"
+      },
+      {
+        "step": 3,
+        "name": "审查外部绿色声明",
+        "detail": "全面排查集团在澳网站、招投标材料、债券通函及公关稿中的减排与 ESG 宣称，清理无法提供数据或合同支撑的绝对化表述。"
+      },
+      {
+        "step": 4,
+        "name": "完成法定报送与存档",
+        "detail": "将经董事会批准的气候报告随法定财务报告或规定渠道提交，并完整保留董事会审议记录、假设依据与排放计算底稿。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ASIC 与亚太其他气候披露监管执法机构对比",
+    "columns": [
+      "监管机构",
+      "强制准则依据",
+      "监管指南特色",
+      "执法风格"
+    ],
+    "rows": [
+      [
+        "澳大利亚 ASIC（本条目）",
+        "ASRS 体系（原 AASB S2，后由 ASSB 承接）",
+        "专门发布 RG 280 指南细化监督与审查方法",
+        "主动开展反漂绿执法与行政处罚"
+      ],
+      [
+        "FSA Japan",
+        "有价证券报告书与内阁府令 SSBJ",
+        "法令与监督指引修订并行",
+        "侧重法定报告体系与自律准则协同"
+      ],
+      [
+        "ACRA（新加坡）",
+        "本土 ISSB 对齐披露标准与时间表",
+        "要求与时间表专页及延长安排公告",
+        "分阶段推进并关注非上市企业准备能力"
+      ],
+      [
+        "SEBI（印度）",
+        "上市规则 BRSR 与 BRSR Core",
+        "以交易所格式与部门规章明确鉴证要求",
+        "牌照监管与价值链强制鉴证并重"
+      ]
+    ],
+    "takeaway": "与部分以规则制定为主的辖区相比，ASIC 的突出特点是执法导向鲜明：RG 280 与反漂绿处罚直接决定企业披露口径能否经得起监管审查。"
+  },
+  "faqs": [
+    {
+      "q": "AASB S2 改名或职能移交 ASSB 后，原报告义务会变化吗？",
+      "a": "准则制定与管理职能的整合（2026年12月1日起由 ASSB 承接可持续披露准则职能）主要改变准则发布与命名机构，不等于取消《公司法》下已经生效的强制气候报告义务。企业的报告门槛与首个适用年度仍按澳大利亚法定制度及 ASIC 适用主体指引执行，但技术引用时应留意新版本准则文本的生效与过渡说明。"
+    },
+    {
+      "q": "RG 280 是会计准则正文吗？",
+      "a": "不是。RG 280 是 ASIC 发布的 Regulatory Guide（监管指南），核心作用是解释 ASIC 作为监管执法机构如何管理可持续报告制度、审查披露质量及采取执法行动。具体的气候情景、指标、治理披露技术规范由 ASRS/AASB S2（后续 ASSB 准则）及法定披露标准规定。合规工作应同时满足准则文本与监管执法期望。"
+    },
+    {
+      "q": "中国母公司官网的碳中和目标会影响澳大利亚子公司的 ASIC 合规吗？",
+      "a": "有可能。如果澳大利亚子公司在其报告、官网或产品营销中引用集团层面的碳中和或净零目标，而没有说明该目标是否覆盖澳洲业务、边界条件是什么及是否有实施计划支撑，ASIC 在反漂绿审查中可能认定存在误导。集团统一宣传口径应针对澳洲法人与集团边界作出清晰区分。"
+    },
+    {
+      "q": "未达到强制气候报告门槛的在澳企业就完全不受反漂绿监管吗？",
+      "a": "并非如此。强制气候报告有 Group 门槛限制，但反漂绿义务广泛存在于澳大利亚消费者法及公司法对误导性陈述的一般禁止之中。即使规模较小的中资在澳企业不需提交法定气候报告，其在产品包装、服务广告或商业合同中作出的虚假环保承诺仍可能受到 ASIC 或相关执法机构调查。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s2-2023",
+    "acra-2004",
+    "fsa-jp-2000",
+    "csrc-1992"
+  ],
+  "sources": [
+    {
+      "title": "ASIC RG 280 可持续报告监管指南官方页面",
+      "type": "official-portal",
+      "url": "https://www.asic.gov.au/regulatory-resources/find-a-document/regulatory-guides/rg-280-sustainability-reporting"
+    },
+    {
+      "title": "AASB S2 气候相关披露准则页面（2025年12月汇编）",
+      "type": "official-standard",
+      "url": "https://standards.aasb.gov.au/aasb-s2-dec-2025"
+    },
+    {
+      "title": "ASIC 强制气候报告进一步监管资源与新闻页",
+      "type": "official-portal",
+      "url": "https://www.asic.gov.au/regulatory-resources/sustainability-reporting/sustainability-reporting-further-regulatory-resources-and-news"
+    }
+  ]
+}

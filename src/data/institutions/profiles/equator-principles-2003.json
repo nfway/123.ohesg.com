@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "slug": "equator-principles-2003",
+  "name": "Equator Principles",
+  "longName": "Equator Principles Association",
+  "longNameZh": "赤道原则协会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Equator Principles 赤道原则协会与 EP4 框架",
+  "metaDescription": "Equator Principles（赤道原则协会）成立于2003年，现行EP4管理项目融资环社风险，衔接IFC绩效标准，影响一带一路融资。",
+  "tldr": "Equator Principles（赤道原则协会，长名称 Equator Principles Association）成立于2003年，管理全球项目融资环境与社会风险基准框架（现行EP4），衔接IFC绩效标准与世界银行环境健康安全指南，全球130多家金融机构已采纳，是中企参与海外基建与能源项目融资的重要合规基准。",
+  "aboutZh": "Equator Principles（机构长名称 Equator Principles Association，中文名赤道原则协会）成立于2003年，管理全球项目融资环境与社会风险管理基准EP4。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q255523",
+    "https://equator-principles.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "项目融资生物多样性保护与生态风险缓解",
+      "项目温室气体排放核算与气候风险评估",
+      "污染防控与资源效率管理"
+    ],
+    "s": [
+      "项目受影响社区协商与申诉机制",
+      "原住民权益保障与文化遗产保护"
+    ],
+    "g": [
+      "赤道原则金融机构报告与披露治理",
+      "环社风险管理体系与独立审查机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "赤道原则第四版（EP4）准则正文 PDF",
+      "version": "EP4 现行版本（官方 PDF，2020 年 7 月文件版）",
+      "scope": "该链接为赤道原则第四版（The Equator Principles IV，简称EP4）的官方PDF全文（文件名The-Equator-Principles_EP4_July2020.pdf），规定项目融资环境与社会风险管理的适用范围、风险分级审查、环境与社会评估、利益相关方参与、申诉机制及贷后监测报告等核心基准，衔接IFC绩效标准与世界银行EHS指南。",
+      "mandatory": "自愿采纳的金融机构基准：采纳行须在适用项目融资中执行",
+      "url": "https://equator-principles.com/app/uploads/The-Equator-Principles_EP4_July2020.pdf"
+    },
+    {
+      "name": "赤道原则框架官方介绍专页（About the Equator Principles）",
+      "version": "现行官方框架说明页面",
+      "scope": "该页面介绍赤道原则的整体定位、历史演进（自2003年起）、现行EP4适用范围及其与IFC绩效标准、世界银行环境健康安全（EHS）指南的衔接关系，并引导使用者获取原则文本与配套资源。属于官方框架导读页面而非准则正文文本本身。",
+      "mandatory": "官方背景导读资料：供潜在签署机构与项目方了解规则边界",
+      "url": "https://equator-principles.com/about-the-equator-principles/"
+    },
+    {
+      "name": "赤道原则金融机构报告数据库（EPFI Reporting Database）",
+      "version": "持续更新的官方披露与报告数据库",
+      "scope": "该链接为赤道原则签署金融机构（EPFIs）报告数据库专页，汇总各采纳银行根据赤道原则要求提交的项目融资环社风险披露报告与实践信息，用于跟踪各签署机构如何落实赤道原则尽调与报告义务；该页面是信息公开数据库而非标准条款文本。",
+      "mandatory": "官方信息披露数据库：签署机构按其采纳承诺履行报告义务",
+      "url": "https://equator-principles.com/signatories-epfis-reporting/epfi-reporting-database/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "兴业银行、江苏银行、湖州银行等多家中资银行已采纳赤道原则；中企参与“一带一路”海外基建与能源项目融资时，普遍需接受赤道原则环社尽调。",
+    "points": [
+      {
+        "title": "“一带一路”项目融资准入门槛",
+        "detail": "中资能源、交通及矿业企业在境外开发大型基建或发电项目并寻求国际银团融资时，若牵头或参团银行为赤道原则签署机构（EPFI），项目须通过符合EP4的环境与社会影响评估，并满足原住民协商或生物多样性管理等前置条件。"
+      },
+      {
+        "title": "中资签署银行绿色金融实践",
+        "detail": "包括兴业银行、江苏银行、湖州银行在内的多家中资银行已采纳赤道原则，在其跨境项目融资业务中直接运用EP4审查流程。相关企业向这些银行申请海外项目贷款时，应提前按IFC绩效标准整理环境与社会行动方案（ESAP）。"
+      },
+      {
+        "title": "非财务环境社会合规溢价",
+        "detail": "海外项目在赤道原则审查下不仅要遵守东道国法律，还可能被要求达到IFC绩效标准及世界银行EHS指南的国际良好实践水平。中国承包商与投资方需在投标阶段预留环境与社会管理体系整改预算及工期。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "海外项目融资应对赤道原则EP4审查流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判断项目适用性与风险分类",
+        "detail": "由参与融资的赤道原则金融机构确认项目是否落入EP4适用范围（如特定规模的项目融资或相关贷款产品），并按环境与社会风险将项目划分为A、B、C等风险类别。"
+      },
+      {
+        "step": 2,
+        "name": "开展对标IFC标准的环社评估",
+        "detail": "聘请具备资质的环境与社会顾问编制评估报告，逐项比对IFC绩效标准和世界银行EHS指南，识别差距并形成可执行的环境与社会行动计划（ESAP）。"
+      },
+      {
+        "step": 3,
+        "name": "落实利益相关方参与与申诉机制",
+        "detail": "在合适阶段与项目受影响社区开展有效协商（涉及原住民时按EP4及IFC PS7要求落实相关参与程序），并建立项目层面的社区申诉机制，妥善留存记录。"
+      },
+      {
+        "step": 4,
+        "name": "贷后独立审查与年度监测报告",
+        "detail": "在贷款存续期执行ESAP整改要求，按规定委托独立环境与社会顾问开展现场复查，向贷款银团提交年度监测报告并配合EPFI公开披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "赤道原则与IFC标准及LMA原则的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Equator Principles（本条目）",
+        "赤道原则第四版EP4项目融资环社风险框架",
+        "金融机构自愿采纳，全球130多家金融机构采用",
+        "直接引用IFC绩效标准与WB EHS指南，侧重项目融资尽调与贷后监测"
+      ],
+      [
+        "IFC 绩效标准（IFC PS）",
+        "世界银行集团IFC环境与社会保障标准",
+        "IFC自身融资客户强制适用；被EP4作为技术引用基准",
+        "提供八大领域具体绩效要求与行动计划方法，本身非银团采纳框架"
+      ],
+      [
+        "LMA",
+        "绿色、社会及可持续发展挂钩贷款原则",
+        "自愿性银团贷款自律原则",
+        "聚焦贷款资金用途标签与KPI定价，不专门规定环社风险分类审查"
+      ],
+      [
+        "UNEP FI",
+        "联合国环境规划署金融倡议",
+        "行业倡议与合作平台",
+        "推动可持续金融原则倡议，与赤道原则在项目融资实操层面形成互补"
+      ]
+    ],
+    "takeaway": "EP4回答“银行放款给高风险项目前应审查哪些环社风险”；IFC绩效标准是被EP4引用的具体技术标尺；LMA原则解决的是绿色/挂钩标签与合同定价。"
+  },
+  "faqs": [
+    {
+      "q": "Equator Principles和赤道原则协会是什么关系？",
+      "a": "Equator Principles是“赤道原则”这套风险管理框架的名称，而Equator Principles Association（中文名赤道原则协会）是负责管理、推广和维护该框架的协会机构，成立于2003年，现行版本为EP4。行业语境中常用Equator Principles同时指代框架和协会品牌，但在本档案中机构的longName对应协会实体名称。"
+    },
+    {
+      "q": "中国哪些银行采纳了赤道原则？企业贷款时会遇到吗？",
+      "a": "输入资料显示，兴业银行、江苏银行、湖州银行等多家中资银行已采纳赤道原则。当中国企业向这些采纳行或境外赤道原则签署银行（EPFI）申请符合EP4适用范围的海外项目融资、项目关联贷款或过桥贷款时，银行会依据其内部采纳承诺对项目开展赤道原则环境与社会风险审查。"
+    },
+    {
+      "q": "项目符合东道国环保法律，就一定能通过EP4审查吗？",
+      "a": "不一定。赤道原则EP4衔接IFC绩效标准与世界银行EHS指南，要求项目环境与社会管理达到国际金融界普遍认可的良好实践水平。在某些海外司法辖区，当地法定排放标准或社区协商要求低于IFC绩效标准，采纳赤道原则的贷款行仍可能要求借款人按更高的国际标准整改或补充行动方案。"
+    },
+    {
+      "q": "企业如何查询赤道原则签署机构的环社报告？",
+      "a": "赤道原则协会官网维护EPFI Reporting Database（赤道原则金融机构报告数据库），汇总各签署银行提交的赤道原则相关披露报告。企业、研究者或项目受影响社区可以通过该数据库查阅特定采纳银行在特定报告期内披露的项目融资审查和风险管理信息。"
+    }
+  ],
+  "relatedSlugs": [
+    "ifc-91",
+    "unep-fi-75",
+    "asfi-64",
+    "lma-1996",
+    "icma-1969"
+  ],
+  "sources": [
+    {
+      "title": "赤道原则第四版（EP4）官方准则 PDF 全文",
+      "url": "https://equator-principles.com/app/uploads/The-Equator-Principles_EP4_July2020.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "赤道原则框架官方介绍专页（About the Equator Principles）",
+      "url": "https://equator-principles.com/about-the-equator-principles/",
+      "type": "official-portal"
+    },
+    {
+      "title": "赤道原则金融机构报告数据库（EPFI Reporting Database）",
+      "url": "https://equator-principles.com/signatories-epfis-reporting/epfi-reporting-database/",
+      "type": "official-directory"
+    }
+  ]
+}

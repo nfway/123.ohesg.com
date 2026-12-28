@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "era-assb-2026",
+  "name": "ASSB",
+  "longName": "Australian Sustainability Standards Board",
+  "longNameZh": "澳大利亚可持续准则委员会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ASSB 是什么？澳大利亚可持续准则委员会与 S1/S2",
+  "metaDescription": "ASSB于2026年12月1日随ERA正式运行设立，承接原AASB S1/S2并更名为ASSB S1/S2，负责澳洲对标ISSB的可持续准则。",
+  "tldr": "ASSB（澳大利亚可持续准则委员会）于2026年12月1日随澳大利亚外部报告机构（ERA）正式运行而设立，由ERA整合原AASB、AUASB与FRC职能并新设，统一负责澳洲可持续准则制定；原对标ISSB的AASB S1/S2改由ASSB承接并更名为ASSB S1/S2。",
+  "aboutZh": "ASSB于2026年12月1日随ERA正式运行设立，承接原AASB可持续准则职能，原AASB S1/S2自当日起更名为ASSB S1/S2。",
+  "wikidataOrSameAs": [
+    "https://www.era.gov.au/",
+    "https://www.legislation.gov.au/F2026L01527/latest/text"
+  ],
+  "esgTopics": {
+    "e": [
+      "澳洲企业强制气候相关披露与范围三排放管理",
+      "对标ISSB的ASSB S2气候情景分析与财务风险披露"
+    ],
+    "s": [
+      "ASSB S1一般要求下可持续相关社会议题财务信息披露",
+      "在澳运营企业价值链劳工与原住民权益风险治理披露"
+    ],
+    "g": [
+      "ERA统一准则制定架构下的ASSB技术治理",
+      "可持续报告与澳洲审计鉴证准则AAASB协同"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ASSB 准则承接与设立法律依据文本",
+      "version": "现行联邦立法文书（F2026L01527 最新文本）",
+      "scope": "该链接指向澳大利亚联邦立法登记网站legislation.gov.au的正式法律文书全文，标题为External Reporting Australia (Standard setting Boards) Instrument 2026。该法律文件规定了澳大利亚外部报告机构（ERA）旗下各标准制定委员会（含新设的ASSB）的设立与命名安排，是确认ASSB法定地位和职能承接关系的权威依据，属于法律设立文书而非会计准则正文。",
+      "mandatory": "法定设立依据文件：界定ASSB的机构身份与法律授权边界",
+      "url": "https://www.legislation.gov.au/F2026L01527/latest/text"
+    },
+    {
+      "name": "ERA 官网 ASSB 委员会专页",
+      "version": "现行官方委员会治理与准则承接专页",
+      "scope": "该链接位于ASSB官方媒体库，URL指向2025年1月12日的PDF文档，文件名与输入清单标题包含Exposure Draft Australian Sustainability Reporting Standards S2，属于S2气候披露准则的征求意见稿或相关说明文本。该文件用于反映准则制定过程中的咨询条款，使用时应以ASSB定稿正式版本核对差异。",
+      "mandatory": "官方委员会专页：供市场参与者跟踪ASSB S1/S2及相关准则发布",
+      "url": "https://www.era.gov.au/about-era/governance/boards/australian-sustainability-reporting-standards-board"
+    },
+    {
+      "name": "FRC 关于设立ERA下属标准制定委员会并命名的公告",
+      "version": "官方媒体公告（新闻稿，非准则正文）",
+      "scope": "该链接为澳大利亚财务报告委员会（FRC）官网发布的正式媒体公告（标题Establishment of External Reporting Australia’s standard-setting boards and naming of their...），公告了设立ERA下属各标准制定委员会及其正式命名的事项，包括ASSB的命名背景与机构衔接安排。该文件属于官方新闻稿/公告，供核实机构更名与历史脉络引用，不包含具体会计准则条款正文。",
+      "mandatory": "官方机构设立新闻公告：用于确认命名事实，不设企业具体披露条款",
+      "url": "https://frc.gov.au/media/media-release/establishment-external-reporting-australias-standard-setting-boards"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "澳大利亚强制气候报告按三组企业规模分批自2025年1月1日起生效，准则现归ASSB（原AASB S2）管理；在澳矿业、能源、基建与贸易中资子公司须按澳披露时间表执行。",
+    "points": [
+      {
+        "title": "更名前后准则识别一致性",
+        "detail": "许多在澳中资子公司此前已按AASB S1/S2开展气候披露合规工作。自2026年12月1日起，准则编号更名为ASSB S1/S2且原AASB、AUASB网站已停用并迁入ERA体系，企业更新内部合规手册、审计委托书和披露引用名称时必须同步更正，但技术内容具有连续承接关系。"
+      },
+      {
+        "title": "矿业能源基建中资子公司直接适用",
+        "detail": "澳大利亚强制气候报告按三组企业规模分批自2025年1月1日起生效，覆盖范围广泛。在澳经营铁矿、锂矿、煤矿、能源开发及大型基建项目的中资企业及其合资项目，若达到当地报告主体门槛，须依据现行ASSB S2履行气候相关财务信息披露义务。"
+      },
+      {
+        "title": "对澳贸易供应链气候信息传递",
+        "detail": "中国矿业设备、新能源材料与大宗商品贸易商若作为在澳报告企业的上下游合作伙伴，可能被要求提供范围三排放及气候转型风险相关数据。理解ASSB S1/S2承接自AASB并持续对标ISSB的属性，有助于企业将澳洲数据要求与中国国内或ISSB底稿统一整合。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在澳中资企业对接ASSB S1/S2准则的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认集团报告主体与生效批次",
+        "detail": "对照澳大利亚强制气候报告三组企业规模的分批生效安排（自2025年1月1日起分批实施），确认在澳子公司是否已处于强制披露期及对应报告年度。"
+      },
+      {
+        "step": 2,
+        "name": "切换到ERA与ASSB官方信息渠道",
+        "detail": "停止使用已停用的原AASB/AUASB网站链接，转向era.gov.au的ASSB委员会页面和Standards Boards栏目获取现行ASSB S1/S2准则文本及法律工具链接。"
+      },
+      {
+        "step": 3,
+        "name": "开展气候披露底稿合规映射",
+        "detail": "依据ASSB S1一般要求与ASSB S2气候披露要求核对现有温室气体盘查、气候情景分析和财务影响评估底稿，确保满足澳洲本土监管附加要求。"
+      },
+      {
+        "step": 4,
+        "name": "协调本地审计鉴证与集团报送",
+        "detail": "配合澳大利亚本土审计与鉴证要求准备可核查的气候报告底稿，并向中国母公司ESG或财务团队说明ASSB与原AASB准则的更名称谓变化。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ASSB与原AASB、HKICPA及ISSB的关系对比",
+    "columns": [
+      "对比对象",
+      "机构状态与生效节点",
+      "核心可持续准则",
+      "治理与承接关系"
+    ],
+    "rows": [
+      [
+        "ASSB（本条目）",
+        "2026年12月1日起设立运行",
+        "ASSB S1与ASSB S2（承接自原AASB S1/S2）",
+        "隶属于2026年12月1日运行的ERA，整合原AASB、AUASB与FRC职能"
+      ],
+      [
+        "原AASB",
+        "历史职能主体（网站已停用迁入ERA）",
+        "原AASB S1与AASB S2",
+        "职能并入ERA，由ASSB委员会继续负责可持续准则"
+      ],
+      [
+        "HKICPA",
+        "1973年成立，持续活跃",
+        "HKFRS S1与S2",
+        "香港法定准则制定机构，与ISSB全面趋同"
+      ],
+      [
+        "ISSB",
+        "2021年成立，IFRS Foundation下设",
+        "IFRS S1与IFRS S2",
+        "制定全球基准准则，ASSB S1/S2（原AASB S1/S2）对标其体系"
+      ]
+    ],
+    "takeaway": "这次变动核心是澳洲准则制定机构的组织架构重组（AASB等职能并入ERA并新设ASSB），而非重新制定一套全新的气候准则。"
+  },
+  "faqs": [
+    {
+      "q": "ASSB是全新机构吗？和原来的AASB S1/S2是什么关系？",
+      "a": "ASSB作为独立的准则委员会是2026年12月1日随澳大利亚外部报告机构（ERA）正式运行而新设的，但其负责的技术内容有明确历史承接关系：ERA整合了原AASB（澳大利亚会计准则委员会）、AUASB（审计与鉴证准则委员会）与FRC的相关职能。原先对标ISSB制定的AASB S1和AASB S2准则改由ASSB承接，并自2026年12月1日起更名为ASSB S1和ASSB S2。"
+    },
+    {
+      "q": "澳洲强制气候报告的生效日期是2025年还是2026年？",
+      "a": "需要区分“强制气候报告制度分批实施时间”与“ASSB机构设立及准则更名时间”。根据机构职责资料，澳大利亚强制气候报告按三组企业规模分批自2025年1月1日起生效，当时适用的准则是AASB S2等。自2026年12月1日起，ERA正式运行，原AASB S1/S2更名由ASSB承接，因此后期披露引用的准则编号变为ASSB S1/S2，而非制度推迟到2026年才开始。"
+    },
+    {
+      "q": "为什么现在访问不了以前的AASB和AUASB官方网站了？",
+      "a": "根据ERA官网新闻公告标题（AASB and AUASB websites have been decommissioned），随着2026年12月1日ERA及其下属标准制定委员会正式运行，原AASB和AUASB的独立网站已停用退役，相关准则、委员会信息及新闻更新统一迁移至External Reporting Australia（era.gov.au）官方网站下。查阅澳洲可持续准则应直接访问era.gov.au域名页面。"
+    },
+    {
+      "q": "在澳中资贸易或制造企业会受ASSB准则影响吗？",
+      "a": "ASSB制定的ASSB S1/S2直接约束的是符合澳大利亚强制气候报告门槛并落入相应报告组别的在澳报告实体。纯贸易但规模较小的代表处未必直接落入强制报告范围，但在澳有实质运营的中资矿业、能源、制造或基建子公司若达到门槛则必须执行。同时，由于报告义务向上游供应链延伸，为在澳报告企业提供原材料的中国供应商也可能收到碳排放数据征询。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "hkicpa-1973",
+    "ssbj-2022"
+  ],
+  "sources": [
+    {
+      "title": "ERA 官网 ASSB（Australian Sustainability Standards Board）专页",
+      "url": "https://www.era.gov.au/about-era/governance/boards/australian-sustainability-reporting-standards-board",
+      "type": "official-portal"
+    },
+    {
+      "title": "澳洲 External Reporting Australia (Standard setting Boards) Instrument 2026 法律文本",
+      "url": "https://www.legislation.gov.au/F2026L01527/latest/text",
+      "type": "official-notice"
+    },
+    {
+      "title": "ERA 官网标准制定委员会栏目（Standards Boards）",
+      "url": "https://www.era.gov.au/standards",
+      "type": "official-directory"
+    }
+  ]
+}

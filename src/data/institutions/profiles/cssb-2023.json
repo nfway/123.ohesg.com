@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "cssb-2023",
+  "name": "CSSB",
+  "longName": "Canadian Sustainability Standards Board",
+  "longNameZh": "加拿大可持续准则委员会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CSSB 加拿大可持续准则委员会：CSDS 1 与 2",
+  "metaDescription": "CSSB成立于2023年，制定加拿大可持续披露准则CSDS 1与CSDS 2，于2024年12月定稿并自2025年1月起开放自愿采纳。",
+  "tldr": "CSSB（加拿大可持续准则委员会）成立于2023年，制定加拿大可持续披露准则CSDS 1与CSDS 2。两项准则于2024年12月定稿、2025年1月起开放自愿采纳，并在过渡期宽限安排上对标ISSB。作为北美首个落地ISSB国家准则的机构，CSSB对在加拿大矿业、能源与跨国运营的中资企业及北美披露政策走向具有直接参照意义。",
+  "aboutZh": "CSSB成立于2023年，制定CSDS 1与CSDS 2两项加拿大可持续披露准则，2024年12月定稿，2025年1月起开放自愿采纳。",
+  "wikidataOrSameAs": [
+    "https://www.frascanada.ca/en/cssb",
+    "https://www.frascanada.ca/en/sustainability/projects/adoption-csds1-csds2"
+  ],
+  "esgTopics": {
+    "e": [
+      "CSDS 2气候相关披露与温室气体核算要求",
+      "对标IFRS S2的气候风险与机遇情景分析披露"
+    ],
+    "s": [
+      "CSDS 1可持续相关风险与机遇一般披露框架",
+      "社会议题信息在一般可持续披露中的呈现边界"
+    ],
+    "g": [
+      "与ISSB一致的治理、战略、风险管理与指标目标结构",
+      "加拿大企业分阶段采用宽限安排与治理责任衔接"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CSDS 1与CSDS 2采纳官方项目专页",
+      "version": "基于IFRS S1/S2采纳的现行官方项目入口（含2024年12月定稿信息）",
+      "scope": "该链接标题为Adoption of CSDS 1 and CSDS 2 based on IFRS S1 and IFRS S2，是CSSB围绕CSDS 1与CSDS 2采纳发布的官方项目专页，承担正式准则文本、采纳说明及更新材料的导航功能。根据机构核心职责，CSDS 1与CSDS 2已于2024年12月定稿并自2025年1月起开放自愿采纳。该链接本身为官方项目与发布入口页面，具体条文应以页内提供的正式定稿文本为准。",
+      "mandatory": "官方采纳与准则发布主入口：供加拿大企业获取现行定稿文本与采纳信息",
+      "url": "https://www.frascanada.ca/en/sustainability/projects/adoption-csds1-csds2"
+    },
+    {
+      "name": "CSDS 1与CSDS 2采纳咨询平台专页",
+      "version": "现行官方咨询与利益相关方意见提交入口页面",
+      "scope": "该链接标题为CSSB Consultation on Adoption of CSDS 1 and CSDS 2 in Canada（托管于connect.frascanada.ca），是CSSB就加拿大采纳CSDS 1与CSDS 2相关议题面向公众和利益相关方开放的官方咨询平台页面，发布咨询问题、背景文件和意见反馈渠道。该页面属于政策咨询与沟通平台而非准则正文，适合用于跟踪加拿大监管采纳进度与规则调整方向。",
+      "mandatory": "官方政策咨询平台：供跟踪采纳进程与反馈议题，不作为合规条款文本引用",
+      "url": "https://connect.frascanada.ca/cssb-adoption-of-csds-1-and-csds-2"
+    },
+    {
+      "name": "CSDS 1征求意见稿（Exposure Draft）存档页",
+      "version": "历史征求意见稿（Exposure Draft）文本页面，非2024年12月定稿最终版",
+      "scope": "该链接原始标题为CSSB Exposure Draft – Proposed Canadian Sustainability Disclosure Standard (CSDS) 1，明确指出文件性质为拟议CSDS 1的征求意见稿（Exposure Draft）及发布前提案。该页面记录的是准则定稿前的咨询版本条款，与2024年12月正式定稿的CSDS 1之间可能存在条款调整，使用者在核对最终合规义务时切勿直接引用此征求意见稿替代定稿文本。",
+      "mandatory": "非现行定稿准则：属制定过程历史咨询稿，仅供回溯规则演变参考",
+      "url": "https://www.frascanada.ca/en/sustainability/documents/cssb-ed-csds-1"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "CSSB是北美首个落地ISSB国家准则的机构，对在加拿大从事矿业、能源开发或跨国经营的中资企业评估北美可持续披露政策走向具有示范意义。",
+    "points": [
+      {
+        "title": "在加矿业与能源中企披露参照",
+        "detail": "加拿大是矿业、油气和清洁能源领域吸引中资的重要市场。CSDS 1与CSDS 2基于IFRS S1和S2制定，在加设有上市公司主体或大型运营机构的中资企业可借其对标ISSB的一般披露和气候披露要求，提前准备气候相关风险、资本开支及排放数据。"
+      },
+      {
+        "title": "北美准则政策风向标",
+        "detail": "美国SEC气候规则经历调整的背景下，加拿大CSDS准则的自愿采纳启动及后续监管采纳动向，成为观察北美ISSB本土化路线的重要窗口。面向北美出口或融资的中国跨国企业，可通过跟踪CSSB的采纳咨询与宽限安排判断客户披露压力的传导节奏。"
+      },
+      {
+        "title": "区分定稿版与征求意见稿链接",
+        "detail": "检索CSSB资料时，部分搜索引擎结果会指向CSDS 1/2的Exposure Draft（征求意见稿）页面，而CSSB已于2024年12月定稿。中国企业内部编制合规指引时应从CSSB采纳项目专页或FRAS Canada文件目录获取现行定稿文本，避免误用早期草案。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "加拿大运营企业评估与自愿采纳CSDS的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "从官方项目页获取现行定稿文本",
+        "detail": "访问CSSB采纳项目专页，下载2024年12月定稿的CSDS 1与CSDS 2正式文件及采纳说明，确认文件版本日期，避开早期征求意见稿。"
+      },
+      {
+        "step": 2,
+        "name": "评估强制监管与自愿采纳定位",
+        "detail": "明确CSDS准则当前处于自愿采纳开放阶段，结合所在省证券监管机构规则及客户供应链要求，判断企业启动披露的商业与合规动机。"
+      },
+      {
+        "step": 3,
+        "name": "适用ISSB对标宽限安排做差距评估",
+        "detail": "利用CSDS对标ISSB的过渡期宽限安排，评估范围三排放核算、情景分析等领域的实施难点，建立分年度推进路线图。"
+      },
+      {
+        "step": 4,
+        "name": "纳入企业财务报告内控流程",
+        "detail": "参照CSDS 1的治理、战略、风险管理及指标目标四大支柱搭建跨部门数据采集与复核机制，并按CSDS 2完善气候信息披露底稿。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CSSB与ISSB及澳大利亚ASSB对比",
+    "columns": [
+      "对比对象",
+      "机构定位与成立时间",
+      "核心准则与版本节点",
+      "采纳与实施特征"
+    ],
+    "rows": [
+      [
+        "CSSB（本条目）",
+        "2023年成立的加拿大可持续准则制定机构",
+        "CSDS 1与CSDS 2，2024年12月定稿",
+        "2025年1月起开放自愿采纳，宽限安排对标ISSB"
+      ],
+      [
+        "ISSB",
+        "国际可持续准则理事会",
+        "IFRS S1与IFRS S2",
+        "全球基准准则，由各司法辖区决定采纳方式"
+      ],
+      [
+        "ASSB（澳大利亚）",
+        "2026年12月1日随ERA运行设立",
+        "承接更名后的ASSB S1/S2",
+        "澳洲强制气候报告按企业规模分批推进"
+      ],
+      [
+        "SSBJ（日本）",
+        "2022年成立，隶属日本FASF",
+        "SSBJ Standards，2025年3月发布",
+        "服务2027财年起东证Prime市场强制披露"
+      ]
+    ],
+    "takeaway": "CSDS 1与2目前已完成定稿并开放自愿采纳；中国企业应区分2024年12月定稿文本与官网留存的征求意见稿。"
+  },
+  "faqs": [
+    {
+      "q": "CSDS 1和CSDS 2什么时候定稿？现在强制实施了吗？",
+      "a": "根据机构核心职责资料，CSSB制定的加拿大可持续披露准则CSDS 1与CSDS 2于2024年12月定稿，并自2025年1月起开放自愿采纳，且在过渡期宽限安排上对标ISSB。因此，当前核心定位是开放自愿采纳阶段；至于未来是否转化为加拿大证券监管层面的强制披露要求，需持续关注加拿大证券监管机构及CSSB官方咨询公告。"
+    },
+    {
+      "q": "CSDS 1和CSDS 2分别对应什么披露内容？",
+      "a": "CSDS 1和CSDS 2是基于IFRS S1与IFRS S2采纳制定的加拿大本土准则，这一对应关系在CSSB官方项目页标题（Adoption of CSDS 1 and CSDS 2 based on IFRS S1 and IFRS S2）中明确体现。其中CSDS 1对应可持续相关财务信息披露的一般要求框架，CSDS 2聚焦气候相关披露主题。"
+    },
+    {
+      "q": "为什么在CSSB官网搜到的链接写着Exposure Draft？能直接用吗？",
+      "a": "CSSB官网的文档库中保留了大量制定过程中的历史文件，例如链接标题为“CSSB Exposure Draft – Proposed Canadian Sustainability Disclosure Standard (CSDS) 1”的页面，以及针对征求意见稿编写的“In Brief”简介材料。这些文件属于定稿前的征求意见版本，不能直接当作现行合规依据。企业应从“Adoption of CSDS 1 and CSDS 2”项目专页进入，获取2024年12月定稿版本。"
+    },
+    {
+      "q": "中国企业什么时候需要关注CSSB准则？",
+      "a": "两类中国企业应优先关注：一是在加拿大拥有上市公司平台或大型矿业、能源、制造业务运营主体的中资企业，CSDS提供了本土化的可持续披露技术基准；二是客户、融资渠道集中在北美市场或需要研判北美ISSB落地趋势的跨国企业，CSSB在过渡期宽限安排上的取舍对预测北美监管走向具有参考价值。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "era-assb-2026"
+  ],
+  "sources": [
+    {
+      "title": "CSSB 采纳 CSDS 1 与 CSDS 2 官方项目专页",
+      "url": "https://www.frascanada.ca/en/sustainability/projects/adoption-csds1-csds2",
+      "type": "official-portal"
+    },
+    {
+      "title": "CSSB 官方 Documents 文件与资料目录页",
+      "url": "https://www.frascanada.ca/en/sustainability/documents",
+      "type": "official-directory"
+    },
+    {
+      "title": "CSSB 宣布启动首次加拿大可持续披露准则咨询新闻稿页面",
+      "url": "https://www.frascanada.ca/en/sustainability/projects/adoption-csds1-csds2/media-release-cssb-public-consultation",
+      "type": "official-notice"
+    }
+  ]
+}

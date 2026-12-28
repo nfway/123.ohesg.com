@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "slug": "oecd-1961",
+  "name": "OECD",
+  "longName": "Organisation for Economic Co-operation and Development",
+  "longNameZh": "经济合作与发展组织",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "OECD（经济合作与发展组织）尽调指南与准则解读",
+  "metaDescription": "经济合作与发展组织1961年成立，发布《跨国企业负责任商业行为准则》2023年修订版与六步尽职调查指南，是欧盟CSDDD等法规的操作蓝本。",
+  "tldr": "OECD全称经济合作与发展组织，1961年成立，是政府间国际组织，其《跨国企业负责任商业行为准则》2023年完成最新修订，配套《负责任商业行为尽职调查指南》提出六步尽调流程，并另有矿产、纺织服装与鞋类、农业及金融行业尽调指南以及《G20/OECD公司治理原则》。欧盟CSDDD、《新电池法》与EUDR均直接援引OECD尽调指南作为法定操作蓝本。",
+  "aboutZh": "1961年成立的政府间国际组织，发布《跨国企业负责任商业行为准则》与六步尽职调查指南及多份行业尽调指南，是跨国企业供应链尽职调查的基础规范来源。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q41550",
+    "https://www.oecd.org/en/topics/responsible-business-conduct.html"
+  ],
+  "esgTopics": {
+    "e": [
+      "矿产与农业供应链环境影响尽职调查",
+      "EUDR零毁林尽调要求对OECD指南的援引"
+    ],
+    "s": [
+      "供应链劳工与人权尽职调查六步流程",
+      "矿产供应链冲突与人权风险识别"
+    ],
+    "g": [
+      "G20/OECD公司治理原则",
+      "跨国企业负责任商业行为准则合规体系"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "《OECD跨国企业负责任商业行为准则》出版页",
+      "version": "2023年修订版",
+      "scope": "OECD关于跨国企业负责任商业行为的综合性建议文本，覆盖信息披露、人权、劳工、环境、反贿赂、消费者利益、科技与竞争、税收等领域，2023年修订版强化了气候与生物多样性相关内容。文本对 adhering 政府具有约束力，企业按“遵守或解释”方式回应。",
+      "mandatory": "政府建议性准则： adhering 国家的企业遵从或解释",
+      "url": "https://www.oecd.org/en/publications/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_81f92357-en.html"
+    },
+    {
+      "name": "《OECD负责任商业行为尽职调查指南》出版页",
+      "version": "2018年版",
+      "scope": "为落实准则而编制的操作性指南，提出识别实际与潜在影响、终止预防减轻影响、跟踪执行情况、公开披露等六步尽职调查框架，适用于所有行业企业识别与应对供应链负面影响的流程设计。",
+      "mandatory": "自愿采用：供企业建立尽职调查管理体系",
+      "url": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-business-conduct_15f5f4b3-en.html"
+    },
+    {
+      "name": "OECD法律文书：跨国企业准则（OECD/LEGAL/0144）",
+      "version": "现行法律文书文本",
+      "scope": "OECD法律文书数据库收录的《关于国际投资与跨国企业的宣言》及所附准则决定，记录各 adhering 政府以法律文书形式承诺推动准则实施的依据，是理解准则法律地位与国家联络点机制的原始文本。",
+      "mandatory": "国际文书： adhering 政府承诺推动实施",
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0144"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "欧盟CSDDD、《新电池法》与EUDR均直接援引OECD尽职调查指南作为法定操作蓝本，OECD指南因此成为中国矿企、电池厂与出口品牌建设供应链合规体系的核心上位标准。",
+    "points": [
+      {
+        "title": "矿产与电池供应链",
+        "detail": "中国锂、钴、镍等矿产企业及电池制造商在向欧盟客户供货时，常被要求按OECD矿产供应链尽职调查指南提供识别、评估与应对风险的证据，以支持客户满足《新电池法》的尽职调查义务。"
+      },
+      {
+        "title": "出口品牌的供应链尽调",
+        "detail": "纺织服装、农产品与食品品牌进入欧盟市场时，需应对CSDDD与EUDR的尽调要求，OECD六步流程可作为搭建供应链尽调管理体系的框架，并据此回应客户审核。"
+      },
+      {
+        "title": "公司治理对标",
+        "detail": "《G20/OECD公司治理原则》为上市公司治理结构、股东权利与信息披露提供国际参照，中国企业在跨境上市或引入国际投资者时可用以说明治理安排。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业依据OECD指南搭建供应链尽职调查体系的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定适用范围与行业指南",
+        "detail": "根据企业所属行业与供应链结构，确定适用的OECD行业尽调指南，并识别欧盟CSDDD、EUDR或《新电池法》对应的法定义务。"
+      },
+      {
+        "step": 2,
+        "name": "建立尽职调查管理体系",
+        "detail": "按六步流程设定职责、流程与资源，将尽职调查纳入采购决策与供应商管理制度，形成可向客户与监管说明的书面政策。"
+      },
+      {
+        "step": 3,
+        "name": "识别与评估风险",
+        "detail": "绘制供应链地图，识别实际与潜在的人权、劳工与环境负面影响，评估风险的严重性与可能性，并确定优先应对顺序。"
+      },
+      {
+        "step": 4,
+        "name": "应对、跟踪与披露",
+        "detail": "制定并实施应对计划，通过审核与沟通跟踪执行效果，定期公开披露尽调政策与进展，回应客户、投资者与国家联络点的问询。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "OECD准则与相邻国际规范及欧盟法规的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "OECD（本条目）",
+        "政府间组织，发布跨国企业准则与六步尽职调查指南",
+        "对 adhering 政府有约束力，企业遵从或解释",
+        "综合准则加行业指南，设国家联络点处理具体问题"
+      ],
+      [
+        "UNGC",
+        "联合国全球契约组织，十项原则",
+        "企业自愿加入并年度报告",
+        "原则性承诺，不提供详细尽调流程"
+      ],
+      [
+        "CSDDD",
+        "欧盟企业可持续尽职调查指令",
+        "对达到门槛的欧盟企业及相关第三方具有法律约束力",
+        "法定义务：以OECD指南等作为合规操作蓝本"
+      ],
+      [
+        "ILO",
+        "联合国专门机构，核心劳工公约与三方宣言",
+        "公约对批准国具有约束力",
+        "劳工维度：OECD准则劳工章节的技术来源"
+      ]
+    ],
+    "takeaway": "OECD指南是跨国企业供应链尽职调查的通用方法来源，UNGC偏原则承诺，ILO提供劳工技术依据，CSDDD则将同类方法转化为欧盟法定义务；企业搭建一套基于OECD六步的体系可同时服务客户审核与法规合规。"
+  },
+  "faqs": [
+    {
+      "q": "OECD在ESG领域的主要产出有哪些？",
+      "a": "OECD发布《跨国企业负责任商业行为准则》（2023年修订版）、《负责任商业行为尽职调查指南》及矿产、纺织服装与鞋类、农业、金融等行业尽调指南，另有《G20/OECD公司治理原则》。这些文本共同构成跨国企业负责任商业行为的基础规范。"
+    },
+    {
+      "q": "OECD跨国企业准则对企业有强制力吗？",
+      "a": "准则本身是OECD adhering 政府共同支持的建议性文本，由各国设立国家联络点受理针对企业的具体问题申诉；准则不直接设定行政处罚，但欧盟CSDDD等法规已将OECD尽职调查方法作为法定操作蓝本，使其在企业供应链合规中具有事实上的约束力。"
+    },
+    {
+      "q": "中国出口企业为什么会收到基于OECD指南的审核要求？",
+      "a": "欧盟CSDDD、《新电池法》与EUDR均援引OECD尽职调查指南，欧盟客户为履行自身法定义务，会要求上游供应商按OECD六步流程提供风险识别与应对证据。中国矿企、电池厂与出口品牌需据此准备供应链地图、审核记录与整改证明。"
+    },
+    {
+      "q": "什么是OECD六步尽职调查？",
+      "a": "六步流程包括：把尽职调查纳入企业政策与管理体系；识别与评估实际和潜在的负面影响；终止、预防与减轻负面影响；跟踪执行情况；公开披露；以及为补救提供或配合协助。企业可按此顺序设计供应链尽调流程并向客户说明。"
+    }
+  ],
+  "relatedSlugs": [
+    "csddd-2024",
+    "ungc-1",
+    "ilo-1919",
+    "iahr-67",
+    "icgn-48",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "OECD负责任商业行为尽职调查主题页",
+      "url": "https://www.oecd.org/en/topics/due-diligence-for-responsible-business-conduct.html",
+      "type": "official-portal"
+    },
+    {
+      "title": "OECD跨国企业负责任商业行为准则（2023年修订版）英文全文PDF",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "OECD尽职调查要点：尽职调查的特征说明PDF",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/support-materials/2018/02/oecd-due-diligence-guidance-for-responsible-business-conduct_c669bd57/Essentials%20of%20due%20diligence.pdf",
+      "type": "official-report"
+    }
+  ]
+}

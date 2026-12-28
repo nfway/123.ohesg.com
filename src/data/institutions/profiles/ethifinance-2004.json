@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "ethifinance-2004",
+  "name": "EthiFinance",
+  "longName": "EthiFinance",
+  "longNameZh": "EthiFinance",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "EthiFinance：欧洲ESG与信用评级方法解析",
+  "metaDescription": "EthiFinance 欧洲评级机构档案：整合 Gaïa Rating、Qivalio 与 Axesor，解析 ESG 评分方法、ESMA 信用牌照与欧洲中小企业评级特点。",
+  "tldr": "EthiFinance 是 2004 年在法国成立的独立信用与 ESG 评级集团，整合 Gaïa Rating、Qivalio 与 Axesor Rating 等专业品牌，持有 ESMA 信用评级机构注册资质。集团为上市与非上市企业提供 ESG 评分、行业对标和可持续金融方案，在欧洲中小企业 ESG 评估与非财务信用风险分析领域特色鲜明。",
+  "aboutZh": "EthiFinance 成立于 2004 年，总部位于法国，整合多家欧洲本土评级品牌。它同时经营 ESMA 监管下的信用评级业务和独立的 ESG 评级服务，在欧洲中型企业和金融机构客群中有较高覆盖。",
+  "esgTopics": {
+    "e": [
+      "环境政策与碳排放管理企业自评核验",
+      "能源转型与气候风险机遇评估"
+    ],
+    "s": [
+      "劳工条件与职业健康安全绩效",
+      "多元化、薪酬公平与人力资本发展"
+    ],
+    "g": [
+      "董事会治理与商业道德合规体系",
+      "反贿赂反腐及利益相关方权益保障"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "EthiFinance ESG 解决方案与方法概览",
+      "version": "EthiFinance ESG solutions 官方方案页",
+      "scope": "介绍面向企业与投资者的 ESG 评分、问卷评估、非财务风险分析以及可持续金融咨询产品组合，说明如何为上市与非上市企业提供基于行业的 ESG 表现衡量。",
+      "mandatory": "商业服务；企业委托评估或投资者订阅获取",
+      "url": "https://www.ethifinance.com/solution/esg"
+    },
+    {
+      "name": "EthiFinance ESG 评级机构专页",
+      "version": "ESG Rating Agency 官方业务介绍页",
+      "scope": "展示集团旗下 ESG 评级主体的定位、覆盖样本类型以及受监管或对标国际最佳实践的方法治理原则，便于区分集团内部的 ESG 评级与信用评级的不同法律实体和业务边界。",
+      "mandatory": "按欧盟 ESG 评级监管框架及集团政策规范运作",
+      "url": "https://www.ethifinance.com/esg-rating-agency"
+    },
+    {
+      "name": "EthiFinance 信用评级机构与 ESMA 监管资质说明",
+      "version": "Credit Rating Agency 官方业务页",
+      "scope": "介绍集团受 ESMA 监管注册的信用评级业务、主权与机构或中小企业信用分析逻辑，帮助使用者理解其在信用评级独立性管理、利益冲突隔离及评级流程上的制度安排。",
+      "mandatory": "受 ESMA 及欧盟信用评级监管法规约束",
+      "url": "https://www.ethifinance.com/credit-rating-agency"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国出口商、欧洲并购标的以及在欧盟设厂的中资子公司经常遇到两类本土评级需求：一是法国及南欧客户或供应链平台要求的非上市中小企业 ESG 问卷评分；二是欧洲银行和债券投资者使用的信用评估。理解 EthiFinance 这类带 ESMA 牌照且深耕中型企业客群的服务商，有助于中国企业避免把它与美国三大评级机构或 MSCI 混为一谈。",
+    "points": [
+      {
+        "title": "非上市供应商的欧洲 ESG 评分入口",
+        "detail": "在欧洲非上市中小企业供应链评估场景中，集团原有 Gaïa Rating 方法积累深厚，中国供应商若收到欧洲买家指定问卷链接，需按企业规模对应指标如实填报并上传佐证文件。"
+      },
+      {
+        "title": "ESMA 监管背景带来合规可信度",
+        "detail": "集团同时持有 ESMA 信用评级资质并运营 ESG 评级业务，随着欧盟 ESG 评级机构监管条例逐步落地，这类原本就在欧盟监管体系内的机构在透明度披露上具有制度基础。"
+      },
+      {
+        "title": "信用与 ESG 交叉风险分析特点",
+        "detail": "集团强调非财务风险与信用基本面的相互影响，中资企业在海外债券发行或银团融资时若收到其 ESG 或信用评估问询，需要同时提供财务稳健性与气候转型风险的证据。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业应对 EthiFinance ESG 评级评估的操作步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核实委托方与评级法律主体",
+        "detail": "确认邀请来自买家供应链要求还是自身融资需求，核对邮件域名及官方平台入口，避免误入第三方钓鱼问卷网站。"
+      },
+      {
+        "step": 2,
+        "name": "下载行业对应指标手册",
+        "detail": "从官方渠道获取适用于本行业和企业规模分组的评估指标说明，明确文件有效期、集团口径（集团合并还是单一法人）和评分区间。"
+      },
+      {
+        "step": 3,
+        "name": "按加权指标准备盖章与第三方佐证",
+        "detail": "为温室气体盘查报告、ISO 认证证书、集体协议、反贪腐制度等逐项准备 PDF 证据并附英文或法文摘要。"
+      },
+      {
+        "step": 4,
+        "name": "按期提交问卷并复核初步反馈",
+        "detail": "在截止日期前通过指定门户提交，针对分析师提出的证据缺口及时补件，收到评分结果后按申诉流程核对事实错误。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "欧洲本土特色评级机构与国际综合评级商对比",
+    "columns": [
+      "对比维度",
+      "EthiFinance",
+      "MSCI ESG / Sustainalytics",
+      "EcoVadis"
+    ],
+    "rows": [
+      [
+        "EthiFinance",
+        "欧洲独立 ESG 与信用评级集团",
+        "聚焦上市公司与非上市企业 ESG 评分及信用风险",
+        "整合 Gaïa、Qivalio 与 Axesor 品牌"
+      ],
+      [
+        "MSCI ESG / Sustainalytics",
+        "全球大型资本市场 ESG 数据与评级供应商",
+        "服务大型资管机构投资决策与指数构建",
+        "全球上市公司覆盖广，私有化非上市公司覆盖相对少"
+      ],
+      [
+        "EcoVadis",
+        "全球供应链可持续采购评级平台",
+        "专为企业间贸易采购审核供应商可持续性",
+        "纯问卷加文件审核打分，不做信用评级"
+      ]
+    ],
+    "takeaway": "EthiFinance 兼有“ESMA 监管的信用评级背景”和“欧洲中小企业 ESG 评级网络”两重身份。中国企业遇到它的评估邀请，先要分清对方要的是债券信用分析还是供应链 ESG 问卷。"
+  },
+  "faqs": [
+    {
+      "q": "EthiFinance 和原来的 Gaïa Rating 是什么关系？",
+      "a": "Gaïa Rating 原为法国专注于中小企业 ESG 评级的方法体系，后来被整合进入 EthiFinance 集团，成为其 ESG 评分业务的重要方法基础。现在对外统一使用 EthiFinance 品牌及集团层面的 ESG 解决方案。此外集团还整合了信用与可持续研究领域的 Qivalio 以及西班牙评级机构 Axesor Rating，形成欧洲本土的综合评级组合。"
+    },
+    {
+      "q": "EthiFinance 是不是欧盟持牌信用评级机构？",
+      "a": "是的，集团设有经欧盟证券和市场管理局（ESMA）注册认可的信用评级机构主体，须遵守欧盟信用评级监管法规关于评级方法公开、独立性和利益冲突防范的要求。同时集团也开展 ESG 评级与数据服务，两类业务在法律实体和防火墙制度上区分。查询具体评级时应注意出具报告的法律实体名称。"
+    },
+    {
+      "q": "中国非上市工厂或供应商会被要求做 EthiFinance 评级吗？",
+      "a": "如果中国供应商的客户是法国、西班牙或其他欧洲国家的工业、零售或金融企业，而这些买家使用 EthiFinance（或原 Gaïa Rating）平台进行供应商可持续发展评估，就有可能收到邀请。它与 EcoVadis 的触发场景类似，都是买家指定第三方评估后由供应商在平台上填写问卷并上传证明材料。"
+    },
+    {
+      "q": "EthiFinance 的 ESG 评分主要考察哪些内容？",
+      "a": "其评估围绕环境、社会和治理三大维度展开，涵盖环境政策与碳足迹管理、资源利用、劳工与人权、职业健康安全、多元化与薪酬公平、公司治理结构以及商业道德与反腐合规等议题。具体权重和题目数量会按企业所属行业的重要性矩阵及规模组别调整，并通过提交的书面政策与认证证据进行核验。"
+    }
+  ],
+  "relatedSlugs": [
+    "msci-9",
+    "sustainalytics-12",
+    "csrd-2022",
+    "arabesque-14",
+    "atmf-2003"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131888224",
+    "https://www.ethifinance.com/"
+  ],
+  "sources": [
+    {
+      "title": "EthiFinance 官网 ESG 解决方案与方法介绍",
+      "url": "https://www.ethifinance.com/solution/esg",
+      "type": "official-portal"
+    },
+    {
+      "title": "EthiFinance ESG 评级机构官方说明页",
+      "url": "https://www.ethifinance.com/esg-rating-agency",
+      "type": "official-report"
+    },
+    {
+      "title": "EthiFinance 信用评级业务与监管背景介绍",
+      "url": "https://www.ethifinance.com/credit-rating-agency",
+      "type": "official-report"
+    }
+  ]
+}

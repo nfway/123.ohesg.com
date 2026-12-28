@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "iigcc-2001",
+  "name": "IIGCC",
+  "longName": "Institutional Investors Group on Climate Change",
+  "longNameZh": "欧洲机构投资者气候变化组织",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IIGCC（欧洲机构投资者气候变化组织）与NZIF框架",
+  "metaDescription": "IIGCC成立于2001年，是欧洲大型投资者气候组织，发起PAII并制定NZIF 2.0框架，也是Climate Action 100+与NZAM创始伙伴。",
+  "tldr": "IIGCC（欧洲机构投资者气候变化组织）成立于2001年，是欧洲大型机构投资者气候协作组织，覆盖逾65万亿欧元管理资产。该组织发起了巴黎协定投资倡议（PAII），制定被广泛采用的《净零投资框架（NZIF 2.0）》，同时是Climate Action 100+与净零资产管理人倡议（NZAM）的创始伙伴。",
+  "aboutZh": "成立于2001年的欧洲大型机构投资者气候协作组织，覆盖逾65万亿欧元资产，制定NZIF 2.0框架并发起PAII。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q79381677",
+    "https://www.iigcc.org/",
+    "https://www.iigcc.org/about-us/annual-reports"
+  ],
+  "esgTopics": {
+    "e": [
+      "投资组合净零脱碳目标与碳强度参考",
+      "气候解决方案投资配置目标",
+      "高排放行业与钢铁脱碳路线参与"
+    ],
+    "s": [
+      "公正转型议题的投资者政策参与"
+    ],
+    "g": [
+      "NZIF框架下的治理与董事会气候监督",
+      "机构投资者气候政策倡导与咨询回应",
+      "企业气候行动参与（CA100+）协调机制"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IIGCC Net Zero Investment Framework 治理与战略实施指引",
+      "version": "NZIF框架现行实施指引章节",
+      "scope": "该页面是IIGCC旗舰框架《净零投资框架》下关于治理与战略（Governance & Strategy）的实施指引子页，说明机构投资者如何在董事会层面、投资政策与风险管理流程中落实净零框架的治理要求。",
+      "mandatory": "自愿性投资实施框架：供机构投资者采纳参考",
+      "url": "https://www.iigcc.org/our-work/framework-tools/net-zero-investment-framework/governance-strategy"
+    },
+    {
+      "name": "The Portfolio Decarbonisation Reference Objective 组合脱碳参考目标指引",
+      "version": "NZIF 组合脱碳参考目标实施指南",
+      "scope": "该链接是NZIF实施指引中关于组合脱碳参考目标（Portfolio Decarbonisation Reference Objective）的官方章节，详细说明机构投资者如何设定组合层面的脱碳参考目标及其与投资基准的关系，属于具体工具指南而非ISO式国际标准。",
+      "mandatory": "自愿性实施指南：指导组合目标设定方法",
+      "url": "https://www.iigcc.org/our-work/framework-tools/net-zero-investment-framework/implementation-guidance-for-objectives-and-targets/the-portfolio-decarbonisation-reference-objective"
+    },
+    {
+      "name": "IIGCC Annual Reports 历年官方年报库",
+      "version": "官方年度工作进展与财务透明报告合集",
+      "scope": "IIGCC官方年报归档页面，提供该组织历年的年度报告与执行摘要，记录其在政策倡导、投资者参与项目、净零框架迭代及成员网络发展方面的年度成果，是核实其活动与治理情况的权威资料。",
+      "mandatory": "机构信息公开：供公众与成员查阅",
+      "url": "https://www.iigcc.org/about-us/annual-reports"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IIGCC是全球投资者气候网络（GIC）四大区域网络之一，也是原相关区域承接机制的核心组织。其制定的NZIF框架被欧洲主权基金、养老金和大型资管机构广泛采用，直接影响这些资金对中国企业气候表现的评估门槛。",
+    "points": [
+      {
+        "title": "欧洲长线资金对华持仓评估基准",
+        "detail": "采用NZIF框架的欧洲机构投资人在筛选中国债券、股票或私募基金时，会参考组合脱碳目标、气候解决方案配置和高排放企业转型参与原则。中国企业在欧洲路演时，若能对标NZIF的指标语言解释转型资本开支，沟通效率更高。"
+      },
+      {
+        "title": "GIC区域网络与PAII的枢纽角色",
+        "detail": "作为巴黎协定投资倡议（PAII）的发起母体之一及GIC核心成员，IIGCC的政策立场常与AIGCC、IGCC和Ceres协同。关注中国对欧投资或已在欧洲发行绿色债券的主体，可将其年度报告和政策咨询回应作为研判欧洲监管风向的参考。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "机构投资者采纳IIGCC《净零投资框架》的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确立治理承诺与董事会监督",
+        "detail": "依据NZIF治理与战略指引，将净零目标纳入投资政策声明（IPS），明确董事会与投资管理委员会的气候职责与问责机制。"
+      },
+      {
+        "step": 2,
+        "name": "设定组合参考目标与行业目标",
+        "detail": "参照组合脱碳参考目标和气候解决方案配置目标等指引，结合基准指数与资产配置现状确定可量化的中期指标。"
+      },
+      {
+        "step": 3,
+        "name": "开展行业企业气候参与",
+        "detail": "依托IIGCC行业脱碳路线图原则以及Climate Action 100+等协作平台，对高排放行业持仓企业开展股东参与和投票监督。"
+      },
+      {
+        "step": 4,
+        "name": "衡量实施进展并定期披露",
+        "detail": "跟踪组合脱碳进展与转型投资规模，利用IIGCC发布的框架更新与行业工具调整实施方法，向受益人披露执行结果。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IIGCC与四大区域投资者气候网络对比",
+    "columns": [
+      "对比对象",
+      "主要地域覆盖",
+      "成立时间",
+      "特色机制或框架"
+    ],
+    "rows": [
+      [
+        "IIGCC（本条目）",
+        "欧洲机构投资者",
+        "2001年",
+        "NZIF 2.0净零投资框架、PAII发起方"
+      ],
+      [
+        "AIGCC",
+        "亚洲机构投资者",
+        "2016年",
+        "AUEP亚洲电力公用事业气候参与计划"
+      ],
+      [
+        "IGCC",
+        "澳大利亚与新西兰超级养老金",
+        "2005年",
+        "澳新气候政策倡导与退休基金气候实践"
+      ],
+      [
+        "Ceres",
+        "美国投资者与利益相关方网络",
+        "长期存续",
+        "美国本土气候披露与公司治理参与"
+      ]
+    ],
+    "takeaway": "IIGCC的核心辨识度在于NZIF框架制定能力和PAII发起背景；若研究对象是中国的主权财富基金或出海资管机构，需结合其面向欧洲资金方的募资场景评估NZIF的实际权重。"
+  },
+  "faqs": [
+    {
+      "q": "IIGCC的NZIF 2.0与《巴黎协定》有什么关系？",
+      "a": "NZIF（Net Zero Investment Framework，净零投资框架）是IIGCC为帮助机构投资者将投资实践与《巴黎协定》温控目标对齐而制定的操作性框架。IIGCC同时发起了巴黎协定投资倡议（PAII），NZIF 2.0正是这一倡议脉络下最具代表性的方法论成果，涵盖治理、目标设定和气候解决方案投资等模块。"
+    },
+    {
+      "q": "IIGCC和Climate Action 100+、NZAM是什么关系？",
+      "a": "IIGCC是Climate Action 100+与净零资产管理人倡议（NZAM）的创始伙伴之一。这意味着IIGCC不仅自身制定投资框架，还在全球气候股东参与行动和资管行业净零承诺机制的早期架构设计中发挥了发起和推动作用，与这两个平台保持深度协作而非替代关系。"
+    },
+    {
+      "q": "非欧洲的中国资产管理机构可以使用NZIF框架吗？",
+      "a": "可以。NZIF是一套自愿性的投资管理与实施框架，并没有限定只有欧洲注册机构才能参考。任何希望系统化管理组合气候风险、设定脱碳参考目标和开展气候解决方案投资的机构都可以借鉴其方法，但对于面向非欧洲投资者募资的机构，还需结合当地披露准则做适配。"
+    },
+    {
+      "q": "IIGCC官网上部分资源为什么需要登录才能下载？",
+      "a": "IIGCC将自身定位为会员制机构投资者协作网络，其部分深度工具、成员参与指南和内部会议成果主要面向付费或正式会员机构开放，因此官网检索结果中会出现带有登录跳转的链接。外部非会员可以公开查阅其年报、公开新闻稿、政策咨询回应以及部分框架介绍页面。"
+    }
+  ],
+  "relatedSlugs": [
+    "gic-50",
+    "climate-action-100-38",
+    "gfanz-2021",
+    "un-pri-36",
+    "aigcc-2016",
+    "igcc-2005"
+  ],
+  "sources": [
+    {
+      "title": "IIGCC About us 机构官方介绍页面",
+      "url": "https://www.iigcc.org/about-us",
+      "type": "official-portal"
+    },
+    {
+      "title": "IIGCC Annual Reports 官方历年报告库",
+      "url": "https://www.iigcc.org/about-us/annual-reports",
+      "type": "official-report"
+    },
+    {
+      "title": "IIGCC 组合脱碳参考目标官方实施指引",
+      "url": "https://www.iigcc.org/our-work/framework-tools/net-zero-investment-framework/implementation-guidance-for-objectives-and-targets/the-portfolio-decarbonisation-reference-objective",
+      "type": "official-portal"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "esma-2011",
+  "name": "ESMA",
+  "longName": "European Securities and Markets Authority",
+  "longNameZh": "欧洲证券及市场管理局",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ESMA（欧洲证券及市场管理局）ESG 评级牌照监管",
+  "metaDescription": "ESMA 依欧盟《ESG 评级活动监管条例》（2026年7月生效）承担全欧 ESG 评级机构直接牌照监管，并协调基金名称 ESG 规则与 CSRD 执法。",
+  "tldr": "欧洲证券及市场管理局（ESMA）成立于2011年，根据欧盟《ESG 评级活动监管条例》（2026年7月生效）担任全欧盟 ESG 评级机构的直接牌照审批与监管机构，同时负责欧盟基金名称 ESG 规则监督及 CSRD 执法协调，是欧盟证券市场监管体系内可持续金融规则落地的核心执行者。",
+  "aboutZh": "欧盟证券与市场监管机构，负责 ESG 评级机构全欧直接牌照监管、可持续报告执法协调与基金命名规则监督。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q769112"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候基准与 ESG 披露指标监管"
+    ],
+    "s": [
+      "ESG 评级中的社会议题方法透明度"
+    ],
+    "g": [
+      "ESG 评级机构牌照审批与利益冲突隔离",
+      "基金名称 ESG 相关表述监管"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ESMA ESG Rating Providers 官方监管专页",
+      "version": "ESG 评级机构监管现行页面",
+      "scope": "该链接为 ESMA 官方 ESG Rating Providers 专页，集中说明欧盟《ESG 评级活动监管条例》下 ESG 评级机构的牌照申请、过渡期安排、监管权限与公开登记信息。该页面是监管业务门户而非条例法律正文，拟申请牌照的评级机构须在该页下载正式申请说明并查阅欧盟公报条例条款。",
+      "mandatory": "牌照监管专页；条例生效后相关评级业务须持牌合规",
+      "url": "https://www.esma.europa.eu/esmas-activities/investors-and-issuers/esg-rating-providers"
+    },
+    {
+      "name": "ESMA Interactive Single Rulebook（单一规则手册）",
+      "version": "欧盟证券监管法规交互式汇编",
+      "scope": "该链接为 ESMA 官方 Interactive Single Rulebook 目录入口，提供按主题浏览欧盟证券与基金法规、监管技术标准（RTS/ITS）及指引的交互式查阅工具。读者可在此检索与可持续金融、基金命名及 ESG 披露相关的技术细则文本，其汇编内容以欧盟正式法律文件为最终准据。",
+      "mandatory": "官方法规汇编工具；收录技术标准的法定效力依条例确定",
+      "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook"
+    },
+    {
+      "name": "ESMA Sustainability Reporting 可持续报告监管专页",
+      "version": "Sustainability Reporting 现行政策页",
+      "scope": "该链接为 ESMA 可持续报告（Sustainability Reporting）官方专题页，承载其就 CSRD/ESRS 落地与各国监管机构（NCAs）执法协调、财报信息执法指导及分类法披露简化建议等发布的文件。该页面反映 ESMA 在上市公司披露一致性方面的协调职能，不等同于 ESRS 准则条文本身。",
+      "mandatory": "监管协调专页；执法要求依 CSRD 及成员国转化法执行",
+      "url": "https://www.esma.europa.eu/esmas-activities/sustainable-finance/sustainability-reporting"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "ESMA 确立的 ESG 评级机构直接牌照监管框架以利益冲突隔离与方法学透明为核心，对 MSCI、Sustainalytics 等国际巨头以及计划进军欧洲提供 ESG 评级的中国机构均具直接约束力。同时，在欧发行基金或使用 ESG 名称的中国资管机构，须关注 ESMA 基金命名规则与反漂绿执法协调。",
+    "points": [
+      {
+        "title": "中国 ESG 评级机构赴欧展业",
+        "detail": "若中国评级机构在欧盟境内向受监管客户或公众提供落入条例定义的 ESG 评级，即使总部在境外也可能触发 ESMA 牌照或认可要求。业务上线前必须评估是否属于欧盟条例地域适用范围。"
+      },
+      {
+        "title": "中资欧洲基金命名合规",
+        "detail": "中资资管机构在卢森堡、爱尔兰等地发行并使用 ESG、可持续或转型字样的基金，受 ESMA 基金名称使用 ESG 或可持续相关术语指引约束，投资比例与排除政策须与基金名称匹配。"
+      },
+      {
+        "title": "披露一致性与分类法简化",
+        "detail": "ESMA 参与协调 CSRD 执法并提出简化 EU Taxonomy 报告的建议，影响跨国企业在欧盟子公司可持续报告的被监管审查尺度。在欧中资企业应参考 ESMA 公开声明调整披露颗粒度。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "评级与资管机构对接 ESMA ESG 监管的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "判定业务落入监管定义",
+        "detail": "对照欧盟 ESG 评级活动条例评估产品是否构成受规管 ESG 评级，排除纯财务信用评分或内部研究等不适用情形，明确在欧展业主体。"
+      },
+      {
+        "step": 2,
+        "name": "准备牌照与治理材料",
+        "detail": "按 ESMA ESG Rating Providers 专页清单准备股权结构、利益冲突隔离墙、评级方法学文件及内部控制说明，评估设立欧盟法人实体的必要性。"
+      },
+      {
+        "step": 3,
+        "name": "核查基金命名与披露",
+        "detail": "对在欧洲销售使用 ESG 标签的基金产品，核对投资政策是否满足 ESMA 命名指引的资产比例与排除标准，并更新投资者披露文件。"
+      },
+      {
+        "step": 4,
+        "name": "建立持续监管响应机制",
+        "detail": "跟踪 ESMA 通过 Interactive Single Rulebook 发布的技术标准与指引，建立监管报告提交、登记信息更新及跨境检查配合流程。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ESMA 在可持续金融生态中的监管分工对比",
+    "columns": [
+      "机构/主体",
+      "核心监管抓手",
+      "直接监管对象",
+      "2026年前后重点变化"
+    ],
+    "rows": [
+      [
+        "ESMA（本条目）",
+        "ESG 评级机构直接牌照监管与披露协调",
+        "ESG 评级提供商、基金命名相关机构",
+        "2026年7月条例生效后接管全欧评级牌照"
+      ],
+      [
+        "欧盟委员会（EC）",
+        "立法提案、授权条例与政策制定",
+        "全欧企业与金融市场主体",
+        "推动 Omnibus 及分类法简化立法"
+      ],
+      [
+        "各国证券监管机构（NCAs）",
+        "成员国市场一线监督与执法",
+        "本地上市发行人、基金与中介",
+        "在 ESMA 协调下执行 CSRD 执法"
+      ],
+      [
+        "欧洲银行管理局（EBA）",
+        "银行审慎规则与 Pillar 3 ESG 披露",
+        "欧盟信贷机构与银行",
+        "银行 ESG 风险管理指南落地"
+      ]
+    ],
+    "takeaway": "欧委会负责定法，ESMA 负责证券与评级层面的跨成员国统一执行和直接牌照；ESG 评级行业进入欧盟市场的“国家牌照拼盘”时代正转向单一欧盟监管。"
+  },
+  "faqs": [
+    {
+      "q": "ESMA 的 ESG 评级牌照监管对非欧盟评级公司也适用吗？",
+      "a": "这取决于欧盟《ESG 评级活动监管条例》的地域适用条款以及非欧盟评级机构提供服务的具体方式（例如是否在欧盟境内设有实体、主动向欧盟客户招揽评级业务，或通过第三国制度等效或认可机制展业）。条例于2026年7月生效后，境外机构不应假设境外注册即可豁免。建议机构对照 ESMA 官方专页及条例正文确认自身业务是否落入牌照、认可或豁免范围。"
+    },
+    {
+      "q": "ESG 评级机构获得 ESMA 牌照后，评级结果受官方背书吗？",
+      "a": "不受官方背书。牌照审批属于审慎与行为合规监管，确认机构满足治理、利益冲突管理、方法学透明度与内部控制等法定条件，不代表 ESMA 认可其具体评级模型结论或对被评企业的 ESG 表现作出官方判断。投资者仍须自行理解评级方法差异及其局限性。"
+    },
+    {
+      "q": "ESMA 的基金名称 ESG 规则是强制要求吗？",
+      "a": "ESMA 发布的关于基金名称使用 ESG 或可持续相关术语的指引，在成员国主管机构纳入监管框架后对相关基金管理人形成监管约束。基金若名称中含 ESG、绿色、可持续、影响或转型等字眼，通常须满足指引规定的可持续投资资产比例及特定负面排除清单要求。不能仅把名称当营销包装而缺乏投资组合实质支撑。"
+    },
+    {
+      "q": "ESMA 提出的简化 EU Taxonomy 报告建议已经生效了吗？",
+      "a": "“提议”（proposes）或“咨询”（consults）本身不等于法律已生效。ESMA 提出的简化建议是其向欧盟委员会提供技术建议或政策立场的过程性文件，后续需经欧委会采纳并通过立法修订程序修改正式授权条例后才具普遍法律约束力。企业在调整分类法披露模板前，应确认正式授权条例修订案已在官方公报刊登。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "esrs-2026",
+    "msci-9",
+    "sustainalytics-12",
+    "ec-1958"
+  ],
+  "sources": [
+    {
+      "title": "ESMA ESG Rating Providers 官方监管专页",
+      "type": "official-portal",
+      "url": "https://www.esma.europa.eu/esmas-activities/investors-and-issuers/esg-rating-providers"
+    },
+    {
+      "title": "ESMA 提议简化欧盟分类法报告的新闻页面",
+      "type": "official-notice",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-proposes-simpler-eu-taxonomy-reporting"
+    },
+    {
+      "title": "ESMA 气候基准与 ESG 披露官方专题页",
+      "type": "official-portal",
+      "url": "https://www.esma.europa.eu/esmas-activities/sustainable-finance/climate-benchmarks-and-esg-disclosure"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "iosco-1983",
+  "name": "IOSCO",
+  "longName": "International Organization of Securities Commissions",
+  "longNameZh": "国际证监会组织",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IOSCO（国际证监会组织）ISSB 背书与评级建议",
+  "metaDescription": "IOSCO（国际证监会组织）2023年背书 IFRS S1/S2，推动成员辖区采纳；发布 ESG 评级数据建议与可持续鉴证、二级市场系列官方声明。",
+  "tldr": "国际证监会组织（IOSCO）成立于1983年，是全球证券监管机构的最高合作与政策协调平台，覆盖95%以上的全球证券市场（包括中国证监会）。IOSCO 于2023年正式背书 IFRS S1/S2 准则，推动成员辖区采纳，并围绕 ESG 评级与数据产品、可持续鉴证框架（ISSA 5000）及二级市场碳与可持续金融提出监管建议。",
+  "aboutZh": "全球证券监管机构国际合作组织，2023年背书 IFRS S1/S2 并发布 ESG 评级、可持续鉴证与碳市场良好实践建议。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q1502826"
+  ],
+  "esgTopics": {
+    "e": [
+      "自愿碳市场良好实践与二级市场诚信"
+    ],
+    "s": [
+      "可持续相关二级市场信息披露完整性"
+    ],
+    "g": [
+      "IFRS S1/S2 成员辖区采纳协调",
+      "ESG 评级与数据产品监管良好实践"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IOSCO 对 ISSB 准则的背书决定文件（IOSCOPD741）",
+      "version": "IOSCO Endorsement Decision PDF（2023 背书决议）",
+      "scope": "该链接为 IOSCO 官方托管的 PDF 文件《IOSCO endorsement of the ISSB Standards for sustainability-related disclosures》，是 IOSCO 在独立审查后作出的正式背书决定文件，而非 IFRS S1/S2 准则正文。文件阐述背书结论、要求成员证券监管机构评估在本辖区采纳或应用 ISSB 准则的路径，以及过渡条款与投资者保护考量。",
+      "mandatory": "国际监管组织正式背书决议；对成员辖区具政策指导而非直接立法效力",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD741-Endorsement-Decision.pdf"
+    },
+    {
+      "name": "IOSCO 全球可持续鉴证框架工作报告（FR04/23 / IOSCOPD729）",
+      "version": "FR04/23 官方工作报告 PDF",
+      "scope": "该链接为 IOSCO 官方 PDF 工作报告《FR04/23 Report on International Work to Develop a Global Assurance Framework for Sustainability-related Disclosures》（IOSCOPD729.pdf），分析全球可持续鉴证监管现状与跨境协调挑战，属于政策研究报告，不是 ISSA 5000 准则正文。",
+      "mandatory": "官方政策研究报告 PDF；为各成员辖区鉴证监管决策提供参考",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD729.pdf"
+    },
+    {
+      "name": "IOSCO 关于 ISSA 5000 准则的官方声明（IOSCOPD773）",
+      "version": "IOSCO Statement on ISSA 5000 PDF（官方声明）",
+      "scope": "该链接为 IOSCO 官方 PDF 声明《IOSCO Statement on the IAASB’s International Standard on Sustainability Assurance (ISSA) 5000》（IOSCOPD773.pdf），表达证券监管界对 ISSA 5000 的正式立场与支持态度，文件性质为监管声明而非 ISSA 5000 准则全文。",
+      "mandatory": "监管组织官方声明 PDF；表达监管立场，非准则正文",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD773.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IOSCO 覆盖95%以上全球证券市场且包含中国证监会，其对 IFRS S1/S2 的背书直接推动香港交易所、新加坡交易所及其他亚太司法辖区将 ISSB 纳入上市披露规则。同时，IOSCO 关于 ESG 评级与数据产品监管的良好实践及可持续二级市场建议，为中证协、评级机构及中资碳市场服务机构参与国际竞争提供了重要的规则参照。",
+    "points": [
+      {
+        "title": "成员交易所披露规则的源头",
+        "detail": "港交所、新交所及多国证监会采纳 ISSB 的逻辑起点之一，正是响应 IOSCO 2023 年背书决议。中国企业赴海外上市时面对的 IFRS S2 要求，多源于当地证监会落实 IOSCO 框架。"
+      },
+      {
+        "title": "ESG 评级跨境监管协调",
+        "detail": "IOSCO 针对 ESG 评级与数据提供商提出透明度、利益冲突管理建议，与欧盟 ESMA 的强制牌照监管形成对照。中国 ESG 评级和数据服务商出海时，可参考 IOSCO 良好实践自查治理架构。"
+      },
+      {
+        "title": "可持续二级市场与碳市场诚信",
+        "detail": "IOSCO 关于可持续二级市场及自愿碳市场的报告关注洗绿、市场完整性与产品披露真实性，对中资金融机构参与跨境绿色债券、碳信用交易及 ESG 指数编制具有风险提示价值。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "监管与市场机构跟踪 IOSCO 可持续政策的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "研读背书决定原文",
+        "detail": "阅读 IOSCOPD741-Endorsement-Decision.pdf，理解 IOSCO 背书 IFRS S1/S2 的附带条件、辖区差异化采纳（jurisdictional approaches）边界与投资者保护重点。"
+      },
+      {
+        "step": 2,
+        "name": "追踪本地证监会转化",
+        "detail": "对照所在辖区证监会、证券交易所的公开咨询文件，确认本地采纳或修订 ISSB 准则的时间表，不将 IOSCO 背书直接等同于当地已立法。"
+      },
+      {
+        "step": 3,
+        "name": "对照鉴证与职业道德文件",
+        "detail": "下载 IOSCOPD729、PD773 及 PD785 等 PDF，梳理监管方对 ISSA 5000 鉴证质量、独立性与跨境互认的最新政策倾向。"
+      },
+      {
+        "step": 4,
+        "name": "检视 ESG 产品与评级合规",
+        "detail": "参考 IOSCO 关于 ESG 评级与数据产品的良好实践建议及二级市场建议，完善本机构数据产品的方法学披露与利益冲突隔离制度。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IOSCO 与 FSB 及 ISSB 的全球角色对比",
+    "columns": [
+      "机构",
+      "组织性质与成员",
+      "核心产出形式",
+      "对国内法律的传导方式"
+    ],
+    "rows": [
+      [
+        "IOSCO（本条目）",
+        "全球证券监管机构国际组织（覆盖95%+证券市场）",
+        "背书决议、监管原则与良好实践声明",
+        "由各成员证监会转化上市规则或法规"
+      ],
+      [
+        "FSB（金融稳定理事会）",
+        "G20 框架下央行、财政与监管代表协调体",
+        "金融稳定政策路线图与跨部门监测框架",
+        "通过 G20 政治共识推动成员监管改革"
+      ],
+      [
+        "ISSB / IFRS Foundation",
+        "独立国际会计准则与可持续准则制定机构",
+        "IFRS S1/S2 具体披露准则条文",
+        "经 IOSCO 背书后由各司法辖区立法采纳"
+      ],
+      [
+        "IAASB",
+        "国际审计与鉴证准则制定机构",
+        "ISSA 5000 等鉴证技术准则",
+        "由各国审计监管机构与专业组织采纳"
+      ]
+    ],
+    "takeaway": "ISSB 写准则、IAASB 写鉴证准则，IOSCO 以证券监管大家庭名义背书并督促各地证监会落地，构成“准则制定—全球监管背书—成员辖区立法”的国际传导链。"
+  },
+  "faqs": [
+    {
+      "q": "IOSCO 背书 IFRS S1/S2 后，成员国上市公司是否马上必须按 ISSB 披露？",
+      "a": "不是。IOSCO 的背书属于国际证券监管合作组织层面的政策推荐与方向确认，对各国监管机构具有重要软法引导作用，但不直接修改任何国家的证券法或上市规则。具体是否强制、适用哪些公司、何时开始执行，必须由各成员辖区的证监会、立法机关或证券交易所通过本地法规、上市规则制定程序转化为本地义务，例如港交所和新交所各自发布的实施路线图。"
+    },
+    {
+      "q": "IOSCO 网页链接大多是 PDF 报告和声明，它们能作为准则正文使用吗？",
+      "a": "不能。IOSCO 在可持续领域发布的 PD729、PD773、PD785 等 PDF 文件分别是工作报告、官方声明或政策建议，属于监管政策与立场文件。IFRS S1/S2 准则正文应从 IFRS Foundation 官网获取；ISSA 5000 鉴证准则正文应从 IAASB 官网获取。引用 IOSCO PDF 时，应准确表述为“IOSCO 关于某事项的声明”或“工作报告”，不能把其中的摘要段落当成准则原文条款。"
+    },
+    {
+      "q": "IOSCO 覆盖95%以上证券市场，中国证监会也是其成员吗？",
+      "a": "是的，IOSCO 的会员网络覆盖全球95%以上的证券市场，中国证监会（CSRC）是 IOSCO 的正式成员机构。这意味着 IOSCO 就跨境监管合作、信息披露标准、市场诚信及投资者保护形成的监管共识和决议，中国证监会在国际监管对话中深度参与并了解其政策走向，不过具体国际准则在国内的采纳仍需结合中国本土法规和监管节奏决定。"
+    },
+    {
+      "q": "IOSCO 对 ESG 评级与数据产品的监管建议与欧盟强制牌照有什么区别？",
+      "a": "IOSCO 发布的是面向全球证券监管机构的自愿性良好实践与政策原则建议，旨在为各国设计监管规则提供参考基准，本身不具备直接执法或发牌权限。而欧盟在《ESG 评级活动监管条例》框架下由 ESMA 实施的监管是具有法律强制力的直接牌照制度。可以说 IOSCO 建议更偏向国际政策协调共识，欧盟法规则是具体法域内的硬性准入门槛。"
+    }
+  ],
+  "relatedSlugs": [
+    "issb-2021",
+    "ifrs-foundation-2001",
+    "hkex-104",
+    "sgx-103",
+    "acra-2004"
+  ],
+  "sources": [
+    {
+      "title": "IOSCO 关于可持续鉴证职业道德标准的声明（PDF）",
+      "type": "official-report",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD785.pdf"
+    },
+    {
+      "title": "IOSCO 可持续相关二级市场建议文件（PDF）",
+      "type": "official-report",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD803-addendum.pdf"
+    },
+    {
+      "title": "IOSCO 对 ISSB 准则的背书决定文件（PDF）",
+      "type": "official-report",
+      "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD741-Endorsement-Decision.pdf"
+    }
+  ]
+}

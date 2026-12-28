@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "catena-x-2021",
+  "name": "Catena-X",
+  "longName": "Catena-X Automotive Network",
+  "longNameZh": "Catena-X",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Catena-X：汽车数据空间、PCF 规则与可持续供应链",
+  "metaDescription": "Catena-X 是 2021 年由欧洲车企与供应商主导建立的汽车行业数据空间，制定 PCF 规则书、电池护照接口与循环材料追溯标准。",
+  "tldr": "Catena-X 是 2021 年由宝马、奔驰、大众、博世、巴斯夫等主导建立的全球首个汽车行业开放可信数据空间，通过协会推进标准化与认证，制定产品碳足迹（PCF）规则书、电池护照接口与循环材料追溯标准，使整车厂与一至多级供应商能够安全交换实测碳足迹与追溯数据。中国汽车零部件、电池与化工材料企业向欧洲主机厂供货时，正逐步被要求接入该生态。",
+  "aboutZh": "2021 年建立的汽车行业开放可信数据空间，由欧洲车企与供应商主导，制定 PCF 规则书、电池护照接口与循环材料追溯标准，供主机厂与多级供应商交换数据。",
+  "wikidataOrSameAs": [
+    "https://catena-x.net/en/",
+    "https://catena-x.net/ecosystem/certification/"
+  ],
+  "esgTopics": {
+    "e": [
+      "产品碳足迹 PCF 数据交换",
+      "循环材料追溯与电池护照"
+    ],
+    "s": [
+      "供应链透明度与多级数据共享"
+    ],
+    "g": [
+      "数据主权、认证与联盟治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Product Carbon Footprint（产品碳足迹用例）",
+      "version": "现行规则书，专家组持续修订",
+      "scope": "规定汽车供应链交换产品碳足迹数据的格式与计算口径，使整车厂与一至多级供应商能够传递实测碳足迹，支撑欧盟电池法规与主机厂的减排要求。",
+      "mandatory": "生态规则：接入数据空间的企业需遵循",
+      "url": "https://catena-x.net/use-case-cluster/product-carbon-footprint/"
+    },
+    {
+      "name": "Standardisation（标准化）",
+      "version": "协会持续发布的标准与规范",
+      "scope": "由协会推动数据模型、语义与接口的标准化，并与其他标准组织协作，确保不同供应商与软件服务商之间的互操作性和数据质量。",
+      "mandatory": "生态规则：成员采用统一标准",
+      "url": "https://catena-x.net/association/standardization/"
+    },
+    {
+      "name": "Certification（认证）",
+      "version": "现行认证流程",
+      "scope": "说明企业接入数据空间所需的认证步骤、资格预审与培训要求，确保参与方满足数据质量、数据主权与信息安全标准。",
+      "mandatory": "接入要求：完成认证后方可参与",
+      "url": "https://catena-x.net/ecosystem/certification/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国汽车零部件、电池与化工材料企业向德国及欧洲主机厂供货时，正逐步被要求接入 Catena-X 生态报送实测碳足迹与追溯数据。",
+    "points": [
+      {
+        "title": "欧洲客户的数据要求",
+        "detail": "主机厂通过数据空间向多级供应商索取 PCF 数据，中国企业需按统一口径计算，并通过完成认证的软件服务商传输。"
+      },
+      {
+        "title": "与电池护照的衔接",
+        "detail": "电池供应商需准备电池护照接口所需的数据，与欧盟《电池法》要求及 Global Battery Alliance 规则书相衔接。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "供应商接入 Catena-X 的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认客户数据要求",
+        "detail": "与欧洲主机厂确认需提供的 PCF 或追溯数据范围、交换方式及时间节点。"
+      },
+      {
+        "step": 2,
+        "name": "选择接入方式",
+        "detail": "通过完成认证的软件服务商接入，或直接申请成为成员，并完成资格预审与认证流程。"
+      },
+      {
+        "step": 3,
+        "name": "建立数据能力",
+        "detail": "按 PCF 规则书计算产品碳足迹，建立数据模型与交换接口，并完成数据质量核验。"
+      },
+      {
+        "step": 4,
+        "name": "持续维护数据",
+        "detail": "随产品设计与供应链变化更新数据，配合客户核验，并及时处理客户提出的数据质询。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Catena-X 与相邻数据及核算体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Catena-X（本条目）",
+        "汽车行业数据空间，制定 PCF 规则与接口",
+        "自愿加入，面向欧洲主机厂及多级供应商",
+        "提供数据交换基础设施与统一语义"
+      ],
+      [
+        "Global Battery Alliance",
+        "电池产业联盟，开发电池护照",
+        "自愿参与，覆盖电池产业链",
+        "规则书与试点，由 Catena-X 提供数据接口"
+      ],
+      [
+        "GHG Protocol",
+        "温室气体核算标准制定方",
+        "自愿采用，面向所有企业",
+        "提供产品碳足迹核算方法"
+      ],
+      [
+        "RMI",
+        "矿产尽职调查组织，提供 CMRT/EMRT",
+        "自愿采用，被客户合同引用",
+        "聚焦上游矿产，数据可在数据空间交换"
+      ]
+    ],
+    "takeaway": "向欧洲主机厂供货的企业需按 Catena-X 规则准备可交换的 PCF 数据，核算基础仍需依托 GHG Protocol 等标准。"
+  },
+  "faqs": [
+    {
+      "q": "Catena-X 是什么？",
+      "a": "Catena-X 是 2021 年由宝马、奔驰、大众、博世、巴斯夫等主导建立的汽车行业开放可信数据空间，通过协会推进标准化与认证，使整车厂与一至多级供应商能够安全交换产品碳足迹、追溯与质量数据。"
+    },
+    {
+      "q": "加入 Catena-X 是强制的吗？",
+      "a": "加入本身是自愿的，但欧洲主机厂会要求供应商通过该生态提供 PCF 或追溯数据，因此对向这些客户供货的企业而言，接入在实际商务层面具有必要性，接入前需完成认证。"
+    },
+    {
+      "q": "中国汽车零部件企业应如何接入 Catena-X？",
+      "a": "企业应先与主机厂确认数据范围和时间节点，然后选择完成认证的软件服务商或申请成为成员，完成资格预审与认证，再按 PCF 规则书计算碳足迹并建立数据交换能力。"
+    },
+    {
+      "q": "Catena-X 的 PCF 规则与 GHG Protocol 有何不同？",
+      "a": "GHG Protocol 提供产品碳足迹的通用核算方法，Catena-X 的 PCF 规则书在此基础上规定汽车行业交换数据所需的格式、口径与数据质量要求，使多级供应商之间的数据能够互操作。"
+    }
+  ],
+  "relatedSlugs": [
+    "drive-sustainability-2017",
+    "wbcsd-95",
+    "tfs-2011",
+    "gba-2017",
+    "rmi-minerals-2008"
+  ],
+  "sources": [
+    {
+      "title": "Catena-X 产品碳足迹（Product Carbon Footprint）用例专页",
+      "url": "https://catena-x.net/use-case-cluster/product-carbon-footprint/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Catena-X 协会标准化（Standardisation）专页",
+      "url": "https://catena-x.net/association/standardization/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Catena-X 认证（Certification）流程专页",
+      "url": "https://catena-x.net/ecosystem/certification/",
+      "type": "official-portal"
+    }
+  ]
+}

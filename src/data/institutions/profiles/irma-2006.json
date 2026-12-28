@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "slug": "irma-2006",
+  "name": "IRMA",
+  "longName": "Initiative for Responsible Mining Assurance",
+  "longNameZh": "负责任采矿保证倡议",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IRMA（负责任采矿保证倡议）矿山ESG认证与分级",
+  "metaDescription": "负责任采矿保证倡议2006年成立，采用六方共治治理结构，提供矿场级独立ESG认证，以IRMA 50、75、100透明分级，被宝马、微软等企业采信。",
+  "tldr": "负责任采矿保证倡议2006年成立，是由矿业公司、采购商、工会、社区、民间组织与金融界六方共治的矿场级独立ESG认证体系，标准覆盖锂、钴、镍、铜、金等矿山，审核结果以IRMA 50、75、100透明分级公布，并设有产销监管链标准。宝马、奔驰、福特、大众、微软等企业高度采信该认证，直连欧盟新电池法与关键原材料法案要求。",
+  "aboutZh": "2006年成立的矿场级独立ESG认证体系，六方共治，覆盖锂、钴、镍、铜、金等矿山，以IRMA 50、75、100透明分级公布审核结果，被车企、科技巨头与投资者采信。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131893545",
+    "https://responsiblemining.net/",
+    "https://responsiblemining.net/about/unsdgs/"
+  ],
+  "esgTopics": {
+    "e": [
+      "矿山环境管理、水资源与生物多样性",
+      "矿山闭坑规划与恢复"
+    ],
+    "s": [
+      "矿山工人权益、职业健康与安全",
+      "原住民与受影响社区参与及自由事先知情同意"
+    ],
+    "g": [
+      "六方共治治理与IRMA 50/75/100透明分级",
+      "产销监管链标准与采购商采信"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IRMA负责任采矿标准专页",
+      "version": "官网现行标准专页（v2.0修订流程进行中）",
+      "scope": "介绍IRMA采矿标准的原则与要求，覆盖矿山环境、社会与治理表现，包括水资源、生物多样性、废物管理、工人权益、社区参与与申诉机制等，并由独立认证机构审核，以IRMA 50、75、100三个等级公开发布结果。该页面为标准入口，具体条款以正式标准文本为准。",
+      "mandatory": "自愿性第三方认证：矿山经独立审核后获得分级结果",
+      "url": "https://responsiblemining.net/what-we-do/standard/irma-mining-standard/"
+    },
+    {
+      "name": "IRMA产销监管链标准专页",
+      "version": "官网现行产销监管链标准专页",
+      "scope": "规定矿物自矿山至下游用户流转过程中IRMA审核结果的传递与声明规则，帮助采购商核实所购矿物来自经IRMA审核的矿山，并支持电动车与电池供应链的负责任采购承诺。该页面为标准入口，具体条款以标准文本为准。",
+      "mandatory": "自愿采用：供矿山、贸易商与采购商传递审核结果",
+      "url": "https://responsiblemining.net/what-we-do/standard/chain-of-custody/"
+    },
+    {
+      "name": "IRMA标准制定流程页",
+      "version": "官网现行流程说明",
+      "scope": "说明IRMA标准的制定与修订流程，包括六方成员共识决策、公开征求意见与多轮委员会审议，确保标准反映矿业公司、采购商、工会、社区、民间组织与金融界的共同意见。该页面为流程说明，不包含标准条款。",
+      "mandatory": "流程说明：供利益相关方参与标准修订参考",
+      "url": "https://responsiblemining.net/what-we-do/standard/standard-development-process/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IRMA认证被宝马、奔驰、福特、大众、微软等企业高度采信，直连欧盟新电池法与关键原材料法案要求；2025年IRMA已与中国五矿化工商会签署合作备忘录，中国矿山与矿产加工企业面临下游客户的审核需求。",
+    "points": [
+      {
+        "title": "电池与关键矿产供应链",
+        "detail": "向欧美车企与电池厂商供应锂、镍、钴、石墨等材料的中国矿山与加工企业，可能被客户要求接受IRMA审核或提供产销监管链声明，以支持其负责任采购承诺。"
+      },
+      {
+        "title": "审核结果分级与透明披露",
+        "detail": "IRMA审核报告以IRMA 50、75、100分级公开，中国企业可通过公开报告了解矿山表现，投资者与下游客户也可据此评估供应链风险。"
+      },
+      {
+        "title": "与行业组织的合作",
+        "detail": "2025年IRMA与中国五矿化工商会签署合作备忘录，推动双方在标准交流、审核能力建设与企业培训方面的合作，为中国企业了解和参与IRMA认证提供渠道。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "矿山企业接受IRMA审核的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "差距评估与自我诊断",
+        "detail": "对照IRMA采矿标准逐章自评，识别环境、劳工、社区与治理方面的差距并制定整改计划。"
+      },
+      {
+        "step": 2,
+        "name": "整改与利益相关方沟通",
+        "detail": "落实整改措施，与工人、社区及民间组织沟通并建立申诉机制，保存管理与监测记录。"
+      },
+      {
+        "step": 3,
+        "name": "申请独立审核",
+        "detail": "选择IRMA认可的独立认证机构，完成文件审核、现场审核与利益相关方访谈，获取分级结果。"
+      },
+      {
+        "step": 4,
+        "name": "结果公开与持续改进",
+        "detail": "审核报告按IRMA规则公开，企业根据未达标条款制定改进计划，并按周期接受再审核。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IRMA与相邻矿产供应链标准的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "IRMA（本条目）",
+        "矿场级ESG审核标准与透明分级",
+        "自愿性第三方认证，由采购商要求驱动",
+        "六方共治，矿山独立审核并以50/75/100分级公开"
+      ],
+      [
+        "The Copper Mark",
+        "铜及镍等金属负责任生产保证框架",
+        "自愿性评估与保证",
+        "针对金属生产场所的物料风险评估与保证"
+      ],
+      [
+        "ResponsibleSteel",
+        "钢铁行业可持续标准与厂区认证",
+        "自愿性第三方认证",
+        "钢铁生产基地ESG与碳排放强度分级"
+      ],
+      [
+        "Drive Sustainability",
+        "汽车供应链可持续采购联合倡议",
+        "成员企业共同采用",
+        "原材料追溯与供应链尽职调查协作"
+      ]
+    ],
+    "takeaway": "IRMA提供矿山层面的独立审核与公开分级，被车企与科技企业直接采信；矿山企业应尽早开展差距评估，下游采购商可通过产销监管链声明将审核结果传递至最终产品。"
+  },
+  "faqs": [
+    {
+      "q": "IRMA是什么组织？",
+      "a": "IRMA全称负责任采矿保证倡议，2006年成立，是由矿业公司、采购商、工会、社区、民间组织与金融界六方共同治理的矿场级独立ESG认证体系，覆盖锂、钴、镍、铜、金等矿山，审核结果以IRMA 50、75、100分级公开。"
+    },
+    {
+      "q": "IRMA 50、75、100分别代表什么？",
+      "a": "IRMA审核结果按矿山达标程度分为三个等级并公开发布，供采购商与投资者比较。等级越高表示矿山在环境、劳工、社区与治理方面满足的标准要求越多，未达标部分需制定改进计划并接受后续审核。"
+    },
+    {
+      "q": "中国矿产企业为什么要关注IRMA认证？",
+      "a": "宝马、奔驰、福特、大众、微软等企业高度采信IRMA审核结果，并向欧盟新电池法与关键原材料法案的尽职调查要求衔接。向这些企业供应锂、钴、镍等材料的中国矿山与加工企业可能被要求接受IRMA审核。"
+    },
+    {
+      "q": "IRMA与中国行业组织有哪些合作？",
+      "a": "2025年IRMA已与中国五矿化工商会签署合作备忘录，双方在标准交流、审核能力建设与企业培训等方面开展合作，为中国矿山企业了解和参与IRMA认证提供渠道。"
+    }
+  ],
+  "relatedSlugs": [
+    "responsiblesteel-2016",
+    "copper-mark-2019",
+    "asi-2012",
+    "eiti-2003",
+    "drive-sustainability-2017",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "IRMA机构介绍页（Introduction to IRMA）",
+      "url": "https://responsiblemining.net/about/about-us/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IRMA治理结构页",
+      "url": "https://responsiblemining.net/about/governance/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IRMA采矿标准专页",
+      "url": "https://responsiblemining.net/what-we-do/standard/irma-mining-standard/",
+      "type": "official-standard"
+    },
+    {
+      "title": "IRMA与联合国可持续发展目标页",
+      "url": "https://responsiblemining.net/about/unsdgs/",
+      "type": "official-portal"
+    }
+  ]
+}

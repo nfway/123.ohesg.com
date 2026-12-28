@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "slug": "worldgbc-2002",
+  "name": "WorldGBC",
+  "longName": "World Green Building Council",
+  "longNameZh": "世界绿色建筑委员会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "WorldGBC（世界绿色建筑委员会）净零碳建筑承诺",
+  "metaDescription": "世界绿色建筑委员会2002年成立，是覆盖全球75余个国家和地区绿色建筑委员会的国际伞形组织，推动覆盖隐含碳与运行碳的净零碳建筑承诺。",
+  "tldr": "WorldGBC全称世界绿色建筑委员会，2002年成立，是联结全球75余个国家和地区绿色建筑委员会的国际伞形组织，通过《净零碳建筑承诺》推动建筑削减运行碳排放与隐含碳，并发布脱碳路线图、全球政策原则与资源循环准备度框架，与LEED、BREEAM及中国绿色建筑评价体系协同。",
+  "aboutZh": "2002年成立的国际伞形组织，联结75余个国家和地区绿色建筑委员会，推动覆盖隐含碳与运行碳的净零碳建筑承诺，与LEED、BREEAM及中国绿建体系协同。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q8035789",
+    "https://worldgbc.org/",
+    "https://worldgbc.org/reports/"
+  ],
+  "esgTopics": {
+    "e": [
+      "建筑运行碳排放与隐含碳全生命周期管理",
+      "净零碳建筑承诺与国家脱碳路线图",
+      "建筑资源循环与循环准备度框架"
+    ],
+    "s": [],
+    "g": [
+      "绿色建筑委员会网络与全球政策原则",
+      "建筑可持续金融与ESG信息披露对接"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "WorldGBC净零碳建筑框架页",
+      "version": "官网现行框架页",
+      "scope": "介绍世界绿色建筑委员会的净零碳建筑方法与《净零碳建筑承诺》，要求签署方在运行阶段实现净零碳排放，并针对隐含碳设定削减与披露目标，配套定义、边界与核算原则，供建筑业主、开发商与使用企业承诺采用。该页面为框架说明，具体定义以框架文本为准。",
+      "mandatory": "自愿承诺：签署方按框架定义履行并披露进展",
+      "url": "https://worldgbc.org/zero-carbon-framework/"
+    },
+    {
+      "name": "WorldGBC《Building the Transition》建筑脱碳路线图",
+      "version": "官网现行路线图专页",
+      "scope": "汇聚各国家和地区绿色建筑委员会制定的建筑脱碳路线图，提出到2050年前后实现建筑全生命周期净零排放的阶段性目标与政策行动，涵盖新建与既有建筑的运行能效、脱碳能源、隐含碳与循环利用，可作为房企与园区制定长期减排计划的参考。该页面为路线图专页，不具强制约束力。",
+      "mandatory": "倡导性路线图：供政府与企业对标参考",
+      "url": "https://worldgbc.org/building-the-transition-roadmaps/"
+    },
+    {
+      "name": "WorldGBC全球政策原则（Global Policy Principles）",
+      "version": "2023年4月版",
+      "scope": "面向政策制定者的建筑领域政策原则文件，提出以法规、激励与信息工具推动建筑脱碳、能效提升与循环利用的政策框架，帮助各国绿色建筑委员会与政府对接建筑减排目标，也可用于理解国际建筑政策趋势。该文件为政策倡导文件，不构成认证标准。",
+      "mandatory": "政策倡导文件：供政策制定者与行业参考",
+      "url": "https://worldgbc.org/wp-content/uploads/2023/04/WorldGBC-Global-Policy-Principles_FINAL.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "WorldGBC的净零碳建筑框架与LEED、BREEAM、WELL、GRESB及中国绿色建筑评价体系协同，为中资房企、工业园区与基础设施项目提供国际净零建筑对标框架。",
+    "points": [
+      {
+        "title": "房企国际对标与披露",
+        "detail": "中资房地产企业在国际投资人面前披露建筑脱碳目标时，可参照WorldGBC净零碳建筑框架划分运行碳与隐含碳边界，并与GRESB评估口径衔接。"
+      },
+      {
+        "title": "绿色建筑认证体系协同",
+        "detail": "LEED、BREEAM与WELL等认证体系与WorldGBC网络成员协作，中国项目在取得认证的同时可对齐净零碳建筑承诺的长期目标。"
+      },
+      {
+        "title": "园区与基础设施项目参考",
+        "detail": "工业园区与基础设施项目可利用《Building the Transition》路线图与资源循环准备度框架设定建设与运营阶段的减排路径。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "建筑项目对接WorldGBC净零碳建筑框架的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "界定建筑排放边界",
+        "detail": "梳理项目运行能耗与碳排放数据，识别建材与施工阶段的隐含碳来源，划分运行碳与隐含碳核算边界。"
+      },
+      {
+        "step": 2,
+        "name": "对标框架定义设定目标",
+        "detail": "参照净零碳建筑框架的定义与原则，设定运行碳净零与隐含碳削减目标，并与绿色建筑认证要求对照。"
+      },
+      {
+        "step": 3,
+        "name": "制定脱碳路线图",
+        "detail": "结合能效提升、可再生能源、低碳建材与循环利用措施，编制分阶段路线图并明确责任分工。"
+      },
+      {
+        "step": 4,
+        "name": "披露进展与国际协同",
+        "detail": "在ESG报告中披露目标与进展，与GRESB等评估及国际投资人沟通时采用一致的边界与口径。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "WorldGBC与相邻绿色建筑体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "WorldGBC（本条目）",
+        "各国绿建委伞形组织，净零碳建筑承诺与路线图",
+        "自愿承诺与政策倡导，非认证体系",
+        "覆盖全生命周期运行碳与隐含碳的目标框架"
+      ],
+      [
+        "USGBC（LEED）",
+        "绿色建筑评价与认证体系",
+        "自愿性第三方认证",
+        "项目层面的评分认证，与WorldGBC网络成员协作"
+      ],
+      [
+        "BREEAM",
+        "英国建筑研究院绿色建筑评估方法",
+        "自愿性第三方认证",
+        "建筑全类型环境评估与认证"
+      ],
+      [
+        "GRESB",
+        "房地产与基础设施ESG评估 benchmark",
+        "自愿参与，面向机构投资者",
+        "年度资产组合层面评估，非项目认证"
+      ]
+    ],
+    "takeaway": "WorldGBC提供目标框架与政策倡导，LEED与BREEAM提供项目认证，GRESB评估资产组合表现；房企可结合三类工具形成从项目到组合的净零路径。"
+  },
+  "faqs": [
+    {
+      "q": "WorldGBC是什么组织？",
+      "a": "WorldGBC全称世界绿色建筑委员会，2002年成立，是联结全球75余个国家和地区绿色建筑委员会的国际伞形组织，推动《净零碳建筑承诺》并发布建筑脱碳路线图、全球政策原则等倡导性文件，本身不发放项目认证。"
+    },
+    {
+      "q": "净零碳建筑承诺包括哪些要求？",
+      "a": "签署方承诺使建筑在运行阶段实现净零碳排放，并对隐含碳设定削减与披露目标，按框架定义核算并定期报告进展。框架明确了运行碳与隐含碳的边界和核算原则，供建筑业主与企业自愿采用。"
+    },
+    {
+      "q": "WorldGBC与LEED、BREEAM是什么关系？",
+      "a": "WorldGBC是各国绿色建筑委员会的伞形组织，LEED、BREEAM等认证体系由其网络成员机构运营或与其协作。WorldGBC提供净零目标框架，认证体系提供项目层面的评估与认证，两者互为补充。"
+    },
+    {
+      "q": "中国房企如何使用WorldGBC的框架？",
+      "a": "中资房企可参照净零碳建筑框架划分运行碳与隐含碳边界、设定长期目标，并结合《Building the Transition》路线图与资源循环准备度框架制定措施，在与国际投资人和GRESB评估沟通时采用一致口径。"
+    }
+  ],
+  "relatedSlugs": [
+    "usgbc-leed-1993",
+    "bre-breeam-1990",
+    "iwbi-well-2013",
+    "gresb-2009",
+    "c2cpii-2010",
+    "cbi-resilience-2025"
+  ],
+  "sources": [
+    {
+      "title": "WorldGBC报告与出版物栏目页",
+      "url": "https://worldgbc.org/reports/",
+      "type": "official-directory"
+    },
+    {
+      "title": "WorldGBC气候行动专栏页",
+      "url": "https://worldgbc.org/climate-action/",
+      "type": "official-portal"
+    },
+    {
+      "title": "WorldGBC年度报告页",
+      "url": "https://worldgbc.org/our-annual-reports/",
+      "type": "official-report"
+    },
+    {
+      "title": "WorldGBC全球绿色建筑委员会名录",
+      "url": "https://worldgbc.org/global-directory-of-green-building-councils/",
+      "type": "official-directory"
+    }
+  ]
+}

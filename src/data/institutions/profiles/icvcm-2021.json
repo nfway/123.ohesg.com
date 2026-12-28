@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "icvcm-2021",
+  "name": "ICVCM",
+  "longName": "Integrity Council for the Voluntary Carbon Market",
+  "longNameZh": "自愿碳市场诚信委员会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ICVCM 自愿碳市场诚信委员会：核心碳原则与 CCP",
+  "metaDescription": "ICVCM成立于2021年，制定十项核心碳原则CCPs及评估框架，审批Verra、Gold Standard等碳标准和方法学的CCP标签资格。",
+  "tldr": "ICVCM（自愿碳市场诚信委员会）成立于2021年，是自愿碳市场供给侧独立治理机构，制定十项核心碳原则（CCPs），并依据评估框架逐一审批Verra、Gold Standard等碳信用计划（标准）及其具体方法学的CCP标签资格，为国际碳信用市场划定高完整性门槛线。",
+  "aboutZh": "ICVCM成立于2021年，是自愿碳市场供给侧独立治理机构，制定十项核心碳原则CCPs并审批碳标准与方法学的CCP标签资格。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q138585504",
+    "https://icvcm.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "碳信用额外性与温室气体减排永久性保障",
+      "碳泄漏防控与基准线设定诚信要求"
+    ],
+    "s": [
+      "碳项目对当地社区与原住民的权益保障",
+      "避免碳项目对可持续发展造成净损害"
+    ],
+    "g": [
+      "碳标准计划治理透明度与利益相关方参与",
+      "碳信用双重计算防范与独立核证质量"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "核心碳原则（Core Carbon Principles，CCPs）专页",
+      "version": "现行十项核心碳原则官方专页",
+      "scope": "该页面为ICVCM核心碳原则官方专页，系统列示十项核心碳原则的具体内容。这十项原则构成ICVCM判断碳信用是否具备高环境与社会完整性的基准，覆盖碳信用计划治理、透明度、追踪与双重计算防范，以及碳项目的额外性、永久性和可持续发展协同效益等实质要求。",
+      "mandatory": "自愿碳市场高完整性基准：供碳信用买家与开发者识别CCP标签",
+      "url": "https://icvcm.org/core-carbon-principles/"
+    },
+    {
+      "name": "CCP 评估框架（The Assessment Framework）专页",
+      "version": "现行官方评估框架页面",
+      "scope": "该链接为ICVCM《评估框架》（The Assessment Framework）官方专页，说明ICVCM如何依据十项CCPs制定具体评估标准，用于对碳信用计划（Carbon-crediting Programs）和具体碳信用方法学（Methodologies）开展两级评估，决定计划能否成为合资格计划以及具体方法学能否获得CCP标签资格。",
+      "mandatory": "CCP标签评审依据：由ICVCM独立评估治理流程使用",
+      "url": "https://icvcm.org/assessment-framework/"
+    },
+    {
+      "name": "CCP获批方法学官方清单页（CCP-Approved Methodologies）",
+      "version": "持续动态更新的官方获批清单页面",
+      "scope": "该链接为ICVCM官方CCP-Approved Methodologies（CCP获批方法学）专页，动态列示已通过CCP评估、获得CCP标签资格的具体方法学及其适用范围。对碳信用买家而言，即使某碳标准机构是合资格计划，也只有落入本清单（及相应项目条件）的具体方法学签发的信用才具备CCP标签；该页为清单查询页而非标准条款文本。",
+      "mandatory": "官方资格名录查询工具：用于核实具体方法学的CCP标签状态",
+      "url": "https://icvcm.org/knowledge-resources/ccp-approved-methodologies/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "ICVCM定义高完整性碳信用的国际“门槛线”，直接影响中国出海企业采购国际碳信用、中资碳资产开发商项目定价以及CCER与国际标准互认对标。",
+    "points": [
+      {
+        "title": "出海企业抵消采购尽调升级",
+        "detail": "中国出海企业在欧洲、北美或东南亚市场为兑现碳中和或净零相关声明采购自愿碳信用时，客户、ESG评级机构和监管机构日益关注碳信用完整性。优先筛选带CCP标签的信用（须同时满足合资格计划与获批方法学），可降低因碳信用质量问题引发声誉争议的风险。"
+      },
+      {
+        "title": "中资碳资产开发商定价分化",
+        "detail": "中资企业和投资机构在境外开发林业、可再生能源或甲烷减排碳资产项目时，所采用的方法学若通过ICVCM的CCP评估，其签发的信用在国际合规或自愿买家市场中通常更具议价基础；未通过或正在评估的方法学则可能面临买家压价或需求不确定性。"
+      },
+      {
+        "title": "CCER与国际高完整性标准对标",
+        "detail": "随着全国温室气体自愿减排交易市场（CCER）发展，国内项目方与政策研究者关注CCER额外性、唯一性及核证质量与国际CCP原则的衔接。ICVCM的两级评估框架为理解国际碳市场对中国碳信用互认或对标标准提供了参照坐标。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "碳信用买家核查CCP标签资格的操作步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认碳标准计划合资格状态",
+        "detail": "通过ICVCM官方评估结果与计划资源页面，核实签发该碳信用的碳信用计划（如Verra、Gold Standard等）是否被ICVCM批准为CCP合资格计划。"
+      },
+      {
+        "step": 2,
+        "name": "核查具体方法学获批情况",
+        "detail": "在CCP-Approved Methodologies清单中检索项目所采用的方法学编号与版本，确认该方法学本身是否已获得CCP标签批准，不能仅凭标准机构品牌推定全部信用合规。"
+      },
+      {
+        "step": 3,
+        "name": "核对项目级信用序列与标签",
+        "detail": "要求供应商提供具体碳信用批次或项目的序列号、注册系统记录，并确认相应方法学类别是否附带CCP标签标识（含相关条件限制）。"
+      },
+      {
+        "step": 4,
+        "name": "结合企业声明准则匹配用途",
+        "detail": "将采购的高完整性碳信用用途与企业既有的碳中和或净零目标声明规则对齐（可参考VCMI等需求侧诚信规则），并保留完整采购与注销凭证。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ICVCM与Verra、Gold Standard及VCMI的分工对比",
+    "columns": [
+      "对比对象",
+      "市场角色与定位",
+      "核心产出/职责",
+      "强制性或约束方式"
+    ],
+    "rows": [
+      [
+        "ICVCM（本条目）",
+        "供给侧独立诚信治理机构",
+        "十项CCPs、评估框架及CCP标签审批",
+        "通过标签审批树立自愿性高完整性市场门槛"
+      ],
+      [
+        "Verra",
+        "碳标准与注册机构",
+        "运营VCS等碳信用标准与项目注册签发",
+        "自身项目须满足其注册标准；可申请ICVCM CCP资格"
+      ],
+      [
+        "Gold Standard 基金会",
+        "碳信用标准制定与认证机构",
+        "制定黄金标准（GS4GG）并管理认证签发",
+        "第三方项目认证机制，其标准与方法学接受ICVCM评估"
+      ],
+      [
+        "VCMI（自愿碳市场诚信倡议）",
+        "需求侧诚信规则制定机构",
+        "规范企业如何对外宣称碳信用使用（声明准则）",
+        "指导企业“买方”如何使用和声明，ICVCM规范“供给”信用质量"
+      ]
+    ],
+    "takeaway": "ICVCM管“什么样的碳信用质量够高”，Verra和Gold Standard管“具体碳项目如何按标准开发签发”，VCMI管“企业买回去后怎么声明才合规”。"
+  },
+  "faqs": [
+    {
+      "q": "为什么碳信用有了Verra或Gold Standard认证还不够，还要看ICVCM的CCP标签？",
+      "a": "Verra和Gold Standard本身属于碳信用标准与项目注册机构，一个机构旗下往往包含几十上百种具体方法学，不同方法学在额外性论证、永久性风险或基准线设定上的严谨程度存在差异。ICVCM的CCP审批是在碳标准之上再做的独立质量筛选：先评估标准计划整体治理是否合资格，再逐一审批具体方法学，只有两者都通过的部分信用才带CCP标签。"
+    },
+    {
+      "q": "ICVCM的十项核心碳原则（CCPs）主要分哪几类？",
+      "a": "ICVCM制定的十项核心碳原则围绕高完整性碳信用应具备的条件展开，大致涵盖计划层面与信用实质层面两大维度：计划层面包括有效治理、透明度、追踪以及防范双重计算等制度安排；实质层面包括减排的额外性、永久性、避免碳泄漏、防止对可持续发展产生净损害以及保障人权与社区权益等要求。具体条文应以ICVCM官网CCP专页为准。"
+    },
+    {
+      "q": "如何判断我手里的碳信用是否真的带有CCP标签？",
+      "a": "最稳妥的方法是做两步核对：第一，确认签发该信用的碳标准机构已被ICVCM列为合资格计划；第二，到ICVCM官方的CCP-Approved Methodologies页面或相关获批清单中核对该信用对应的项目方法学版本是否在获批范围内，并要求卖方提供碳信用注册系统中的标签信息及序列号。不能只看项目名称中有没有“CCP”字样。"
+    },
+    {
+      "q": "ICVCM对全国温室气体自愿减排交易（CCER）有直接审批权吗？",
+      "a": "没有。ICVCM是独立的国际非政府治理机构，不是政府监管部门，对各国国内的碳市场制度没有行政管辖或审批权。它通过自己的CCP评估框架对申请参与评估的碳信用计划和方法学进行自愿性评审。CCER作为中国的国家核证自愿减排机制有其自身的法规和主管部门，CCP更多是国际市场理解高完整性碳信用的一套对标参照。"
+    }
+  ],
+  "relatedSlugs": [
+    "verra-2007",
+    "gold-standard-2003",
+    "vcmi-2021",
+    "acr-1996",
+    "car-2001"
+  ],
+  "sources": [
+    {
+      "title": "ICVCM 核心碳原则（Core Carbon Principles）官方专页",
+      "url": "https://icvcm.org/core-carbon-principles/",
+      "type": "official-standard"
+    },
+    {
+      "title": "ICVCM CCP 评估框架（The Assessment Framework）官方专页",
+      "url": "https://icvcm.org/assessment-framework/",
+      "type": "official-portal"
+    },
+    {
+      "title": "ICVCM CCP获批方法学官方清单页面",
+      "url": "https://icvcm.org/knowledge-resources/ccp-approved-methodologies/",
+      "type": "official-directory"
+    }
+  ]
+}

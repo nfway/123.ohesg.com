@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "tisfd-2024",
+  "name": "TISFD",
+  "longName": "Taskforce on Inequality and Social-related Financial Disclosures",
+  "longNameZh": "不平等与社会披露工作组",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "TISFD 是什么？不平等与社会披露工作组框架解读",
+  "metaDescription": "TISFD成立于2024年，聚焦社会与不平等风险财务披露，已发布Beta 0.2框架并在2026年推进公开征求意见草案。",
+  "tldr": "TISFD（不平等与社会披露工作组）成立于2024年，是继TCFD（气候）与TNFD（自然）之后聚焦社会与不平等风险的全球披露工作组，已推出Beta 0.2测试框架并于2026年发布公开征求意见草案，致力于推动与ISSB、GRI及ESRS互操作的社会相关财务信息披露框架。",
+  "aboutZh": "TISFD成立于2024年，是继TCFD和TNFD之后聚焦社会与不平等风险的全球披露工作组，正推进框架测试及与ISSB、GRI、ESRS的互操作。",
+  "wikidataOrSameAs": [
+    "https://www.tisfd.org/frameworks/tisfd-framework-beta-version-0-2",
+    "https://www.tisfd.org/about-us"
+  ],
+  "esgTopics": {
+    "e": [],
+    "s": [
+      "价值链劳工权益与体面工作披露",
+      "生计工资与生活成本的财务影响评估",
+      "公正转型中的受影响群体与社区影响"
+    ],
+    "g": [
+      "社会风险治理结构与董事会监督披露",
+      "不平等风险的情景分析与系统视角评估"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "TISFD 框架 Beta 0.2 版本官方专页",
+      "version": "Beta 0.2 测试版框架（现行公开测试版本）",
+      "scope": "该链接指向TISFD框架Beta 0.2版本专页，介绍该测试版在治理、战略、风险管理及指标目标等维度的披露结构与社会风险分析方法，供企业与投资者试用并反馈。需注意Beta版本属于公开测试文本，框架结构仍在根据利益相关方意见完善，不等同于最终定稿准则。",
+      "mandatory": "自愿测试性框架：供披露主体与投资者自愿试用和反馈",
+      "url": "https://www.tisfd.org/frameworks/tisfd-framework-beta-version-0-2"
+    },
+    {
+      "name": "TISFD 关于 Beta 0.2 指标拟定方法与草案指标的公告",
+      "version": "Beta 0.2 发布配套官方新闻稿（现行公告）",
+      "scope": "该链接为TISFD官方网站新闻稿（URL含news路径），专门说明Beta 0.2版本提出的指标拟定方法与草案指标清单，阐释不平等与社会相关指标如何选择、计算及披露其边界。该文件属于框架版本发布公告与说明材料，而非独立的强制性披露标准正文。",
+      "mandatory": "官方版本发布公告：用于说明框架进展与草案指标，不设强制义务",
+      "url": "https://www.tisfd.org/news/beta-version-0-2-of-the-tisfd-framework-sets-out-proposed-approach-to-metrics-and-draft-tisfd-metrics"
+    },
+    {
+      "name": "TISFD 官方出版物下载目录（TISFD Publications）",
+      "version": "持续更新的官方资料目录",
+      "scope": "该页面为TISFD官方出版物与资料下载目录（标题为TISFD Publications），汇集框架测试版本、配套讨论文件、知识库读物及相关研究材料，供研究人员、政策制定者和企业披露团队跟踪TISFD框架演进及2026年公开征求意见进程。",
+      "mandatory": "公开资料检索入口：不单独设定披露或合规义务",
+      "url": "https://www.tisfd.org/downloads"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "TISFD补齐ESG披露中相对薄弱的社会（S）量化维度，涉及价值链劳工权益、生计工资与公正转型，对中国跨国制造与出海平台企业具有前瞻参考价值。",
+    "points": [
+      {
+        "title": "跨国供应链劳工数据准备",
+        "detail": "中国制造业出海企业及面向欧美市场供货的供应商，可能面临客户对价值链劳工权益、职业健康安全和工资水平的延伸问询，提前参考TISFD指标方法有助于建立可核查的社会议题数据台账。"
+      },
+      {
+        "title": "与既有披露规则互操作",
+        "detail": "TISFD强调与ISSB、GRI及ESRS互操作，意味着未来社会与不平等披露大概率嵌入现有可持续财务披露报告结构，而非另建孤立体系，出海企业可在现有ISSB/ESRS内控流程中预留社会指标接口。"
+      },
+      {
+        "title": "平台用工与公正转型风险",
+        "detail": "出海互联网平台、物流与资源类企业涉及灵活用工、社区影响及低碳转型就业调整议题，TISFD的系统风险视角可帮助董事会更早识别社会声誉与经营许可风险并纳入战略评估。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "前瞻跟踪并试用TISFD社会披露框架的路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "评估业务社会风险敞口",
+        "detail": "结合企业行业属性与价值链分布，识别劳工权益、生计工资、职业安全及社区不平等相关风险中最可能影响企业财务表现的议题。"
+      },
+      {
+        "step": 2,
+        "name": "下载核对官方测试文件",
+        "detail": "从TISFD官方出版物目录获取Beta 0.2框架及相关指标说明文件，核对其披露支柱、适用范围与指标草案口径，避免沿用非官方二手摘要。"
+      },
+      {
+        "step": 3,
+        "name": "开展内部差距与映射测试",
+        "detail": "将TISFD拟议指标与企业现有ESG报告、GRI社会披露及ESRS相关数据点做映射，评估价值链数据可得性与内部管理缺口。"
+      },
+      {
+        "step": 4,
+        "name": "跟踪征求意见与版本更新",
+        "detail": "关注2026年公开征求意见草案及后续修订动态，在自愿试用报告中明确标注所依据的测试版号，避免将测试版表述为强制标准。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "TISFD与TCFD、TNFD及ESRS对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "TISFD（本条目）",
+        "社会与不平等相关财务披露框架",
+        "工作组自愿测试框架（Beta 0.2等），2026年推进征求意见",
+        "聚焦系统层面的不平等与社会风险，推动与ISSB/GRI/ESRS互操作"
+      ],
+      [
+        "TCFD",
+        "气候相关财务披露工作组框架",
+        "已完成其历史使命并解散，成果由ISSB承接",
+        "围绕治理、战略、风险管理、指标与目标四大支柱确立气候披露范式"
+      ],
+      [
+        "TNFD",
+        "自然相关财务披露框架",
+        "自愿性自然相关披露框架",
+        "聚焦自然资本依赖与影响，采用LEAP评估方法"
+      ],
+      [
+        "ESRS（欧盟可持续报告准则）",
+        "欧盟CSRD下的法定披露准则体系",
+        "对适用CSRD范围的企业具有法律约束力",
+        "已包含较完整的社会标准（如ESRS S1-S4），涵盖自有劳动力与价值链"
+      ]
+    ],
+    "takeaway": "TISFD尚处测试完善阶段，适合做社会议题前瞻储备；当前具有直接合规约束力的社会披露仍应以适用辖区的ESRS、ISSB本土规则或上市地要求为准。"
+  },
+  "faqs": [
+    {
+      "q": "TISFD和TCFD、TNFD是什么关系？",
+      "a": "TISFD成立于2024年，定位是继气候领域的TCFD和自然领域的TNFD之后，专门处理社会与不平等相关财务信息披露问题的全球工作组。它借鉴了前序工作组建立的主题披露框架传统，但聚焦劳工、生计工资、不平等及公正转型等社会议题，并强调与ISSB、GRI、ESRS保持互操作。"
+    },
+    {
+      "q": "TISFD框架现在是强制披露标准吗？",
+      "a": "不是。TISFD目前发布的是测试版框架，例如Beta 0.2版本，并在2026年推进公开征求意见草案。这些文件属于自愿测试和公开咨询性质，旨在收集企业与投资者反馈以完善最终框架，并不构成对企业具有法律强制力的披露义务。企业是否采用属于自愿对标行为。"
+    },
+    {
+      "q": "TISFD为什么强调“不平等”而不只是传统员工福利？",
+      "a": "TISFD的全称即“不平等与社会相关财务披露工作组”，其分析视角不仅关注企业内部员工的薪酬福利，还关注收入分配、生计工资、价值链劳动条件以及社会不平等如何系统性地影响宏观经济稳定、市场需求和企业长期财务风险，这与传统仅聚焦合规指标的社会报告思路有所不同。"
+    },
+    {
+      "q": "中国出海企业现阶段需要专门按TISFD出一份报告吗？",
+      "a": "现阶段不建议单独为了TISFD测试版另起一份正式披露报告。更务实的做法是利用Beta 0.2框架和草案指标做内部数据差距诊断，将价值链劳工权益、生计工资和公正转型等数据整合进现有的ESG管理台账，并与企业已经适用的ISSB本土准则或欧盟ESRS披露工作协同推进。"
+    }
+  ],
+  "relatedSlugs": [
+    "tcfd-3",
+    "tnfd-2021",
+    "issb-2021",
+    "gri-5",
+    "sbtn-2019"
+  ],
+  "sources": [
+    {
+      "title": "TISFD 框架 Beta 0.2 测试版本专页",
+      "url": "https://www.tisfd.org/frameworks/tisfd-framework-beta-version-0-2",
+      "type": "official-portal"
+    },
+    {
+      "title": "TISFD 发布 Beta 0.2 指标方法说明新闻稿",
+      "url": "https://www.tisfd.org/news/beta-version-0-2-of-the-tisfd-framework-sets-out-proposed-approach-to-metrics-and-draft-tisfd-metrics",
+      "type": "official-portal"
+    },
+    {
+      "title": "TISFD 官方出版物与下载目录（TISFD Publications）",
+      "url": "https://www.tisfd.org/downloads",
+      "type": "official-directory"
+    }
+  ]
+}

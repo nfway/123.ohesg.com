@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "slug": "responsiblesteel-2016",
+  "name": "ResponsibleSteel",
+  "longName": "ResponsibleSteel",
+  "longNameZh": "负责任钢铁",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ResponsibleSteel（负责任钢铁）认证与碳排放分级",
+  "metaDescription": "负责任钢铁2016年成立，是全球首个跨利益相关方的钢铁行业可持续标准与认证计划，将钢铁生产基地ESG表现与粗钢碳排放强度分级认证绑定。",
+  "tldr": "负责任钢铁2016年成立，是全球首个跨利益相关方的钢铁行业可持续标准与认证计划，将钢铁生产基地的ESG表现与粗钢碳排放强度分级（Progress Levels 1–4）绑定，由独立认证机构审核。中国宝武、河钢等头部钢企已获得基地认证；在欧盟CBAM钢铁正式征税与欧美车企采购绿钢的背景下，该认证是国产低碳钢进入国际市场的重要凭证。",
+  "aboutZh": "2016年成立的钢铁行业可持续标准与认证计划，将钢铁生产基地ESG表现与粗钢碳排放强度分级（Progress Levels 1–4）绑定，由独立机构审核，中国宝武、河钢等头部钢企已获基地认证。",
+  "wikidataOrSameAs": [
+    "https://www.responsiblesteel.org/",
+    "https://www.responsiblesteel.org/news/inside-our-2026-progress-report-celebrating-global-partnerships-new-certifications-and-growing-impact"
+  ],
+  "esgTopics": {
+    "e": [
+      "粗钢碳排放强度分级（Progress Levels 1–4）",
+      "温室气体排放核算与数据透明",
+      "废钢利用与钢铁脱碳路径"
+    ],
+    "s": [
+      "钢铁工人权益与公正转型",
+      "周边社区与利益相关方参与"
+    ],
+    "g": [
+      "生产基地ESG治理与独立认证审核",
+      "独立保证委员会与标准修订治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ResponsibleSteel标准目录页",
+      "version": "官网现行标准目录（标准修订进行中）",
+      "scope": "汇总ResponsibleSteel生产者标准及其配套文件，规定钢铁生产基地在环境、社会与治理方面的要求，并将粗钢碳排放强度纳入认证分级，以Progress Levels 1至4表示。标准由跨利益相关方制定，经独立认证机构审核后适用于钢铁生产基地及上游原料企业。该页面为标准入口，具体条款以标准正文为准。",
+      "mandatory": "自愿性第三方认证：钢铁生产基地经审核后获证",
+      "url": "https://www.responsiblesteel.org/standards"
+    },
+    {
+      "name": "ResponsibleSteel钢铁生产基地认证页",
+      "version": "官网现行认证说明页",
+      "scope": "面向钢铁企业说明申请生产基地认证的条件、认证范围、审核流程与证书维护要求，包括初始审核、监督审核与再认证安排，帮助中国钢铁企业规划认证进程。该页面为认证说明，不包含标准条款。",
+      "mandatory": "认证说明：供拟认证钢铁企业参考",
+      "url": "https://www.responsiblesteel.org/become-certified"
+    },
+    {
+      "name": "ResponsibleSteel温室气体排放数据页",
+      "version": "官网现行说明页",
+      "scope": "说明认证钢铁生产基地温室气体排放数据的公开方式与核算口径，包括粗钢碳排放强度的计算边界与分级阈值，下游汽车、建筑与风电用钢买家可据此比较不同基地的低碳表现。该页面为数据说明，具体核算规则以标准配套文件为准。",
+      "mandatory": "数据说明：认证基地按规则公开排放数据",
+      "url": "https://www.responsiblesteel.org/ghg-emissions-data"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国宝武、河钢等头部钢企已深度参与ResponsibleSteel并获得基地认证；在欧盟CBAM钢铁正式征税与欧美车企采购绿钢的背景下，该认证是国产低碳钢出口与国际客户采购的重要凭证。",
+    "points": [
+      {
+        "title": "头部钢企的基地认证",
+        "detail": "中国宝武、河钢等企业已有钢铁生产基地通过ResponsibleSteel认证，认证过程覆盖ESG管理与碳排放强度分级，为进入欧美车企与风电设备商的供应链提供依据。"
+      },
+      {
+        "title": "欧盟CBAM与绿钢采购",
+        "detail": "欧盟碳边境调节机制对钢铁产品正式征税后，低碳排放的国产钢材更具出口竞争力，ResponsibleSteel的碳排放强度分级为国际买家识别绿钢提供了统一口径。"
+      },
+      {
+        "title": "排放数据可比性",
+        "detail": "ResponsibleSteel的温室气体核算与数据公开要求使不同基地的粗钢碳排放强度可以比较，中国钢企可据此向客户说明减排进展与脱碳路径。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "钢铁生产基地申请ResponsibleSteel认证的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定认证范围与差距评估",
+        "detail": "界定申请认证的生产基地与工序范围，对照生产者标准评估ESG管理、碳排放核算与利益相关方参与方面的差距。"
+      },
+      {
+        "step": 2,
+        "name": "核算碳排放并制定整改计划",
+        "detail": "按标准口径核算粗钢碳排放强度并确定所处Progress Level，针对未达标条款制定整改与利益相关方沟通计划。"
+      },
+      {
+        "step": 3,
+        "name": "选择认证机构并接受审核",
+        "detail": "选择ResponsibleSteel批准的认证机构，完成文件审核、现场审核与利益相关方访谈，整改后取得认证。"
+      },
+      {
+        "step": 4,
+        "name": "数据公开与持续改进",
+        "detail": "按规则公开温室气体排放数据，接受监督审核，并随标准修订更新管理体系与脱碳目标。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ResponsibleSteel与相邻钢铁与矿产认证的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "ResponsibleSteel（本条目）",
+        "钢铁行业可持续标准与基地认证",
+        "自愿性第三方认证，由下游买家采信",
+        "ESG要求加碳排放强度分级，独立保证委员会监督"
+      ],
+      [
+        "IRMA",
+        "矿场级ESG审核标准与透明分级",
+        "自愿性第三方认证",
+        "针对矿山，以IRMA 50/75/100分级公布"
+      ],
+      [
+        "SBTi",
+        "科学碳目标验证机构",
+        "企业自愿提交目标",
+        "目标设定与验证，不针对单一生产基地认证"
+      ],
+      [
+        "ASI",
+        "铝业管理倡议，铝产业链认证",
+        "自愿性第三方认证",
+        "覆盖铝土矿、氧化铝、电解铝与加工环节"
+      ]
+    ],
+    "takeaway": "ResponsibleSteel是钢铁行业唯一的跨利益相关方基地级认证，碳排放分级直接对接绿钢采购需求；钢企可结合SBTi目标设定与ResponsibleSteel基地认证向客户展示脱碳进展。"
+  },
+  "faqs": [
+    {
+      "q": "ResponsibleSteel是什么组织？",
+      "a": "ResponsibleSteel（负责任钢铁）2016年成立，是全球首个跨利益相关方的钢铁行业可持续标准与认证计划，制定生产者标准并由独立认证机构审核钢铁生产基地，将ESG表现与粗钢碳排放强度分级绑定。"
+    },
+    {
+      "q": "ResponsibleSteel的碳排放分级如何运作？",
+      "a": "认证要求钢铁生产基地按统一口径核算粗钢碳排放强度，并以Progress Levels 1至4表示其碳排放绩效，等级越高代表排放强度越低。认证基地的排放数据按规则公开，供汽车、建筑与风电用钢买家比较。"
+    },
+    {
+      "q": "中国钢铁企业参与ResponsibleSteel认证有什么意义？",
+      "a": "中国宝武、河钢等头部钢企已获得生产基地认证，有助于进入欧美车企与风电设备商的绿钢供应链。在欧盟CBAM对钢铁正式征税后，经认证的碳排放分级也为国产低碳钢提供了国际买家认可的凭证。"
+    },
+    {
+      "q": "ResponsibleSteel认证的审核由谁实施？",
+      "a": "认证由ResponsibleSteel批准的独立认证机构实施，涵盖文件审核、现场审核与利益相关方访谈；机构另设独立保证委员会监督认证体系的公正性与一致性，审核结果与排放数据按规则公开。"
+    }
+  ],
+  "relatedSlugs": [
+    "irma-2006",
+    "asi-2012",
+    "sbti-29",
+    "copper-mark-2019",
+    "drive-sustainability-2017",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "ResponsibleSteel使命与价值观页",
+      "url": "https://www.responsiblesteel.org/who-we-are",
+      "type": "official-portal"
+    },
+    {
+      "title": "ResponsibleSteel 2026年度进展报告新闻稿",
+      "url": "https://www.responsiblesteel.org/news/inside-our-2026-progress-report-celebrating-global-partnerships-new-certifications-and-growing-impact",
+      "type": "official-notice"
+    },
+    {
+      "title": "ResponsibleSteel批准认证机构名录",
+      "url": "https://www.responsiblesteel.org/approved-certification-bodies",
+      "type": "official-directory"
+    },
+    {
+      "title": "ResponsibleSteel研究与出版物页",
+      "url": "https://www.responsiblesteel.org/recognition",
+      "type": "official-report"
+    }
+  ]
+}

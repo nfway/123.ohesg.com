@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "fsb-2009",
+  "name": "FSB",
+  "longName": "Financial Stability Board",
+  "longNameZh": "金融稳定理事会",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "FSB（金融稳定理事会）气候风险路线图与 TCFD 移交",
+  "metaDescription": "FSB 协调 G20 金融稳定政策，2015年发起 TCFD，2024年气候披露监督职责移交 ISSB；其气候金融风险路线图持续跟踪宏观审慎脆弱性。",
+  "tldr": "金融稳定理事会（FSB）成立于2009年，是在 G20 框架下协调国际金融稳定政策的核心机构。FSB 于2015年发起设立气候相关财务信息披露工作组（TCFD），并在2024年将气候披露相关监督职责移交至 ISSB；当前 FSB 通过《气候变化金融风险路线图》及定期更新持续监测气候对宏观金融稳定的传导风险。",
+  "aboutZh": "G20 国际金融稳定政策协调机构，2015年发起 TCFD、2024年移交监督职责给 ISSB，持续维护气候金融风险路线图。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q13411871"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候物理风险与转型风险的金融稳定传导",
+      "气候变化金融风险路线图进展监测"
+    ],
+    "s": [
+      "金融系统应对气候冲击的韧性评估"
+    ],
+    "g": [
+      "跨部门气候风险数据缺口治理",
+      "宏观审慎监管政策协调与国际合作"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "FSB 气候变化金融风险路线图 2025 年更新网页（Roadmap 2025 update）",
+      "version": "2025 update 官方路线图更新发布页",
+      "scope": "该链接为 FSB 官方发布的《FSB Roadmap for Addressing Financial Risks from Climate Change: 2025 update》网页，介绍路线图工作的阶段性调整、未来优先方向及跨机构分工安排。该网页属于国际金融稳定政策协调文件发布页，不是企业气候信息披露准则，也不直接对单一金融机构设定披露报表格式。",
+      "mandatory": "国际政策协调路线图发布页；非直接约束单一企业的披露准则",
+      "url": "https://www.fsb.org/2025/07/fsb-roadmap-for-addressing-financial-risks-from-climate-change-2025-update/"
+    },
+    {
+      "name": "FSB 气候变化金融风险路线图 2025 更新报告 PDF（P140725-2.pdf）",
+      "version": "FSB 官方 PDF 报告（2025年7月更新版）",
+      "scope": "该链接为 FSB 官方 PDF 文件《FSB Roadmap for Addressing Financial Risks from Climate Change: 2025 update》（P140725-2.pdf），完整呈现 FSB 从金融稳定视角分析气候相关风险的工作框架、数据与方法缺口以及后续行动议程。该 PDF 是宏观金融风险政策报告，严禁将其冒充为 TCFD 或 IFRS S2 披露标准正文使用。",
+      "mandatory": "官方政策报告 PDF；具宏观政策指导价值，非企业直接披露模板",
+      "url": "https://www.fsb.org/uploads/P140725-2.pdf"
+    },
+    {
+      "name": "FSB 气候相关风险政策专区（Policy Area: Climate-related Risks）",
+      "version": "Climate-related Risks 官方政策主题门户",
+      "scope": "该链接为 FSB 官网气候相关风险（Climate-related Risks）政策专区入口，集中列示 FSB 围绕金融稳定与气候变化发布的路线图、进展报告、外联研讨会纪要及相关声明索引。读者可通过该专页追溯2021年原版路线图、2023年进展报告与2025年更新之间的演进关系，页面本身属于文件索引门户。",
+      "mandatory": "官方政策主题门户目录；文件效力依各独立文件性质确定",
+      "url": "https://www.fsb.org/policy_areas/climate/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国人民银行等中国金融监管部门是 FSB 的重要参与方。FSB 发起 TCFD 并在2024年将其气候披露监督职责移交 ISSB，解释了全球披露标准从七项原则倡议收敛到 IFRS S2 的过程；同时 FSB 路线图关于跨境气候风险数据缺口与宏观审慎情景分析的讨论，为中国金融监管部门完善气候压力测试与绿色金融宏观审慎框架提供国际参照。",
+    "points": [
+      {
+        "title": "理解 TCFD 移交 ISSB 的脉络",
+        "detail": "企业在中国或海外看到 TCFD 标签逐步退出时，应理解这背后是 FSB 于2024年将 TCFD 气候披露监测职责移交给 ISSB 的架构调整，而不是气候披露要求弱化，TCFD 核心四支柱已融入 IFRS S2。"
+      },
+      {
+        "title": "气候宏观审慎视角互补",
+        "detail": "ISSB 主要解决企业披露什么的问题，FSB 路线图主要解决金融监管当局如何监测气候冲击对银行、保险及跨境资本流动稳定性的影响。中资银行可将二者结合开展情景分析。"
+      },
+      {
+        "title": "跨境金融风险数据协调",
+        "detail": "FSB 长期跟踪气候风险数据的跨国可比性与数据缺口问题，这直接影响中资跨国银行在集团层面汇总各分支机构气候风险敞口的口径一致性要求。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "金融政策与研究机构使用 FSB 路线图的四步方法",
+    "steps": [
+      {
+        "step": 1,
+        "name": "定位最新版路线图文本",
+        "detail": "优先下载 FSB Roadmap 2025 update PDF 并在政策专区核对是否有后续补充说明，同时参考2021原版与2023进展报告以理解演进逻辑。"
+      },
+      {
+        "step": 2,
+        "name": "梳理工作流责任分工",
+        "detail": "将 FSB 关注的重点领域（数据缺口、脆弱性分析、监管工具、跨境合作）映射至央行、金融监管总局及证监会的现有职责分工。"
+      },
+      {
+        "step": 3,
+        "name": "衔接披露与金融稳定视角",
+        "detail": "在企业披露侧对接已承接 TCFD 职能的 ISSB（IFRS S2），在金融稳定侧保留 FSB 宏观审慎分析框架，避免将路线图当作披露模板套用。"
+      },
+      {
+        "step": 4,
+        "name": "定期复核国际监测结论",
+        "detail": "跟踪 FSB 年度监测报告与气候金融会议成果，提取对新兴市场跨境转型融资风险、保险缺口及碳市场外溢的最新研判。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "FSB、TCFD 与 ISSB 在历史演进中的角色关系",
+    "columns": [
+      "机构/机制",
+      "存续与角色定位",
+      "核心交付物",
+      "2024年后状态"
+    ],
+    "rows": [
+      [
+        "FSB（本条目）",
+        "G20 国际金融稳定政策协调平台（2009年成立）",
+        "气候金融风险路线图、宏观脆弱性监测报告",
+        "持续更新气候金融风险路线图，聚焦金融稳定"
+      ],
+      [
+        "TCFD",
+        "FSB 于2015年发起设立的气候披露工作组",
+        "TCFD 披露建议四支柱框架",
+        "2023年解散工作组，职能由 FSB 协调移交"
+      ],
+      [
+        "ISSB",
+        "IFRS Foundation 下设的可持续披露准则制定机构",
+        "IFRS S1/S2 国际可持续披露准则",
+        "2024年承接 TCFD 气候披露相关监督职责"
+      ],
+      [
+        "NGFS",
+        "央行与金融监管机构绿色金融网络",
+        "气候情景、自然风险框架与监管研究",
+        "与 FSB 在宏观审慎与情景方法上保持合作"
+      ]
+    ],
+    "takeaway": "FSB 在气候治理史上的最大遗产是催生了 TCFD，而在 TCFD 并入 ISSB 后，FSB 自身把重心进一步聚焦在气候风险对金融系统稳定的宏观传导与监测上。"
+  },
+  "faqs": [
+    {
+      "q": "TCFD 已经解散、职责移交 ISSB，企业是不是不再需要披露 TCFD 四支柱内容了？",
+      "a": "不是不用披露四支柱内容，而是披露标准载体发生了整合。TCFD 工作组于2023年解散，FSB 于2024年将其监督职责移交 ISSB，但 TCFD 的治理、战略、风险管理、指标与目标四大核心支柱已经被 IFRS S2（以及英国 UK SRS S2、ISSB 对齐准则）完整吸收并细化。因此企业转向按 IFRS S2 或本地对标准则披露，本质上是在延续并升级原来的 TCFD 框架。"
+    },
+    {
+      "q": "FSB 的气候金融风险路线图能直接用来填上市公司的 ESG 年报吗？",
+      "a": "不能直接用来填年报。FSB 路线图是面向 G20 及全球金融监管机构、中央银行和国际标准制定机构的工作计划与宏观政策框架，关注的是金融系统韧性、跨境风险传染、数据基础设施与监管协调。它不提供上市公司逐项披露的表格、指标定义或会计计量规则。上市公司编制披露报告应使用 IFRS S1/S2 或当地法定准则，参考 FSB 文件仅有助于理解监管宏观背景。"
+    },
+    {
+      "q": "FSB 与巴塞尔银行监管委员会（BCBS）在气候议题上是什么关系？",
+      "a": "两者成员高度交叉且职责互补。FSB 站在更高的 G20 国际金融稳定协调层面，统筹银行、证券、保险及跨部门机构之间的气候风险政策协调，发布宏观路线图；BCBS 则专门聚焦银行业审慎监管标准制定，针对银行微观与宏观审慎监管制定具体原则（如气候相关金融风险有效管理原则）。FSB 的跨部门路线图中涉及银行业的部分，往往需要 BCBS 等专业标准制定机构落实。"
+    },
+    {
+      "q": "FSB 文件里的 P140725-2.pdf 和路线图发布网页链接有什么区别？",
+      "a": "在 FSB 官网结构中，网页链接通常是该文件的发布页面（landing page），提供政策摘要、发布日期背景、相关新闻稿链接及下载入口；而以 P 加日期编号命名的 PDF（如 P140725-2.pdf）是报告或政策文件本身的完整排版全文。撰写报告引用具体页码或段落编号时，应下载并核对 PDF 正文全文，网页摘要仅适合作为快速背景导读。"
+    }
+  ],
+  "relatedSlugs": [
+    "tcfd-3",
+    "issb-2021",
+    "ifrs-s2-2023",
+    "ec-1958",
+    "iosco-1983"
+  ],
+  "sources": [
+    {
+      "title": "FSB 气候相关风险政策专区（Policy Area: Climate-related Risks）",
+      "type": "official-portal",
+      "url": "https://www.fsb.org/policy_areas/climate/"
+    },
+    {
+      "title": "FSB 2023 气候金融风险路线图进展报告页面",
+      "type": "official-report",
+      "url": "https://www.fsb.org/2023/07/fsb-roadmap-for-addressing-financial-risks-from-climate-change-2023-progress-report/"
+    },
+    {
+      "title": "FSB Roadmap 2025 update 官方发布网页",
+      "type": "official-portal",
+      "url": "https://www.fsb.org/2025/07/fsb-roadmap-for-addressing-financial-risks-from-climate-change-2025-update/"
+    }
+  ]
+}

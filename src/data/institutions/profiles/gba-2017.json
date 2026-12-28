@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "slug": "gba-2017",
+  "name": "Global Battery Alliance",
+  "longName": "Global Battery Alliance",
+  "longNameZh": "全球电池联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Global Battery Alliance（全球电池联盟）是什么？",
+  "metaDescription": "Global Battery Alliance 是 2017 年由世界经济论坛发起的公私合作联盟，主导开发电池护照及温室气体、人权与童工规则书，对接欧盟电池法规。",
+  "tldr": "Global Battery Alliance（全球电池联盟）是 2017 年源自世界经济论坛的公私合作联盟，成员覆盖电池制造、上游材料、整车厂与科技企业，主导开发电池护照数字身份原型及相关规则书，涵盖温室气体排放、人权、童工与生物多样性议题，并通过多轮试点对接欧盟《电池法》对电池护照的要求。宁德时代、亿纬锂能、华友钴业等中国锂电企业均为成员。",
+  "aboutZh": "2017 年源自世界经济论坛的电池产业公私合作联盟，主导开发电池护照原型及温室气体、人权与童工规则书，成员覆盖电池全产业链。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131906761",
+    "https://www.globalbattery.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "电池全生命周期温室气体核算",
+      "电池护照与碳足迹数据披露"
+    ],
+    "s": [
+      "供应链人权与童工尽职调查",
+      "电池护照中的社会合规指标"
+    ],
+    "g": [
+      "多利益相关方治理与规则书试点"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Battery Passport（电池护照）",
+      "version": "原型及多轮试点持续迭代",
+      "scope": "为动力与储能电池建立数字身份，汇总碳足迹、材料来源、回收成分及社会合规信息，通过多轮试点验证数据交换与披露方式，对接欧盟电池法规对电池护照的要求。",
+      "mandatory": "自愿采用：供成员试点，欧盟法规另有强制要求",
+      "url": "https://www.globalbattery.org/battery-passport/"
+    },
+    {
+      "name": "2026 Battery Passport Pilots（2026 年电池护照试点）",
+      "version": "2026 年试点",
+      "scope": "介绍 2026 年试点的参与企业、覆盖的电池产品与验证重点，展示规则书在真实供应链中的数据收集与核验实践，供成员企业参照设计自身数据链路。",
+      "mandatory": "自愿参与：成员试点项目",
+      "url": "https://www.globalbattery.org/2026-battery-passport-pilots/"
+    },
+    {
+      "name": "2026 Public Consultation（2026 年公开征求意见）",
+      "version": "2026 年征求意见",
+      "scope": "就电池护照相关规则与文件的修订公开征求利益相关方意见，说明征求意见的范围、时间安排及反馈方式，使非成员企业也能参与规则完善。",
+      "mandatory": "参与机制：意见征询，不具强制性",
+      "url": "https://www.globalbattery.org/events/2026-public-consultation/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "宁德时代、亿纬锂能、欣旺达、华友钴业、国轩高科等中国锂电全产业链企业均为核心成员，电池护照直接对接欧盟《电池法》关于电池护照的要求。",
+    "points": [
+      {
+        "title": "欧盟电池护照要求",
+        "detail": "中国电池出口企业需按欧盟《电池法》要求提供碳足迹、回收成分与供应链尽职调查信息，联盟规则书与试点经验可作为数据准备的参考。"
+      },
+      {
+        "title": "参与试点与规则征求意见",
+        "detail": "中国成员企业可通过试点验证自身数据链路，并在公开征求意见阶段反馈对规则书的意见，影响后续数据口径。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "电池企业参与电池护照的准备步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认适用要求",
+        "detail": "核对出口欧盟的电池类别与时间节点，明确电池护照、碳足迹声明与尽职调查义务的范围。"
+      },
+      {
+        "step": 2,
+        "name": "梳理数据链路",
+        "detail": "按规则书梳理碳足迹、材料来源、回收成分与社会合规数据的采集责任，识别数据缺口。"
+      },
+      {
+        "step": 3,
+        "name": "参与试点或对标",
+        "detail": "通过联盟试点或参照试点报告，验证数据模型与交换方式在自身供应链中的可行性。"
+      },
+      {
+        "step": 4,
+        "name": "对接客户与数据系统",
+        "detail": "与整车厂及数据平台对接接口，确保护照信息可被客户、监管方与审核机构访问和核验。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Global Battery Alliance 与相邻数据及尽调体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Global Battery Alliance（本条目）",
+        "电池产业公私合作联盟，开发电池护照",
+        "自愿参与，覆盖电池全产业链",
+        "成员协作制定规则书并分年度开展试点"
+      ],
+      [
+        "Catena-X",
+        "汽车行业数据空间，制定 PCF 规则与电池护照接口",
+        "自愿加入，面向欧洲主机厂及供应商",
+        "提供数据交换基础设施与统一语义"
+      ],
+      [
+        "RMI",
+        "矿产尽职调查组织，提供 CMRT/EMRT 与冶炼厂审核",
+        "自愿采用，被客户合同广泛引用",
+        "聚焦上游矿产供应链的尽职调查"
+      ],
+      [
+        "EU Battery Regulation",
+        "欧盟法规，规定电池护照与尽职调查义务",
+        "法定强制：出口欧盟的电池适用",
+        "联盟规则书与其要求相衔接"
+      ]
+    ],
+    "takeaway": "电池企业应以欧盟法规为合规底线，借助联盟规则书与试点经验准备护照数据，并通过 Catena-X 等数据空间实现交换。"
+  },
+  "faqs": [
+    {
+      "q": "Global Battery Alliance 是什么？",
+      "a": "Global Battery Alliance（全球电池联盟）是 2017 年源自世界经济论坛的公私合作联盟，成员覆盖电池制造、上游材料、整车厂与科技企业，主导开发电池护照数字身份原型以及温室气体、人权、童工与生物多样性规则书。"
+    },
+    {
+      "q": "电池护照是强制性的吗？",
+      "a": "联盟的电池护照本身属于自愿参与的工具，但欧盟《电池法》对投放欧盟市场的动力电池提出了电池护照要求，中国电池出口企业需按法规时间节点准备碳足迹、回收成分与尽职调查数据。"
+    },
+    {
+      "q": "中国电池企业为什么要参与 Global Battery Alliance？",
+      "a": "宁德时代、亿纬锂能、欣旺达、华友钴业、国轩高科等中国企业均为成员，参与联盟可直接参与电池护照规则书的制定与试点，提前验证数据链路，并与欧洲整车厂客户对接护照数据要求。"
+    },
+    {
+      "q": "Global Battery Alliance 与欧盟《电池法》是什么关系？",
+      "a": "联盟不是立法机构，其电池护照规则书与试点是为产业对接欧盟《电池法》要求做准备，帮助企业理解护照应包含的碳足迹、材料来源和社会合规信息，并以可行方式收集和交换这些数据。"
+    }
+  ],
+  "relatedSlugs": [
+    "drive-sustainability-2017",
+    "tfs-2011",
+    "rba-2004",
+    "catena-x-2021",
+    "rmi-minerals-2008"
+  ],
+  "sources": [
+    {
+      "title": "Global Battery Alliance 电池护照（Battery Passport）专页",
+      "url": "https://www.globalbattery.org/battery-passport/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Global Battery Alliance 2026 年电池护照试点介绍",
+      "url": "https://www.globalbattery.org/2026-battery-passport-pilots/",
+      "type": "official-report"
+    },
+    {
+      "title": "Global Battery Alliance 2026 年公开征求意见",
+      "url": "https://www.globalbattery.org/events/2026-public-consultation/",
+      "type": "official-notice"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "slug": "ecoinvent-1998",
+  "name": "ecoinvent",
+  "longName": "ecoinvent Association",
+  "longNameZh": "ecoinvent",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ecoinvent：生命周期LCI数据库与碳足迹应用",
+  "metaDescription": "ecoinvent 数据库档案：全球权威 LCI 生命周期清单背景数据库（v3.13 等版本）、许可模式、碳足迹与电池法规合规应用指南。",
+  "tldr": "ecoinvent 是 1998 年在瑞士成立的非营利协会，运营全球广泛引用的生命周期清单（LCI）背景数据库，收录逾两万项覆盖能源、材料、运输与化工等领域的数据集，官网已发布 v3.13 等更新版本。数据库按分级许可证授权使用，是中国制造企业开展 ISO 14067 碳足迹、LCA 与欧盟电池碳足迹核算最常用的上游背景因子来源之一。",
+  "aboutZh": "ecoinvent 是 1998 年成立的瑞士非营利协会，维护全球广泛引用的生命周期清单（LCI）背景数据库，为产品碳足迹、LCA 和 EPD 核算提供标准化上游因子数据。",
+  "esgTopics": {
+    "e": [
+      "产品全生命周期温室气体排放因子",
+      "资源耗竭与能源消耗清单数据",
+      "土地利用、酸化、富营养化等多环境指标数据集"
+    ],
+    "s": [],
+    "g": [
+      "供应链上游隐含排放透明可追溯",
+      "背景数据文献溯源与数据质量评级方法"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ecoinvent 数据库新版本（Version 3.13）发布说明",
+      "version": "Version 3.13 Is Now Available 官方版本发布博客",
+      "scope": "官方公告介绍数据库最新版本的更新内容、新增或修订的数据集、建模改进以及与既有版本的差异。对于正在编制产品碳足迹报告的企业，核对客户要求的 ecoinvent 版本号至关重要，因为同一上游材料在不同版本中的排放因子可能明显变化。",
+      "mandatory": "数据库按版本冻结发布；客户规范常指定具体版本",
+      "url": "https://ecoinvent.org/blog/ecoinvent-version-3-13/"
+    },
+    {
+      "name": "使用 ecoinvent 进行产品碳足迹分析的应用指南",
+      "version": "Use Case: Determining Carbon Footprint 官方应用场景页",
+      "scope": "说明如何在 ISO 14067 或 GHG Protocol 产品生命周期核算框架下调用 ecoinvent 背景数据构建“从摇篮到大门”或全生命周期模型，处理上游原材料、能源和运输环节的数据缺口。",
+      "mandatory": "技术指导性材料；具体核算须遵循适用标准",
+      "url": "https://ecoinvent.org/use-cases/determining-carbon-footprint/"
+    },
+    {
+      "name": "开发者许可（Developer License）与软件集成授权",
+      "version": "Developer License 官方许可说明页",
+      "scope": "介绍将 ecoinvent 数据嵌入商业 LCA 软件、企业内部 ERP 碳管理工具或 SaaS 平台时所需的授权类型与约束条件，与单用户、企业或教育许可证区分。",
+      "mandatory": "商业许可合同约束；未经许可不得二次分发原始数据",
+      "url": "https://ecoinvent.org/licenses/developer/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "欧盟《新电池法》碳足迹声明、欧盟 CBAM 隐含碳核算以及国际整车厂对一级供应商的产品碳足迹（PCF）指令，都大量依赖底层背景数据库。中国动力电池、光伏组件、铝材和钢铁企业在填报客户 PCF 模板时，往往要在 ecoinvent（国际通用背景库）与本土实测/本土电力因子之间做一致化匹配，这也是避免客户审核退回的关键环节。",
+    "points": [
+      {
+        "title": "注意版本锁定与系统模型选择",
+        "detail": "跨国客户常在供应商碳足迹规范里指定“使用 ecoinvent 3.x 版本、Cut-off 系统模型”。若企业自己用新版 3.13 或 Consequential 模型跑出结果直接交付，即便边界一致也可能因模型差异被判不合格。"
+      },
+      {
+        "title": "国际背景库与中国本土电力因子的衔接",
+        "detail": "ecoinvent 的中国电网数据集按区域电网建模，与中国官方发布的全国或区域电力碳足迹因子口径不完全相同。企业应在外部审核报告中说明电力数据选择依据，必要时结合客户认可的中国官方电力碳足迹因子做补充说明。"
+      },
+      {
+        "title": "许可证合规不可忽略",
+        "detail": "ecoinvent 是付费许可数据库，下载的因子表不能随意公开贴在网页供免费下载或嵌进未经授权的对外商业 SaaS 里转售。企业购买商业软件（如 SimaPro、openLCA 商业插件等）前也应确认软件已包含有效 ecoinvent 授权。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "制造企业使用 ecoinvent 背景数据建模产品碳足迹流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认客户规范指定的数据库版本与模型",
+        "detail": "向审核方确认使用 ecoinvent 的具体版本号、系统模型（Cut-off、APOS 等）以及 LCIA 影响评价方法（如 EF 3.1 或 IPCC GWP）。"
+      },
+      {
+        "step": 2,
+        "name": "匹配初级数据与次级背景数据集",
+        "detail": "对自有工厂的水电能耗和原料投入采用实测初级数据，对无实测数据的上游化工原料、运输或包装环节选取地理代表性最接近的数据集。"
+      },
+      {
+        "step": 3,
+        "name": "检查数据集地域与时间代表性",
+        "detail": "优先选用中国市场（CN）或相应区域的数据集，缺失时选用 Rest of World（RoW）等替代数据集并在报告中披露代表性偏差。"
+      },
+      {
+        "step": 4,
+        "name": "通过获授权软件计算并归档许可证明",
+        "detail": "在持有合法授权的 LCA 软件环境中运行模型，导出背景数据引用清单和计算版本日志供第三方核查机构复核。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ecoinvent 与主要 LCA 背景数据源对比",
+    "columns": [
+      "对比维度",
+      "ecoinvent",
+      "Sphera（GaBi/MLC）",
+      "企业初级数据 / 本土因子库"
+    ],
+    "rows": [
+      [
+        "ecoinvent（非营利协会）",
+        "跨行业通用 LCI 生命周期清单数据库",
+        "覆盖能源、化工、金属、建材、农业与废弃物全链条",
+        "按固定周期发版，学术引用率极高"
+      ],
+      [
+        "Sphera（MLC/GaBi 数据库）",
+        "商业化 Managed LCA Content 数据库",
+        "在汽车、化工、塑料和金属制造精细建模上积累深",
+        "常与 Sphera LCA 软件及特定企业方案绑定"
+      ],
+      [
+        "企业初级数据与本土因子库",
+        "工厂实测或国家官方发布的基础排放因子",
+        "代表中国特定电网、特定工艺炉窑的真实运行水平",
+        "在产品碳足迹核算中优先替代通用背景数据"
+      ]
+    ],
+    "takeaway": "ecoinvent 强在“全行业覆盖与学术透明度”，Sphera 强在部分工业行业的精细数据深度，而企业自身或供应商的实测初级数据始终优先。成熟的碳足迹模型通常是三者组合使用。"
+  },
+  "faqs": [
+    {
+      "q": "ecoinvent 数据库当前最新版本是多少？",
+      "a": "根据 ecoinvent 官网版本发布信息，Version 3.13 已正式发布上线。数据库保持定期迭代机制（此前市场广泛使用的版本包括 v3.8、v3.9、v3.10、v3.11、v3.12 等）。对企业做第三方核证或应对特定法规而言，“用最新版”不一定是正确做法——必须以法规过渡条款或客户技术规范指定的版本为准，并在报告中明确标注所用版本号。"
+    },
+    {
+      "q": "个人或小公司做研究可以免费下载 ecoinvent 数据吗？",
+      "a": "ecoinvent 是付费许可数据库，不提供免费无限制下载全库。不过协会提供多种许可层级，包括教育用途许可（Educational License）、单用户许可（Single-User License）、企业许可（Enterprise License）以及面向软件商的开发者许可（Developer License），部分高校也可以通过机构图书馆订阅访问。用于论文发表的非商业学术模型通常可在遵守引用许可条款下引用其因子。"
+    },
+    {
+      "q": "ecoinvent 的排放因子能直接替代中国官方电力碳足迹因子吗？",
+      "a": "不能简单替代。两者在核算边界（是否包含输配电损耗、生命周期设备隐含排放还是仅发电直接燃烧排放）、统计年份和电力市场属性（是否扣除非捆绑绿证电量）上存在口径差异。例如欧盟《新电池法》或特定产品规则对电力建模有专门规定时，必须优先采用法规指定的电力建模规则，而不是机械套用 ecoinvent 默认电网因子。"
+    },
+    {
+      "q": "什么是 ecoinvent 中的 Cut-off（终止法）和 APOS 系统模型？",
+      "a": "这是 ecoinvent 将多产品联产过程（co-product allocation）和可回收物料循环利用分配给具体产品数据集的两种建模系统。Cut-off（cut-off by classification）遵循回收者付费原则，把废料的隐含负担在废物流出时切断转移；APOS（allocation at the point of substitution）则按替代点分配进行部分循环分摊。两者的碳排放结果可能差异明显，因此在同一供应链上下游之间必须约定统一的系统模型。"
+    }
+  ],
+  "relatedSlugs": [
+    "iso-86",
+    "ghg-protocol-93",
+    "arabesque-14",
+    "atmf-2003",
+    "bezero-carbon-2020"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131891324",
+    "https://ecoinvent.org/"
+  ],
+  "sources": [
+    {
+      "title": "ecoinvent 官网：Version 3.13 版本发布公告",
+      "url": "https://ecoinvent.org/blog/ecoinvent-version-3-13/",
+      "type": "official-notice"
+    },
+    {
+      "title": "ecoinvent 官方应用场景：确定产品碳足迹",
+      "url": "https://ecoinvent.org/use-cases/determining-carbon-footprint/",
+      "type": "official-portal"
+    },
+    {
+      "title": "ecoinvent 协会使命与历史官方介绍页",
+      "url": "https://ecoinvent.org/mission-history/",
+      "type": "official-report"
+    }
+  ]
+}

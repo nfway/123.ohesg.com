@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "knowthechain-2016",
+  "name": "KnowTheChain",
+  "longName": "KnowTheChain",
+  "longNameZh": "KnowTheChain",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "KnowTheChain是什么？供应链强迫劳动基准与打分指标",
+  "metaDescription": "KnowTheChain 强迫劳动基准档案：了解 ICT、鞋服与食品行业打分方法、被评企业名单、供应链管理指标与欧盟 FLR 合规衔接。",
+  "tldr": "KnowTheChain 是 2016 年发起的跨行业强迫劳动基准项目，由商业与人权资源中心（BHRRC）等机构支持运营，按公开百分制指标评估全球大型 ICT、鞋服与食品饮料企业防范供应链强迫劳动的政策、追溯、尽调与补救表现并发布企业记分卡。多家中国科技与制造品牌已被纳入其行业评估名单。",
+  "aboutZh": "KnowTheChain 于 2016 年设立，聚焦跨国企业供应链强迫劳动风险披露。它按统一公开指标评估 ICT、鞋服、食品等行业头部公司，并通过公开企业记分卡呈现评分差异与改进空间。",
+  "esgTopics": {
+    "e": [
+      "劳工安全健康与供应链尽责",
+      "冲突矿产及高危采购用工溯源"
+    ],
+    "s": [
+      "强迫劳动与现代奴隶制禁令",
+      "供应商申诉与补救机制有效性"
+    ],
+    "g": [
+      "董事会人权监督职责与问责"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "KnowTheChain 核心评估指标子集与记分规则",
+      "version": "Subset of Indicators 现行公开口径",
+      "scope": "列出基准采用的指标分类与打分要点，包括人权承诺、高层监督、供应链映射、风险评估、采购实践、工人参与和申诉补救等模块，帮助外部研究者理解完整评分与部分指标评估的差别。",
+      "mandatory": "自愿性公开研究指标；被评企业可自愿回应核实",
+      "url": "https://knowthechain.org/subset-of-indicator/"
+    },
+    {
+      "name": "KnowTheChain 企业个人记分卡（以李宁为例）",
+      "version": "企业档案与年度评估结果公示页",
+      "scope": "展示单个被评企业的行业组别、基准年份、综合得分与分项表现摘要，并给出研究信息来源。公开记分卡便于上市公司对标同行业披露短板，也是观察中国出海品牌人权披露透明度的具体样本。",
+      "mandatory": "自愿参与基准研究回应；分数不构成法定合规认证",
+      "url": "https://knowthechain.org/company/li_ning_2021/"
+    },
+    {
+      "name": "Ceres 路线图下企业人权基准对标研究",
+      "version": "Gaining Ground 系列研究专题页",
+      "scope": "汇集 KnowTheChain 将评估结果与 Ceres 人权路线图等外部框架相互参照的研究文章，梳理企业在人权尽调各阶段的常见进展与缺口，为企业人权管理体系建设提供参照案例。",
+      "mandatory": "自愿性研究参考材料；非强制性监管文件",
+      "url": "https://knowthechain.org/gaining-ground-corporate-progress-on-the-ceres-roadmap-for-sustainability/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国消费电子组装、通信设备与纺织服装出口链条已有多家龙头企业进入 KnowTheChain 的 ICT 或鞋服基准。随着欧盟《禁止强迫劳动产品条例》（FLR）与各国供应链尽责要求推进，中国出海品牌不能仅凭审厂次数自证清白，需对照 KnowTheChain 揭示的共性问题补足供应链追溯、工人话语权和补救机制证据。",
+    "points": [
+      {
+        "title": "出海品牌已被直接纳入打分样本",
+        "detail": "公开档案中可见李宁、雅戈尔等中国或涉华供应链企业页面，评估机构会核对企业公开可持续发展报告与政策文件，未披露或披露笼统的项目直接失分，因此中文报告翻译成英文时同样影响得分。"
+      },
+      {
+        "title": "对应欧盟 FLR 的举证准备",
+        "detail": "欧盟 FLR 要求企业能证明产品任何环节不存在强迫劳动，KnowTheChain 强调的供应链图谱、原料层级追溯与独立工人反馈机制，正好对应进口商需要建立的过程性证据链。"
+      },
+      {
+        "title": "区分分数高低与真实风险清零",
+        "detail": "百分制打分衡量的是政策与披露的成熟度，不等于工厂端零强迫劳动风险；中国企业应在公开承诺之外保留劳动合同、工时工资与离职自由等底层审核证据。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "出海企业对照 KnowTheChain 指标改进人权尽调路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认行业组别与评估周期",
+        "detail": "先核对本公司是否落入 ICT、鞋服或食品三大基准组别以及本轮是否为完整评估年份，部分年份只抽取部分指标子集打分。"
+      },
+      {
+        "step": 2,
+        "name": "按指标逐项盘点公开披露",
+        "detail": "对照指标表梳理英文官网政策、现代奴隶制声明、人权报告和董事会职责描述，找出只有中文内部制度而无公开英文文件的空缺。"
+      },
+      {
+        "step": 3,
+        "name": "补齐供应商追溯与申诉证据",
+        "detail": "重点整理上游原料产地与用工中介名单、供应商培训记录、工人热线运行数据和整改关闭证据，避免只披露一级供应商名单。"
+      },
+      {
+        "step": 4,
+        "name": "回应研究核实并跟踪记分卡",
+        "detail": "在基准研究团队发出信息核实函时由法务与 ESG 部门联合逐条答复并附链接，发布后记录失分原因供下一周期改进。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "KnowTheChain 与常见人权/供应链评估机制差异",
+    "columns": [
+      "对比维度",
+      "KnowTheChain",
+      "amfori / BSCI",
+      "Sedex / SMETA"
+    ],
+    "rows": [
+      [
+        "KnowTheChain",
+        "跨行业头部品牌强迫劳动基准排名",
+        "公开政策披露、追溯、申诉补救与打分",
+        "面向投资者、学者与公众免费公开"
+      ],
+      [
+        "amfori（BSCI）",
+        "供应商社会责任审核与能力建设计划",
+        "现场审核、整改跟进与商业会员共享",
+        "以会员买家付费与供应链协作为主"
+      ],
+      [
+        "Sedex / SMETA",
+        "供应商道德贸易审核与数据共享平台",
+        "四大支柱审核报告与自评问卷管理",
+        "买卖双方平台会员制，报告按需共享"
+      ],
+      [
+        "公开透明度对比",
+        "评估方法与单企分数高度公开",
+        "指标子集、单企得分和行业排名均上网",
+        "公开排名目的是促使企业相互对标"
+      ]
+    ],
+    "takeaway": "KnowTheChain 是公开外部评分基准而非付费审厂体系。供应商仍要按客户要求做 SMETA 或 BSCI 审核，但品牌总部还需用 KnowTheChain 的披露指标反向检查英文人权信息披露是否完整。"
+  },
+  "faqs": [
+    {
+      "q": "KnowTheChain 的评分是百分制吗？",
+      "a": "是。KnowTheChain 采用公开指标按权重汇总形成百分制得分，并按行业组别进行横向排名。需要注意在某些周期机构会发布只覆盖部分指标子集（Subset of Indicators）的评估，子集得分不能直接等同于全指标基准综合得分，企业在引用自家分数时应看清报告标题和评估年份。"
+    },
+    {
+      "q": "中国企业被评低分会有什么直接后果？",
+      "a": "KnowTheChain 本身不是监管机构，不会对低分企业处以罚款或强制禁入市场。但其报告被国际投资者、非政府组织和媒体广泛引用，公开低分可能引发客户品牌方询问、尽职调查加严或舆论关注。积极应对方式是在核实阶段提供英文公开政策与供应链追溯材料。"
+    },
+    {
+      "q": "公司未被纳入名单是否就不用做强迫劳动尽调？",
+      "a": "不是。KnowTheChain 只抽取各行业市值或营收靠前的跨国样本企业，未入选不代表豁免法律义务。欧盟 FLR、CSDDD 以及多国现代奴隶制法案面向的是在相关市场经营的所有适用企业，未上榜企业更应依据这些法规自行建立供应链强迫劳动风险识别与补救流程。"
+    },
+    {
+      "q": "knowthechain.org 上能查到所有工厂审核报告吗？",
+      "a": "不能。该网站公开的是针对总部品牌的评估研究与企业记分卡，以及部分指标说明和研究文章，并不集中托管各供应商工厂的现场审核报告全文。工厂审核记录通常通过 Sedex、amfori 等商业平台在买卖双方之间共享，公众只能看到基准层面的汇总分析。"
+    }
+  ],
+  "relatedSlugs": [
+    "iahr-67",
+    "wba-26",
+    "rba-2004",
+    "csddd-2024",
+    "arabesque-14"
+  ],
+  "wikidataOrSameAs": [
+    "https://knowthechain.org/"
+  ],
+  "sources": [
+    {
+      "title": "KnowTheChain 评估指标子集（Subset of Indicators）官方说明",
+      "url": "https://knowthechain.org/subset-of-indicator/",
+      "type": "official-standard"
+    },
+    {
+      "title": "KnowTheChain 企业评估记分卡页面（含中国样本企业档案）",
+      "url": "https://knowthechain.org/company/li_ning_2021/",
+      "type": "official-directory"
+    },
+    {
+      "title": "KnowTheChain 对标 Ceres 人权路线图的企业进展研究",
+      "url": "https://knowthechain.org/gaining-ground-corporate-progress-on-the-ceres-roadmap-for-sustainability/",
+      "type": "official-report"
+    }
+  ]
+}

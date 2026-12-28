@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "igcc-2005",
+  "name": "IGCC",
+  "longName": "Investor Group on Climate Change",
+  "longNameZh": "澳新投资者气候变化组织",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IGCC（澳新投资者气候变化组织）气候披露与转型投资",
+  "metaDescription": "IGCC（澳新投资者气候变化组织）成立于2005年，代表澳新超级养老金，推动澳大利亚ASRS强制气候披露与转型投资政策。",
+  "tldr": "IGCC（澳新投资者气候变化组织）成立于2005年，是代表澳大利亚和新西兰超大型退休基金（Super Funds）的气候协作网络。该组织积极参与推动澳大利亚强制气候披露准则（ASRS）及气候过渡投资政策，其成员广泛配置亚太地区的资源与能源资产。",
+  "aboutZh": "成立于2005年的澳新机构投资者气候协作网络，代表大型超级养老金，参与推动澳洲ASRS强制气候披露与转型投资政策。",
+  "wikidataOrSameAs": [
+    "https://igcc.org.au/about/",
+    "https://igcc.org.au/",
+    "https://igcc.org.au/working_group/energy-transition/"
+  ],
+  "esgTopics": {
+    "e": [
+      "澳新超级养老金投资组合脱碳与能源转型",
+      "东南亚能源转型融资协作项目",
+      "气候披露报告与转型投资政策"
+    ],
+    "s": [],
+    "g": [
+      "澳大利亚ASRS强制气候披露政策倡导",
+      "新西兰气候相关披露（CRD）路线反馈",
+      "机构投资者董事会气候治理与受托责任"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "IGCC What we do 核心工作与服务说明",
+      "version": "官方现行机构职能介绍",
+      "scope": "IGCC官网介绍其工作内容的官方页面，系统说明该网络如何围绕政策与倡导（Policy & Advocacy）、投资者实践（Investor Practice）以及行业参与开展工作，是理解其连接澳新超级养老金与气候政策的官方窗口。",
+      "mandatory": "官方职能说明：用于了解机构职责与服务范围",
+      "url": "https://igcc.org.au/what-we-do/"
+    },
+    {
+      "name": "Joint Statement: Why Climate Disclosures Matter 联合声明",
+      "version": "IGCC发布的投资者气候披露联合声明",
+      "scope": "这是IGCC发布的关于气候信息披露重要性的投资者联合声明页面，阐述机构投资者为什么需要一致、可比、可靠的气候披露信息以管理组合风险。该链接属于立场声明而非具体会计准则正文。",
+      "mandatory": "投资者立场声明：表达成员政策诉求",
+      "url": "https://igcc.org.au/joint-statement-why-climate-disclosures-matter/"
+    },
+    {
+      "name": "IGCC Energy Transition Working Group 能源转型工作组",
+      "version": "官方现行能源转型工作组专页",
+      "scope": "IGCC能源转型工作组官方页面，聚焦澳新及亚太地区的能源转型投资机遇、清洁能源资本配置以及电网与转型金融议题，帮助超级养老金和资管成员识别与气候目标一致的实物资产投资机会。",
+      "mandatory": "内部专题工作组：组织成员开展研究与投资协作",
+      "url": "https://igcc.org.au/working_group/energy-transition/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "IGCC补齐了全球投资者气候网络（GIC）四大区域承接网络的澳新版块。其超级养老金成员管理着澳大利亚和新西兰庞大的长期资本，广泛配置亚太尤其是资源、能源和基础设施领域的资产。",
+    "points": [
+      {
+        "title": "澳新超级养老金亚太能源资产配置逻辑",
+        "detail": "澳大利亚超级养老金（Super Funds）规模庞大且以长期配置著称，IGCC能源转型工作组对煤炭、天然气和可再生能源项目的风险评估观点，会影响澳新养老金在亚太地区能源基础设施上的资本流向。"
+      },
+      {
+        "title": "ASRS披露规则对供应链与出海的中外传导",
+        "detail": "澳大利亚强制气候披露（ASRS）要求当地大型企业披露范围一、二、三温室气体排放。若中国出口商或资源供应商的澳资客户属于IGCC成员及其被投企业，中国供应商将更易被要求提供符合国际准则的碳排放数据。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "机构跟踪IGCC政策与实践成果的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确澳新合规披露适用范围",
+        "detail": "针对在澳设有子公司的中资机构，确认是否落入澳大利亚ASRS强制气候披露的集团门槛，了解范围三排放的分阶段实施要求。"
+      },
+      {
+        "step": 2,
+        "name": "跟踪IGCC政策倡导与联合声明",
+        "detail": "阅读IGCC关于气候披露、气候声明和政府政策的公开回应文件，把握澳新机构投资者对监管尺度与转型金融的最新立场。"
+      },
+      {
+        "step": 3,
+        "name": "对接能源转型与投资者实践资源",
+        "detail": "参考IGCC能源转型工作组关于可再生能源与转型投资的研究，评估在澳新及东南亚能源项目中的融资合作空间。"
+      },
+      {
+        "step": 4,
+        "name": "建立气候数据与供应链沟通机制",
+        "detail": "针对澳资股东和客户的范围三核算需求，准备可核验的产品碳足迹与组织碳排放底稿，减少跨境披露摩擦。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IGCC与其他GIC区域投资者气候组织对比",
+    "columns": [
+      "对比对象",
+      "核心成员基础",
+      "重点政策议题",
+      "地域特色"
+    ],
+    "rows": [
+      [
+        "IGCC（本条目）",
+        "澳大利亚与新西兰超级养老金及机构",
+        "ASRS气候披露、气候过渡投资政策",
+        "澳新与亚太资源能源资产配置"
+      ],
+      [
+        "AIGCC",
+        "泛亚洲多元机构投资者",
+        "AUEP电力参与、中国碳市场与煤电转型",
+        "覆盖整个亚洲新兴市场与发达市场"
+      ],
+      [
+        "IIGCC",
+        "欧洲机构投资者",
+        "NZIF框架与欧盟可持续披露政策",
+        "欧洲资产管理与主权基金"
+      ],
+      [
+        "Ceres",
+        "美国机构投资者与社会组织",
+        "美国气候披露与公司治理",
+        "北美资本市场政策与企业参与"
+      ]
+    ],
+    "takeaway": "IGCC的鲜明特色在于代表澳新超级养老金这一长期机构资金池，因此其政策倡议高度聚焦长期实物资产回报、气候物理风险和澳大利亚本土强制气候披露立法。"
+  },
+  "faqs": [
+    {
+      "q": "IGCC说的Super Funds（超级养老金）是什么？为什么重要？",
+      "a": "Super Funds指澳大利亚的法定退休储蓄基金（退休金超级年金）。由于澳大利亚实行强制雇主缴费制度，超级养老金积累了规模庞大且期限极长的资金池。IGCC代表这些超级养老金的气候利益，意味着其倡导的气候政策与转型投资标准直接牵动着澳新最重要的长线机构资本。"
+    },
+    {
+      "q": "澳大利亚的ASRS是什么？IGCC在其中扮演什么角色？",
+      "a": "ASRS是澳大利亚可持续发展报告准则（Australian Sustainability Reporting Standards）体系下与气候相关的披露要求，推动澳大利亚形成强制气候披露制度。IGCC代表机构投资者立场，通过政策倡导、联合声明和向政府机构提交意见等方式推动ASRS落地，以获取可比较、可核验的企业气候数据。"
+    },
+    {
+      "q": "IGCC与AIGCC、IIGCC之间是什么关系？",
+      "a": "它们是全球投资者气候网络（Global Investor Coalition on Climate Change，简称GIC）框架下的区域成员组织。IGCC专注澳大利亚和新西兰，AIGCC覆盖亚洲其他地区，IIGCC覆盖欧洲，美国对应Ceres。各区域组织独立运作但在全球政策协同、Climate Action 100+等跨国项目上密切合作。"
+    },
+    {
+      "q": "中国新能源或矿业企业为什么可能收到IGCC成员的数据要求？",
+      "a": "IGCC的养老基金成员在海外广泛持有矿业、金属、能源及制造类资产，同时ASRS强制气候披露也要求澳企披露价值链（范围三）排放。如果中国企业是澳资企业的上游供应商、客户或被投企业，就可能被纳入其供应链碳数据收集或股东气候转型尽职调查范围。"
+    }
+  ],
+  "relatedSlugs": [
+    "gic-50",
+    "ceres-94",
+    "climate-action-100-38",
+    "aigcc-2016",
+    "iigcc-2001",
+    "itpn-2024"
+  ],
+  "sources": [
+    {
+      "title": "IGCC What we do 官方职能介绍页面",
+      "url": "https://igcc.org.au/what-we-do/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IGCC Joint Statement: Why Climate Disclosures Matter 联合声明",
+      "url": "https://igcc.org.au/joint-statement-why-climate-disclosures-matter/",
+      "type": "official-notice"
+    },
+    {
+      "title": "IGCC Energy Transition Working Group 能源转型工作组",
+      "url": "https://igcc.org.au/working_group/energy-transition/",
+      "type": "official-portal"
+    }
+  ]
+}

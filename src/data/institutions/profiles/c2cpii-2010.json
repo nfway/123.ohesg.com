@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "slug": "c2cpii-2010",
+  "name": "C2CPII",
+  "longName": "Cradle to Cradle Products Innovation Institute",
+  "longNameZh": "摇篮到摇篮产品创新研究院",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "C2CPII（摇篮到摇篮产品创新研究院）产品认证",
+  "metaDescription": "摇篮到摇篮产品创新研究院2010年成立，管理Cradle to Cradle Certified（v4.1）产品认证，从材料健康、循环性、气候、水土与社会公平分级。",
+  "tldr": "摇篮到摇篮产品创新研究院2010年成立，管理循环经济产品认证Cradle to Cradle Certified（v4.1），从材料健康、产品循环性、气候保护、水土保护与社会公平五大维度对产品分级认证。认证结果可为LEED与BREEAM绿建项目加分，契合欧盟生态设计法规（ESPR）与数字产品护照趋势，是中国建材、纺织与家具制造商进入欧美品牌的凭证。",
+  "aboutZh": "2010年成立，管理Cradle to Cradle Certified（v4.1）循环经济产品认证，从材料健康、循环性、气候、水土与社会公平五大维度分级，可为LEED与BREEAM项目加分。",
+  "wikidataOrSameAs": [
+    "https://c2ccertified.org/",
+    "https://c2ccertified.org/get-certified/eu-policy-regulatory-framework"
+  ],
+  "esgTopics": {
+    "e": [
+      "材料健康与化学物质风险评估",
+      "产品循环性与循环经济设计",
+      "气候保护与碳排放管理",
+      "水土保护与负责任用水"
+    ],
+    "s": [
+      "社会公平与供应链人权尽职调查"
+    ],
+    "g": [
+      "五维度分级认证与独立认证机构审核"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "C2CPII欧盟政策与法规框架页",
+      "version": "官网现行政策说明页",
+      "scope": "说明Cradle to Cradle Certified认证与欧盟可持续产品生态设计法规（ESPR）、数字产品护照及企业可持续发展报告要求之间的对应关系，帮助获证企业理解认证在欧盟市场合规中的作用。该页面为政策解读，不包含认证标准条款。",
+      "mandatory": "政策解读：供获证企业与申请方参考",
+      "url": "https://c2ccertified.org/get-certified/eu-policy-regulatory-framework"
+    },
+    {
+      "name": "Cradle to Cradle Certified Listed Facility设施认证页",
+      "version": "官网现行设施认证说明页",
+      "scope": "介绍面向生产设施的Listed Facility认证，针对尚未进行完整产品认证的工厂，核查其材料健康、能源与水资源管理、社会公平等方面的基础表现，是产品认证的前置步骤。该页面为认证说明，具体要求以认证文件为准。",
+      "mandatory": "自愿性认证：设施经独立审核后列入名录",
+      "url": "https://c2ccertified.org/the-standard/cradle-to-cradle-certified-listed-facility"
+    },
+    {
+      "name": "C2CPII认证机构页",
+      "version": "官网现行机构说明页",
+      "scope": "介绍C2CPII作为认证机构的职能、独立认证机构网络及认证审核的实施方式，说明产品认证由授权机构按版本要求进行评估，并由研究院监督认证一致性。该页面为机构说明，不包含标准条款。",
+      "mandatory": "机构说明：供申请方了解认证实施主体",
+      "url": "https://c2ccertified.org/c2cpii-certification-body"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Cradle to Cradle Certified认证结果可为LEED与BREEAM绿色建筑项目加分，并契合欧盟可持续产品生态设计法规（ESPR）与数字产品护照趋势，中国建材、纺织、包装、家具与消费品制造商可借此进入欧美品牌采购体系。",
+    "points": [
+      {
+        "title": "绿色建筑项目的材料加分",
+        "detail": "中国建材与家具企业向获得LEED或BREEAM认证的建筑项目供货时，持有Cradle to Cradle Certified证书的产品可帮助项目获得材料相关评分，提升中标机会。"
+      },
+      {
+        "title": "欧盟ESPR与数字产品护照准备",
+        "detail": "欧盟生态设计法规要求数字产品护照披露产品的材料成分、可回收性与化学物质信息，Cradle to Cradle认证在材料健康与循环性维度的数据可作为护照信息的基础。"
+      },
+      {
+        "title": "品牌采购的循环经济要求",
+        "detail": "欧美品牌在采购包装、纺织与消费品时越来越要求供应商提供循环经济认证，中国制造商可通过五维度分级认证证明产品的材料健康与循环设计水平。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "制造商申请Cradle to Cradle Certified认证的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "了解标准与选择认证机构",
+        "detail": "阅读认证版本要求与五维度标准，选择C2CPII授权的独立认证机构并确定申请等级。"
+      },
+      {
+        "step": 2,
+        "name": "完成设施认证或差距评估",
+        "detail": "生产设施可先申请Listed Facility认证，并对照五大维度评估产品在材料健康、循环性与碳排放方面的差距。"
+      },
+      {
+        "step": 3,
+        "name": "准备数据并接受审核",
+        "detail": "收集材料成分、化学物质、能源与水资源使用及供应链信息，接受认证机构审核并整改不符合项。"
+      },
+      {
+        "step": 4,
+        "name": "获证与持续优化",
+        "detail": "取得分级证书后在有效期内接受认证机构监督，按优化计划提升材料健康与循环性表现，并在产品信息中更新认证等级。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Cradle to Cradle Certified与相邻产品认证的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "C2CPII（本条目）",
+        "Cradle to Cradle Certified产品认证",
+        "自愿性第三方认证，由品牌与建筑项目采信",
+        "五大维度分级，覆盖材料健康到社会公平"
+      ],
+      [
+        "USGBC（LEED）",
+        "绿色建筑评价体系",
+        "自愿性认证，由业主选择采用",
+        "针对建筑整体表现，认证产品可作为材料加分项"
+      ],
+      [
+        "BREEAM",
+        "英国绿色建筑评估方法",
+        "自愿性认证",
+        "建筑环境评估，认可循环经济产品认证"
+      ],
+      [
+        "ISO",
+        "环境管理与循环经济相关国际标准发布方",
+        "自愿采用或由法规引用",
+        "提供管理体系与术语标准，不做产品分级"
+      ]
+    ],
+    "takeaway": "Cradle to Cradle Certified聚焦产品层面的循环经济表现，可被LEED与BREEAM等建筑体系采信；制造商可将其作为进入欧美品牌采购与应对欧盟ESPR的基础认证。"
+  },
+  "faqs": [
+    {
+      "q": "C2CPII是什么机构？",
+      "a": "C2CPII全称摇篮到摇篮产品创新研究院，2010年成立，管理全球权威的循环经济产品认证Cradle to Cradle Certified，从材料健康、产品循环性、气候保护、水土保护与社会公平五大维度对产品进行分级认证。"
+    },
+    {
+      "q": "Cradle to Cradle Certified认证包括哪些等级？",
+      "a": "认证按产品在五大维度上的表现分为若干等级，申请方可在获得较低等级后通过持续优化逐步提升。每个等级对应不同的要求深度，具体等级名称与要求以现行认证版本文件为准。"
+    },
+    {
+      "q": "中国建材企业做Cradle to Cradle认证有什么用处？",
+      "a": "LEED与BREEAM绿色建筑评价体系对持有Cradle to Cradle Certified证书的材料给予加分，中国建材与家具企业可借此进入绿色建筑项目的供应商名单，同时为欧盟生态设计法规与数字产品护照准备材料数据。"
+    },
+    {
+      "q": "Listed Facility认证与产品认证有什么区别？",
+      "a": "Listed Facility认证面向生产设施，核查工厂在材料健康、能源与水资源管理、社会公平等方面的基础表现，是产品认证的准备步骤；产品认证则针对具体产品按五大维度进行分级评估，由授权认证机构审核。"
+    }
+  ],
+  "relatedSlugs": [
+    "usgbc-leed-1993",
+    "bre-breeam-1990",
+    "iso-86",
+    "accountability-81",
+    "asi-2012",
+    "cbi-resilience-2025"
+  ],
+  "sources": [
+    {
+      "title": "C2CPII获证产品目录页",
+      "url": "https://c2ccertified.org/certified-products",
+      "type": "official-directory"
+    },
+    {
+      "title": "C2CPII欧盟政策与法规框架页",
+      "url": "https://c2ccertified.org/get-certified/eu-policy-regulatory-framework",
+      "type": "official-portal"
+    },
+    {
+      "title": "C2CPII标准认可（Recognitions）页",
+      "url": "https://c2ccertified.org/the-standard/recognitions",
+      "type": "official-portal"
+    },
+    {
+      "title": "C2CPII与ESPR要求对照材料（pptx）",
+      "url": "https://cms.dataverse.c2ccertified.org/assets/c2cpii-mapping-with-espr-requirements.pptx",
+      "type": "official-report"
+    }
+  ]
+}

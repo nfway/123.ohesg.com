@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "imp-platform-2021",
+  "name": "Impact Management Platform",
+  "longName": "Impact Management Platform",
+  "longNameZh": "影响力管理平台",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Impact Management Platform（影响力管理平台）解读",
+  "metaDescription": "影响力管理平台（Impact Management Platform）成立于2021年，由GRI、IFC、UN PRI等共建，承接已收官IMP项目的公共资产。",
+  "tldr": "Impact Management Platform（影响力管理平台）成立于2021年，由GRI、IFC、OECD、UNDP、UNEP FI、UNGC、UN PRI、WBCSD和IFRS Foundation等机构共建。平台正式承接已收官的影响力管理项目（IMP）公共资产与互操作术语库，梳理可持续披露与影响力投资框架的映射。",
+  "aboutZh": "成立于2021年、由GRI、IFC、OECD、UN PRI、IFRS基金会等机构共建的平台，正式承接已收官IMP项目的公共资产与互操作术语库。",
+  "wikidataOrSameAs": [
+    "https://impactmanagementplatform.org/about/",
+    "https://impactmanagementplatform.org/sustainability-topics/"
+  ],
+  "esgTopics": {
+    "e": [
+      "环境议题在主流披露与影响力框架间的映射",
+      "气候变化与自然影响的共同术语定义"
+    ],
+    "s": [
+      "社会影响衡量与社区劳工指标互操作",
+      "可持续发展议题在SDGs与GRI间的对齐"
+    ],
+    "g": [
+      "多标准机构共建的影响力治理协作机制",
+      "双重重要性视角下的影响力与财务披露衔接",
+      "影响力管理公共术语库与映射资源维护"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Key terms and concepts 影响力管理核心术语与概念库",
+      "version": "平台现行互操作术语库页面",
+      "scope": "影响力管理平台维护的核心术语与概念页面，对影响力、影响力管理、重要性和行动路径等基础概念给出跨机构协调的定义与解释。这些术语来自平台各共建标准机构的共识协作，是多框架互操作的语义基础。",
+      "mandatory": "自愿参考的公共术语资源：非强制法规",
+      "url": "https://impactmanagementplatform.org/terms-and-concepts/"
+    },
+    {
+      "name": "System Map 影响力管理框架映射系统图",
+      "version": "平台现行标准与框架关系图谱",
+      "scope": "该页面以系统图谱（System Map）形式可视化呈现全球主要可持续披露准则、影响力衡量标准与SDGs等框架之间的关联和分工。它属于导航与映射工具，帮助使用者判断不同准则解决的是财务重要性还是影响重要性问题。",
+      "mandatory": "可视化导航工具：辅助使用者选择适用框架",
+      "url": "https://impactmanagementplatform.org/system-map/"
+    },
+    {
+      "name": "Implementation Resources 实施资源库",
+      "version": "平台现行实施指南与资源汇编",
+      "scope": "影响力管理平台官方实施资源页面，汇集各共建伙伴发布的指南、案例与操作工具，覆盖从影响力识别、衡量、披露到治理整合的环节，供企业和投资机构将术语共识转化为内部管理流程。",
+      "mandatory": "公开实践参考资源：供企业与投资机构自愿采用",
+      "url": "https://impactmanagementplatform.org/implementation-resources/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Impact Management Platform是现有资料中原影响力管理项目（IMP）的唯一正式承接方。对研究“双重重要性”和ESG准则衔接的中国企业、投资机构与政策研究者而言，它是理解ISSB财务重要性与GRI影响重要性之间关系的权威索引枢纽。",
+    "points": [
+      {
+        "title": "正确衔接原IMP（imp-45）的资料引用",
+        "detail": "原影响力管理项目（IMP）已完成收官，不再作为独立项目活跃运营。国内报告或论文若需引用“影响力管理ABC”或共同术语表，应注明现行维护与承接主体为Impact Management Platform，避免将历史项目视为仍在独立更新。"
+      },
+      {
+        "title": "厘清A股双重重要性与国际框架映射",
+        "detail": "中国财政部及三大交易所推进可持续披露准则时强调财务重要性与影响重要性的结合。平台整理的GRI、IFRS Foundation（ISSB）、UN PRI等标准映射关系，能帮助中国企业准确理解不同披露框架下“影响”与“风险”的定义差异。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业利用影响力管理平台理解多重标准的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确自身需要解决的披露或投资问题",
+        "detail": "先区分目标是满足资本市场财务重要性披露（如ISSB准则），还是回应社会影响与可持续性披露（如GRI标准）或SDGs贡献评估。"
+      },
+      {
+        "step": 2,
+        "name": "查询互操作术语库统一概念口径",
+        "detail": "通过平台的核心术语与概念库核对“影响”“风险与机遇”“重要性”等关键词在各标准中的具体含义，减少翻译与误读。"
+      },
+      {
+        "step": 3,
+        "name": "借助System Map定位关联标准",
+        "detail": "在系统图谱中查找自身已遵循的标准与其他框架的连接点，例如ISSB与GRI在可持续议题披露上的交叉映射说明。"
+      },
+      {
+        "step": 4,
+        "name": "下载对应实施资源嵌入内部流程",
+        "detail": "从实施资源库中选取由相应标准制定机构发布的原始指南，将指标口径和利益相关方参与方法落实到内部数据管理流程。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "影响力管理平台与原IMP及主要披露标准的差异",
+    "columns": [
+      "对比对象",
+      "主体性质",
+      "当前状态",
+      "核心职能"
+    ],
+    "rows": [
+      [
+        "Impact Management Platform（本条目）",
+        "多家国际主流标准机构共建平台",
+        "现行活跃运营",
+        "承接IMP公共资产，维护术语与映射索引"
+      ],
+      [
+        "原IMP（影响力管理项目）",
+        "早期多方发起的研究协作项目",
+        "已收官，不再独立运营",
+        "曾产出影响力管理基础概念框架"
+      ],
+      [
+        "GRI",
+        "全球报告倡议组织",
+        "现行独立标准制定机构",
+        "制定面向影响重要性的GRI标准"
+      ],
+      [
+        "ISSB（IFRS Foundation）",
+        "国际可持续准则理事会",
+        "现行独立准则制定机构",
+        "制定面向财务重要性的IFRS S1/S2"
+      ]
+    ],
+    "takeaway": "影响力管理平台本身不制定一套新的独立披露准则，而是扮演“标准之间的翻译器与索引员”。查具体披露条款仍需回到GRI、ISSB、OECD或UNGC各自发布的正式文本。"
+  },
+  "faqs": [
+    {
+      "q": "Impact Management Platform和IMP是什么关系？IMP还在运作吗？",
+      "a": "原IMP（Impact Management Project，影响力管理项目）是一个多方协作项目，提出过影响力管理的基础概念框架，但该项目已经正式收官，不再独立活跃运营。Impact Management Platform成立于2021年，由其合作伙伴网络正式承接了IMP的公共资产与互操作术语库，负责后续维护和延续其公共成果。"
+    },
+    {
+      "q": "参与共建影响力管理平台的机构有哪些？",
+      "a": "平台由多家全球主流可持续披露、发展与投资标准机构共同建设，包括GRI、IFC（国际金融公司）、OECD（经合组织）、UNDP（联合国开发计划署）、UNEP FI（联合国环境规划署金融倡议）、UNGC（联合国全球契约）、UN PRI（负责任投资原则）、WBCSD（世界可持续发展工商理事会）以及IFRS Foundation（国际财务报告准则基金会）。"
+    },
+    {
+      "q": "这个平台制定的是什么样的“标准”？企业需要强制执行吗？",
+      "a": "该平台的核心产出不是一套与ISSB或GRI并列的新会计准则或披露准则，而是跨框架的共同术语、概念定义、系统映射图谱和实施资源导航。企业和投资机构可以自愿参考这些公共资产来理解不同准则之间的对应关系，不需要将其作为独立的强制披露清单来执行。"
+    },
+    {
+      "q": "为什么研究“双重重要性”时会用到影响力管理平台？",
+      "a": "双重重要性包含财务重要性（企业价值受环境社会因素影响）和影响重要性（企业对环境社会产生影响）两个维度。由于ISSB侧重前者而GRI侧重后者，实务中经常出现概念混用。影响力管理平台由这两类标准的制定机构共同参与，其对影响力路径、重要性和SDGs贡献的界定能够提供更中立、跨机构的解释依据。"
+    }
+  ],
+  "relatedSlugs": [
+    "imp-45",
+    "gri-5",
+    "issb-2021",
+    "ifc-91",
+    "un-pri-36",
+    "aigcc-2016"
+  ],
+  "sources": [
+    {
+      "title": "About the Impact Management Platform 平台官方介绍",
+      "url": "https://impactmanagementplatform.org/about/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Key terms and concepts 核心术语与概念库",
+      "url": "https://impactmanagementplatform.org/terms-and-concepts/",
+      "type": "official-portal"
+    },
+    {
+      "title": "System Map 可持续与影响力标准框架映射图",
+      "url": "https://impactmanagementplatform.org/system-map/",
+      "type": "official-portal"
+    }
+  ]
+}

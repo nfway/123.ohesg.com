@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "ipsf-2019",
+  "name": "IPSF",
+  "longName": "International Platform on Sustainable Finance",
+  "longNameZh": "可持续金融国际平台",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "IPSF（可持续金融国际平台）与中欧CGT共同分类目录",
+  "metaDescription": "IPSF（可持续金融国际平台）由中欧等20多个经济体于2019年发起，核心成果为中欧共同分类目录（CGT）与M-CGT目录。",
+  "tldr": "IPSF（可持续金融国际平台）成立于2019年，是由欧盟与中国等20多个经济体共同发起的多边政府交流平台。其核心标志性成果为中欧《可持续金融共同分类目录（CGT）》以及纳入新加坡的《多边共同分类目录（M-CGT）》。中国人民银行担任其分类目录工作组联合主席，中欧CGT已直接指导数十只中资跨境绿色债券发行。",
+  "aboutZh": "2019年由中欧等20多个经济体共同发起的多边政府平台，标志性成果为中欧共同分类目录（CGT）及多边版本M-CGT。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q109449733",
+    "https://finance.ec.europa.eu/sustainable-finance/international-platform-sustainable-finance_en",
+    "https://finance.ec.europa.eu/banking/insurance/insurance-regulation_en"
+  ],
+  "esgTopics": {
+    "e": [
+      "中欧及多边绿色分类目录的共同标准比对",
+      "跨境绿色债券募集资金投向的环境界定"
+    ],
+    "s": [],
+    "g": [
+      "多边政府间可持续金融政策协调与工作组机制",
+      "分类目录工作组技术与政策磋商",
+      "跨境绿色资本市场互认与标准可比性研究"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "International Platform on Sustainable Finance (IPSF) 官方网站页",
+      "version": "欧盟委员会官方托管的IPSF主页",
+      "scope": "欧盟委员会金融与资本市场司官网上的IPSF专属页面，介绍IPSF的成员构成、多边政府间合作定位、工作组架构与最新会议活动。虽然网页托管于欧盟委员会域名下，但其内容是整个多边IPSF平台的官方入口。",
+      "mandatory": "政府间合作平台官方入口：发布成员合作进展与文件",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/international-platform-sustainable-finance_en"
+    },
+    {
+      "name": "共同分类目录（CGT）活动表更新官方页面",
+      "version": "欧盟委员会发布的CGT活动表更新官方文件页",
+      "scope": "该页面发布IPSF分类目录工作组关于共同分类目录（CGT）活动表（activities' table）的更新成果，列出符合中欧及成员经济体分类标准交集的经济活动与技术指标。这是理解CGT技术筛选条件如何更新的重要官方交付物页面。",
+      "mandatory": "官方工作组成果发布：供跨境绿色金融主体参考采用",
+      "url": "https://finance.ec.europa.eu/publications/update-common-ground-taxonomy-cgt-activities-table_en"
+    },
+    {
+      "name": "IPSF 2025 key deliverables including Annual Report 2025年度成果与年报页",
+      "version": "IPSF 2025年度关键交付物及年度报告页面",
+      "scope": "该官方出版物页面汇总了IPSF在2025年的关键交付成果（包括共同分类目录相关工作与M-CGT进展）及其年度报告。通过该页面可系统核实IPSF当年的工作组重点、新增成员动态与未来多边标准互认路线图。",
+      "mandatory": "政府间平台年度报告与交付物索引：供政策与市场研究使用",
+      "url": "https://finance.ec.europa.eu/publications/international-platform-sustainable-finance-2025-key-deliverables-including-annual-report_en"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国人民银行是IPSF的核心发起成员之一，并担任其分类目录工作组联合主席。中欧共同分类目录（CGT）及多边版本M-CGT直接解决了中资主体在境外发行绿色债券时面临的“中欧绿色标准不完全一致”痛点。",
+    "points": [
+      {
+        "title": "中资银行与央国企跨境绿债发行的标准依据",
+        "detail": "在卢森堡、伦敦、法兰克福或新加坡发行绿色债券的中资商业银行与中央企业，若募集资金投向同时满足中欧《绿色债券支持项目目录》交集（即CGT目录范围），可在发行框架和外部评审报告中明确引用CGT或M-CGT标准，增强国际投资者的认可度并减少尽职调查摩擦。"
+      },
+      {
+        "title": "多边版本M-CGT对东南亚绿色融资的意义",
+        "detail": "随着M-CGT将新加坡等更多经济体的分类标准纳入比对，中资企业在东盟开展光伏、储能、电动车及可持续交通投资时，可以参考多边共同分类目录判断其绿色资产在不同东道国之间的政策认定一致性。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "发行人与投资机构应用IPSF共同分类目录的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "获取最新版CGT或M-CGT活动表",
+        "detail": "从IPSF官网或其官方成果发布页下载当前有效的共同分类目录活动表更新版本，确认所依据的技术筛选阈值与目录生效状态。"
+      },
+      {
+        "step": 2,
+        "name": "映射拟融资项目的行业与活动代码",
+        "detail": "将拟募集资金投向的绿色项目（如风电、轨交、污水处理）对应到CGT中的具体经济活动条目，检查是否被纳入共同交集目录。"
+      },
+      {
+        "step": 3,
+        "name": "逐项核验环境技术与转型指标",
+        "detail": "对照目录条目列出的实质性贡献标准、温室气体强度阈值及其他环境目标要求，由项目团队准备技术参数证明和第三方评估材料。"
+      },
+      {
+        "step": 4,
+        "name": "在跨境发行文件中引用CGT/M-CGT标识",
+        "detail": "在绿色债券募集说明书、绿色融资框架及年度资金使用报告中明确披露项目与CGT/M-CGT条目的一致性，提升境内外投资者认可度。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "IPSF与相关可持续金融机制对比",
+    "columns": [
+      "对比主体",
+      "成员与发起性质",
+      "标志性产出",
+      "核心差异"
+    ],
+    "rows": [
+      [
+        "IPSF（本条目）",
+        "中欧等20多个经济体的多边政府平台",
+        "中欧共同分类目录（CGT）与M-CGT",
+        "专注各国绿色分类标准的跨境互认"
+      ],
+      [
+        "EU Platform on Sustainable Finance",
+        "欧盟委员会授权成立的欧盟专家咨询平台",
+        "为欧盟分类法（EU Taxonomy）提供政策建议",
+        "仅服务欧盟内部政策咨询，不同于多边IPSF"
+      ],
+      [
+        "香港可持续分类目录等本地目录",
+        "各司法辖区监管机构发布",
+        "本地绿色分类标准",
+        "单一辖区规则，而CGT/M-CGT是多标准交集"
+      ],
+      [
+        "UN SSEI",
+        "联合国四机构发起的交易所协作项目",
+        "交易所ESG披露指引数据库",
+        "面向证券交易所披露规则而非绿色资产目录"
+      ]
+    ],
+    "takeaway": "最需警惕的混淆是名称相近的IPSF（International Platform on Sustainable Finance，中欧等政府多边合作平台）与欧盟内部的Platform on Sustainable Finance。查中欧CGT成果只应认准IPSF官方页面。"
+  },
+  "faqs": [
+    {
+      "q": "IPSF和欧盟的Platform on Sustainable Finance有什么区别？",
+      "a": "两者是两个不同机构，名称相近但极易混淆。IPSF全称International Platform on Sustainable Finance（可持续金融国际平台），是欧盟与中国等20多个经济体于2019年共同发起的多边政府间合作平台，代表成果是中欧共同分类目录（CGT）。而Platform on Sustainable Finance是欧盟委员会在欧盟内部设立的专家咨询平台，主要为欧盟自身的可持续分类法和绿色债券标准提供政策咨询。"
+    },
+    {
+      "q": "中欧共同分类目录（CGT）是强制执行的标准吗？",
+      "a": "不是强制法规。CGT是IPSF分类目录工作组通过系统比对《中国绿色债券支持项目目录》与欧盟分类法（EU Taxonomy）后形成的“共同交集”目录，属于国际自愿性互认工具。中资发行人在境外发行绿色债券时可以自愿声明项目符合CGT标准，而是否需要符合欧盟或中国本地法规的强制目录要求仍取决于具体发行地的监管规定。"
+    },
+    {
+      "q": "什么是M-CGT？它与最初的CGT有什么不同？",
+      "a": "M-CGT全称Multilateral Common Ground Taxonomy（多边共同分类目录），是在早期中欧双边共同分类目录（CGT）基础上扩展的多边版本。它在保留中欧标准比对成果的同时，纳入了新加坡等更多IPSF成员经济体的绿色分类标准，目标是为更多跨境绿色金融活动提供统一、可比的多边参考基准。"
+    },
+    {
+      "q": "中国人民银行在IPSF中发挥什么作用？",
+      "a": "中国是IPSF的共同发起方之一，中国人民银行担任IPSF分类目录工作组的联合主席。这一角色使中国监管机构直接参与了中欧共同分类目录（CGT）和多边共同分类目录（M-CGT）活动表的技术磋商、条款比对与版本更新，是连接中国绿色金融标准与国际分类体系的重要制度桥梁。"
+    }
+  ],
+  "relatedSlugs": [
+    "eu-gbs-2024",
+    "efrag-2001",
+    "asfi-64",
+    "2-ii-90",
+    "acga-1999",
+    "aigcc-2016"
+  ],
+  "sources": [
+    {
+      "title": "IPSF 欧盟委员会官网平台主页",
+      "url": "https://finance.ec.europa.eu/sustainable-finance/international-platform-sustainable-finance_en",
+      "type": "official-portal"
+    },
+    {
+      "title": "IPSF 共同分类目录（CGT）活动表更新官方页面",
+      "url": "https://finance.ec.europa.eu/publications/update-common-ground-taxonomy-cgt-activities-table_en",
+      "type": "official-portal"
+    },
+    {
+      "title": "IPSF 2025 key deliverables including Annual Report 年度成果与年报",
+      "url": "https://finance.ec.europa.eu/publications/international-platform-sustainable-finance-2025-key-deliverables-including-annual-report_en",
+      "type": "official-report"
+    }
+  ]
+}

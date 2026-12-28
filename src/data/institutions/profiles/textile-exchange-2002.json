@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "textile-exchange-2002",
+  "name": "Textile Exchange",
+  "longName": "Textile Exchange",
+  "longNameZh": "纺织品交易所",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Textile Exchange（纺织品交易所）GRS与材料标准解读",
+  "metaDescription": "纺织品交易所2002年成立，是纺织行业优选纤维与材料标准制定机构，拥有GRS、RCS、OCS、RWS、RDS认证，并整合为Materials Matter标准。",
+  "tldr": "Textile Exchange（纺织品交易所）2002年成立，是全球纺织行业优选纤维与材料标准制定机构，拥有全球回收标准（GRS）、回收含量标准（RCS）、有机含量标准（OCS），并将现有标准整合为统一的Materials Matter标准，已发布最终准则与过渡政策。中国是全球GRS、RCS获证工厂数量最多的国家，出口企业普遍需通过监管链交易证书审核。",
+  "aboutZh": "全球纺织行业优选纤维与材料标准制定机构，管理GRS、RCS、OCS、RWS、RDS等认证并整合为Materials Matter标准，中国是全球获证工厂数量最多的国家。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131885371",
+    "https://textileexchange.org/materials-matter-standards-transition/"
+  ],
+  "esgTopics": {
+    "e": [
+      "再生纤维与回收材料含量核证（GRS、RCS）",
+      "有机天然纤维含量核证（OCS）",
+      "材料基准与优选纤维采购比例"
+    ],
+    "s": [
+      "再生与有机供应链的劳工与社会要求"
+    ],
+    "g": [
+      "监管链交易证书（TC）与供应链可追溯"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Materials Matter标准（TE-MM-STN-101 V1.0）文本",
+      "version": "V1.0（2025年12月发布）",
+      "scope": "Textile Exchange整合GRS、RCS、OCS、RWS、RDS等现有标准形成的新一代统一材料标准文本，规定纤维与材料生产、加工及监管链环节的准则要求，并配套过渡政策指导获证组织迁移。正式生效安排以官方过渡政策为准。",
+      "mandatory": "第三方认证规则：经认可认证机构审核后适用",
+      "url": "https://www.textileexchange.org/app/uploads/2025/12/TE-MM-STN-101-V1.0-Materials-Matter-Standard-1.pdf"
+    },
+    {
+      "name": "Materials Matter标准过渡政策（TE-MM-POL-102 V1.0）",
+      "version": "V1.0（2026年4月发布）",
+      "scope": "规定现有GRS、RCS、OCS、RWS、RDS认证向Materials Matter标准过渡的时间安排、获证组织分级（Tier 1至Tier 4）对应的过渡路径及证书有效期处理方式，是已获证工厂与贸易商安排重新审核的直接依据。",
+      "mandatory": "过渡政策：对现有获证组织具有约束力",
+      "url": "https://textileexchange.org/app/uploads/2026/04/TE-MM-POL-102-V1.0-Materials-Matter-Transition-Policy.pdf"
+    },
+    {
+      "name": "Textile Exchange标准目录页",
+      "version": "官网现行标准目录（持续更新）",
+      "scope": "汇总Textile Exchange现行全部标准，包括GRS、RCS、OCS、RWS、RDS及Materials Matter标准，提供各标准的文本下载入口与适用范围说明，是出口企业确认适用标准和查找正式文本的官方目录。",
+      "mandatory": "标准目录：供获证组织与认证机构查阅",
+      "url": "https://textileexchange.org/standards/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球GRS、RCS获证工厂数量第一的国家，出口欧美服装、箱包、家纺与再生塑料切片企业普遍需要通过Textile Exchange监管链交易证书审核，以证明再生或有机材料的含量与来源。",
+    "points": [
+      {
+        "title": "出口工厂的认证需求",
+        "detail": "向欧美品牌供应再生涤纶、再生棉或有机棉产品的中国工厂，通常被客户要求持有GRS、RCS或OCS认证，并在每批货物出货时出具监管链交易证书供客户核验。"
+      },
+      {
+        "title": "监管链与交易证书管理",
+        "detail": "获证企业需建立物料平衡台账，记录再生或有机原料的采购、投入、产出与库存，并通过交易证书在供应链各环节传递含量声明，审核不合规将影响证书有效性。"
+      },
+      {
+        "title": "向Materials Matter标准过渡",
+        "detail": "已获证的中国工厂与贸易商需按过渡政策确定自身所属层级与过渡时间，安排重新审核；尚未获证的企业可直接评估按新标准申请认证的可行性。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "纺织出口企业申请Textile Exchange认证的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认客户要求与适用标准",
+        "detail": "与客户确认所需标准（GRS、RCS、OCS、RWS、RDS或Materials Matter）及认证层级，核对产品所用纤维是否在标准覆盖范围内。"
+      },
+      {
+        "step": 2,
+        "name": "选择认证机构并建立体系",
+        "detail": "选择经认可的认证机构，建立物料平衡、供应商验证与文件管理流程，确保再生或有机原料可追溯至获证来源。"
+      },
+      {
+        "step": 3,
+        "name": "接受审核并获取证书",
+        "detail": "配合认证机构完成现场审核，整改不符合项后取得证书，并在证书有效期内接受年度监督审核。"
+      },
+      {
+        "step": 4,
+        "name": "出具交易证书与持续合规",
+        "detail": "每批出货前申请交易证书，向客户传递含量声明；关注Materials Matter过渡政策，按所属层级安排标准切换。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Textile Exchange与纺织行业相邻标准的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Textile Exchange（本条目）",
+        "优选纤维与材料标准及监管链认证",
+        "第三方认证规则，由品牌采购要求驱动",
+        "GRS、RCS、OCS等材料含量标准，向Materials Matter整合"
+      ],
+      [
+        "ZDHC",
+        "鞋服供应链化学品管理标准",
+        "由品牌供应链要求驱动",
+        "生产限用物质清单（MRSL）与废水指南，关注化学品输入"
+      ],
+      [
+        "BCI",
+        "Better Cotton棉花可持续标准",
+        "由品牌采购要求驱动",
+        "聚焦棉花种植环节的可持续性要求"
+      ],
+      [
+        "SAC",
+        "可持续服装联盟，Higg指数工具",
+        "行业自愿评估工具",
+        "工厂与品牌层面的绩效评估工具，不发放材料含量证书"
+      ]
+    ],
+    "takeaway": "Textile Exchange认证解决材料含量与来源可信度，ZDHC管理化学品投入，BCI聚焦棉花，SAC提供绩效评估；出口纺织企业通常需同时应对多套要求，应按客户采购标准组合申请。"
+  },
+  "faqs": [
+    {
+      "q": "Textile Exchange是什么机构？",
+      "a": "Textile Exchange（纺织品交易所）2002年成立，是全球纺织行业优选纤维与材料标准制定机构，拥有全球回收标准（GRS）、回收含量标准（RCS）、有机含量标准（OCS）、负责任羊毛标准（RWS）与负责任羽绒标准（RDS）。"
+    },
+    {
+      "q": "GRS认证对中国出口工厂意味着什么？",
+      "a": "GRS是全球回收标准，证明产品中再生材料的含量与来源，并对环境和社会责任管理提出要求。中国是全球GRS获证工厂数量最多的国家，出口欧美服装、箱包与家纺产品的工厂通常被客户要求持有GRS认证并在出货时提供交易证书。"
+    },
+    {
+      "q": "Materials Matter标准会取代现有标准吗？",
+      "a": "Textile Exchange正将GRS、RCS、OCS、RWS、RDS等标准整合为统一的Materials Matter标准，已发布V1.0标准文本与过渡政策。已获证组织需按过渡政策规定的层级与时间安排完成切换，具体生效安排以官方政策为准。"
+    },
+    {
+      "q": "什么是Textile Exchange的交易证书（TC）？",
+      "a": "交易证书是监管链认证中由认证机构出具的批次文件，记录出货产品的材料含量与来源，随货物在供应链各环节传递。品牌与零售商据此核验再生或有机材料声明，工厂需具备有效证书和物料平衡记录才能申请。"
+    }
+  ],
+  "relatedSlugs": [
+    "zdhc-2011",
+    "bci-2009",
+    "sac-2009",
+    "lwg-2005",
+    "smart-freight-centre-2013",
+    "irma-2006"
+  ],
+  "sources": [
+    {
+      "title": "Textile Exchange Materials Matter标准过渡专页",
+      "url": "https://textileexchange.org/materials-matter-standards-transition/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Textile Exchange公布Materials Matter标准最终准则新闻稿",
+      "url": "https://textileexchange.org/news/final-materials-matter-standard-criteria-announced/",
+      "type": "official-notice"
+    },
+    {
+      "title": "Textile Exchange现行标准目录（GRS、RCS、OCS等）",
+      "url": "https://textileexchange.org/standards/",
+      "type": "official-directory"
+    }
+  ]
+}

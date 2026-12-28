@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "pefc-1999",
+  "name": "PEFC",
+  "longName": "Programme for the Endorsement of Forest Certification",
+  "longNameZh": "森林认证体系认可计划",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "PEFC（森林认证体系认可计划）森林认证与EUDR模块",
+  "metaDescription": "森林认证体系认可计划1999年成立，与FSC并列全球两大森林认证体系，互认各国国家体系，并已推出对接欧盟零毁林法案（EUDR）的尽调模块。",
+  "tldr": "PEFC全称森林认证体系认可计划，1999年成立，与FSC并列全球两大森林管理与产销监管链（CoC）认证体系，通过认可各国国家森林认证体系实现互认，并为中小林场主提供低成本认证路径。PEFC已推出对接欧盟零毁林法案（EUDR）的尽职调查模块，并与中国森林认证体系（CFCC）实现国际互认，服务中国造纸、纸包装、木材与家具出口企业应对欧洲零毁林与可持续采购审核。",
+  "aboutZh": "1999年成立的国际森林认证体系，通过认可各国国家认证架构实现互认，提供森林管理与产销监管链认证，并与中国森林认证体系（CFCC）互认，配套EUDR尽调模块。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q2112204",
+    "https://pefc.org/what-we-do/our-approach"
+  ],
+  "esgTopics": {
+    "e": [
+      "可持续森林管理与认证",
+      "产销监管链（CoC）与木材来源可追溯",
+      "欧盟零毁林法案（EUDR）尽职调查模块"
+    ],
+    "s": [
+      "林场社区权益与工人安全要求"
+    ],
+    "g": [
+      "国家森林认证体系互认与治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "PEFC标准与技术文件目录页",
+      "version": "官网现行标准目录（持续修订）",
+      "scope": "汇集PEFC森林管理、产销监管链（CoC）、认证机构认可及国家体系评估等标准与技术文件，规定林场认证与木材加工、贸易企业监管链认证的要求，是林纸与家具企业申请认证时查找适用标准的官方入口。",
+      "mandatory": "第三方认证规则：经认可认证机构审核后适用",
+      "url": "https://pefc.org/standards-implementation/standards-and-guides"
+    },
+    {
+      "name": "PEFC标准制定流程页",
+      "version": "官网现行流程说明",
+      "scope": "说明PEFC标准的多方参与修订流程、公开征求意见与利益相关方参与机制，帮助企业和行业协会了解标准更新周期及参与渠道。该页面为流程说明，不含具体条款。",
+      "mandatory": "流程说明：供利益相关方参与标准修订参考",
+      "url": "https://pefc.org/standards-implementation/how-our-standards-are-developed"
+    },
+    {
+      "name": "PEFC认证数据查询接口（Certification API）",
+      "version": "官网现行查询服务",
+      "scope": "面向采购方与供应链企业的认证数据查询服务，可实时核验供应商证书的有效性、认证范围与有效期，支持欧盟零毁林法案下的供应商尽调与采购系统对接。",
+      "mandatory": "查询工具：用于采购方核验证书有效性",
+      "url": "https://pefc.org/resources/certification-api"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "PEFC已与中国森林认证体系（CFCC）实现国际互认，广泛服务中国造纸、纸包装、木材与家具出口企业应对欧洲零毁林法案（EUDR）与可持续采购审核，认证数据可供采购方在线核验。",
+    "points": [
+      {
+        "title": "与CFCC互认的意义",
+        "detail": "中国森林认证体系（CFCC）与PEFC互认后，依据CFCC标准获证的中国林场与加工企业可同时获得PEFC认可，便于向要求PEFC认证的国际买家供货，降低重复认证成本。"
+      },
+      {
+        "title": "出口企业的监管链认证",
+        "detail": "造纸、纸包装、木材与家具出口企业需取得PEFC产销监管链认证，建立原料来源与认证含量的记录，并随货传递认证声明，满足欧美买家的可持续采购政策。"
+      },
+      {
+        "title": "EUDR尽职调查准备",
+        "detail": "向欧盟出口木材及相关产品的企业需履行零毁林尽职调查义务，可借助PEFC的EUDR尽调模块与认证数据接口收集供应商信息、核验证书并保存追溯记录。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "林纸与家具出口企业取得PEFC认证的操作路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定认证类型与范围",
+        "detail": "区分森林管理认证与产销监管链认证，根据企业角色（林场、加工厂、贸易商）确定认证范围及适用标准。"
+      },
+      {
+        "step": 2,
+        "name": "建立来源追溯与物料平衡",
+        "detail": "建立原料采购记录、认证含量计算与物料平衡制度，确保PEFC认证材料与非认证材料可区分并接受核查。"
+      },
+      {
+        "step": 3,
+        "name": "选择认证机构并审核",
+        "detail": "选择经PEFC认可的认证机构完成审核，整改不符合项后取得证书，并在有效期内接受年度监督审核。"
+      },
+      {
+        "step": 4,
+        "name": "传递声明与支持EUDR尽调",
+        "detail": "随货出具认证声明，使用PEFC认证数据接口向欧盟客户提供证书核验信息，并保存尽职调查记录。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "PEFC与其他森林与农业可持续认证的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "PEFC（本条目）",
+        "国际森林认证体系认可计划",
+        "第三方认证规则，经认可机构审核后适用",
+        "认可各国国家体系互认，森林管理与产销监管链认证"
+      ],
+      [
+        "FSC",
+        "森林管理委员会，森林管理与监管链认证",
+        "第三方认证规则",
+        "全球统一标准框架，与PEFC并列为两大体系"
+      ],
+      [
+        "CFCC",
+        "中国森林认证体系",
+        "中国国内自愿性认证，与PEFC互认",
+        "国家层面森林认证体系，经PEFC认可后国际通行"
+      ],
+      [
+        "Rainforest Alliance",
+        "农业可持续认证与雨林保护标准",
+        "第三方认证规则",
+        "聚焦农产品种植园，提供零毁林与追溯方案"
+      ]
+    ],
+    "takeaway": "PEFC与FSC是两大森林认证体系，中国企业可经CFCC互认路径取得PEFC认证；面对EUDR要求时，认证结合尽调记录共同构成合规证据。"
+  },
+  "faqs": [
+    {
+      "q": "PEFC是什么机构？",
+      "a": "PEFC全称森林认证体系认可计划，1999年成立，通过认可各国国家森林认证体系实现国际互认，提供森林管理与产销监管链认证，与FSC并列为全球两大森林认证体系。"
+    },
+    {
+      "q": "PEFC与中国森林认证体系（CFCC）是什么关系？",
+      "a": "PEFC已与中国森林认证体系（CFCC）实现国际互认，依据CFCC标准获证的中国林场与加工企业可同时获得PEFC认可，向要求PEFC认证的国际买家供货时无需重复认证。"
+    },
+    {
+      "q": "PEFC认证如何帮助企业应对欧盟零毁林法案？",
+      "a": "PEFC已推出对接欧盟零毁林法案的尽职调查模块，并提供认证数据查询接口，企业可据此核验供应商证书、收集地理定位与来源信息并保存追溯记录，作为履行EUDR尽职调查义务的证据之一。"
+    },
+    {
+      "q": "PEFC与FSC应如何选择？",
+      "a": "两者均为国际森林认证体系，PEFC通过认可国家体系实现互认并适合中小林场参与，FSC采用全球统一标准。企业应根据客户采购政策、原料来源地与认证成本选择，部分企业会同时持有两种认证。"
+    }
+  ],
+  "relatedSlugs": [
+    "fsc-1993",
+    "rainforest-alliance-1987",
+    "tnfd-2021",
+    "sbti-flag-2022",
+    "bci-2009",
+    "accountability-81"
+  ],
+  "sources": [
+    {
+      "title": "PEFC认证企业与证书查询页",
+      "url": "https://pefc.org/find-certified",
+      "type": "official-directory"
+    },
+    {
+      "title": "PEFC工作方式介绍页",
+      "url": "https://pefc.org/what-we-do/our-approach",
+      "type": "official-portal"
+    },
+    {
+      "title": "PEFC标准合规保障页",
+      "url": "https://pefc.org/standards-implementation/assuring-compliance",
+      "type": "official-portal"
+    }
+  ]
+}

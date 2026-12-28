@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "eba-2011",
+  "name": "EBA",
+  "longName": "European Banking Authority",
+  "longNameZh": "欧洲银行管理局",
+  "status": "active",
+  "archetype": "regulator-policy",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "EBA（欧洲银行管理局）第三支柱 ESG 披露指南",
+  "metaDescription": "EBA 制定欧盟银行第三支柱 ESG 风险强制披露模板、绿色资产比率（GAR）规则及 ESG 风险管理与情景分析审慎监管指南，直接影响在欧中资银行。",
+  "tldr": "欧洲银行管理局（EBA）成立于2011年，负责制定欧盟银行业第三支柱（Pillar 3）ESG 风险强制披露模板、绿色资产比率（GAR）规则，以及 ESG 风险管理与转型计划审慎监管指南和情景分析指南。中资银行欧洲子行直接适用其审慎与披露框架，其方法论亦常被国内商业银行对标借鉴。",
+  "aboutZh": "欧盟银行业审慎监管机构，制定银行第三支柱 ESG 披露模板、绿色资产比率（GAR）及 ESG 风险管理和情景分析指南。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q769548"
+  ],
+  "esgTopics": {
+    "e": [
+      "绿色资产比率（GAR）与分类法敞口",
+      "气候与环境风险敞口指标披露"
+    ],
+    "s": [
+      "银行社会与治理风险纳入审慎框架"
+    ],
+    "g": [
+      "银行 ESG 风险治理与转型计划",
+      "气候情景分析在审慎评估中的应用"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "EBA《ESG 风险管理指南》官方页面（Guidelines on the management of ESG risks）",
+      "version": "EBA 正式指南专页现行版本",
+      "scope": "该链接为 EBA 关于 ESG 风险管理指南（Guidelines on the management of ESG risks）的官方专题页面，提供正式指南文本下载入口、适用范围与实施安排说明。指南属于 EBA 审慎监管指引体系（成员国监管机构须说明遵循或解释偏离原因），不是第三支柱披露模板本身，两者在风险管理与外部披露上互为补充。",
+      "mandatory": "审慎监管指南；成员国监管机构须按 comply or explain 原则执行",
+      "url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/sustainable-finance/guidelines-management-esg-risks"
+    },
+    {
+      "name": "EBA《ESG 情景分析指南》官方页面（Guidelines on ESG scenario analysis）",
+      "version": "EBA 情景分析指南现行专页",
+      "scope": "该链接为 EBA 关于 ESG 情景分析指南的官方页面，规定银行在气候与环境风险情景设计、压力传导假设及结果应用方面的监管期望。该页面提供指南文件与官方说明，不替代具体银行第三支柱披露表格模板，但情景分析结果会直接影响银行风险管理报告与资本充足性评估叙事。",
+      "mandatory": "审慎监管指南；适用机构按指南时间表落实",
+      "url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/sustainable-finance/guidelines-esg-scenario-analysis"
+    },
+    {
+      "name": "EBA Reporting Frameworks 报告框架专页（第三支柱模板入口）",
+      "version": "Reporting frameworks 现行框架版本",
+      "scope": "该链接为 EBA 官方报告框架（Reporting frameworks）专题页，汇总银行监管与披露报告框架的发布版本、实施时间表和技术包下载入口，是获取第三支柱 ESG 披露模板（Pillar 3 ESG templates）及配套实施技术标准说明的官方渠道。页面为框架发布索引而非单张表格，机构须按自身报告期选择对应版本包。",
+      "mandatory": "监管报告框架索引；第三支柱适用模板具强制披露性",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在欧盟设立子行或大型分支机构的中资银行，需直接按照 EBA 规则及成员国监管转化执行第三支柱 ESG 强制披露、绿色资产比率（GAR）计算及 ESG 风险治理指南。同时，国内商业银行在开发自身气候压力测试模型与转型风险评级工具时，也普遍将 EBA 方法论视为国际审慎对标基准之一。",
+    "points": [
+      {
+        "title": "中资银行欧洲子行法定披露",
+        "detail": "在欧中资银行子行须按适用报告期披露 Pillar 3 ESG 模板中的气候相关指标、欧盟分类法对齐敞口与绿色资产比率（GAR），其计算口径必须与财务和授信台账系统打通。"
+      },
+      {
+        "title": "GAR 计算对中资资产结构的挑战",
+        "detail": "GAR 衡量银行放贷与投资组合中符合欧盟分类法的绿色资产占比。中资银行欧洲子行若客户多为传统工商业或贸易融资，核算分类法对齐比例时容易面临客户数据不足或口径偏低的压力。"
+      },
+      {
+        "title": "国内银行对标风险管理工具",
+        "detail": "EBA 的 ESG 风险指南和情景分析框架为银行如何将物理风险与转型风险嵌入授信审批、行业限额和内部资本评估提供了结构化模板，可供国内银行完善本土压力测试参考。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "银行机构落实 EBA ESG 审慎与披露框架的四步流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认机构适用层级",
+        "detail": "核对在欧银行法人规模、上市状态及属于重要机构还是中小型机构，确认适用的第三支柱披露频率与模板简化豁免范围。"
+      },
+      {
+        "step": 2,
+        "name": "映射 GAR 与分类法数据",
+        "detail": "向企业授信客户收集其 EU Taxonomy 对齐收入或资本开支占比数据，建立逐笔贷款与分类法技术筛选标准的映射及数据缺口处理规则。"
+      },
+      {
+        "step": 3,
+        "name": "嵌入 ESG 风险管理",
+        "detail": "按 EBA 指南将气候与环境风险纳入风险偏好声明、行业授信政策及内部治理，使用情景分析评估转型与物理冲击对资产质量的影响。"
+      },
+      {
+        "step": 4,
+        "name": "生成并披露 Pillar 3 报告",
+        "detail": "通过 EBA 报告框架指定技术包校验 ESG 模板数据勾稽关系，经内部审批后在银行年度或半年度披露文件中公开发布。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "EBA 与 ESMA 及 PCAF 在可持续金融中的职能对比",
+    "columns": [
+      "机构/倡议",
+      "核心定位",
+      "对银行的约束方式",
+      "标志性工具"
+    ],
+    "rows": [
+      [
+        "EBA（本条目）",
+        "欧盟银行审慎监管标准制定者",
+        "第三支柱强制披露、审慎风险管理指南",
+        "GAR 绿色资产比率、Pillar 3 ESG 模板"
+      ],
+      [
+        "ESMA",
+        "证券、基金与 ESG 评级监管",
+        "ESG 评级机构牌照与基金披露协调",
+        "ESG 评级规则手册、基金命名指引"
+      ],
+      [
+        "PCAF",
+        "金融行业碳核算行业联盟",
+        "自愿性核算方法指引（部分被监管引用）",
+        " financed emissions 融资排放核算方法"
+      ],
+      [
+        "NGFS",
+        "央行与监管机构绿色金融网络",
+        "研究、情景与政策共识参考",
+        "NGFS 气候情景库与自然风险框架"
+      ]
+    ],
+    "takeaway": "EBA 管的是银行自身的审慎稳健与资产负债表的 ESG 风险，不同于管评级行业的 ESMA 或做行业方法的 PCAF；其模板具有直接的监管报送刚性。"
+  },
+  "faqs": [
+    {
+      "q": "绿色资产比率（GAR）和银行的绿色贷款余额占比有什么区别？",
+      "a": "普通宣传口径的绿色贷款余额占比通常按银行自身绿色信贷目录或监管绿色贷款统计口径计算；而 GAR 是 EBA 第三支柱规则下严格对齐欧盟分类法（EU Taxonomy）的指标，分子必须满足特定经济活动的分类法技术筛选及最低保障要求，分母和涵盖的资产范围也有明确模板界定。因此银行内部绿色贷款占比高，并不必然意味着 GAR 数值高。"
+    },
+    {
+      "q": "所有欧盟银行都必须披露一模一样的 ESG 模板吗？",
+      "a": "不是一刀切。第三支柱披露义务通常根据机构的规模、上市交易属性及是否属于特定重要机构分级适用，小型或非上市机构可能适用简化模板或降低披露频率。但符合强制披露门槛的银行必须严格使用 EBA 发布并经监管程序确定的模板格式与填报说明，不能自行删改列项或改变指标定义。"
+    },
+    {
+      "q": "EBA 指南中的 comply or explain 是什么意思？",
+      "a": "comply or explain（遵守或解释）是欧盟监管指南常见的实施机制：成员国监管机构及受监管银行原则上应遵守指南规定，若因特殊业务情况未能完全遵守，须向主管监管机构解释原因并说明替代风险控制措施。这不等于指南可以随意忽略，尤其是对于 ESG 治理、风险识别与情景分析等核心审慎要求，解释不充分的机构可能面临监管整改要求。"
+    },
+    {
+      "q": "EBA 的气候情景分析结果能直接用于计算资本要求加点吗？",
+      "a": "EBA 情景分析与风险管理指南强调将情景结果用于风险识别、战略规划和资本充足性评估的内部管理过程，但具体如何影响监管资本要求或 Pillar 2 资本加点，取决于监管机构对模型成熟度与结果严重性的审慎判断。在制度演进初期，监管更强调银行理解风险传导并制定管理措施，而非简单机械地把单一情景损失等同于固定资本罚金。"
+    }
+  ],
+  "relatedSlugs": [
+    "csrd-2022",
+    "pcaf-2015",
+    "unep-fi-75",
+    "esma-2011",
+    "bcbs-1974"
+  ],
+  "sources": [
+    {
+      "title": "EBA 可持续金融官方专页",
+      "type": "official-portal",
+      "url": "https://www.eba.europa.eu/regulation-and-policy/sustainable-finance"
+    },
+    {
+      "title": "EBA Reporting Frameworks 报告框架官方专页",
+      "type": "official-portal",
+      "url": "https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks"
+    },
+    {
+      "title": "EBA Single Rulebook 单一规则手册入口",
+      "type": "official-directory",
+      "url": "https://www.eba.europa.eu/activities/single-rulebook"
+    }
+  ]
+}

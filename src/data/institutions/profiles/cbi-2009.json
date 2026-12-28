@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "cbi-2009",
+  "name": "CBI",
+  "longName": "Climate Bonds Initiative",
+  "longNameZh": "气候债券倡议组织",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CBI 气候债券倡议组织：气候债券标准与认证体系",
+  "metaDescription": "CBI气候债券倡议组织成立于2009年，管理气候债券标准CBS v4.3与行业部门准则，并维护认可核查机构名单与认证体系。",
+  "tldr": "CBI（气候债券倡议组织）成立于2009年，是气候债券标准（CBS v4.3）、气候债券分类方案及韧性准则的制定与认证管理母机构，负责制定分行业技术筛选门槛、维护全球认可核查机构名单并管理气候债券认证流程，为中资发行人贴标离岸绿债提供与ICMA原则互补的技术与认证框架。",
+  "aboutZh": "CBI成立于2009年，制定气候债券标准CBS v4.3、行业部门准则与韧性准则，并运营认可核查机构名单及气候债券认证机制。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q110723675",
+    "https://www.climatebonds.net/expertise/taxonomy/national-regional-taxonomies-landscape"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候债券标准与分行业脱碳技术门槛",
+      "气候债券分类方案与转型路径认定",
+      "气候韧性准则与气候适应资产筛选"
+    ],
+    "s": [],
+    "g": [
+      "认可核查机构管理与认证程序合规",
+      "募集资金用途认证的投后核查与报告"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "气候债券标准（Climate Bonds Standard）专页",
+      "version": "现行标准体系 CBS v4.3 官方专页",
+      "scope": "该页面为气候债券标准（CBS）官方介绍入口，说明气候债券标准的整体架构、与ICMA绿色债券原则的衔接及认证通用要求。相比单纯的原则性指引，CBS通过叠加分行业技术准则设定更具体的合格资产与排放表现门槛，是申请CBI认证的顶层规则依据。",
+      "mandatory": "自愿认证规则：申请CBI认证的债券或债务工具须符合该标准",
+      "url": "https://www.climatebonds.net/our-expertise/standard-sector-criteria-certification/the-standard"
+    },
+    {
+      "name": "气候债券行业部门准则（Sector Criteria）",
+      "version": "现行分行业技术准则（与 CBS 配套持续更新）",
+      "scope": "该页面汇集CBI针对不同行业制定的技术部门准则及可用于认证的准则范围说明，对能源、交通、建筑等具体资产与活动的排放强度、能效水平或转型路径设定量化筛选条件，直接决定募集资金投向能否被认定为符合气候债券标准。",
+      "mandatory": "认证必备技术门槛：拟认证资产须满足对应行业部门准则",
+      "url": "https://www.climatebonds.net/expertise/standard-sector-criteria-certification/sector-criteria"
+    },
+    {
+      "name": "气候债券认证流程与机制专页（Certification）",
+      "version": "现行认证程序说明（持续更新）",
+      "scope": "该链接为CBI认证机制官方专页，说明申请认证、委任认可核查机构（Approved Verifier）、独立核查、CBI发证以及投后报告的程序安排，并提供募集资金用途认证及认可核查机构加入等子页面入口；属于认证服务与流程说明页面而非标准正文。",
+      "mandatory": "自愿性第三方认证程序：由发行人申请并经认可核查机构核查",
+      "url": "https://www.climatebonds.net/expertise/standard-sector-criteria-certification/certification"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "CBI联合中债登发布《中国绿色债券市场报告》，中资发行人贴标离岸绿色债券时常采用CBI认证以增强国际投资者信任，其体系与CBS v4.3及韧性准则形成闭环。",
+    "points": [
+      {
+        "title": "中资离岸绿债认证采信",
+        "detail": "中资发行人在香港及海外市场发行贴标绿色债券时，可将CBI认证作为ICMA绿色债券原则之外的增量质量证明，向国际投资者证明底层资产达到CBS行业技术门槛，并借助认可核查机构完成独立核查。"
+      },
+      {
+        "title": "本土绿色分类衔接对照",
+        "detail": "CBI维护国家与地区分类法比较研究，并联合中债登开展中国绿色债券市场研究。中资企业在跨境发行中需对照境内绿色债券目录与CBI分类方案及部门准则的差异，明确募集资金资产是否落入可认证范围。"
+      },
+      {
+        "title": "转型与韧性资产筛选",
+        "detail": "除传统绿色资产外，CBI的韧性准则（Resilience Criteria）与cbs-v43-2025、cbi-resilience-2025体系为气候适应和转型类项目提供评估视角，适用于有海外融资需求的新能源、电网及基础设施企业。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "申请CBI气候债券认证的操作步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认资产类别与准则覆盖",
+        "detail": "查阅CBI可用于认证的部门准则范围，判断发行人拟纳入募集资金池的绿色或转型资产是否已有对应行业准则且满足其版本要求。"
+      },
+      {
+        "step": 2,
+        "name": "开展内部筛选与预评估",
+        "detail": "逐项比对部门准则中的排放强度、能效或技术配置门槛，剔除不符合条件的资产，建立可追溯的合格资产清单与数据支撑台账。"
+      },
+      {
+        "step": 3,
+        "name": "委任认可核查机构核查",
+        "detail": "从CBI全球认可核查机构名单中选择核查方，就发行前或发行后募集资金用途合规性及资产达标情况开展独立核查并出具核查报告。"
+      },
+      {
+        "step": 4,
+        "name": "取得认证并履行投后报告",
+        "detail": "向CBI提交认证申请及核查材料，获批后在债券存续期内按规则使用认证标识，并按期完成资金分配与资产表现的持续报告。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CBI认证体系与ICMA及欧盟绿债规则对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "CBI（本条目）",
+        "CBS v4.3、部门准则与认证机制",
+        "自愿认证体系，面向全球发行人与投资者",
+        "设行业量化技术门槛，并管理认可核查机构与认证发证"
+      ],
+      [
+        "ICMA",
+        "GBP、SBP、SLBP等债券原则",
+        "自愿自律原则，适用国际债券市场",
+        "侧重资金用途管理与披露流程，不设统一量化技术门槛"
+      ],
+      [
+        "气候债券标准 CBS v4.3（规则实体）",
+        "气候债券标准具体版本规则",
+        "CBI体系下的核心标准文本",
+        "规定认证总体要求、资金用途规则及与部门准则的关系"
+      ],
+      [
+        "欧盟绿色债券条例（EU GBS）",
+        "欧盟绿色债券监管条例",
+        "欧盟法规定义的自愿性条例框架",
+        "与欧盟分类法对齐，外部评审机构须满足欧盟监管要求"
+      ]
+    ],
+    "takeaway": "若发行人仅需通用绿色债券披露框架可选ICMA GBP；若需以行业技术门槛和第三方认证证明气候表现，CBI体系更具针对性。"
+  },
+  "faqs": [
+    {
+      "q": "CBI与ICMA在绿色债券标准上有什么本质区别？",
+      "a": "ICMA主要制定绿色债券原则（GBP）等市场自律原则，回答资金用途管理、项目筛选流程、披露与外部评审等治理问题；CBI则运营气候债券标准CBS及分行业技术部门准则，规定具体资产和活动的量化技术门槛，并通过认可核查机构提供正式认证服务。两者互补而非互斥，中资离岸发行常同时参考。"
+    },
+    {
+      "q": "CBI认可核查机构在认证中承担什么角色？",
+      "a": "CBI维护全球认可核查机构名单，申请气候债券认证的发行人须委任其中的认可核查机构进行独立核查。核查机构负责验证拟认证债券的募集资金用途、资产池是否满足CBS通用要求及对应行业部门准则，CBI基于核查结果与申请材料决定是否授予认证。"
+    },
+    {
+      "q": "什么是CBI韧性准则（Resilience Criteria）？",
+      "a": "韧性准则（Resilience Criteria）是CBI制定的气候适应与韧性类资产筛选规则，用于识别能够降低气候相关风险、提升应对极端气候能力的项目与投资活动。它与气候债券分类方案和CBS标准体系共同构成CBI的规则矩阵，在百科关系中与cbi-resilience-2025条目形成母子闭环。"
+    },
+    {
+      "q": "CBI的气候债券标准目前对应哪个版本？",
+      "a": "根据本档案核实的机构职能信息，CBI管理的气候债券标准对应CBS v4.3版本体系，并持续维护分行业部门准则与认证资源。由于行业部门准则按各自进度修订，企业在具体申请认证时应通过CBI官方部门准则页面确认所涉行业准则的现行适用版本与生效安排。"
+    }
+  ],
+  "relatedSlugs": [
+    "cbs-v43-2025",
+    "cbi-resilience-2025",
+    "icma-1969",
+    "icma-ctb-2025",
+    "eu-gbs-2024",
+    "equator-principles-2003"
+  ],
+  "sources": [
+    {
+      "title": "CBI 气候债券标准（Climate Bonds Standard）官方专页",
+      "url": "https://www.climatebonds.net/our-expertise/standard-sector-criteria-certification/the-standard",
+      "type": "official-portal"
+    },
+    {
+      "title": "CBI 行业部门技术准则（Sector Criteria）汇总页",
+      "url": "https://www.climatebonds.net/expertise/standard-sector-criteria-certification/sector-criteria",
+      "type": "official-directory"
+    },
+    {
+      "title": "CBI 认证流程与认可核查机制说明专页",
+      "url": "https://www.climatebonds.net/expertise/standard-sector-criteria-certification/certification",
+      "type": "official-portal"
+    }
+  ]
+}

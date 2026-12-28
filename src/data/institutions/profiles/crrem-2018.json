@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "slug": "crrem-2018",
+  "name": "CRREM",
+  "longName": "Carbon Risk Real Estate Monitor",
+  "longNameZh": "碳风险房地产监测",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CRREM 碳风险房地产监测：脱碳路径与搁浅指南",
+  "metaDescription": "CRREM 碳风险房地产监测按国别与业态提供 1.5°C 建筑脱碳曲线，帮助业主测算资产搁浅年份与节能改造节奏，与 GRESB 对接指南。",
+  "tldr": "CRREM（碳风险房地产监测）由欧盟资助起步，现为全球房地产气候转型风险与脱碳路径对标工具。它按国家与物业类型给出逐年单位面积碳排放与能耗上限，并与 GRESB、SBTi 建筑标准协同，帮助业主测算资产何时成为“搁浅资产”。",
+  "aboutZh": "CRREM（碳风险房地产监测）为全球房地产与机构投资者提供建筑脱碳路径与搁浅风险测算工具，涵盖办公、零售、住宅、物流等多业态，并持续与 SBTi 及气候债券倡议组织对齐。",
+  "wikidataOrSameAs": [
+    "https://www.crrem.eu/",
+    "https://crrem.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "分国别、分业态建筑单位面积碳排放强度（kgCO2e/m²/年）与能耗强度路径",
+      "1.5°C 与 2°C 情景下资产“搁浅年份（Stranding Year）”定量测算",
+      "老旧楼宇节能改造与电气化脱碳节奏规划"
+    ],
+    "s": [
+      "降低高能耗建筑带来的租户能源成本压力与极端天气脆弱性",
+      "支撑写字楼与住宅长期运营舒适度与健康环境升级"
+    ],
+    "g": [
+      "与 GRESB、SBTi 建筑行业标准及 CBI 开展方法学对齐",
+      "为不动产基金尽调、绿债定价与欧盟可持续金融披露提供量化依据"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CRREM 全球建筑脱碳路径方法学（Methodology）",
+      "version": "现行官方方法学（支持 1.5°C 路径）",
+      "scope": "覆盖全球数十个国家与地区的写字楼、零售、酒店、物流及多户住宅等物业类型，按气候区与电网排放因子向下分解逐年碳排与能耗上限，输出单栋建筑或资产组合的搁浅时间点。",
+      "mandatory": "自愿使用（欧洲地产基金与 GRESB 参评方高频引用基准）",
+      "url": "https://crrem.org/pathways/methodology/"
+    },
+    {
+      "name": "CRREM 与气候债券倡议组织（CBI）房地产脱碳合作动态",
+      "version": "官方合作新闻页",
+      "scope": "说明 CRREM 与 CBI 在建筑脱碳路径对齐、绿色房地产融资筛选标准与跨市场互认方面的协作方向。",
+      "mandatory": "合作动态说明（供绿债发行人与投资者参考）",
+      "url": "https://crrem.org/news-article/crrem-and-climate-bonds-initiative-to-explore-closer-cooperation-on-real-estate-decarbonization/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "持有跨境物业或服务外资地产基金的中国开发商、REITs 管理人与甲级写字楼业主，在对接 GRESB 评估、欧盟可持续金融产品或境外绿色融资时，常需用 CRREM 曲线检验资产能耗与碳强度达标年限。",
+    "points": [
+      {
+        "title": "外资地产基金收购尽调常见指标",
+        "detail": "欧洲及亚太机构买家评估在华写字楼、物流园与数据中心时，往往会测算资产距离 CRREM 1.5°C 搁浅年份的缓冲期，直接影响估值折价与资本开支预算。"
+      },
+      {
+        "title": "与 LEED/BREEAM 和 GRESB 互补",
+        "detail": "绿色建筑认证证明建设与运营基础，CRREM 则回答“现有建筑的能耗下降速度是否跟得上 1.5°C 目标”，两者在基金年报中常并列披露。"
+      },
+      {
+        "title": "电网降碳因子与建筑自改造需分开看",
+        "detail": "即便不改造机电，区域电网清洁化也会自然降低间接地排放；业主测算时应结合本地电力因子与楼宇自身节能改造计划，避免高估或低估资本投入。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "不动产机构与业主使用 CRREM 评估搁浅风险的 4 个步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "整理单栋物业基础面积与实测能耗数据",
+        "detail": "按楼栋归集建筑面积、物业类型、所在国家/地区以及年度电力、燃气、供冷供热消耗量，区分业主可控区与租户区域。"
+      },
+      {
+        "step": 2,
+        "name": "导入对应国家与业态的 CRREM 脱碳曲线",
+        "detail": "基于官方方法学选定目标温控情景（通常采用 1.5°C 路径），比对当前碳强度与逐年上限，识别资产何时跨越阈值进入搁浅区间。"
+      },
+      {
+        "step": 3,
+        "name": "模拟节能改造与绿电采购对路径的影响",
+        "detail": "把空调系统更新、照明改造、围护结构升级及屋顶光伏/绿电采购的减排量代入模型，量化资本开支投入与延后搁浅年限的投入产出比。"
+      },
+      {
+        "step": 4,
+        "name": "将结果衔接 GRESB 披露与绿色融资沟通",
+        "detail": "把达标计划写入资产组合净零路线图，在 GRESB、绿债发行文件及租户绿色租约沟通中呈现清晰的减碳时间表。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CRREM 与房地产主要可持续评价及认证工具对比",
+    "columns": [
+      "工具/体系",
+      "关注重点",
+      "输出形式",
+      "常见使用方",
+      "与其他体系关系"
+    ],
+    "rows": [
+      [
+        "CRREM",
+        "建筑碳强度脱碳路径与搁浅风险",
+        "逐年上限曲线与搁浅年份",
+        "地产基金、银行、REITs",
+        "与 GRESB、SBTi 建筑标准对齐"
+      ],
+      [
+        "GRESB",
+        "资产组合级 ESG 管理与绩效基准",
+        "年度星级与同行排名",
+        "不动产基金与机构 LP",
+        "可引用 CRREM 路径证明转型规划"
+      ],
+      [
+        "USGBC (LEED)",
+        "单栋建筑绿色设计与运营认证",
+        "认证级至铂金级证书",
+        "开发商、业主、跨国租户",
+        "偏重设计/运营认证，不直接算搁浅年份"
+      ],
+      [
+        "BRE (BREEAM)",
+        "单栋建筑生态与全寿命周期评价",
+        "Pass 至 Outstanding 等级",
+        "欧洲与英联邦商业地产",
+        "常与 CRREM 联合用于欧洲资产尽调"
+      ]
+    ],
+    "takeaway": "LEED 和 BREEAM 回答建筑“是不是绿建”，CRREM 回答“未来十年会不会因能耗过高被市场淘汰”。"
+  },
+  "faqs": [
+    {
+      "q": "CRREM 里的“搁浅资产（Stranded Asset）”是什么意思？",
+      "a": "在 CRREM 模型里，当一栋建筑的单位面积碳排放强度超过了对应国家、对应业态在 1.5°C 或 2°C 情景下的逐年允许上限时，就视为进入搁浅区间。它并不代表建筑立刻不能使用，而是提示资产未来可能面临更严的能效法规、更高改造成本、租户流失或估值折价。"
+    },
+    {
+      "q": "CRREM 路径和 SBTi 建筑行业标准是什么关系？",
+      "a": "两者近年来开展了深度方法学对齐，共享核心的建筑脱碳基准思路。企业制定 SBTi 建筑行业科学碳目标时，常以 CRREM 路径作为运营碳强度下降的参考曲线，降低同时维护两套模型的工作量。"
+    },
+    {
+      "q": "中国境内的写字楼或物流园可以使用 CRREM 工具吗？",
+      "a": "可以。只要具备单栋建筑的面积、业态与年度能耗数据，就可以匹配对应地区的路径曲线进行测算，尤其适合外资地产基金在华资产组合、境外上市房企及计划对接 GRESB 排名的业主。"
+    },
+    {
+      "q": "CRREM 曲线数据多久更新一次？",
+      "a": "CRREM 团队会随各国最新能源结构、电网排放因子与建筑脱碳政策进展定期迭代路径工具及参考文档，使用前建议在官方方法学页面核对当前版本号与适用年份。"
+    }
+  ],
+  "relatedSlugs": [
+    "gresb-2009",
+    "usgbc-leed-1993",
+    "bre-breeam-1990",
+    "sbti-29",
+    "2-ii-90"
+  ],
+  "sources": [
+    {
+      "title": "CRREM 官方方法学说明（Methodology）",
+      "url": "https://crrem.org/pathways/methodology/",
+      "type": "official-standard"
+    },
+    {
+      "title": "CRREM 与 CBI 合作探索房地产脱碳动态",
+      "url": "https://crrem.org/news-article/crrem-and-climate-bonds-initiative-to-explore-closer-cooperation-on-real-estate-decarbonization/",
+      "type": "official-directory"
+    },
+    {
+      "title": "CRREM 机构治理架构（Governance）",
+      "url": "https://crrem.org/governance/",
+      "type": "official-directory"
+    }
+  ]
+}

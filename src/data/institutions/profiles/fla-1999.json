@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "fla-1999",
+  "name": "FLA",
+  "longName": "Fair Labor Association",
+  "longNameZh": "公平劳工协会",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "FLA 公平劳工协会：工作场所行为准则与独立评估",
+  "metaDescription": "FLA（公平劳工协会）成立于 1999 年，是由企业、高校与民间组织三方共治的国际劳工权益倡议，制定工作场所行为准则并开展独立工厂评估。",
+  "tldr": "FLA（公平劳工协会）成立于 1999 年，是由企业、高校与民间组织三方共同治理的国际劳工权益倡议，成员包括苹果、耐克、阿迪达斯等品牌，制定《工作场所行为准则》与合规基准，并通过独立评估、公开披露与认证机制监督成员供应链的劳工表现，同时发布生计工资定义与薪酬核算工具。跨国品牌在华开展供应链劳工评估、工时整改与反强迫劳动合规时常援引其标准与独立评估机制。",
+  "aboutZh": "1999 年成立的企业、高校与民间组织三方共治的国际劳工权益倡议，制定工作场所行为准则与合规基准，通过独立评估和认证监督品牌供应链，并发布生计工资核算工具。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q182380",
+    "https://www.fairlabor.org/"
+  ],
+  "esgTopics": {
+    "e": [],
+    "s": [
+      "工作场所行为准则与合规基准",
+      "独立工厂评估与外部监督",
+      "生计工资定义与薪酬核算",
+      "反强迫劳动与人权影响评估"
+    ],
+    "g": [
+      "企业、高校与民间组织三方共治"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Fair Labor Code（FLA 工作场所行为准则）",
+      "version": "现行版本",
+      "scope": "规定成员企业及其供应链工厂在强迫劳动、童工、骚扰与虐待、结社自由、薪酬、工时、健康与安全等方面的最低要求，是 FLA 评估与监督工作的核心依据。",
+      "mandatory": "成员企业强制：须遵守并接受监督",
+      "url": "https://www.fairlabor.org/fair-labor-code/"
+    },
+    {
+      "name": "Workplace Code of Conduct and Compliance Benchmarks（行为准则与合规基准）",
+      "version": "2023 年 10 月更新版",
+      "scope": "为行为准则各项条款提供可审核的合规基准与要素说明，包括生计工资定义、工时计算与薪酬核查方法，供评估员和供应商用于判断工厂是否符合准则要求。",
+      "mandatory": "成员企业强制：作为评估依据",
+      "url": "https://www.fairlabor.org/wp-content/uploads/2023/11/Code-of-Conduct-and-Compliance-Benchmarks-Updated-October-2023.pdf"
+    },
+    {
+      "name": "FLA 章程（Charter Document）",
+      "version": "2021 年 2 月修订版",
+      "scope": "规定协会的三方治理结构、成员类别、义务与问责机制，包括成员参加评估、整改与公开披露的责任，是协会独立监督机制的制度基础。",
+      "mandatory": "成员企业强制：章程约束",
+      "url": "https://www.fairlabor.org/wp-content/uploads/2022/03/fla-charter_revised_feb_2021.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "跨国运动鞋服与消费电子品牌在华开展供应链劳工评估、工时整改与反强迫劳动合规时常援引 FLA 标准与独立评估机制，国内代工企业需熟悉其合规基准。",
+    "points": [
+      {
+        "title": "供应链工厂独立评估",
+        "detail": "为 FLA 成员品牌供货的中国工厂可能接受独立评估，涉及工时、薪酬、健康安全和结社自由等条款，评估结果按品牌披露。"
+      },
+      {
+        "title": "工时与生计工资整改",
+        "detail": "合规基准中的工时计算与生计工资定义常被品牌用于制定整改目标，供应商需按其口径提供考勤与薪酬记录。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "供应商工厂应对 FLA 独立评估的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "对照准则自我核查",
+        "detail": "依据行为准则与合规基准核查工时、薪酬、健康安全与反强迫劳动管理，识别差距。"
+      },
+      {
+        "step": 2,
+        "name": "准备文件与记录",
+        "detail": "整理考勤、工资单、劳动合同与安全培训记录，确保与合规基准要求的信息一致。"
+      },
+      {
+        "step": 3,
+        "name": "接受独立评估",
+        "detail": "由独立评估员实施文件审阅、现场巡视与工人访谈，形成评估发现并反馈给品牌。"
+      },
+      {
+        "step": 4,
+        "name": "整改与跟踪验证",
+        "detail": "针对评估发现制定整改计划并落实，接受后续跟踪验证，整改结果纳入品牌公开披露。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "FLA 与相邻劳工审核体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "FLA（本条目）",
+        "三方共治的劳工权益倡议，制定准则并独立评估",
+        "成员企业强制接受监督，面向品牌供应链",
+        "独立评估、公开披露与成员认证相结合"
+      ],
+      [
+        "RBA",
+        "电子行业责任商业联盟，运营行为准则审核",
+        "自愿采用，面向电子与 ICT 供应链",
+        "聚焦电子行业，审核结果由成员共享"
+      ],
+      [
+        "amfori BSCI",
+        "欧洲贸易协会运营的社会审核体系",
+        "自愿采用，由欧洲买家要求",
+        "A–E 评级审核，侧重商业社会合规"
+      ],
+      [
+        "SA8000",
+        "通用社会责任认证标准",
+        "自愿认证，面向各行业",
+        "第三方认证，侧重管理体系持续符合"
+      ]
+    ],
+    "takeaway": "FLA 的特点在于企业、高校与民间组织三方共治以及对成员供应链的独立评估与公开披露，供应商应按品牌所属体系准备审核。"
+  },
+  "faqs": [
+    {
+      "q": "FLA 公平劳工协会是什么？",
+      "a": "FLA（公平劳工协会）成立于 1999 年，是由企业、高校与民间组织三方共同治理的国际劳工权益倡议，成员包括苹果、耐克、阿迪达斯等品牌，制定《工作场所行为准则》并通过独立评估与认证机制监督成员供应链的劳工表现。"
+    },
+    {
+      "q": "FLA 的独立评估与品牌自身审核有何不同？",
+      "a": "FLA 的评估由协会安排独立评估员实施，评估发现与整改情况按品牌汇总并公开披露，供应商无法仅依赖与品牌的关系影响结果。这种外部监督机制是 FLA 问责体系的核心，也是其与品牌内部审核的主要区别。"
+    },
+    {
+      "q": "中国供应商为何需要关注 FLA 合规基准？",
+      "a": "为 FLA 成员品牌供货的中国工厂可能接受独立评估，涉及工时、薪酬、健康安全和反强迫劳动等条款。品牌在制定工时整改与生计工资目标时常引用合规基准中的定义和计算方法，供应商需按相应口径提供记录。"
+    },
+    {
+      "q": "FLA 如何定义生计工资？",
+      "a": "FLA 在行为准则与合规基准中给出生计工资定义，并发布薪酬核算工具，供成员企业与评估员判断工厂薪酬水平是否满足工人及家庭的基本需求并留有可支配收入，具体数值因地区而异。"
+    }
+  ],
+  "relatedSlugs": [
+    "rba-2004",
+    "sac-2009",
+    "amfori-1977",
+    "iahr-67",
+    "cntac-orsr-2005"
+  ],
+  "sources": [
+    {
+      "title": "FLA 工作场所行为准则（Fair Labor Code）",
+      "url": "https://www.fairlabor.org/fair-labor-code/",
+      "type": "official-standard"
+    },
+    {
+      "title": "FLA 行为准则与合规基准（2023 年 10 月更新版，PDF）",
+      "url": "https://www.fairlabor.org/wp-content/uploads/2023/11/Code-of-Conduct-and-Compliance-Benchmarks-Updated-October-2023.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "FLA 工厂评估概览（Factory assessments overview）",
+      "url": "https://www.fairlabor.org/accountability/standards/manufacturing/factory-assessment-overview/",
+      "type": "official-portal"
+    }
+  ]
+}

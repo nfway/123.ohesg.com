@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "hkicpa-1973",
+  "name": "HKICPA",
+  "longName": "Hong Kong Institute of Certified Public Accountants",
+  "longNameZh": "香港会计师公会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "HKICPA 香港会计师公会：HKFRS S1/S2 与鉴证准则",
+  "metaDescription": "HKICPA成立于1973年，发布与ISSB全面趋同的HKFRS S1与S2（2025年8月1日生效），推进香港可持续鉴证准则对接ISSA 5000。",
+  "tldr": "HKICPA（香港会计师公会）成立于1973年，是香港法定可持续披露准则制定机构，发布与ISSB全面趋同的HKFRS S1与HKFRS S2（2025年8月1日起生效），并推进香港可持续鉴证准则HKSSA 5000对接ISSA 5000，服务在港上市的中资H股及红筹企业，是香港可持续披露路线图的核心准则底座。",
+  "aboutZh": "HKICPA成立于1973年，是香港法定可持续披露准则制定机构，发布与ISSB全面趋同的HKFRS S1与S2（2025年8月1日起生效）。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q13636519",
+    "https://www.hkicpa.org.hk/en/Standards-setting/Standards/New-and-major-standards/New-and-Major-Standards/Sustainability-Standards"
+  ],
+  "esgTopics": {
+    "e": [
+      "HKFRS S2气候相关披露与情景分析要求",
+      "温室气体范围一、二、三排放核算披露衔接"
+    ],
+    "s": [
+      "可持续相关风险与机遇中的社会议题一般披露",
+      "利益相关方信息与人力资本风险管理披露"
+    ],
+    "g": [
+      "HKFRS S1治理与风险管理支柱披露要求",
+      "可持续鉴证准则HKSSA 5000与审计质量控制衔接"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "HKFRS S1 & S2 可持续披露准则官方 PDF 文件",
+      "version": "现行 HKFRS S1 与 S2 相关官方 PDF（2025年8月1日起生效）",
+      "scope": "该链接为HKICPA官网媒体库中的PDF文件，链接标题为HKFRS S1 & S2（文件名HKFRSS1S2art.pdf），对应香港财务报告可持续披露准则S1与S2内容。根据机构核心职责，HKFRS S1规定可持续相关财务信息披露的一般要求，HKFRS S2聚焦气候相关披露，二者均与IFRS S1、S2全面趋同，自2025年8月1日起生效。",
+      "mandatory": "香港法定可持续披露准则：按适用监管要求及生效日期分阶段适用",
+      "url": "https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/HKFRSS1S2art.pdf"
+    },
+    {
+      "name": "HKFRS 可持续披露准则官方指引第 1 部分",
+      "version": "2025 年 8 月版官方实施指引 PDF（Guidance Part 1，非准则正文）",
+      "scope": "该链接标题为HKFRS Sustainability Disclosure Standards Guidance Part 1（URL含Aug2025标识），是HKICPA发布的HKFRS可持续披露准则官方配套实施指引第一部分，面向企业财务与可持续发展团队解释准则应用中的实务要点、披露流程和数据准备方法，帮助在港上市公司将HKFRS S1与S2要求落地到内部控制体系。该文件属于实施指引材料而非准则正文条款。",
+      "mandatory": "非强制性官方实施指引：供报告编制企业理解与执行准则时参考",
+      "url": "https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/09_News/HKFRS-Sustainability-Disclosure-Standards-Guidance-Part-1_Aug2025.pdf?hash=62BE19B1B50ED4211B27DC01126F5196&la=en"
+    },
+    {
+      "name": "HKSSA 5000 可持续鉴证业务准则问答专页",
+      "version": "现行官方FAQ与准则说明页面（HKSSA 5000）",
+      "scope": "该链接位于HKICPA官网FAQ栏目，链接标题为HKSSA 5000 General Requirements for Sustainability Assurance Engagements，围绕香港可持续鉴证业务一般要求准则HKSSA 5000提供官方问答与说明，反映香港可持续鉴证准则对接国际IAASB的ISSA 5000的工作进展。该页面属于官方问答释义页面而非准则全文文本。",
+      "mandatory": "官方准则问答页面：帮助鉴证机构理解HKSSA 5000对接与执行要求",
+      "url": "https://www.hkicpa.org.hk/en/Tools/FAQ/Standards/Hong-Kong-Auditing-and-Assurance/HKSSA-5000"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "HKICPA服务在港上市的数千家中资H股及红筹企业，是香港可持续披露路线图（2028年前大型公众责任实体全面采用HKFRS）的核心准则底座。",
+    "points": [
+      {
+        "title": "H股与红筹企业披露时间表",
+        "detail": "在港交所上市的中资H股、红筹及民营企业需密切跟踪港交所气候披露要求与HKFRS S1/S2的衔接实施。根据香港可持续披露路线图，大型公众责任实体在2028年前全面采用HKFRS，相关企业须提前两年以上完善内部ESG数据治理与气候情景分析能力。"
+      },
+      {
+        "title": "港股财报内控与鉴证升级",
+        "detail": "HKFRS S1和S2要求可持续相关财务信息具备与财务报表相近的治理、可比性和可验证性。内地在港上市企业的CFO团队不能再把可持续报告单纯视为公关或品宣工作，而需按HKICPA准则建立跨部门数据内控，并前瞻布局HKSSA 5000下的可持续鉴证应对。"
+      },
+      {
+        "title": "粤港澳准则互认与国际接轨窗口",
+        "detail": "作为与ISSB全面趋同且中英文双语运行成熟的司法辖区准则体系，HKFRS S1/S2为内地出海企业理解ISSB逻辑提供了中文参照范本，也为未来大湾区在跨境可持续信息披露和鉴证互认方面的衔接提供了制度接口。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "在港上市公司落实HKFRS S1/S2的准备步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "评估适用时间表与披露豁免",
+        "detail": "结合企业港股上市地位、市值规模及香港可持续披露路线图节点，确定HKFRS S1与S2正式适用的报告期间，并评估准则允许的首年过渡豁免条款（以正式准则文本为准）。"
+      },
+      {
+        "step": 2,
+        "name": "开展可持续议题双重差距诊断",
+        "detail": "对照HKFRS S1的四大核心内容支柱（治理、战略、风险管理、指标与目标）及HKFRS S2气候要求，梳理现有ESG报告与准则在财务重要性、范围三排放和情景分析上的差距。"
+      },
+      {
+        "step": 3,
+        "name": "搭建财务级数据治理与内控流程",
+        "detail": "明确董事会、管理层与业务部门的披露职责，将碳排放和气候风险数据纳入财务报告内控体系，形成可追溯的核算底稿与跨系统数据核对机制。"
+      },
+      {
+        "step": 4,
+        "name": "编制披露报告并准备独立鉴证",
+        "detail": "在法定或交易所要求的时间窗口内发布符合HKFRS S1/S2的可持续相关财务披露，并参照HKSSA 5000及ISSA 5000要求聘请具备资质的会计师或鉴证机构执行鉴证工作。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "HKICPA可持续准则与ISSB及内地准则对比",
+    "columns": [
+      "对比对象",
+      "辖区与法律定位",
+      "核心准则与生效安排",
+      "与ISSB的关系"
+    ],
+    "rows": [
+      [
+        "HKICPA（本条目）",
+        "中国香港法定可持续披露准则制定机构",
+        "HKFRS S1与S2，2025年8月1日起生效",
+        "与ISSB发布的IFRS S1/S2全面趋同，并推进HKSSA 5000对接ISSA 5000"
+      ],
+      [
+        "ISSB",
+        "国际可持续准则理事会",
+        "IFRS S1（一般要求）与IFRS S2（气候披露）",
+        "全球基准制定者，由各司法辖区决定本地采纳方式"
+      ],
+      [
+        "SSBJ（日本）",
+        "日本FASF下属可持续准则委员会",
+        "SSBJ Standards，2025年3月发布",
+        "对标IFRS S1/S2的日本本土化版本，规划Prime市场强制披露"
+      ],
+      [
+        "KSSB（韩国）",
+        "韩国KASB下属可持续准则委员会",
+        "KSDS 1、KSDS 2及KSDS 101",
+        "对标ISSB的韩国准则体系，2026年发布最终稿"
+      ]
+    ],
+    "takeaway": "HKFRS S1/S2是ISSB在香港的本地法定化版本，生效日为2025年8月1日；内地与在港企业应结合香港2028年前的实施路线图安排合规节奏。"
+  },
+  "faqs": [
+    {
+      "q": "HKFRS S1和HKFRS S2分别管什么？什么时候生效？",
+      "a": "根据HKICPA官方职责资料，HKFRS S1规定可持续相关财务信息披露的一般要求，覆盖企业对治理、战略、风险管理和指标目标等维度的披露；HKFRS S2专门规定气候相关披露要求。两项准则均与ISSB发布的IFRS S1和IFRS S2全面趋同，并自2025年8月1日起生效。具体企业何时必须编制披露，还需结合香港监管路线图及港交所规则判断。"
+    },
+    {
+      "q": "内地企业在香港上市，需要直接按HKFRS还是港交所规则做披露？",
+      "a": "两者是相互衔接的：港交所（HKEX）作为上市监管机构制定上市规则中的气候与可持续披露规定，而HKICPA作为香港法定准则制定机构发布底层会计准则HKFRS S1和S2。香港可持续披露路线图明确2028年前大型公众责任实体全面采用HKFRS的目标，因此赴港上市的H股和红筹企业应以港交所具体适用时间表为合规节点，同时按HKICPA发布的准则文本和指引夯实披露技术口径。"
+    },
+    {
+      "q": "HKSSA 5000是什么？和ISSA 5000有什么关系？",
+      "a": "HKSSA 5000是香港可持续鉴证业务相关准则（General Requirements for Sustainability Assurance Engagements），由HKICPA推进制定和完善。根据机构核心职责，HKICPA正推进香港可持续鉴证准则对接国际审计与鉴证准则理事会（IAASB）发布的ISSA 5000。这意味着香港市场的可持续报告独立鉴证将逐步形成与国际趋同的准则框架，对会计师事务所和鉴证机构提出统一的质量与程序要求。"
+    },
+    {
+      "q": "HKICPA官网的Guidance指引文件可以替代HKFRS S1/S2准则正文吗？",
+      "a": "不能替代。HKICPA官网除准则PDF文本外，还发布了如《HKFRS Sustainability Disclosure Standards Guidance Part 1》（2025年8月）等实施指引和FAQ问答文件，这些材料用于帮助企业和从业人员理解条款背景、掌握实务应用方法，但属于解释性和指导性材料。企业在判断某项披露是否合规时，最终应以HKFRS S1和S2准则正文的正式条文及监管解释为准。"
+    }
+  ],
+  "relatedSlugs": [
+    "hkex-104",
+    "issb-2021",
+    "ifrs-s1-2023",
+    "ifrs-s2-2023",
+    "hkqaa-1989"
+  ],
+  "sources": [
+    {
+      "title": "HKICPA Sustainability Standards 官方专页",
+      "url": "https://www.hkicpa.org.hk/en/Standards-setting/Standards/New-and-major-standards/New-and-Major-Standards/Sustainability-Standards",
+      "type": "official-portal"
+    },
+    {
+      "title": "HKICPA 发布 HKFRS 可持续披露准则官方新闻稿",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2",
+      "type": "official-notice"
+    },
+    {
+      "title": "HKICPA HKFRS 可持续披露准则官方常见问题（FAQs）",
+      "url": "https://www.hkicpa.org.hk/en/Tools/FAQ/Standards/HKFRS-Sustainability-Disclosure-Standards/FAQs-on-HKFRS-Sustainability-Disclosure-Standards",
+      "type": "official-portal"
+    }
+  ]
+}

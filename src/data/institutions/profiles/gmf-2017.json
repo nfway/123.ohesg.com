@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "slug": "gmf-2017",
+  "name": "Global Maritime Forum",
+  "longName": "Global Maritime Forum",
+  "longNameZh": "全球海事论坛",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Global Maritime Forum（全球海事论坛）是什么？",
+  "metaDescription": "Global Maritime Forum 是 2017 年成立的国际海事行业组织，托管《波塞冬原则》《海王星原则》与《海运货物宪章》，推动航运脱碳。",
+  "tldr": "Global Maritime Forum（全球海事论坛）成立于 2017 年，是国际非营利海事行业组织，汇聚航运、金融与货主等各方推动海运脱碳，托管面向航运融资银行的《波塞冬原则》、面向租船机构的《海王星原则》和面向大宗货主的《海运货物宪章》。中资船东、金融租赁公司与出口货主在欧盟碳市场航运履约与绿色船舶融资中与其框架高度关联。",
+  "aboutZh": "2017 年成立的国际非营利海事行业组织，托管《波塞冬原则》《海王星原则》与《海运货物宪章》，推动航运脱碳、可持续船员管理与多方协作。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131892839",
+    "https://globalmaritimeforum.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "航运脱碳与气候一致性评估",
+      "《波塞冬原则》气候一致性报告"
+    ],
+    "s": [
+      "可持续船员管理指南",
+      "海员福祉与劳工权益"
+    ],
+    "g": [
+      "多方倡议与行业协作治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Poseidon Principles（波塞冬原则）",
+      "version": "现行版本，签署方按年报告",
+      "scope": "面向航运融资方与出租人的气候一致性评估框架，要求签署方每年对照国际海事组织减排路径评估其航运组合的碳强度并公开披露结果，用于船舶融资决策。",
+      "mandatory": "自愿签署：签署方须年度披露",
+      "url": "https://globalmaritimeforum.org/poseidon-principles/"
+    },
+    {
+      "name": "Neptune Principles（海王星原则）",
+      "version": "现行版本",
+      "scope": "将气候一致性评估延伸至船舶租赁与经纪环节，要求签署方在租船决策中考虑船舶碳强度与国际海事组织减排路径的一致性，并公开年度结果。",
+      "mandatory": "自愿签署：签署方须年度披露",
+      "url": "https://globalmaritimeforum.org/neptune-principles/"
+    },
+    {
+      "name": "Sustainable Crewing Guidelines（可持续船员管理指南）",
+      "version": "现行版本",
+      "scope": "为船东、船舶管理公司与租船方提供改善海员招募、留任、工作条件与职业发展的实践指南，应对航运业面临的船员短缺与福祉挑战。",
+      "mandatory": "参考指南：自愿采用",
+      "url": "https://globalmaritimeforum.org/report/sustainable-crewing-guidelines/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球第一造船与航运贸易大国，中资船东、港口、金融租赁公司与出口大宗货主在欧盟碳市场航运履约、FuelEU Maritime 与船舶绿色融资中与其框架高度关联。",
+    "points": [
+      {
+        "title": "绿色船舶融资",
+        "detail": "中资航运企业向签署波塞冬原则的国际银行融资时，船队碳强度与气候一致性评估结果会影响融资条件与风险评估。"
+      },
+      {
+        "title": "货主与租船环节",
+        "detail": "中国大宗商品进出口企业作为货主，可参照海运货物宪章评估运输排放，回应下游客户对供应链碳足迹的要求。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "航运与金融企业参照波塞冬原则开展评估的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定评估范围",
+        "detail": "明确纳入评估的船舶与融资或租赁组合范围，界定数据边界并确定内部责任部门。"
+      },
+      {
+        "step": 2,
+        "name": "收集船舶碳强度数据",
+        "detail": "收集船队能耗、航行距离与载运数据，按国际海事组织定义计算船舶碳强度指标。"
+      },
+      {
+        "step": 3,
+        "name": "对照减排路径评估",
+        "detail": "将组合碳强度与国际海事组织的减排路径进行比较，形成气候一致性评估结果。"
+      },
+      {
+        "step": 4,
+        "name": "公开披露并用于决策",
+        "detail": "在年度报告中公开评估结果，并将气候一致性纳入融资、租赁与投资决策流程。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Global Maritime Forum 与相邻航运气候框架的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Global Maritime Forum（本条目）",
+        "国际海事行业组织，托管多项脱碳原则与指南",
+        "自愿签署，面向航运全价值链",
+        "以气候一致性评估和年度公开披露为核心"
+      ],
+      [
+        "IMO",
+        "国际海事组织，制定航运减排规则",
+        "法定强制：适用于成员国船舶",
+        "制定碳强度指标与减排目标，是原则的评估基准"
+      ],
+      [
+        "EU ETS 航运",
+        "欧盟碳排放交易体系对航运的覆盖",
+        "法定强制：适用于进出欧盟港口的船舶",
+        "以碳配额履约方式推动减排"
+      ],
+      [
+        "PCAF",
+        "金融业温室气体核算方法制定方",
+        "自愿采用，面向金融机构",
+        "提供金融组合碳排放核算标准"
+      ]
+    ],
+    "takeaway": "航运金融与租船企业可借助波塞冬原则和海王星原则建立气候一致性披露，核算基准仍以国际海事组织规则为基础。"
+  },
+  "faqs": [
+    {
+      "q": "Global Maritime Forum 是什么？",
+      "a": "Global Maritime Forum（全球海事论坛）成立于 2017 年，是国际非营利海事行业组织，汇聚航运、金融、能源与货主等各方推动海运脱碳，托管《波塞冬原则》《海王星原则》与《海运货物宪章》并发布可持续船员管理指南。"
+    },
+    {
+      "q": "《波塞冬原则》对签署方有什么要求？",
+      "a": "签署方需每年对照国际海事组织的减排路径，评估其航运融资或租赁组合的碳强度，并公开披露评估结果。该原则属于自愿性框架，但披露结果会影响市场对其气候风险管理的判断。"
+    },
+    {
+      "q": "中国航运企业为何要关注 Global Maritime Forum？",
+      "a": "中国是全球第一造船与航运贸易大国，中资船东向签署波塞冬原则的国际银行融资时，船队碳强度评估会影响融资条件；大宗商品进出口企业也可参照海运货物宪章评估运输排放，回应客户要求。"
+    },
+    {
+      "q": "《海王星原则》与《波塞冬原则》有何区别？",
+      "a": "两者都采用气候一致性评估方法，区别在于适用对象：波塞冬原则面向航运融资银行与出租人，海王星原则面向船舶租赁与经纪机构，将气候一致性考量延伸到租船决策环节。"
+    }
+  ],
+  "relatedSlugs": [
+    "pcaf-2015",
+    "unep-fi-75",
+    "sbti-29",
+    "gcca-2018",
+    "psci-2006"
+  ],
+  "sources": [
+    {
+      "title": "Global Maritime Forum：波塞冬原则（Poseidon Principles）",
+      "url": "https://globalmaritimeforum.org/poseidon-principles/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Global Maritime Forum：海王星原则（Neptune Principles）",
+      "url": "https://globalmaritimeforum.org/neptune-principles/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Global Maritime Forum：可持续船员管理指南",
+      "url": "https://globalmaritimeforum.org/report/sustainable-crewing-guidelines/",
+      "type": "official-report"
+    }
+  ]
+}

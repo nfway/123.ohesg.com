@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "gold-standard-2003",
+  "name": "Gold Standard",
+  "longName": "Gold Standard Foundation",
+  "longNameZh": "黄金标准基金会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Gold Standard 黄金标准基金会与 GS4GG 规则",
+  "metaDescription": "Gold Standard成立于2003年，由WWF等发起，GS4GG标准要求项目量化至少两项SDG贡献，在跨国碳抵消采购中享较高溢价。",
+  "tldr": "Gold Standard（Gold Standard Foundation，黄金标准基金会）成立于2003年，由WWF等国际组织发起，运营GS4GG碳信用标准，要求项目除温室气体减排外必须量化贡献至少两项联合国可持续发展目标（SDGs），在跨国企业碳抵消采购中享较高溢价。",
+  "aboutZh": "Gold Standard成立于2003年，由WWF等国际组织发起，其GS4GG标准要求项目除减排外量化至少两项SDG贡献。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q173509",
+    "https://globalgoals.goldstandard.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "温室气体减排与持久性碳移除项目认证",
+      "能源可及与可再生能源转型减排效益"
+    ],
+    "s": [
+      "联合国可持续发展目标（SDGs）协同效益量化",
+      "清洁烹饪与健康福祉、性别平等社区效益评估"
+    ],
+    "g": [
+      "项目利益相关方协商与申诉机制合规",
+      "碳信用认证全流程独立审定与核查"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Gold Standard 认证流程分步说明页",
+      "version": "现行官方认证程序指南（Certification Process Step-by-Step）",
+      "scope": "该页面链接标题为Certification Process Step-by-Step，是Gold Standard官方发布的项目认证流程逐步指南，说明开发项目在GS4GG框架下从准备、审定、核查到申请签发认证碳信用的各阶段步骤及所需材料要求。该页面属于认证服务流程操作说明，而非GS4GG标准规则条款正文本身。",
+      "mandatory": "自愿性认证程序说明：申请GS认证的项目需按流程提交审定核查材料",
+      "url": "https://www.goldstandard.org/publications/certification-process-stepbystep"
+    },
+    {
+      "name": "Gold Standard Assurance 公众咨询专页",
+      "version": "持续更新的官方公众咨询与审议平台页面",
+      "scope": "该链接为Gold Standard Assurance平台下的公众咨询（Public Consultations）专页，承载标准规则、方法学或相关准则修订的公开征求意见信息，供项目开发者、审核机构及利益相关方查阅草案并提交反馈。它是GS4GG体系持续修订过程中的治理与公众参与渠道，页面本身为咨询列表与公告入口。",
+      "mandatory": "标准制定公众参与机制：供利益相关方查阅草案并反馈",
+      "url": "https://assurance-platform.goldstandard.org/public-consultations"
+    },
+    {
+      "name": "Gold Standard 战略报告（Strategy 2025-2030）",
+      "version": "2025–2030 年官方战略规划报告",
+      "scope": "该页面提供Gold Standard官方《Gold Standard Strategy 2025-2030》战略报告。报告阐述该机构2025至2030年间的发展重点与标准演进方向，包括高完整性碳信用、自然与气候协同以及SDG影响衡量的战略定位，有助于企业和开发者预判GS4GG体系未来规则走向；该报告属于战略规划文件而非认证标准正文。",
+      "mandatory": "机构战略规划文件：供市场参与者了解机构方向，不设项目认证直接义务",
+      "url": "https://www.goldstandard.org/publications/gold-standard-strategy-2025-2030"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Gold Standard在跨国公司自愿碳抵消采购中享有较高溢价与声誉认可，同时提供与SBTi衔接的价值链干预（Value Chain Intervention）核算指南，可供中国出海供应链企业参考。",
+    "points": [
+      {
+        "title": "跨国买家抵消采购溢价",
+        "detail": "在跨国企业（尤其是欧美消费品与科技企业）的自愿碳抵消招标中，Gold Standard GS4GG认证的碳信用常被视为兼具气候减排和联合国SDG贡献的高质量选项。持有海外GS认证项目的中国开发商或中间商通常能获得比单一碳信用更高的买家关注度。"
+      },
+      {
+        "title": "可再生能源与SDG转型叙事",
+        "detail": "中国在海外的水电、风电、太阳能及生物质能项目若申请Gold Standard认证，除监测温室气体减排量外，还需满足其强制性的SDG量化要求，例如围绕清洁饮水、健康福祉或体面工作设定监测指标，将项目财务收益与社区发展报告绑定。"
+      },
+      {
+        "title": "价值链干预与SBTi对接",
+        "detail": "对于不愿或不应将碳信用直接用于范围三抵消的出海品牌，Gold Standard提供的价值链干预核算思路与SBTi边界理念具有衔接空间，有助于中国供应商理解如何将供应链气候投融资（如在非直接供应链场景支持清洁烹饪）与自身范围三减排报告分开处理。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "开发项目申请Gold Standard认证的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认方法学与SDG目标组合",
+        "detail": "核对Gold Standard现行适用方法学或创新方法学申请路径，结合项目活动特征选定温室气体减排之外至少两项可量化监测的联合国SDG指标。"
+      },
+      {
+        "step": 2,
+        "name": "开展利益相关方协商与项目设计",
+        "detail": "按Gold Standard要求组织当地利益相关方协商会议，听取社区意见并记录处理结果，据此完善项目设计文件（PDD）及SDG监测计划。"
+      },
+      {
+        "step": 3,
+        "name": "执行第三方审定与监测核查",
+        "detail": "委托Gold Standard认可的审定与核查机构（VVB）对项目设计进行审定，在监测期内收集碳减排和SDG指标数据并申请核查。"
+      },
+      {
+        "step": 4,
+        "name": "取得认证签发并持续披露影响",
+        "detail": "经Gold Standard审核通过后完成认证与碳信用签发，按认证周期持续开展监测、接受公众意见公示及社群申诉机制监督。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Gold Standard与其他主流碳信用标准对比",
+    "columns": [
+      "对比对象",
+      "发起背景与定位",
+      "核心认证门槛",
+      "市场定位特点"
+    ],
+    "rows": [
+      [
+        "Gold Standard（本条目）",
+        "2003年由WWF等国际组织发起",
+        "GS4GG要求减排外量化至少两项SDGs",
+        "跨国公司自愿采购中享有较高声誉认可与溢价"
+      ],
+      [
+        "Verra（VCS）",
+        "2007年成立的私营标准管理机构",
+        "VCS标准加可选CCB标签",
+        "全球签发量最大、覆盖行业方法学最广"
+      ],
+      [
+        "ACR（美国碳登记处）",
+        "1996年成立的北美私营登记机构",
+        "ACR标准，获CARB、CORSIA、CCP认可",
+        "工业气体销毁与北美合规及航空碳抵消见长"
+      ],
+      [
+        "CAR（气候行动储备）",
+        "2001年成立的北美非营利机构",
+        "标准化减排议定书体系",
+        "以严格统一的碳抵消议定书著称"
+      ]
+    ],
+    "takeaway": "若企业追求碳信用附带的联合国SDG可量化社会与环境效益并愿意支付溢价，Gold Standard是典型选择；若追求最大流动性则通常看VCS。"
+  },
+  "faqs": [
+    {
+      "q": "Gold Standard的GS4GG和普通碳标准最大的区别是什么？",
+      "a": "GS4GG即Gold Standard for the Global Goals，其核心硬性特征在于：项目不能只申报温室气体减排量，还必须同时量化和监测项目对联合国可持续发展目标（SDGs）的贡献，且必须至少覆盖两项SDG。这保证了通过GS4GG认证的项目在气候效益之外，还附带经验证的社区、健康、就业或生态保护等正面社会影响。"
+    },
+    {
+      "q": "Gold Standard为什么强调影响力溢价？",
+      "a": "由于Gold Standard把SDG协同效益量化、当地利益相关方协商及申诉机制纳入认证要求，购买其认证碳信用的企业不仅能主张抵消了相应吨数的二氧化碳当量，还能在ESG沟通中展示对联合国2030年可持续发展议程的量化支持。这种“碳减排+发展效益”的双重属性，使其在跨国公司的自愿碳抵消采购中常享有较高溢价与声誉认可。"
+    },
+    {
+      "q": "黄金标准基金会当前的核心碳标准是GS4GG，历史项目如何衔接？",
+      "a": "Gold Standard自2003年成立以来经历了规则演进，目前机构核心标准体系为GS4GG（Gold Standard for the Global Goals）。对于历史上按早期版本认证的项目，企业或开发者在延续、签发或交易时，应通过Gold Standard官方发布渠道（包括官网程序文件、公众咨询与战略公告）确认过渡安排和现行版本适用要求，具体规则以官方认证文件为准。"
+    },
+    {
+      "q": "Gold Standard和SBTi能否一起使用？",
+      "a": "可以。Gold Standard在其相关机制中提供与SBTi衔接的价值链干预（Value Chain Intervention）核算指南。两者的常见关系是：企业先用SBTi设定并推进自身价值链内的科学减排目标，再通过Gold Standard认证的高质量气候项目开展价值链之外的贡献或补充气候行动。对外沟通时需注意区分碳抵消声明与价值链气候融资贡献。"
+    }
+  ],
+  "relatedSlugs": [
+    "icvcm-2021",
+    "vcmi-2021",
+    "sbti-29",
+    "ungc-1",
+    "verra-2007"
+  ],
+  "sources": [
+    {
+      "title": "Gold Standard 认证流程分步说明（Certification Process Step-by-Step）",
+      "url": "https://www.goldstandard.org/publications/certification-process-stepbystep",
+      "type": "official-portal"
+    },
+    {
+      "title": "Gold Standard Assurance 公众咨询平台专页",
+      "url": "https://assurance-platform.goldstandard.org/public-consultations",
+      "type": "official-directory"
+    },
+    {
+      "title": "Gold Standard Strategy 2025–2030 官方战略报告",
+      "url": "https://www.goldstandard.org/publications/gold-standard-strategy-2025-2030",
+      "type": "official-report"
+    }
+  ]
+}

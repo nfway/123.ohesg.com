@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "slug": "capitals-coalition-2020",
+  "name": "Capitals Coalition",
+  "longName": "Capitals Coalition",
+  "longNameZh": "资本联盟",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Capitals Coalition 资本联盟：资本议定书解读",
+  "metaDescription": "Capitals Coalition成立于2020年，由NCC与SHCC合并组建，维护自然、社会与人力资本议定书及2025年整合版Capitals Protocol。",
+  "tldr": "Capitals Coalition（资本联盟）成立于2020年，由自然资本联盟（NCC）与社会和人力资本联盟（SHCC）合并组建，负责维护《自然资本议定书》《社会与人力资本议定书》及2025年整合升级版《Capitals Protocol》，其货币化估值方法被TNFD与欧盟ESRS重要影响评估广泛引用。",
+  "aboutZh": "Capitals Coalition成立于2020年，由NCC与SHCC合并成立，维护自然资本、社会与人力资本议定书以及整合升级的Capitals Protocol。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131906709",
+    "https://capitalscoalition.org/resources/integrated-decision-making-framework/"
+  ],
+  "esgTopics": {
+    "e": [
+      "自然资本依赖与影响的货币化估值",
+      "生态系统服务与企业财务价值衔接",
+      "生物多样性价值评估方法应用"
+    ],
+    "s": [
+      "人力资本投入与员工价值评估",
+      "社会影响与利益相关方价值衡量"
+    ],
+    "g": [
+      "多资本整合决策治理与董事会应用",
+      "综合资本估值的治理与问责原则"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "《Capitals Protocol》（资本议定书）整合文本",
+      "version": "2025 年整合升级版（官方 PDF 文件）",
+      "scope": "该链接为Capitals Protocol官方PDF文件（链接标题标注Capitals，文件名为Capitals-Protocol.pdf）。根据机构职责说明，该文本于2025年完成整合升级，将自然资本与社会、人力资本的评估逻辑纳入统一方法框架，为企业、金融机构与政府识别价值创造中的多资本依赖、影响及估值提供通用方法论依据。",
+      "mandatory": "自愿性方法框架：供企业与机构在综合决策中自愿参考采用",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2026/10/Capitals-Protocol.pdf"
+    },
+    {
+      "name": "《自然资本议定书》（Natural Capital Protocol）PDF 文本",
+      "version": "官方发布的议定书 PDF 文本（现行维护）",
+      "scope": "该链接为标题明确标注NATURAL CAPITAL PROTOCOL的官方PDF文本，系统阐述自然资本评估的原则、流程框架及影响与依赖评估方法。虽然机构后续推出了2025年整合升级版Capitals Protocol，该议定书原文及其原则框架仍作为自然资本价值评估的基础参考文本由机构持续维护。",
+      "mandatory": "自愿性方法指南：不设法定强制合规义务",
+      "url": "https://capitalscoalition.org/wp-content/uploads/2026/09/NCC_Protocol.pdf"
+    },
+    {
+      "name": "综合决策框架（Integrated Decision-making Framework）专页",
+      "version": "官方在线框架说明页面（持续维护）",
+      "scope": "该页面为Capitals Coalition官方Integrated Decision-making Framework专页，介绍如何将自然资本、社会资本与人力资本纳入企业战略和日常经营决策的整合框架，并提供配套入门读物与原则资料链接。该页面属于方法论介绍与应用导航页面，配套PDF文件而非单一准则条款文本。",
+      "mandatory": "自愿性决策参考框架：供组织内部管理与决策参考",
+      "url": "https://capitalscoalition.org/resources/integrated-decision-making-framework/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "Capitals Coalition是Natural Capital Protocol原机构（natural-capital-106）与SHCC（shcc-74）的正式合并承接方，其价值评估方法被TNFD与欧盟ESRS影响评估引用，可供中国企业用于自然和社会资本管理。",
+    "points": [
+      {
+        "title": "自然与社会议题一体化评估",
+        "detail": "中国大型制造企业、金融机构及地方国企在评估自然风险与员工、社区影响时，可借助整合后的Capitals Protocol将原本分散的自然资本和社会人力资本估值工作放在同一决策框架下推进，减少重复建模。"
+      },
+      {
+        "title": "TNFD与ESRS披露底层支撑",
+        "detail": "由于其自然资本货币化估值方法被TNFD与欧盟ESRS重要影响评估广泛引用，已在欧资市场融资或属于ESRS影响评估传导链条的中国企业，可在估值假设与重要性分析中参考其议定书方法以增强披露解释力。"
+      },
+      {
+        "title": "关系图谱承接脉络梳理",
+        "detail": "在检索历史标准资料或对比早期自然资本、社会人力资本框架时，应通过natural-capital-106、shcc-74指向Capitals Coalition的合并关系确认文件归属，避免将2020年前的独立联盟视为仍在并行运作。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业应用Capitals Protocol开展多资本估值的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "界定决策目标与估值边界",
+        "detail": "明确开展资本估值的业务场景（如投资决策、供应链韧性或ESG影响评估），界定组织边界、地理范围及纳入评估的自然、社会与人力资本类型。"
+      },
+      {
+        "step": 2,
+        "name": "识别重要影响与依赖关系",
+        "detail": "梳理业务运营和价值链对自然资源、员工技能、社区福祉等资本的依赖路径及正负向影响，结合重要性原则筛选需深入估值的关键议题。"
+      },
+      {
+        "step": 3,
+        "name": "选择估值技术与数据来源",
+        "detail": "针对筛选出的议题选取适当的物理量化与货币化估值方法，优先采用可验证的企业实测数据与公开环境经济价值参数，并记录假设条件。"
+      },
+      {
+        "step": 4,
+        "name": "纳入综合决策与治理审阅",
+        "detail": "将多资本估值结果与传统财务指标并置比较，按Integrated Decision-making Framework提交管理层或董事会讨论，并建立估值治理复核机制。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Capitals Coalition与其他资本衡量框架对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Capitals Coalition（本条目）",
+        "自然、社会与人力资本议定书及整合Capitals Protocol",
+        "自愿性方法框架，面向企业、金融机构与政府",
+        "强调多资本货币化估值与综合决策，2020年由两大联盟合并成立"
+      ],
+      [
+        "TNFD",
+        "自然相关财务披露建议框架",
+        "自愿性披露框架",
+        "聚焦自然相关财务风险与机遇披露，引用自然资本估值方法"
+      ],
+      [
+        "WBCSD",
+        "企业可持续发展方法合作网络",
+        "会员制商业联盟",
+        "运营PACT碳透明度等跨行业方法项目，覆盖范围更广"
+      ],
+      [
+        "AccountAbility（AA1000）",
+        "利益相关方参与与问责原则标准",
+        "自愿性原则与鉴证标准",
+        "关注利益相关方包容性治理而非资本货币化估值"
+      ]
+    ],
+    "takeaway": "需要把自然和人力因素折算成可比较的货币价值并嵌入经营决策时选Capitals Protocol；做自然风险披露对标则主要看TNFD。"
+  },
+  "faqs": [
+    {
+      "q": "Capitals Coalition和过去的自然资本联盟（NCC）是什么关系？",
+      "a": "Capitals Coalition于2020年由自然资本联盟（NCC）与社会和人力资本联盟（SHCC）合并成立，因此它是这两家机构的正式合并承接方，而不是另起一个无关的新机构。原先由NCC维护的《自然资本议定书》以及由SHCC维护的社会与人力资本相关成果，现统一由Capitals Coalition维护和升级。"
+    },
+    {
+      "q": "《Capitals Protocol》和原来的两份议定书是什么关系？",
+      "a": "根据机构职责说明，Capitals Coalition同时维护《自然资本议定书》《社会与人力资本议定书》以及2025年整合升级版的《Capitals Protocol》。整合版议定书的作用是把不同资本类型的估值与评估方法在统一的框架下衔接起来，便于使用者一次性开展多资本的综合决策分析，而不必分别套用不同体系的术语。"
+    },
+    {
+      "q": "企业用Capitals Coalition方法算出的货币估值可以直接当会计准则入账吗？",
+      "a": "不可以直接替代财务会计准则入账。Capitals Coalition发布的是用于企业战略管理和综合决策的自愿性估值方法框架，其货币化估值主要用于内部价值创造分析、项目比选及影响评估。财务报告入账仍需遵循企业适用的会计准则（如IFRS会计准则或中国企业会计准则），但其估值结果可作为可持续影响披露和内部管理参考。"
+    },
+    {
+      "q": "金融机构可以从Capitals Coalition的方法中获得什么帮助？",
+      "a": "金融机构面临被投企业的自然依赖风险、生物多样性影响以及人力资本管理风险时，传统财务数据往往难以反映这些外部性或隐性资产价值。参考Capitals Coalition的议定书和估值治理材料，有助于金融机构建立相对一致的自然与社会资本估值口径，为尽责管理和组合层面风险评估提供方法工具。"
+    }
+  ],
+  "relatedSlugs": [
+    "natural-capital-106",
+    "shcc-74",
+    "tnfd-2021",
+    "wbcsd-95",
+    "imp-45"
+  ],
+  "sources": [
+    {
+      "title": "Capitals Coalition 综合决策框架（Integrated Decision-making Framework）专页",
+      "url": "https://capitalscoalition.org/resources/integrated-decision-making-framework/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Capitals Coalition 官方资源目录（Resources）",
+      "url": "https://capitalscoalition.org/resources/",
+      "type": "official-directory"
+    },
+    {
+      "title": "自然资本议定书（Natural Capital Protocol）官方专页",
+      "url": "https://capitalscoalition.org/resources/natural-capital-protocol/",
+      "type": "official-portal"
+    }
+  ]
+}

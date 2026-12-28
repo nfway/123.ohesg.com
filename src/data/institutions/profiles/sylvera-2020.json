@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "slug": "sylvera-2020",
+  "name": "Sylvera",
+  "longName": "Sylvera",
+  "longNameZh": "Sylvera",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Sylvera：碳信用评级与卫星遥感MRV方法",
+  "metaDescription": "Sylvera 碳数据与评级档案：AAA 至 D 碳信用评级、激光雷达与卫星遥感 MRV、JREDD+ 与碳移除评估、预发行融资尽调应用。",
+  "tldr": "Sylvera 是 2020 年成立的碳数据与独立评级平台，结合卫星遥感、激光雷达（LiDAR）与机器学习模型测算森林碳储量变化，对自愿碳市场项目给出 AAA 至 D 质量评级。业务覆盖林业碳汇、辖区级 REDD+、生物炭与航空可持续燃料证书，并提供碳市场定价情报与项目预发行融资评估。",
+  "aboutZh": "Sylvera 是一家以地球观测数据和机器学习为底座的碳市场科技公司，成立于 2020 年。它通过独立遥感测算和模型校准对碳信用质量打分，并向碳信用买卖双方提供市场情报与融资评估工具。",
+  "esgTopics": {
+    "e": [
+      "森林碳储量遥感独立测算与基线校验",
+      "土地利用变化与森林退化动态监测",
+      "生物炭与 SAF 等新兴碳移除/减排强度量化"
+    ],
+    "s": [
+      "森林社区生计协同与保护地压力评估",
+      "辖区级 REDD+（JREDD+）地方参与治理观察"
+    ],
+    "g": [
+      "碳市场基础设施与核证方法学透明度追踪",
+      "环境权益证书（EAC/SAF）流转数据核验"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Sylvera 碳信用评级与质量评估体系",
+      "version": "Carbon Credit Ratings & Quality Assessment 产品页",
+      "scope": "介绍 Sylvera 的碳信用打分框架、质量分项维度、遥感数据如何校验项目自报减排量，以及面向企业买家和投资组合构建的筛选指标。",
+      "mandatory": "商业数据服务；评级方法框架公开说明",
+      "url": "https://www.sylvera.com/products/ratings"
+    },
+    {
+      "name": "碳强度评估与机制资格评估工具",
+      "version": "Carbon Intensity Assessment 官方产品页",
+      "scope": "说明如何对燃料、生物炭或工业活动的碳强度进行生命周期建模与独立核验，并评估其在特定政策机制或合规市场中的资格适用性。",
+      "mandatory": "按项目需求委托或订阅使用",
+      "url": "https://www.sylvera.com/products/carbon-intensity-assessment"
+    },
+    {
+      "name": "辖区级 REDD+（JREDD+）诚信评估方法文章",
+      "version": "Jurisdictional REDD+ Project Integrity 框架博客",
+      "scope": "介绍针对辖区级 REDD+ 项目在泄漏处理、政府执行力和基线设定上的特殊评估思路，体现大尺度遥感数据在国家级/次国家级碳信用评价中的应用。",
+      "mandatory": "公开方法研究文章；供市场参考",
+      "url": "https://www.sylvera.com/blog/jredd-ratings-framework-jurisdictional-redd-project-integrity"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "随着中国碳信用开发方走向国际预发行融资，以及国内林业碳汇方法学与 CCER 市场不断发展，Sylvera 代表的“遥感独立复算”正在改变传统纸面文件审核为主的碳信用尽调方式。外资采购商和国际基金在向中国林业、红树林或生物炭项目支付预付款前，越来越多借助此类独立遥感与数据平台核实实际碳储量增量。",
+    "points": [
+      {
+        "title": "遥感实测压缩信息不对称空间",
+        "detail": "传统碳信用审核主要依赖项目方聘请审定核查机构出具报告，而 Sylvera 用独立卫星和 LiDAR 数据复算森林覆盖与地上生物量，一旦自报基线显著高于遥感观测，评级容易下调。"
+      },
+      {
+        "title": "帮助国内项目方争取海外预发行资金",
+        "detail": "国内造林、生物炭或甲烷减排项目在尚未产生首笔签发信用（pre-issuance）时最难融资，Sylvera 的预发行评估为项目方提供一份独立第三方质量证明，降低国际买家的尽调顾虑。"
+      },
+      {
+        "title": "拓展到航空 SAF 与环境权益证书新赛道",
+        "detail": "对于涉足航空脱碳、绿色燃料或环境属性证书交易的国内能源企业，Sylvera 的环境权益证书评估与市场情报产品提供了跨出传统碳配额之外的另一类可追踪标的。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "利用 Sylvera 平台开展碳资产预发行融资评估流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认项目边界与适用技术方法",
+        "detail": "明确项目类型属于 RE（可再生能源）、ARR 造林、REDD+ 还是工程化移除，核对项目边界矢量地图与监测起止时间。"
+      },
+      {
+        "step": 2,
+        "name": "整理方法学参数与遥感校验材料",
+        "detail": "向评估团队提供项目设计文件（PDD）、样地调查数据与历史土地利用图，配合遥感团队交叉验证森林碳密度假设。"
+      },
+      {
+        "step": 3,
+        "name": "获取预发行或签发后评级反馈",
+        "detail": "根据独立评估报告查看预估评级区间与主要失分风险点（如基线衰减假设过乐观、非持久性缓冲池比例争议）。"
+      },
+      {
+        "step": 4,
+        "name": "向融资方与买方出具持续监测证明",
+        "detail": "将评级报告嵌入预售碳信用合同或融资条款，并在项目执行期定期更新遥感监测结果以维持信用等级稳定。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Sylvera 与同类碳评级/传统核证方式对比",
+    "columns": [
+      "对比维度",
+      "Sylvera",
+      "传统审定与核证机构（DOE/VVB）",
+      "纯桌面信用评级分析"
+    ],
+    "rows": [
+      [
+        "Sylvera（综合平台）",
+        "碳信用评级 + 遥感 MRV + 市场定价情报",
+        "卫星遥感、LiDAR 与 ML 模型独立测算",
+        "AAA–D 评级结合实证碳储量校准"
+      ],
+      [
+        "传统 VVB（审定核查机构）",
+        "按 ISO 14065 / 项目标准做合规审定核证",
+        "现场检查、文件审阅与抽样测量",
+        "出具“符合/不符合标准”结论，不做字母分级"
+      ],
+      [
+        "纯桌面碳信用研究商",
+        "文件与政策风险案头研究评级",
+        "研读项目报告、新闻与登记信息为主",
+        "缺少自建遥感复算能力，依赖披露质量"
+      ]
+    ],
+    "takeaway": "传统 VVB 核证回答“项目是否符合规则并发了多少证”，Sylvera 这类平台进一步回答“这一吨碳在物理上到底有多少、风险多大”。国际买方通常要求两者同时过关。"
+  },
+  "faqs": [
+    {
+      "q": "Sylvera 的评级也用 AAA 到 D 吗？和 BeZero 有什么区别？",
+      "a": "Sylvera 同样采用 AAA 至 D 的分级体系来标示碳信用质量，但两者底层模型和风险因子权重并不完全相同。Sylvera 的突出特色是大规模自建遥感测量数据（尤其是森林地上生物量和土地利用变化）来独立校准基线和核算碳量，因此在林业碳汇和自然碳汇项目的物理数据维度特色鲜明；BeZero 则更强调综合风险概率驱动因子框架。买方组合管理时常交叉参考两家评级。"
+    },
+    {
+      "q": "Sylvera 除了碳信用评级还做什么业务？",
+      "a": "Sylvera 已从单纯的碳信用评级扩展到多维碳市场数据与环境商品服务，包括碳市场情报与定价预测、碳强度评估（用于燃料、SAF 等产品的排放强度分析）、预发行项目融资评估（Secure Project Finance）、供应链低碳商品采购支持，以及可持续航空燃料证书（SAF Certificates）和其他环境属性证书（EAC）的核验与市场情报。"
+    },
+    {
+      "q": "预发行（Pre-issuance）评估为什么重要？",
+      "a": "碳信用项目从立项到首次签发信用往往需要数年时间，期间开发商要投入大量测绘、造林或设备成本。预发行评估是在信用尚未正式签发前，由第三方对项目未来产出信用的预期质量给出独立评价。对国内碳资产开发商而言，拿到这类评估能显著提升项目向海外基金预售远期信用的可信度，缓解前期现金流压力。"
+    },
+    {
+      "q": "中国国内 CCER 项目的评级 Sylvera 做吗？",
+      "a": "Sylvera 的评估方法主要针对国际自愿碳市场机制（如 Verra VCS、Gold Standard、ART 等）及其认可的方法学体系设计。中国全国温室气体自愿减排交易市场（CCER）有独立的国内方法学、审定核查规则和注册登记体系。国内项目若寻求国际买家，通常需要先确认是否在国际机制下注册或获得相应国际互认资格，再对应国际独立评级覆盖范围。"
+    }
+  ],
+  "relatedSlugs": [
+    "cdp-21",
+    "sbti-29",
+    "bezero-carbon-2020",
+    "arabesque-14",
+    "atmf-2003"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.sylvera.com/"
+  ],
+  "sources": [
+    {
+      "title": "Sylvera 官网碳信用评级与质量评估产品说明",
+      "url": "https://www.sylvera.com/products/ratings",
+      "type": "official-portal"
+    },
+    {
+      "title": "Sylvera 碳强度评估与机制资格评估官方说明",
+      "url": "https://www.sylvera.com/products/carbon-intensity-assessment",
+      "type": "official-portal"
+    },
+    {
+      "title": "Sylvera 官方博客：辖区级 REDD+ 项目诚信评估框架",
+      "url": "https://www.sylvera.com/blog/jredd-ratings-framework-jurisdictional-redd-project-integrity",
+      "type": "official-report"
+    }
+  ]
+}

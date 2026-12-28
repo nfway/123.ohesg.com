@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "slug": "sedex-2004",
+  "name": "Sedex",
+  "longName": "Sedex Information Exchange Limited",
+  "longNameZh": "供应商道德数据交换平台",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Sedex 供应商道德数据交换平台与 SMETA 审核指南",
+  "metaDescription": "Sedex 是 2004 年成立的全球负责任采购数据共享平台，制定 SMETA 社会审核方法，现行 7.0 版覆盖劳工、健康安全、环境与商业道德。",
+  "tldr": "Sedex（供应商道德数据交换平台）成立于 2004 年，是全球规模最大的负责任采购数据共享平台，买家与供应商在平台共享道德贸易信息与审核报告。其制定的 SMETA 审核方法分为 2-Pillar 与 4-Pillar 两种，现行 SMETA 7.0 覆盖劳工、健康安全、环境与商业道德。中国出口企业普遍通过该平台共享报告以降低重复验厂成本。",
+  "aboutZh": "2004 年成立的全球负责任采购数据共享平台，制定应用广泛的 SMETA 社会审核方法（2-Pillar/4-Pillar，现行 7.0 版），供买家与供应商共享审核报告。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q122773075",
+    "https://www.sedex.com/"
+  ],
+  "esgTopics": {
+    "e": [
+      "SMETA 4-Pillar 环境要素审核",
+      "供应链环境数据共享"
+    ],
+    "s": [
+      "SMETA 劳工标准与健康安全审核",
+      "供应链人权与负责任采购"
+    ],
+    "g": [
+      "SMETA 商业道德要素审核",
+      "审核报告数据共享与治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SMETA 审核方法（Sedex Members Ethical Trade Audit）",
+      "version": "现行 SMETA 7.0，分 2-Pillar 与 4-Pillar",
+      "scope": "规定社会责任审核的实施方法与最佳实践，4-Pillar 覆盖劳工标准、健康与安全、环境与商业道德，2-Pillar 仅覆盖前两项，审核报告可上传 Sedex 平台供买家共享。",
+      "mandatory": "自愿采用：由买家要求供应商接受审核",
+      "url": "https://www.sedex.com/solutions/smeta-audit/"
+    },
+    {
+      "name": "SMETA 审核指南（The Complete SMETA Audit Guide）",
+      "version": "现行版本",
+      "scope": "面向买家与供应商介绍 SMETA 审核的准备、实施流程、评分方式与整改要求，帮助企业在审核前理解各要素的核查要点并组织相应文件。",
+      "mandatory": "参考指南：帮助理解审核要求",
+      "url": "https://www.sedex.com/reports_whitepapers/smeta-audit-guide/"
+    },
+    {
+      "name": "新版 SMETA 审核方法预告",
+      "version": "关于新版方法发布的官方公告",
+      "scope": "介绍新版 SMETA 审核方法的修订方向与要点，说明环境与商业道德要素的强化，供正在使用现行版本的买家与供应商提前规划过渡。",
+      "mandatory": "参考信息：官方新闻稿",
+      "url": "https://www.sedex.com/unveiling-the-upcoming-new-smeta-audit-methodology-enhancing-supply-chain-sustainability/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国出口食品包装、日化、纺织、电子及代工企业普遍在 Sedex 平台共享 SMETA 验厂报告，以一次审核供多个买家查阅，降低重复验厂成本。",
+    "points": [
+      {
+        "title": "一次审核、多买家共享",
+        "detail": "供应商将 SMETA 报告上传至平台后，经授权的多个买家均可查看，避免为不同客户重复安排类似的社会责任审核。"
+      },
+      {
+        "title": "应对欧美买家的尽调要求",
+        "detail": "欧美买家在履行供应链尽职调查义务时，常以 SMETA 报告作为供应商社会合规的证据，评级与整改记录直接影响合作。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "供应商完成 SMETA 审核并共享报告的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "注册 Sedex 平台",
+        "detail": "供应商注册平台账户，填写自我评估问卷（SAQ），并关联提出审核要求的买家。"
+      },
+      {
+        "step": 2,
+        "name": "确定审核类型与范围",
+        "detail": "与买家确认 2-Pillar 或 4-Pillar 审核，选择 SMETA 认可的审核机构并安排现场时间。"
+      },
+      {
+        "step": 3,
+        "name": "接受现场审核",
+        "detail": "审核机构按 SMETA 方法实施文件核查、现场巡视与员工访谈，并出具审核报告。"
+      },
+      {
+        "step": 4,
+        "name": "整改并共享报告",
+        "detail": "针对不符合项完成整改并提交证据，将审核报告上传至平台并授权相关买家查看。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Sedex 与相邻社会责任审核体系的对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Sedex（本条目）",
+        "负责任采购数据平台，制定 SMETA 审核方法",
+        "自愿采用，面向全球买家与供应商",
+        "平台共享审核报告，减少重复验厂"
+      ],
+      [
+        "amfori",
+        "欧洲贸易协会，运营 BSCI 与 BEPI 审核体系",
+        "自愿采用，由欧洲买家要求",
+        "行为准则审核加 A–E 评级"
+      ],
+      [
+        "RBA",
+        "电子行业责任商业联盟，运营行为准则审核",
+        "自愿采用，面向电子与 ICT 供应链",
+        "聚焦电子行业的社会责任审核"
+      ],
+      [
+        "EU CSDDD",
+        "欧盟企业可持续尽职调查指令",
+        "法定强制：适用于欧盟大型企业",
+        "规定尽职调查义务，SMETA 可作为工具"
+      ]
+    ],
+    "takeaway": "供应商应按买家指定选择 SMETA 或 BSCI，并通过平台共享报告减少重复审核；两类审核均不能替代法规要求的尽职调查流程。"
+  },
+  "faqs": [
+    {
+      "q": "Sedex 是什么？",
+      "a": "Sedex（供应商道德数据交换平台）成立于 2004 年，是全球规模最大的负责任采购数据共享平台，买家与供应商在平台共享道德贸易信息与审核报告，并制定 SMETA 社会审核方法供全球采用。"
+    },
+    {
+      "q": "SMETA 的 2-Pillar 和 4-Pillar 有何区别？",
+      "a": "2-Pillar 审核仅覆盖劳工标准以及健康与安全两个要素，4-Pillar 审核在此基础上增加环境与商业道德两个要素。买家根据自身要求指定审核类型，4-Pillar 审核的覆盖范围更广、时间更长。"
+    },
+    {
+      "q": "中国工厂为什么要加入 Sedex？",
+      "a": "欧美买家常要求供应商完成 SMETA 审核并在 Sedex 平台共享报告，一次审核可供多个授权买家查看，有助于降低重复验厂的成本，审核结果也是买家履行供应链尽职调查的证据。"
+    },
+    {
+      "q": "SMETA 审核报告能否替代 amfori BSCI 审核？",
+      "a": "不能直接替代。两者是不同的审核体系，报告分别存储在各自平台。部分买家同时接受两者，但多数买家会指定其中一种，工厂应根据客户要求安排，并在审核前确认审核类型与范围。"
+    }
+  ],
+  "relatedSlugs": [
+    "rba-2004",
+    "csddd-2024",
+    "amfori-1977",
+    "fla-1999"
+  ],
+  "sources": [
+    {
+      "title": "Sedex SMETA 审核（SMETA Audit）专页",
+      "url": "https://www.sedex.com/solutions/smeta-audit/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Sedex 完整 SMETA 审核指南（The Complete SMETA Audit Guide）",
+      "url": "https://www.sedex.com/reports_whitepapers/smeta-audit-guide/",
+      "type": "official-report"
+    },
+    {
+      "title": "Sedex：新版 SMETA 审核方法预告",
+      "url": "https://www.sedex.com/unveiling-the-upcoming-new-smeta-audit-methodology-enhancing-supply-chain-sustainability/",
+      "type": "official-notice"
+    }
+  ]
+}

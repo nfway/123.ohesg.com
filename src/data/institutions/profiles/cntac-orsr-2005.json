@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "cntac-orsr-2005",
+  "name": "CNTAC 社责办",
+  "longName": "Office for Social Responsibility of CNTAC",
+  "longNameZh": "中国纺织工业联合会社会责任办公室",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "CNTAC 社责办（中纺联社责办）：CSC9000T",
+  "metaDescription": "CNTAC 社责办成立于 2005 年，运营中国纺织服装行业社会责任管理体系及 People/Planet/Prosperity 绿色项目。",
+  "tldr": "CNTAC 社责办（中国纺织工业联合会社会责任办公室）成立于 2005 年，是中国纺织服装行业推进社会责任与可持续发展（People / Planet / Prosperity）的专门机构，负责行业社会责任管理体系与绿色低碳协同建设，对接国际服装供应链标准。",
+  "aboutZh": "中国纺织工业联合会社会责任办公室（CNTAC 社责办）长期推进中国纺织服装全产业链劳工权益、绿色低碳与可持续发展协作，运行 csc9000.org.cn 官方平台。",
+  "wikidataOrSameAs": [
+    "https://www.csc9000.org.cn/",
+    "https://www.csc9000.org.cn/AboutUs/Introduction/"
+  ],
+  "esgTopics": {
+    "e": [
+      "Planet 维度：纺织印染节能降碳、水资源管理、化学品管控与循环时尚",
+      "推动上游纱线、面料与成衣工厂气候行动"
+    ],
+    "s": [
+      "People 维度：体面劳动、职业健康安全、反强迫劳动与性别平等",
+      "帮助中小纺织服装工厂提升劳工治理能力"
+    ],
+    "g": [
+      "Prosperity 维度：可持续商业模式与负责任供应链透明度建设",
+      "推动本土纺织行业标准与国际买家要求互认"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "CNTAC 社责办机构简介与工作架构",
+      "version": "2025-12 更新官方介绍页",
+      "scope": "系统阐述中纺联社责办的设立背景、三大核心板块（People/Planet/Prosperity）以及服务中国纺织服装企业可持续转型的职能。",
+      "mandatory": "行业协会指导框架（非强制性法律认证）",
+      "url": "https://www.csc9000.org.cn/AboutUs/Introduction/2025-12-03/1015.html"
+    },
+    {
+      "name": "Planet（环境与绿色转型）工作栏目",
+      "version": "官网现行专题页",
+      "scope": "呈现纺织服装产业链在双碳目标、节水减排、绿色纤维与环境管理方面的行业行动、项目进展与参考资讯。",
+      "mandatory": "公开行业倡议与参考资料（供纺织企业对标）",
+      "url": "https://www.csc9000.org.cn/Planet/Pr_list/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国是全球最大的纺织服装生产与出口国，面对欧美快时尚与高端品牌的 Higg/Cascale 审核、BCI 棉花溯源及欧盟纺织可持续法规，中纺联社责办是本土工厂对接国际规则、降低重复验厂的核心支点。",
+    "points": [
+      {
+        "title": "深耕本土纺织印染与成衣制造痛点",
+        "detail": "围绕高耗水耗能的印染环节与劳动密集的缝制环节，提供贴合中国产业集群实际的改进路径与培训资源。"
+      },
+      {
+        "title": "三大板块呼应全球 ESG 主流语境",
+        "detail": "官网按 People（人）、Planet（环境）、Prosperity（繁荣）组织项目，便于出口企业直接映射到欧美品牌客户的采购问卷。"
+      },
+      {
+        "title": "缓解多头验厂与国际标准衔接摩擦",
+        "detail": "通过与国际纺织可持续组织保持沟通，帮助中国纺织企业更好地理解 SAC（Cascale）、BCI、LWG 等体系的评估重点。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "纺织服装出口企业对接中纺联社责办资源的 4 步",
+    "steps": [
+      {
+        "step": 1,
+        "name": "梳理客户在人权、环境与材料端的考核",
+        "detail": "汇总主要欧美品牌买家提出的可持续要求，如劳工审核、化学品管理、能耗减碳或可持续棉花/皮革认证。"
+      },
+      {
+        "step": 2,
+        "name": "查阅官网三大核心可持续专题栏目",
+        "detail": "按自身短板查找对应的行业项目、管理指南与培训活动，确立工厂改善优先级。"
+      },
+      {
+        "step": 3,
+        "name": "同步衔接 Cascale、BCI 与 LWG 等认证",
+        "detail": "结合出口产品品类与客户清单，按需推进 Higg FEM 模块、良好棉花或皮革工作组等国际第三方验证。"
+      },
+      {
+        "step": 4,
+        "name": "留存台账并用于品牌沟通与公开披露",
+        "detail": "定期沉淀用工合规、水电化学数据与减排案例，同时满足品牌年审与企业自身社会责任报告需要。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "CNTAC 社责办与国际纺织时尚可持续组织对比",
+    "columns": [
+      "机构名称",
+      "核心定位",
+      "覆盖环节",
+      "主要项目",
+      "对中国企业价值"
+    ],
+    "rows": [
+      [
+        "CNTAC 社责办",
+        "中国纺织行业专门推进机构",
+        "纺纱、印染、面料与成衣",
+        "People/Planet/Prosperity 项目",
+        "本土能力建设与沟通桥梁"
+      ],
+      [
+        "SAC（现 Cascale）",
+        "全球消费品可持续联盟",
+        "服装鞋履及消费品全链",
+        "Higg Index 工具套件",
+        "跨国品牌高频采购评估"
+      ],
+      [
+        "BCI（良好棉花）",
+        "国际棉花可持续倡议",
+        "棉花种植与棉纺织链",
+        "标准认证与物理追溯",
+        "棉制品出口常用背书"
+      ],
+      [
+        "LWG（皮革工作组）",
+        "国际皮革制造环保组织",
+        "制革厂与皮具供应链",
+        "LWG 环境审计等级",
+        "鞋包与汽车革准入要求"
+      ]
+    ],
+    "takeaway": "中纺联社责办擅长在本土推进管理能力提升与行业协作，出口订单则常需叠加 Cascale、BCI、LWG 等国际验证。"
+  },
+  "faqs": [
+    {
+      "q": "CNTAC 社责办是什么机构，主要服务谁？",
+      "a": "它是中国纺织工业联合会于 2005 年设立的社会责任专门工作机构，主要服务中国纺织、印染、服装及家纺全产业链企业，推动行业履行社会责任与绿色低碳转型。"
+    },
+    {
+      "q": "它和欧美买家常要求的 SAC（Cascale）是什么关系？",
+      "a": "SAC（现 Cascale）是全球性消费品可持续联盟，推广 Higg 评估工具；中纺联社责办是中国本土行业推进机构，两者常处于同一国际纺织供应链生态中，存在沟通与能力建设衔接。"
+    },
+    {
+      "q": "中纺联社责办的 People、Planet、Prosperity 分别指什么？",
+      "a": "分别对应“人”（劳工权益、安全与社会公平）、“环境”（节能减排、水与化学品及循环时尚）以及“繁荣”（负责任商业模式与产业长期韧性），构成清晰的可持续工作主线。"
+    },
+    {
+      "q": "中小纺织工厂没有外资审计需求，关注它还有用吗？",
+      "a": "依然有用。国内头部服装品牌、电商品牌及地方绿色工厂政策同样越来越重视印染环保、用工合规与能耗效率，提前参照行业指南规范管理有助于降低环保与用工风险。"
+    }
+  ],
+  "relatedSlugs": [
+    "sac-2009",
+    "bci-2009",
+    "lwg-2005",
+    "2-ii-90",
+    "asfi-64"
+  ],
+  "sources": [
+    {
+      "title": "CNTAC 社责办：机构简介（2025-12）",
+      "url": "https://www.csc9000.org.cn/AboutUs/Introduction/2025-12-03/1015.html",
+      "type": "official-directory"
+    },
+    {
+      "title": "CNTAC 社责办：People 专题列表",
+      "url": "https://www.csc9000.org.cn/People/Pr_list/",
+      "type": "official-directory"
+    },
+    {
+      "title": "CNTAC 社责办：Planet 专题列表",
+      "url": "https://www.csc9000.org.cn/Planet/Pr_list/",
+      "type": "official-directory"
+    }
+  ]
+}

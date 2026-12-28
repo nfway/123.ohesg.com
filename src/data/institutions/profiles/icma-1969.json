@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "slug": "icma-1969",
+  "name": "ICMA",
+  "longName": "International Capital Market Association",
+  "longNameZh": "国际资本市场协会",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "ICMA（国际资本市场协会）是什么？可持续债券原则",
+  "metaDescription": "ICMA成立于1969年，是GBP、SBP、SLBP与CTB等可持续债券原则的母制定机构，本文梳理其原则体系及中资企业离岸绿债发行衔接要点。",
+  "tldr": "ICMA（国际资本市场协会）成立于1969年，是绿色债券原则（GBP）、社会债券原则（SBP）、可持续发展债券指引（SBG）、可持续发展挂钩债券原则（SLBP）及气候转型债券指引（CTB）的母制定机构，通过原则文本、配套指引与工作组治理为国际可持续债券发行和募集资金管理提供通用基准。",
+  "aboutZh": "ICMA成立于1969年，制定并维护绿色、社会、可持续发展及可持续发展挂钩债券原则（GBP、SBP、SBG、SLBP、CTB），是全球可持续债券市场的核心自律规则母机构。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q1516125",
+    "https://www.icmagroup.org/sustainable-finance/",
+    "https://www.icmagroup.org/sustainable-finance/contacts/"
+  ],
+  "esgTopics": {
+    "e": [
+      "绿色债券募集资金投向与项目筛选管理",
+      "气候转型债券路径与转型债券指引",
+      "可持续发展挂钩债券KPI与可持续发展绩效目标"
+    ],
+    "s": [
+      "社会债券目标群体识别与社会项目评估",
+      "社会项目收益管理与影响报告披露"
+    ],
+    "g": [
+      "可持续债券外部评审与核证机制衔接",
+      "绿色与挂钩债券募集资金管理治理"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ICMA 可持续债券原则与相关指引目录",
+      "version": "现行原则与配套指引汇编（持续更新）",
+      "scope": "该页面为ICMA可持续债券原则与配套指引官方汇总入口，汇集GBP、SBP、SBG、SLBP及CTB的原则文本、问答与说明手册，规范募集资金用途、项目评估筛选、资金管理、信息披露及外部评审等环节，是发行人与承销商查询原则正文的起点。",
+      "mandatory": "自愿性市场自律原则：供发行人、承销商与投资者自愿对标采用",
+      "url": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/"
+    },
+    {
+      "name": "ICMA 可持续债券市场数据与发行统计页面",
+      "version": "在线持续更新市场数据库",
+      "scope": "该链接为ICMA可持续债券市场数据专页，提供绿色、社会、可持续发展及可持续发展挂钩债券的市场发行统计与数据库说明，帮助市场参与者了解各类原则框架下的发行结构、市场动态及标签使用情况，属于市场信息工具而非标准条款文本。",
+      "mandatory": "市场信息工具：供市场参与者免费查询与参考",
+      "url": "https://www.icmagroup.org/sustainable-finance/sustainable-bonds-database/"
+    },
+    {
+      "name": "ICMA 监管回应与政策评论汇编",
+      "version": "持续更新的政策咨询回应集合",
+      "scope": "该页面汇总ICMA代表市场会员就可持续金融法规、绿色债券监管框架及相关政策咨询提交的书面回应与评论文件，反映行业对标签互认、披露要求与监管边界的主流意见，用于跟踪国际债券监管动向，不属于约束性标准正文。",
+      "mandatory": "行业政策倡导文件：代表协会及会员立场，不设强制合规义务",
+      "url": "https://www.icmagroup.org/sustainable-finance/regulatory-responses-and-commentary/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国绿债原则与ICMA原则体系高度对齐，中资机构发行离岸绿色债券、转型债券及可持续发展挂钩债券时普遍以ICMA原则集作为国际投资人沟通与条款设计的共同语言。",
+    "points": [
+      {
+        "title": "离岸绿色与转型债发行衔接",
+        "detail": "中资企业在香港及国际市场发行绿色或转型债券时，通常参照ICMA绿色债券原则与气候转型债券指引设置募集资金用途、项目筛选与报告安排，并同步对照境内绿债目录要求处理口径差异。"
+      },
+      {
+        "title": "SLBP与CTB母子规则协同",
+        "detail": "可持续发展挂钩债券与转型债券业务可分别与icma-slbp-2020、icma-ctb-2025形成母子规则闭环，发行团队应在合同与募集说明书中明确挂钩KPI、绩效目标及外部核证安排。"
+      },
+      {
+        "title": "境内外口径差异核对",
+        "detail": "境内绿色债券目录与ICMA绿色债券原则在项目分类、合格范围及信息披露细节上存在口径差异，承销商需在发行文件中说明资金投向对应关系并留存项目筛选底稿。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "发行人与承销商对标ICMA原则的实务路径",
+    "steps": [
+      {
+        "step": 1,
+        "name": "识别债种与适用原则",
+        "detail": "根据融资结构判断属于绿色、社会、可持续发展债券，还是挂钩KPI的SLBP或转型用途的CTB范畴，区分募集资金用途型与挂钩型债种的规则边界。"
+      },
+      {
+        "step": 2,
+        "name": "核对资金用途与KPI设置",
+        "detail": "对照相应原则逐项核查合格项目类别、排除项及筛选标准；采用SLBP结构时同步评估KPI的实质性、历史基准与可持续发展绩效目标校准合理性。"
+      },
+      {
+        "step": 3,
+        "name": "搭建募集资金管理与披露",
+        "detail": "建立专项台账或追踪机制管理募集资金流向，明确未分配资金的临时投资方式，并在存续期定期报告资金分配及项目环境或社会效益。"
+      },
+      {
+        "step": 4,
+        "name": "安排外部评审与存续跟踪",
+        "detail": "发行前聘请外部评审机构出具第二方意见或核证报告，挂钩型债券还需按约定期限取得针对KPI表现的独立验证，并保存完整审核底稿。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "ICMA原则体系与相邻可持续融资规则对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "ICMA（本条目）",
+        "GBP、SBP、SBG、SLBP、CTB母原则集",
+        "自愿自律原则，覆盖国际债券市场",
+        "按资金用途与绩效挂钩两大类划分债种，配套工作组治理与外部评审指引"
+      ],
+      [
+        "CBI 气候债券倡议组织",
+        "气候债券标准CBS与行业部门准则",
+        "自愿第三方认证框架",
+        "除资金用途外设行业技术门槛与认证核查机制"
+      ],
+      [
+        "LMA 贷款市场协会",
+        "绿色贷款、社会贷款与挂钩贷款原则",
+        "自愿性银团贷款市场原则",
+        "与APLMA、LSTA联合制定，面向信贷合同与贷款KPI设定"
+      ],
+      [
+        "欧盟绿色债券条例（EU GBS）",
+        "欧盟自愿性绿色债券监管框架",
+        "属欧盟法规，供注册发行采用",
+        "衔接欧盟可持续分类法，并设法定外部评审与监管注册要求"
+      ]
+    ],
+    "takeaway": "国际债券发行以ICMA原则为通用母基准；追求深度脱碳认证可叠加CBI标准，涉及银行贷款则优先参照LMA/APLMA/LSTA贷款原则。"
+  },
+  "faqs": [
+    {
+      "q": "ICMA制定的绿色债券原则具有法律强制力吗？",
+      "a": "ICMA制定的GBP、SBP、SBG、SLBP及CTB属于市场自律性原则，本身不具法律强制力，由发行人自愿采用。但在离岸绿色债券发行实践中，遵循ICMA原则并披露外部评审意见已成为国际承销商与投资者普遍预期的市场惯例，部分司法辖区的绿色债券监管规则也会参考或援引这些原则。"
+    },
+    {
+      "q": "ICMA与CBI绿色债券认证之间是什么关系？",
+      "a": "ICMA是绿色债券原则（GBP）等通用市场原则的制定机构，侧重资金用途管理、披露与外部评审框架；CBI运营气候债券标准及认证体系，在资金用途基础上另设行业部门技术门槛与核查机构认证。ICMA条目与CBI条目在关系图谱中相互衔接，发行方可根据自身披露与认证需求选择对标。"
+    },
+    {
+      "q": "中资离岸绿色债券如何同时满足境内目录与ICMA原则？",
+      "a": "发行团队通常以境内绿色债券支持项目目录识别基础合格资产，再逐项核对ICMA绿色债券原则的项目类别、排除清单与报告要求。若两者对个别项目范围或资金用途口径存在差异，应在募集说明书与第二方意见报告中披露映射关系，并明确境外募集部分对应的合格资产池。"
+    },
+    {
+      "q": "ICMA可持续发展挂钩债券原则主要管什么？",
+      "a": "ICMA可持续发展挂钩债券原则（SLBP）针对与发行人可持续表现挂钩的债券条款，核心规范挂钩指标（KPI）的选择、可持续发展绩效目标（SPT）的进取性、债券特征调整机制（如票息阶梯）、报告义务及外部验证要求。其与绿色债券原则的最大区别在于资金用途不受限，关键风险在于KPI设定是否具备足够实质性。"
+    }
+  ],
+  "relatedSlugs": [
+    "icma-slbp-2020",
+    "icma-ctb-2025",
+    "cbs-v43-2025",
+    "eu-gbs-2024",
+    "cbi-2009",
+    "lma-1996",
+    "hkqaa-1989"
+  ],
+  "sources": [
+    {
+      "title": "ICMA 可持续债券原则与相关指引官方汇总页",
+      "url": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/",
+      "type": "official-directory"
+    },
+    {
+      "title": "ICMA 可持续债券市场数据专页",
+      "url": "https://www.icmagroup.org/sustainable-finance/sustainable-bonds-database/",
+      "type": "official-portal"
+    },
+    {
+      "title": "ICMA 监管回应与政策评论专页",
+      "url": "https://www.icmagroup.org/sustainable-finance/regulatory-responses-and-commentary/",
+      "type": "official-portal"
+    }
+  ]
+}

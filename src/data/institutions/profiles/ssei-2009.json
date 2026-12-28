@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "ssei-2009",
+  "name": "UN SSEI",
+  "longName": "UN Sustainable Stock Exchanges Initiative",
+  "longNameZh": "联合国可持续证券交易所倡议",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "UN SSEI（联合国可持续证券交易所倡议）ESG数据库",
+  "metaDescription": "UN SSEI（联合国可持续证券交易所倡议）2009年由UNCTAD、UNGC、UNEP FI与UN PRI发起，沪深港交所均为伙伴交易所。",
+  "tldr": "UN SSEI（联合国可持续证券交易所倡议）成立于2009年，是由UNCTAD、UNGC、UNEP FI与UN PRI联合发起的联合国伙伴项目。该倡议推动全球证券交易所制定ESG披露指引、开展ISSB培训及建设绿色债券专区，维护覆盖全球交易所ESG规则的数据库和免费线上课程，上交所、深交所与港交所均为其伙伴交易所。",
+  "aboutZh": "2009年由UNCTAD、UNGC、UNEP FI与UN PRI联合发起的联合国伙伴项目，维护全球交易所ESG披露指引数据库与ISSB培训学院。",
+  "wikidataOrSameAs": [
+    "https://sseinitiative.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "全球交易所气候变化与碳市场专区建设",
+      "上市公司气候转型计划披露指引比较"
+    ],
+    "s": [
+      "交易所ESG指引中的劳工与人权议题",
+      "中小企业可持续披露能力培训"
+    ],
+    "g": [
+      "全球证券交易所强制与自愿ESG披露规则追踪",
+      "证券监管机构可持续披露政策工作组",
+      "ISSB准则在交易所层面的培训与落地"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "ESG Disclosure Guidance Database 全球交易所ESG指引数据库",
+      "version": "官方现行全球交易所披露指引数据库",
+      "scope": "UN SSEI维护的全球ESG披露指引数据库官方页面，收录并整理各国证券交易所发布的强制或自愿性ESG报告指引、模板及相关监管要求。投资者和上市公司可通过该数据库横向对比不同上市地的披露门槛。",
+      "mandatory": "公共数据库工具：汇总各交易所规则而非自行制定强制规则",
+      "url": "https://sseinitiative.org/esg-guidance-database"
+    },
+    {
+      "name": "SSE Academy 可持续交易所学院（含ISSB培训）",
+      "version": "UN SSEI官方线上培训平台入口",
+      "scope": "SSE Academy是UN SSEI官方推出的能力建设与线上学习平台，为证券交易所、监管机构、上市公司及市场参与者提供ESG披露、ISSB准则应用、气候转型计划与绿色金融等主题的免费线上课程和培训资源。",
+      "mandatory": "免费能力建设资源：供交易所与市场参与者自愿学习",
+      "url": "https://sseinitiative.org/academy"
+    },
+    {
+      "name": "Climate Action 交易所气候行动专题页",
+      "version": "UN SSEI官方气候行动与转型计划专题页",
+      "scope": "该专题页集中展示UN SSEI在气候行动领域的工作成果，包括推动交易所支持上市公司制定气候转型计划、举办相关研讨会和发布配套研究报告，体现UN SSEI从传统ESG披露向深度气候转型议题拓展的方向。",
+      "mandatory": "官方专题工作页面：展示项目成果与工具",
+      "url": "https://sseinitiative.org/climate-action"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "上交所、深交所和港交所均为UN SSEI的伙伴交易所。对于中国上市公司、拟赴境外上市的IPO企业以及ESG咨询从业者而言，UN SSEI提供的全球交易所披露规则数据库是横向比较各地监管门槛最系统的公开工具之一。",
+    "points": [
+      {
+        "title": "赴境外上市或多地上市企业的规则速查",
+        "detail": "中国企业若计划赴东南亚、中东或欧美上市，往往需要快速了解目标交易所是实行自愿性ESG报告指引还是强制披露、是否对齐ISSB准则以及范围三排放是否有宽限期。UN SSEI的ESG Disclosure Guidance Database提供了按交易所逐一检索的官方指引入口。"
+      },
+      {
+        "title": "ISSB与转型计划培训的低成本补充渠道",
+        "detail": "内地上市公司董秘办、财务部和ESG部门人员可通过SSE Academy的免费线上课程，系统学习ISSB气候准则、气候转型计划编制以及交易所层面的ESG治理最佳实践，作为对国内监管培训的补充。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业使用UN SSEI数据库与培训资源的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "明确目标上市地或业务所在司法辖区",
+        "detail": "确定需要对比的国家或地区清单，区分主板上市、中小企业板块以及当地证券监管机构与交易所各自的职责分工。"
+      },
+      {
+        "step": 2,
+        "name": "检索ESG披露指引数据库原文链接",
+        "detail": "在ESG Disclosure Guidance Database中选定目标交易所，查看其ESG披露强制性与采纳ISSB的最新进展说明，并通过链接跳转至交易所官方PDF原文核实条款。"
+      },
+      {
+        "step": 3,
+        "name": "对照气候行动专题评估转型披露要求",
+        "detail": "若企业涉及高排放业务，查看交易所是否已发布气候转型计划披露指引或相关模板，判断自身披露的成熟度差距。"
+      },
+      {
+        "step": 4,
+        "name": "组织团队参加SSE Academy课程",
+        "detail": "安排董办、财务及ESG报告编写人员选修SSE Academy上的ISSB和ESG披露课程，结合课程框架优化内部报告流程与跨部门分工。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "UN SSEI与其他可持续披露与资本市场机制对比",
+    "columns": [
+      "对比对象",
+      "发起或主管主体",
+      "核心产出",
+      "与企业的关系"
+    ],
+    "rows": [
+      [
+        "UN SSEI（本条目）",
+        "UNCTAD、UNGC、UNEP FI、UN PRI联合发起",
+        "交易所ESG指引数据库、SSE Academy课程",
+        "通过交易所规则与培训间接影响上市公司"
+      ],
+      [
+        "ISSB（IFRS基金会）",
+        "国际财务报告准则基金会",
+        "IFRS S1与IFRS S2可持续披露准则",
+        "准则本身由司法辖区决定是否强制采纳"
+      ],
+      [
+        "HKEX（港交所）",
+        "香港交易所",
+        "香港上市规则附录ESG守则",
+        "直接约束港股上市公司的强制披露要求"
+      ],
+      [
+        "UN PRI",
+        "联合国支持的负责任投资原则",
+        "面向机构投资者的六项原则",
+        "面向资管与资产所有者而非交易所"
+      ]
+    ],
+    "takeaway": "UN SSEI本身不给上市公司下达强制披露义务，真正的合规约束来自企业上市地交易所和证券监管机构；UN SSEI的最大价值在于提供跨交易所的统一检索索引与能力建设工具。"
+  },
+  "faqs": [
+    {
+      "q": "UN SSEI与UN SSE是同一个机构吗？为什么名称里有时没有I？",
+      "a": "是的，指的是同一机制。UN SSEI是UN Sustainable Stock Exchanges Initiative（联合国可持续证券交易所倡议）的缩写，而在其官方网站域名和日常品牌标识中，通常直接使用简称“UN SSE”或“SSE Initiative”。本文条目名称按规范记为UN SSEI，引用其官网内容时看到UN SSE字样即为同一项目。"
+    },
+    {
+      "q": "中国的证券交易所参与了UN SSEI吗？",
+      "a": "是的，根据机构合作信息，上海证券交易所、深圳证券交易所和香港交易所均为UN SSEI的伙伴交易所（Partner Exchanges）。这意味着这些交易所参与UN SSEI的全球经验交流、能力建设与气候行动协作，有助于推动中国本土ESG披露实践与国际ISSB等标准的衔接。"
+    },
+    {
+      "q": "UN SSEI提供的ISSB课程是收费的吗？完成后有证书吗？",
+      "a": "UN SSEI通过其官方在线平台SSE Academy向市场提供大量免费的线上培训课程，其中包括围绕ISSB准则、气候披露和绿色债券等主题的模块。这类课程主要定位为面向全球交易所、监管机构和企业从业者的大众能力建设工具，具体是否提供结业证明及模块要求可在SSE Academy课程页面查看，学习本身不以考取牌照为前提。"
+    },
+    {
+      "q": "为什么不能只看UN SSEI数据库里的摘要，还要点进交易所原文？",
+      "a": "因为各交易所和证券监管机构的ESG披露规则更新频繁，例如强制披露分阶段实施的豁免条款、范围三排放延期安排以及气候情景分析的具体过渡时间表，都可能在监管文件修订时调整。UN SSEI数据库是很好的索引起点，但正式编制合规清单和鉴证底稿时，必须核对交易所最新发布的官方规则原文及生效日期。"
+    }
+  ],
+  "relatedSlugs": [
+    "hkex-104",
+    "sgx-103",
+    "ungc-1",
+    "un-pri-36",
+    "unep-fi-75",
+    "2-ii-90"
+  ],
+  "sources": [
+    {
+      "title": "UN SSEI ESG Disclosure Guidance Database 官方数据库",
+      "url": "https://sseinitiative.org/esg-guidance-database",
+      "type": "official-portal"
+    },
+    {
+      "title": "SSE Academy 官方线上培训学院入口",
+      "url": "https://sseinitiative.org/academy",
+      "type": "official-portal"
+    },
+    {
+      "title": "UN SSEI Climate Action 交易所气候行动专题页",
+      "url": "https://sseinitiative.org/climate-action",
+      "type": "official-portal"
+    }
+  ]
+}

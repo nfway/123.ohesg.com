@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "ul-solutions-1894",
+  "name": "UL Solutions",
+  "longName": "UL Solutions",
+  "longNameZh": "UL Solutions",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "UL Solutions是什么？UL 2799与EPD验证解读",
+  "metaDescription": "UL Solutions创立于1894年，提供UL 2799废弃物零填埋（ZWTL）验证、UL ECOLOGO、GREENGUARD、再生含量验证（ECV）及EPD发布服务。",
+  "tldr": "UL Solutions成立于1894年，是全球安全科学与可持续发展验证机构。其可持续业务以产品环保声明和循环经济验证见长，核心工具包括UL 2799废弃物零填埋（ZWTL）验证、UL ECOLOGO、GREENGUARD、再生含量验证（ECV）及EPD环境产品声明发布平台，主要服务消费电子、建材、化工与制造企业。",
+  "aboutZh": "创立于1894年的全球安全与可持续验证机构，以UL 2799零填埋验证、UL ECOLOGO、GREENGUARD、再生含量验证及EPD平台著称。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q123695085",
+    "https://www.ul.com/services/sustainability-and-environment",
+    "https://www.ul.com/services/certification"
+  ],
+  "esgTopics": {
+    "e": [
+      "UL 2799废弃物零填埋（ZWTL）工厂验证",
+      "再生含量验证（ECV）与循环材料声明",
+      "EPD环境产品声明与生命周期评估",
+      "GREENGUARD室内空气质量与低排放认证"
+    ],
+    "s": [],
+    "g": [
+      "UL ECOLOGO多属性环境产品认证",
+      "企业环境声明真实性与反漂绿验证"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "UL Solutions Verification and Validation 验证服务",
+      "version": "官方现行验证与核查服务说明",
+      "scope": "官方验证与确认服务页面，说明UL Solutions如何对产品的再生含量、环境声明及企业可持续绩效开展独立文件审查、现场评估与抽样测试，为UL 2799、ECV及EPD相关声明提供第三方可信度背书。",
+      "mandatory": "自愿委托验证：响应品牌采购与产品市场声明需求",
+      "url": "https://www.ul.com/services/verification-validation"
+    },
+    {
+      "name": "UL Solutions Product Certification 产品认证服务",
+      "version": "官方现行产品认证服务页",
+      "scope": "介绍UL Solutions面向各类工业与消费产品的认证服务范围、测试要求及标志授权流程。其中包含UL ECOLOGO与GREENGUARD等环境相关认证入口，帮助建材、化工和电子企业对接北美绿色采购标准。",
+      "mandatory": "自愿产品认证：依据北美市场准入或绿色采购标准申请",
+      "url": "https://www.ul.com/services/certification/product-certification"
+    },
+    {
+      "name": "UL Solutions Healthy and Sustainable Buildings 可持续建筑方案",
+      "version": "官方现行建筑可持续服务专页",
+      "scope": "聚焦建筑与建材场景的可持续发展服务页面，介绍低排放建材验证、室内空气质量评估及健康建筑相关解决方案，说明UL环境认证如何与LEED等绿色建筑评价体系的材料得分项衔接。",
+      "mandatory": "自愿采用：供建筑业主、设计院与建材供应商对标选用",
+      "url": "https://www.ul.com/services/healthy-and-sustainable-buildings"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "苹果等跨国科技巨头广泛采用UL 2799废弃物零填埋验证衡量中国代工厂循环经济成效；同时，国产建材、涂料与工业品出口北美时，UL ECOLOGO、GREENGUARD与EPD是衔接LEED绿色建筑加分的重要凭证。",
+    "points": [
+      {
+        "title": "消费电子代工厂零填埋审核",
+        "detail": "进入苹果等科技巨头供应链的中国工厂，常被要求对生产废弃物开展分类计量、资源化路径追踪并申请UL 2799验证。企业需建立覆盖一般工业固废与危险废物的物料平衡台账，确保外运处置商资质与转化去向可追溯。"
+      },
+      {
+        "title": "建材出口北美与LEED衔接",
+        "detail": "地板、涂料、家具及建材制造商在申请LEED项目选材或北美采购标案时，可通过UL环境认证或EPD报告证明产品的低排放性能与生命周期环境影响，减少投标阶段的环保参数质疑。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业申请UL 2799或产品环保认证的执行步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "选定验证方案与适用等级",
+        "detail": "明确目标是UL 2799工厂废弃物零填埋、ECV再生含量还是EPD，梳理对应标准版本、分级门槛与目标客户的认可条件。"
+      },
+      {
+        "step": 2,
+        "name": "归集物料平衡与成分数据",
+        "detail": "建立连续12个月或规定周期的废弃物转移联单、回收合同与处置记录；产品类项目则需收集BOM物料清单、供应商成分声明及生命周期清单数据。"
+      },
+      {
+        "step": 3,
+        "name": "接受现场审核与抽样测试",
+        "detail": "配合审核员核查称重记录、仓储分区与下游处置商资质，必要时配合实验室抽样测试以验证再生比例或挥发性有机物排放水平。"
+      },
+      {
+        "step": 4,
+        "name": "取得声明授权并按期复审",
+        "detail": "通过评估后获得验证证书或EPD发布，按规定使用UL标志与宣传措辞，并接受周期性监督审核以维持证书有效性。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "UL Solutions与环保验证及绿色建筑体系对比",
+    "columns": [
+      "对比对象",
+      "核心定位",
+      "代表性工具或标准",
+      "应用边界"
+    ],
+    "rows": [
+      [
+        "UL Solutions（本条目）",
+        "产品安全与可持续验证机构",
+        "UL 2799、UL ECOLOGO、GREENGUARD、EPD",
+        "工厂零填埋验证、产品环境声明与建材认证"
+      ],
+      [
+        "USGBC (LEED)",
+        "绿色建筑评价标准体系",
+        "LEED建筑与环境绩效评分体系",
+        "评价整栋建筑而非单一产品或工厂"
+      ],
+      [
+        "SGS",
+        "综合检验检测认证集团",
+        "温室气体核查、循环与回收材料认证",
+        "跨行业体系与供应链审核"
+      ],
+      [
+        "TÜV 南德",
+        "德国技术检验与认证机构",
+        "ISO 14064/14067核查、欧盟电池法合规",
+        "欧洲市场准入与碳足迹合规"
+      ]
+    ],
+    "takeaway": "工厂应对科技巨头零填埋考核首选UL 2799验证；建材出口北美可组合UL环境认证与EPD以支持LEED申报；若面向欧盟碳合规，则应转向ISO碳核查与CBAM专项服务。"
+  },
+  "faqs": [
+    {
+      "q": "UL 2799废弃物零填埋验证的等级是如何划分的？",
+      "a": "UL 2799（Zero Waste to Landfill）依据工厂废弃物的 diversion（分流转化）比例设定不同认证等级，核心逻辑是减少直接进入填埋的废弃物，通过回收、再利用、堆肥或能源转化等路径提升资源化率。申请工厂需要证明物料计量准确、台账连续且下游处理途径真实合规，具体等级阈值应以UL Solutions官方现行标准文件为准。"
+    },
+    {
+      "q": "UL ECOLOGO与GREENGUARD分别侧重什么？",
+      "a": "UL ECOLOGO是偏综合环境绩效的多属性产品认证，考察产品全生命周期内资源消耗、毒性及环境管理表现；GREENGUARD则专注于室内挥发性有机化合物（VOC）等化学排放，验证建材、家具等产品对室内空气质量的影响。两者都可用于支持LEED等绿色建筑项目的室内环境或材料选择得分。"
+    },
+    {
+      "q": "什么是EPD环境产品声明，和UL认证证书一样吗？",
+      "a": "EPD（Environmental Product Declaration）是基于生命周期评估（LCA）和特定产品类别规则（PCR）出具的标准化环境信息披露文件，相当于产品的环境履历表；而UL ECOLOGO、GREENGUARD属于符合特定门槛后的认证标志。UL Solutions具备EPD发布平台服务，企业可在该平台发布经独立验证的EPD报告供采购商查询。"
+    },
+    {
+      "q": "中国工厂申请UL 2799最容易卡在哪些环节？",
+      "a": "常见难点集中在废弃物外售去向证明不完整、回收商资质链条断裂、以焚烧替代减量却缺乏合规能源转化核算依据，以及多厂区共用台账导致边界不清。建议在正式审核前先完成内部物料平衡试算，逐项核对转移联单与磅单，避免在审核现场因凭证缺失被要求重新统计周期。"
+    }
+  ],
+  "relatedSlugs": [
+    "usgbc-leed-1993",
+    "iso-86",
+    "rba-2004",
+    "intertek-1885",
+    "sgs-1878",
+    "bureau-veritas-68"
+  ],
+  "sources": [
+    {
+      "title": "UL Solutions Verification and Validation 验证服务专页",
+      "url": "https://www.ul.com/services/verification-validation",
+      "type": "official-portal"
+    },
+    {
+      "title": "UL Solutions 产品认证服务说明页面",
+      "url": "https://www.ul.com/services/certification/product-certification",
+      "type": "official-portal"
+    },
+    {
+      "title": "UL Solutions 健康与可持续建筑解决方案介绍",
+      "url": "https://www.ul.com/services/healthy-and-sustainable-buildings",
+      "type": "official-portal"
+    }
+  ]
+}

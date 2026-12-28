@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "rmi-1982",
+  "name": "Rocky Mountain Institute",
+  "longName": "RMI",
+  "longNameZh": "落基山研究所",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Rocky Mountain Institute（落基山研究所）工具概览",
+  "metaDescription": "Rocky Mountain Institute成立于1982年，是能源转型独立智库，2022年承接2°ii开源工具PACTA，在北京设有中国项目代表处。",
+  "tldr": "Rocky Mountain Institute（落基山研究所，简称RMI）成立于1982年，是全球能源转型与市场化脱碳独立智库。RMI于2022年承接了2°ii开发的开源组合气候对齐工具PACTA，也是波塞冬原则、钢铁气候对齐融资协议与零碳航空的技术支持方，在北京设有中国代表处。",
+  "aboutZh": "成立于1982年的独立能源转型智库，2022年承接2°ii开源工具PACTA，为波塞冬原则、钢铁气候对齐协议提供核心技术支持。",
+  "wikidataOrSameAs": [
+    "https://rmi.org/about/financials-annual-reports/",
+    "https://rmi.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "钢铁、水泥与化工行业市场化脱碳路径",
+      "煤电转型金融与新能源替代研究",
+      "甲烷减排、能源效率与二氧化碳移除技术"
+    ],
+    "s": [
+      "重工业与交通转型相关的区域就业与公正转型"
+    ],
+    "g": [
+      "PACTA投资组合气候对齐开源工具运维",
+      "波塞冬原则与钢铁行业气候融资对齐机制",
+      "气候金融政策与绿色航运航空金融标准支持"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Climate Finance 气候金融解决方案专页",
+      "version": "RMI官方现行气候金融工作专页",
+      "scope": "RMI官网气候金融（Climate Finance）专页，介绍其如何通过市场机制、金融工具创新以及组合气候对齐方法论引导资本流向低碳转型领域，与其承接PACTA工具和支持行业绿色融资原则的技术角色直接相关。",
+      "mandatory": "机构业务与方案介绍：供合作机构了解其技术能力",
+      "url": "https://rmi.org/our-solutions/driving-investment/climate-finance/"
+    },
+    {
+      "name": "Driving Investment 投资驱动与转型融资专页",
+      "version": "RMI官方现行投资驱动解决方案页面",
+      "scope": "RMI官网Driving Investment专题入口，汇总其在引导公共与私人资本支持能源转型、基础设施脱碳以及新兴市场气候融资方面的研究项目与解决方案，体现其市场化脱碳智库的定位。",
+      "mandatory": "机构业务方向说明：非强制金融标准",
+      "url": "https://rmi.org/our-solutions/driving-investment/"
+    },
+    {
+      "name": "Financials & Annual Reports 年度财务与工作报告库",
+      "version": "RMI官方现行年报与透明度披露库",
+      "scope": "RMI官方财务与年报归档页面，提供该智库年度工作报告及财务透明度文件，供外部机构了解其资金来源、治理透明度以及年度研究重点，是评估独立智库中立性与项目持续性的官方材料。",
+      "mandatory": "机构透明度披露：供合作伙伴与公众查阅",
+      "url": "https://rmi.org/about/financials-annual-reports/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "RMI在北京设有中国项目代表处，深度参与中国钢铁、水泥、化工、重卡与煤电转型金融研究。对中国商业银行、政策性银行以及钢铁与能源企业而言，RMI既是国际转型金融规则的技术支持者，也是本土行业脱碳研究的长期合作方。",
+    "points": [
+      {
+        "title": "银行转型金融与PACTA组合对齐测算",
+        "detail": "中资银行开展气候相关金融风险管理或签署国际航运、钢铁绿色融资原则时，经常需要量化评估贷款组合的气候对齐度。PACTA作为RMI承接维护的开源工具，为银行评估高排放行业敞口与2摄氏度/净零情景偏差提供了低成本的技术起点。"
+      },
+      {
+        "title": "重工业与重卡电动化转型金融研究",
+        "detail": "中国钢铁、水泥、煤化工以及重型卡车行业的低碳改造需要大规模中长期资金。RMI中国团队结合国际行业原则与本地产业链特征开展的研究，有助于金融机构设计转型债券、可持续挂钩贷款（SLL）的KPI与目标值。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "金融机构应用PACTA与RMI转型金融方法的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "获取并明确PACTA工具适用范围",
+        "detail": "通过RMI维护的开源渠道了解PACTA的最新版本与输入数据要求，确认其适用的资产类别（如上市公司股权、企业债、特定信贷组合）和行业颗粒度。"
+      },
+      {
+        "step": 2,
+        "name": "清洗被投企业与行业产能数据",
+        "detail": "按PACTA要求整理高排放行业被投企业的物理产能指标（如粗钢产量、发电装机结构、水泥熟料产能）及其碳排放数据，注意数据来源口径一致性。"
+      },
+      {
+        "step": 3,
+        "name": "运行气候情景对齐度测算",
+        "detail": "将组合内企业技术路线与国际气候情景路径对比，识别银行组合在电力、钢铁、航运等领域偏离转型轨道的行业与企业。"
+      },
+      {
+        "step": 4,
+        "name": "转化为转型金融政策与客户参与",
+        "detail": "结合RMI行业转型研究，将测算结果用于设定行业信贷限额、筛选转型金融支持对象或与被投企业开展技改融资对话。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "RMI与气候金融数据及披露机构对比",
+    "columns": [
+      "对比机构",
+      "成立与定位",
+      "代表性工具或项目",
+      "服务特点"
+    ],
+    "rows": [
+      [
+        "Rocky Mountain Institute（本条目）",
+        "1982年成立的市场化脱碳独立智库",
+        "承接PACTA、支持波塞冬原则与钢铁原则",
+        "产业脱碳研究与金融工具技术结合"
+      ],
+      [
+        "PCAF",
+        "碳核算金融伙伴关系",
+        "金融机构温室气体排放核算标准",
+        "侧重融资排放核算方法与数据质量打分"
+      ],
+      [
+        "SBTi",
+        "科学碳目标倡议",
+        "企业净零与近期减排目标验证标准",
+        "面向企业层面的减排目标审批"
+      ],
+      [
+        "CDP",
+        "全球环境信息披露平台",
+        "企业与城市气候问卷披露系统",
+        "侧重企业温室气体排放问卷数据收集"
+      ]
+    ],
+    "takeaway": "RMI的核心优势在“产业转型技术经济分析+金融对齐工具”的结合；若银行做整体融资排放核算选PCAF框架，做组合技术与产能对齐测算可参考PACTA。"
+  },
+  "faqs": [
+    {
+      "q": "PACTA工具现在是由谁维护的？还是2°ii在维护吗？",
+      "a": "PACTA（Paris Agreement Capital Transition Assessment）最初由2°投资倡议（2°ii / 2DII）开发，用于测算金融投资组合与《巴黎协定》气候目标的技术经济对齐度。自2022年起，该开源工具正式由落基山研究所（Rocky Mountain Institute，RMI）承接维护和发展，因此关注PACTA更新应查阅RMI渠道。"
+    },
+    {
+      "q": "RMI是一家什么性质的机构？和商业咨询公司有何区别？",
+      "a": "RMI成立于1982年，是一家独立的非盈利能源转型与市场化脱碳智库。与以盈利为导向的商业咨询公司不同，RMI通过发布公开研究报告、提供开源工具（如PACTA）以及支持行业联盟标准（如波塞冬原则）来推动政策与金融市场变革，并在北京设有中国项目代表处开展本土合作。"
+    },
+    {
+      "q": "波塞冬原则和Sustainable STEEL Principles与RMI有什么关系？",
+      "a": "根据RMI的机构职能定位，RMI是航运业绿色金融原则“波塞冬原则”（Poseidon Principles）和“钢铁气候对齐融资协议”（Sustainable STEEL Principles）的核心技术支持方。这意味着RMI为签署这些原则的银行提供减排路径、行业情景数据与组合对齐测算等技术支撑，而不是作为金融机构直接放贷。"
+    },
+    {
+      "q": "中国中小银行可以直接使用PACTA做气候压力测试吗？",
+      "a": "可以将其作为参考起点，但需注意边界。PACTA是开源的组合气候对齐评估工具，擅长衡量特定高排放行业贷款或股权组合与未来脱碳路径的技术偏离度；它不直接等同于央行监管要求的整体宏观经济气候压力测试模型。中小银行在缺乏明细产能数据时，应先做好行业敞口梳理再结合专业咨询开展分析。"
+    }
+  ],
+  "relatedSlugs": [
+    "2-ii-90",
+    "pcaf-2015",
+    "gfanz-2021",
+    "sbti-29",
+    "aigcc-2016",
+    "sfo-2025"
+  ],
+  "sources": [
+    {
+      "title": "RMI Climate Finance 气候金融解决方案官方页面",
+      "url": "https://rmi.org/our-solutions/driving-investment/climate-finance/",
+      "type": "official-portal"
+    },
+    {
+      "title": "RMI Financials & Annual Reports 财务与年报库",
+      "url": "https://rmi.org/about/financials-annual-reports/",
+      "type": "official-report"
+    },
+    {
+      "title": "RMI About 机构使命与介绍官方页面",
+      "url": "https://rmi.org/about/",
+      "type": "official-portal"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "slug": "wmb-coalition-2014",
+  "name": "We Mean Business",
+  "longName": "We Mean Business Coalition",
+  "longNameZh": "商业气候行动联盟",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "We Mean Business（商业气候行动联盟）是什么？",
+  "metaDescription": "We Mean Business成立于2014年，由CDP、Ceres、WBCSD等七大非营利组织构成的企业气候伞形联盟，是SBTi与SME Climate Hub推手。",
+  "tldr": "We Mean Business（商业气候行动联盟）成立于2014年，是汇聚BSR、CDP、Ceres、CLG Europe、The B Team、The Climate Group与WBCSD七大非营利组织的全球企业气候伞形联盟。该联盟是SBTi与SME Climate Hub的关键推手，致力于协调企业气候行动与政策倡导。",
+  "aboutZh": "2014年成立的全球企业气候伞形联盟，汇聚BSR、CDP、Ceres、CLG Europe、The B Team、The Climate Group与WBCSD七大非营利组织。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q140523790",
+    "https://www.wemeanbusinesscoalition.org/",
+    "https://www.wemeanbusinesscoalition.org/resources/reports/"
+  ],
+  "esgTopics": {
+    "e": [
+      "企业从化石能源向清洁能源转型的行动清单",
+      "供应链气候参与与供应商减排动员",
+      "中小企业温室气体减排目标承诺（SME Climate Hub）"
+    ],
+    "s": [
+      "企业气候行动中的公正转型资源与路径"
+    ],
+    "g": [
+      "负责任气候政策倡导（Responsible Policy Engagement）",
+      "七大成员组织间的企业气候政策协同",
+      "企业气候转型行动计划制定框架"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "The SME Climate Hub 中小企业气候中心官方专页",
+      "version": "联盟关键倡议现行专题页面",
+      "scope": "We Mean Business官网关于SME Climate Hub（中小企业气候中心）的专题页面。SME Climate Hub是We Mean Business等伙伴共同发起的关键平台，为中小企业提供制定气候承诺、测算碳足迹及获取减排工具的简化路径，体现联盟将大企业气候标准向中小供应链主体延伸的能力建设定位。",
+      "mandatory": "公益支持性平台：供中小企业自愿承诺和使用工具",
+      "url": "https://www.wemeanbusinesscoalition.org/what-we-do/the-sme-climate-hub/"
+    },
+    {
+      "name": "Fossil to Clean 企业行动清单专页",
+      "version": "官方现行企业化石能源转型专题",
+      "scope": "该页面属于We Mean Business的“Fossil to Clean”（从化石到清洁）行动项目，介绍企业如何从化石燃料依赖转向清洁能源，并提供可操作的企业行动步骤。页面内容属于联盟行动指南，不是强制性排放标准。",
+      "mandatory": "自愿性企业行动指引：供企业制定转型计划参考",
+      "url": "https://www.wemeanbusinesscoalition.org/what-we-do/fossil-to-clean/"
+    },
+    {
+      "name": "Responsible Policy Engagement 负责任政策倡导专页",
+      "version": "官方现行负责任游说与政策倡导专题",
+      "scope": "该专题页面聚焦“负责任政策倡导”（Responsible Policy Engagement），指导企业如何确保其自身及其所属行业协会的游说立场与《巴黎协定》及科学气候目标保持一致，避免公开承诺净零的同时暗中阻碍气候立法。",
+      "mandatory": "治理最佳实践倡导：引导企业自律与对标",
+      "url": "https://www.wemeanbusinesscoalition.org/what-we-do/for-business/responsible-policy-engagement-rpe/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "We Mean Business本身不直接面对中国企业做单一标准认证，但它把CDP、WBCSD、Ceres、Climate Group及SBTi等国际主流气候倡导力量拧成一股绳。理解它的成员结构，能帮助中国从业者快速理清这些机构之间的协同与分工。",
+    "points": [
+      {
+        "title": "一张图谱看懂七大核心气候机构关系",
+        "detail": "中国ESG从业者常困惑CDP、WBCSD、Ceres、The Climate Group与SBTi的关系。通过We Mean Business的成员构成可以看到：BSR、CDP、Ceres、The Climate Group和WBCSD等是其直接成员，而SBTi与SME Climate Hub则是重点推手的独立平台，反映出国际气候规则在政策倡导层面的高度协同。"
+      },
+      {
+        "title": "在华跨国企业行业协会的气候政策一致性审查",
+        "detail": "We Mean Business推动的“负责任政策倡导”（Responsible Policy Engagement）理念已被广泛纳入国际ESG评级与CDP问卷评估中。在华外资企业的政府事务部门若代表全球总部参与中国本地行业协会活动，需留意行业协会立场是否与总部净零承诺相冲突。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业理解与对接We Mean Business生态的步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "识别需求对应的联盟成员平台",
+        "detail": "根据企业具体任务选择对口机构：填报气候问卷找CDP，制定净零目标找SBTi，采购绿电找Climate Group的RE100，而供应链减排工具可查看SME Climate Hub。"
+      },
+      {
+        "step": 2,
+        "name": "下载联盟层面的转型行动资源",
+        "detail": "浏览联盟官网Reports库和For Business工具页面，获取企业气候转型行动计划、供应链气候参与（Resilient Supply Chains）和公正转型方面的综合指南。"
+      },
+      {
+        "step": 3,
+        "name": "对照行动清单制定内部转型路线",
+        "detail": "参考“Fossil to Clean”等行动清单和气候领导力框架，梳理企业在能源替代、电动化、供应链协同和政策倡导方面的优先级。"
+      },
+      {
+        "step": 4,
+        "name": "对齐政策游说与公共承诺",
+        "detail": "检查企业参与的行业协会在碳定价、可再生能源并网和甲烷减排立法上的立场，推动协会立场与企业公开的气候目标保持一致。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "We Mean Business与成员机构及倡议对比",
+    "columns": [
+      "对比主体",
+      "角色定位",
+      "成立或发起背景",
+      "核心产出或平台"
+    ],
+    "rows": [
+      [
+        "We Mean Business（本条目）",
+        "跨机构企业气候伞形协作联盟",
+        "2014年由七大非营利组织联合组建",
+        "政策倡导协同、SME Climate Hub与行动指南"
+      ],
+      [
+        "CDP",
+        "伞形联盟成员之一，专注环境信息披露",
+        "独立运营的全球环境披露组织",
+        "气候、水安全与森林问卷披露体系"
+      ],
+      [
+        "SBTi",
+        "联盟重点推手的独立科学目标机构",
+        "由多方联合发起并独立运作",
+        "企业科学碳目标制定与验证标准"
+      ],
+      [
+        "The Climate Group",
+        "伞形联盟成员之一，专注市场需求侧行动",
+        "2004年成立的独立气候非营利组织",
+        "RE100、EV100与纽约气候周"
+      ]
+    ],
+    "takeaway": "不要把We Mean Business当成SBTi或CDP的别称：它是一个松散的伞形协调联盟，真正给企业发目标验证或收问卷的是其成员和生态中的独立机构。"
+  },
+  "faqs": [
+    {
+      "q": "We Mean Business是由哪七个组织组成的？",
+      "a": "根据联盟官方定位，We Mean Business Coalition由七家全球知名非营利组织联合组成，分别是：BSR（商务社会责任国际协会）、CDP（全球环境信息研究中心）、Ceres（美国气候投资者网络）、CLG Europe（气候领袖集团欧洲分支）、The B Team、The Climate Group（气候组织）以及WBCSD（世界可持续发展工商理事会）。这七方机构共同协调商业界的气候行动立场。"
+    },
+    {
+      "q": "We Mean Business与SBTi是什么关系？",
+      "a": "We Mean Business是SBTi（科学碳目标倡议）的关键推手之一，两者关系非常紧密，但在职能上各自独立。We Mean Business作为伞形联盟主要负责企业端动员、政策倡导与生态协同；SBTi则是专门制定科学碳目标方法论并对企业减排目标进行独立审核与验证的专业机构。"
+    },
+    {
+      "q": "什么是SME Climate Hub？中国小企业能用吗？",
+      "a": "SME Climate Hub（中小企业气候中心）是We Mean Business等伙伴共同发起、旨在帮助中小企业开展气候行动的平台。它提供简化的温室气体计算工具指引、气候承诺模板和减排资源库。中国的中小企业也可以参考或使用其公开资源和承诺框架，尤其是对于希望向海外大型客户证明自身气候行动能力的中小供应商。"
+    },
+    {
+      "q": "企业为什么要推动负责任政策倡导？",
+      "a": "随着欧盟CSRD、CSDDD以及国际投资者反漂绿审查的深入，利益相关方越来越关注企业的“言行一致”。一家企业即便自身设定了净零目标，如果它缴纳会费的行业协会却在游说反对碳排放法规或拖延能源转型政策，就可能被投资者和NGO认定为存在漂绿风险。We Mean Business正是这一原则的核心倡导者。"
+    }
+  ],
+  "relatedSlugs": [
+    "cdp-21",
+    "wbcsd-95",
+    "ceres-94",
+    "sbti-29",
+    "2-ii-90"
+  ],
+  "sources": [
+    {
+      "title": "We Mean Business Coalition Reports 官方报告库",
+      "url": "https://www.wemeanbusinesscoalition.org/resources/reports/",
+      "type": "official-report"
+    },
+    {
+      "title": "The SME Climate Hub 中小企业气候中心官方页面",
+      "url": "https://www.wemeanbusinesscoalition.org/what-we-do/the-sme-climate-hub/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Fossil to Clean 企业化石能源转型专题官方页",
+      "url": "https://www.wemeanbusinesscoalition.org/what-we-do/fossil-to-clean/",
+      "type": "official-portal"
+    }
+  ]
+}

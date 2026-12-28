@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "slug": "wri-1982",
+  "name": "WRI",
+  "longName": "World Resources Institute",
+  "longNameZh": "世界资源研究所",
+  "status": "active",
+  "archetype": "assurance-alliance",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "WRI（世界资源研究所）GHG Protocol与Aqueduct",
+  "metaDescription": "WRI成立于1982年，与WBCSD共同创立GHG Protocol并共同发起SBTi，开发免费开源的Aqueduct水风险地图，在北京设代表处。",
+  "tldr": "WRI（世界资源研究所）成立于1982年，是全球顶尖的环境与发展独立智库。它与WBCSD共同创立了全球应用最广的温室气体核算体系GHG Protocol，并共同发起了科学碳目标倡议（SBTi）；同时自主开发并免费开放Aqueduct水风险地图与Global Forest Watch（全球森林观察）两大地理空间工具，在北京设有WRI中国代表处。",
+  "aboutZh": "1982年成立的全球环境与发展顶尖智库，GHG Protocol与SBTi共同发起方，开发Aqueduct水风险地图与全球森林观察工具。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q976978",
+    "https://www.wri.org/"
+  ],
+  "esgTopics": {
+    "e": [
+      "企业温室气体核算体系与范围三排放方法论",
+      "流域水压力、水短缺与洪水风险空间制图",
+      "森林覆盖变化、毁林与森林碳汇监测"
+    ],
+    "s": [
+      "城市韧性、可持续交通与社区气候公平"
+    ],
+    "g": [
+      "科学碳目标与GHG Protocol标准治理架构",
+      "欧盟毁林条例（EUDR）合规与供应链溯源研究",
+      "国家自主贡献（NDC）与P4G绿色增长伙伴关系"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "WRI Climate 气候系统变革与行动专页",
+      "version": "WRI官方现行气候研究领域专页",
+      "scope": "WRI官网气候（Climate）研究专页，系统呈现该机构在温室气体核算、气候政策、能源转型与国家减排承诺（NDC）方面的研究布局。WRI在气候核算领域的核心公共产品GHG Protocol即建立在其深厚的气候方法论研究之上。",
+      "mandatory": "智库研究领域官方页面：提供研究语境而非标准正文",
+      "url": "https://www.wri.org/climate"
+    },
+    {
+      "name": "Conserving and Restoring Forests and Healthy Landscapes 森林与景观专页",
+      "version": "WRI官方森林与森林景观研究专页",
+      "scope": "该页面为WRI森林研究专题入口，介绍森林保护、恢复与可持续景观管理的研究工作。WRI开发的免费工具Global Forest Watch正是支撑此类森林监测与毁林预警研究的核心数据平台，可配合理解其在森林与供应链尽职调查领域的影响力。",
+      "mandatory": "专题研究入口：展示森林数据与政策研究成果",
+      "url": "https://www.wri.org/forests"
+    },
+    {
+      "name": "What Is the EU Deforestation Regulation (EUDR)? 欧盟毁林条例解析页",
+      "version": "WRI官方EUDR政策解读专文",
+      "scope": "这是WRI官网针对欧盟毁林条例（EUDR）发布的官方解析页面，介绍EUDR的核心监管要求、适用范围及其对全球农产品和大宗商品供应链的影响。文章属于智库政策分析，具体合规义务仍以欧盟官方公报条例文本为准。",
+      "mandatory": "智库政策解读文章：供企业理解欧盟法规背景",
+      "url": "https://www.wri.org/insights/explain-eu-deforestation-regulation"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "WRI在北京设有中国代表处，其Aqueduct水风险图谱是CDP水安全问卷、GRI 303、ESRS E3与TNFD水压力评估几乎必用的权威免费地理工具，GHG Protocol更是中国企业碳盘查和出口碳足迹核算的基础方法论源头。",
+    "points": [
+      {
+        "title": "Aqueduct贯穿主流水风险披露",
+        "detail": "无论中国企业是填写CDP水安全问卷、披露GRI 303水资源与污水指标、响应欧盟CSRD下的ESRS E3（水与海洋资源），还是开展TNFD自然相关风险评估，都需要回答“厂区所在地是否处于高基准水压力流域”这一基础问题。WRI免费提供的Aqueduct地图可直接导出流域水压力评级，是目前国际通用度最高的底层空间数据源。"
+      },
+      {
+        "title": "GHG Protocol与出口欧盟碳合规底座",
+        "detail": "中国出口制造业在核算组织碳足迹（范围一、二、三）或产品碳足迹时，GHG Protocol系列标准是最常用的国际方法学基础。同时，针对对欧出口大豆、牛肉、木材、橡胶、咖啡和可可及其制品的供应链企业，WRI关于EUDR及森林溯源的研究可帮助理解国际客户尽职调查要求。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业使用WRI数据工具开展水与碳风险评估步骤",
+    "steps": [
+      {
+        "step": 1,
+        "name": "整理工厂与供应链场址地理坐标",
+        "detail": "汇总自有工厂、主要生产基地以及核心一级供应商的精确经纬度或厂区地址，并换算统计各场址的年度取水量与耗水量。"
+      },
+      {
+        "step": 2,
+        "name": "通过Aqueduct查询流域水压力等级",
+        "detail": "在WRI的Aqueduct在线地图工具中输入场址坐标，导出所在地流域的基准水压力（Baseline Water Stress）、年际水波动及干旱风险指标数值。"
+      },
+      {
+        "step": 3,
+        "name": "映射至CDP、ESRS E3与TNFD披露项",
+        "detail": "将Aqueduct给出的流域压力评级填入CDP水安全问卷相应字段，并参照ESRS E3高水压力地区用水量披露要求或TNFD LEAP筛查流程标注重点区域。"
+      },
+      {
+        "step": 4,
+        "name": "结合GHG Protocol完善温室气体盘查",
+        "detail": "参考GHG Protocol核算框架规范范围一、二排放边界，并逐步梳理外购商品、运输及资本品等范围三类别排放数据，形成可追溯底稿。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "WRI与相关环境标准及数据工具机构对比",
+    "columns": [
+      "对比机构",
+      "核心定位",
+      "标志性成果",
+      "工具开放程度"
+    ],
+    "rows": [
+      [
+        "WRI（本条目）",
+        "1982年成立的环境与发展综合智库",
+        "共同创立GHG Protocol与SBTi；Aqueduct与森林观察工具",
+        "Aqueduct与Global Forest Watch免费开放"
+      ],
+      [
+        "CDP",
+        "全球环境信息披露平台",
+        "企业气候、水与森林披露问卷系统",
+        "填报告企业按要求披露，部分数据库收费"
+      ],
+      [
+        "TNFD",
+        "自然相关财务披露工作组",
+        "自然披露建议与LEAP评估方法",
+        "框架公开，依赖底层空间风险工具支持"
+      ],
+      [
+        "WWF",
+        "全球自然保护非政府组织",
+        "水与生物多样性风险滤波器、多标准发起",
+        "风险滤波器工具免费开放"
+      ]
+    ],
+    "takeaway": "做水风险位置筛查时，WRI Aqueduct和WWF Water Risk Filter是两个最常用的免费工具，两者都常在TNFD LEAP早期阶段配合使用；做碳核算时GHG Protocol则是基础准则源头。"
+  },
+  "faqs": [
+    {
+      "q": "GHG Protocol是WRI一家制定的吗？",
+      "a": "不是单独由WRI制定。GHG Protocol（温室气体核算体系）是由WRI（世界资源研究所）与WBCSD（世界可持续发展工商理事会）在20世纪90年代末共同创立并联合推动的全球标准体系。随后WRI又与包括CDP、UNGC等在内的伙伴共同发起了SBTi（科学碳目标倡议），形成了全球企业碳核算与减排目标管理的经典“铁三角”生态。"
+    },
+    {
+      "q": "Aqueduct水风险地图需要付费购买吗？数据可靠吗？",
+      "a": "WRI的Aqueduct水风险地图工具完全免费向公众开放，企业和研究者可以直接在线查看、叠加和下载流域尺度的水风险数据图层。Aqueduct整合了水文模型、气候数据和公开水资源统计数据，是全球公认的空间水压力基准数据源之一，被CDP、ESRS相关披露指引和TNFD工具库广泛引用。不过需要注意其分辨率是流域级别，不能替代单个工厂的详细水文地质勘测。"
+    },
+    {
+      "q": "WRI官网链接里有Aqueduct或GHG Protocol的专页吗？",
+      "a": "WRI官网有大量气候与森林研究专页（如Climate和Forests栏目），而Aqueduct与GHG Protocol作为成熟公共产品拥有各自专门的工具门户或标准页面。本档案精选链接严格依据核验通过的WRI非根链接列表列出其气候、森林及EUDR研究页面；需要直接使用Aqueduct工具时，可在WRI官网导航或搜索引擎中检索“Aqueduct WRI”进入专用工具界面。"
+    },
+    {
+      "q": "欧盟毁林条例（EUDR）与中国出口企业有什么关系？",
+      "a": "EUDR针对牛、可可、咖啡、油棕、橡胶、大豆和木材七类商品及其衍生制品，要求进入或离开欧盟市场的经营者证明产品未涉及2020年12月31日之后的毁林或林地退化，并满足生产国合法生产要求。中国的木制品家具、轮胎橡胶制品、皮革以及部分大豆加工出口商，即使本身在欧盟以外，也会被要求向欧盟进口商提供地块经纬度坐标和尽职调查声明，这正是WRI森林研究与EUDR政策分析高度关注的领域。"
+    }
+  ],
+  "relatedSlugs": [
+    "ghg-protocol-93",
+    "sbti-29",
+    "wbcsd-95",
+    "tnfd-2021",
+    "cdp-21"
+  ],
+  "sources": [
+    {
+      "title": "WRI Climate 气候行动与研究官方专页",
+      "url": "https://www.wri.org/climate",
+      "type": "official-portal"
+    },
+    {
+      "title": "WRI Forests 森林与森林景观保护官方专页",
+      "url": "https://www.wri.org/forests",
+      "type": "official-portal"
+    },
+    {
+      "title": "What Is the EU Deforestation Regulation (EUDR)? WRI官方政策解读",
+      "url": "https://www.wri.org/insights/explain-eu-deforestation-regulation",
+      "type": "official-portal"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "slug": "puro-earth-2019",
+  "name": "Puro.earth",
+  "longName": "Puro.earth",
+  "longNameZh": "Puro.earth",
+  "status": "active",
+  "archetype": "active-standard-cert",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Puro.earth：CORC 持久碳移除标准与方法学",
+  "metaDescription": "Puro.earth成立于2019年，由纳斯达克控股，运营Puro Standard与CORC信用，覆盖生物炭、岩石风化与DAC等工程碳移除。",
+  "tldr": "Puro.earth成立于2019年，是由纳斯达克（Nasdaq）控股的全球领先工程碳移除（CDR）标准与登记平台，依据Puro Standard签发基于生物炭、增强岩石风化、直接空气捕集（DAC）等技术的持久碳移除信用（CORC），满足SBTi净零标准下用持久性碳移除中和残余排放的需求。",
+  "aboutZh": "Puro.earth成立于2019年，由纳斯达克控股，制定Puro Standard并签发CORC持久碳移除信用，专注生物炭、增强岩石风化与DAC等工程碳移除。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131899318",
+    "https://puro.earth/cdr-infrastructure/methodologies/"
+  ],
+  "esgTopics": {
+    "e": [
+      "生物炭持久碳移除与碳封存周期监测",
+      "增强岩石风化（ERW）固碳速率与 permanence 评估",
+      "直接空气捕集（DAC）与地质封存净碳移除核算",
+      "DACCS与BECCS地质碳封存全生命周期监测"
+    ],
+    "s": [],
+    "g": []
+  },
+  "coreStandards": [
+    {
+      "name": "Puro Standard 碳移除标准专页",
+      "version": "现行 Puro Standard 官方专页",
+      "scope": "该链接标题为Puro Standard for carbon removal credits - Puro.earth，专门介绍规范Puro.earth平台上工程碳移除项目认证与CORC信用签发的核心标准Puro Standard，说明项目需满足的可测量性、额外性、持久性（耐久性）及核查要求。该页面是Puro Standard的正式官方介绍与规则导航入口。",
+      "mandatory": "平台核心认证标准：申请签发CORC碳移除信用的供应商项目须遵循",
+      "url": "https://puro.earth/cdr-infrastructure/methodologies/puro-standard/"
+    },
+    {
+      "name": "Puro.earth 碳移除方法学目录页",
+      "version": "持续更新的官方方法学汇总目录",
+      "scope": "该链接标题为Carbon removal methodologies - Puro.earth，系统汇集Puro.earth现行开放的方法学类别页面，涵盖生物炭（Biochar）、增强岩石风化（ERW）、地质封存碳（含BECCS与DACCS）、碳酸化材料、海洋缺氧碳封存、生物质陆地封存及微藻固碳等技术路线。该页面属于方法学分类目录，具体核算参数以各技术路线专属方法学版本文本为准。",
+      "mandatory": "官方方法学分类索引：供供应商与买家查询不同CDR路径适用方法",
+      "url": "https://puro.earth/cdr-infrastructure/methodologies/"
+    },
+    {
+      "name": "生物炭碳移除方法学专页（Biochar Methodology）",
+      "version": "现行生物炭方法学官方专页（含2025版相关动态）",
+      "scope": "该页面链接标题明确为Biochar carbon removal credits: methodology - Puro.earth，是Puro.earth针对生物炭固碳技术的方法学官方专页，说明生物炭生产过程中生物质热解转化为稳定碳形态、原料可持续性追踪及碳移除量核证的技术要求。官网另有Biochar Edition 2025相关解读文章，提示该方法学存在版本迭代，使用时须核对现行版次。",
+      "mandatory": "专项技术方法学：开发生物炭碳移除项目的供应商须满足该方法学要求",
+      "url": "https://puro.earth/methodologies/biochar/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "SBTi净零标准要求企业无法消除的残余排放必须用持久性碳移除（CDR）中和，中国生物炭与CCUS创新企业正加快通过Puro Standard进入国际高价碳移除市场。",
+    "points": [
+      {
+        "title": "生物炭企业出海高价值赛道",
+        "detail": "中国拥有丰富的农林生物质原料与炭化设备产业链，生物炭是Puro.earth体系中最成熟、规模最大的CDR路径之一。国内生物炭生产商若通过Puro Standard的供应链认证与方法学核查，签发的CORC信用可对接欧美科技巨头和高排放企业的净零采购预算。"
+      },
+      {
+        "title": "CCUS与DAC创业对接国际标准",
+        "detail": "中国从事直接空气捕集（DAC）及碳捕集利用与封存（CCUS）的创新企业，长期面临国内碳市场方法学空白与商业化定价难题。Puro.earth针对地质封存（BECCS/DACCS）和海洋储存等路径的方法学，为这些企业提供了一条对接国际早期创新买家溢价采购的标准化通道。"
+      },
+      {
+        "title": "区分碳移除与常规减排信用",
+        "detail": "中国出口企业或跨国供应链伙伴在设定SBTi净零目标时，常规避免/减排信用（如风光发电减排）无法替代持久性碳移除来中和残余排放。采购Puro.earth的CORC信用可用于满足部分高质量CDR需求，但买方需理解其单价与传统减排信用差异显著。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "工程碳移除供应商通过Puro Standard认证流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "匹配CDR技术路线与方法学版本",
+        "detail": "供应商根据自身业务选择生物炭、增强岩石风化、地质封存等对应方法学，仔细阅读该路径现行版次对原料来源、能耗边界和封存时限的具体要求。"
+      },
+      {
+        "step": 2,
+        "name": "建立净碳移除核算与追踪系统",
+        "detail": "计算全生命周期温室气体排放（含运输、加工能耗），确保扣除项目自身排放后的净移除量为正，并搭建从原料到封存端的全链条质量追踪台账。"
+      },
+      {
+        "step": 3,
+        "name": "委托第三方核查并提交Puro审核",
+        "detail": "聘请独立第三方审计/核查机构按照Puro Standard对设施、生产批次及封存证据进行核查，将核查报告提交Puro.earth平台进行认证评审。"
+      },
+      {
+        "step": 4,
+        "name": "签发CORC信用并完成买家交付注销",
+        "detail": "通过认证后在Puro.earth登记基础设施中按批次签发CORC信用，与买家达成交易后在系统中完成转移和注销，出具持久碳移除交付证明。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Puro.earth与Verra、Gold Standard等传统碳标准对比",
+    "columns": [
+      "对比对象",
+      "核心定位与资本背景",
+      "信用标的与持久性特征",
+      "主要技术覆盖"
+    ],
+    "rows": [
+      [
+        "Puro.earth（本条目）",
+        "2019年成立，纳斯达克控股的工程碳移除平台",
+        "CORC持久碳移除信用，强调长期封存与可测量净移除",
+        "生物炭、ERW、DAC/地质封存、碳酸化材料等CDR"
+      ],
+      [
+        "Verra",
+        "2007年成立的综合自愿碳标准管理方",
+        "VCS碳信用以避免/减排为主，亦含部分移除项目",
+        "覆盖能源、林业、农业等广泛减排与土地利用活动"
+      ],
+      [
+        "Gold Standard",
+        "2003年由WWF等发起的公益背景碳标准",
+        "GS4GG减排信用，强调SDG协同效益",
+        "能源、清洁烹饪、林业等，近年拓展持久碳移除"
+      ],
+      [
+        "ACR（美国碳登记处）",
+        "1996年成立的北美温室气体登记机构",
+        "兼顾避免减排与部分碳移除，获CARB/CORSIA认可",
+        "工业气体、油气井封堵、林业及地质碳封存等"
+      ]
+    ],
+    "takeaway": "Puro.earth是专门为工程类持久碳移除定价与签发的垂直标准，不是传统可再生能源抵消信用平台；适合承接净零最后一公里残余排放的中和企业。"
+  },
+  "faqs": [
+    {
+      "q": "CORC信用和传统的碳减排信用（如VCUs）有什么不同？",
+      "a": "CORC是Puro.earth平台基于Puro Standard签发的持久碳移除信用，衡量的是从大气中实际捕集并长期封存起来的二氧化碳净移除量。传统碳信用（如大部分VCS或GS4GG信用）主要来自避免或减排活动（例如建设风电场替代火电），大气中的存量碳并未被抽走。随着SBTi等净零标准日益强调残余排放必须用持久性碳移除来中和，CORC这类CDR信用的市场定位与价格也显著区别于普通减排信用。"
+    },
+    {
+      "q": "Puro.earth支持哪些类型的碳移除技术？",
+      "a": "根据Puro.earth官方方法学目录与机构职责资料，其方法学体系覆盖多种工程与地质碳移除路线，包括：生物炭（Biochar）、增强岩石风化（ERW）、碳酸化材料矿化封存、直接空气捕集与地质/海洋封存（DACCS及相关路线）、生物质能碳捕集与封存（BECCS对应的地质储存类别）、生物质陆地封存（TSB）、海洋缺氧碳封存（MACS）以及微藻固碳与沉降等。各路线须对应其专属方法学的现行版本。"
+    },
+    {
+      "q": "中国生物炭企业为什么关注Puro Standard？",
+      "a": "中国拥有大规模农业和林业生物质剩余物资源，但国内生物炭固碳的商业变现路径相对有限。Puro.earth由纳斯达克控股，背靠国际碳移除买家生态，其CORC信用被欧美寻求高持久性碳移除的企业广泛采购。通过Puro Standard认证并接入其登记平台，中国合规生物炭生产企业能够将碳移除能力转化为符合国际MRV规范的高单价出口型环境权益。"
+    },
+    {
+      "q": "Puro.earth信用能否用来抵消企业全部日常排放？",
+      "a": "按照国际净零最佳实践，包括SBTi框架的基本原则，企业应优先在自身运营和价值链内实施深度减排，工程碳移除（CDR）主要用于中和理论上难以消除的“残余排放”。因此，Puro.earth的CORC信用不应被用作拖延常规能效提升或能源转型的借口。企业采购和使用此类信用对外发布气候声明时，也应结合VCMI等需求侧准则如实披露减排与移除的比例。"
+    }
+  ],
+  "relatedSlugs": [
+    "sbti-29",
+    "ghg-protocol-93",
+    "accountability-81",
+    "acr-1996",
+    "gold-standard-2003"
+  ],
+  "sources": [
+    {
+      "title": "Puro Standard 碳移除标准官方专页",
+      "url": "https://puro.earth/cdr-infrastructure/methodologies/puro-standard/",
+      "type": "official-standard"
+    },
+    {
+      "title": "Puro.earth 碳移除方法学官方目录页",
+      "url": "https://puro.earth/cdr-infrastructure/methodologies/",
+      "type": "official-directory"
+    },
+    {
+      "title": "Puro.earth 生物炭碳移除方法学官方专页",
+      "url": "https://puro.earth/methodologies/biochar/",
+      "type": "official-portal"
+    }
+  ]
+}

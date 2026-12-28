@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "slug": "moodys-1909",
+  "name": "Moody's",
+  "longName": "Moody's Ratings",
+  "longNameZh": "穆迪评级",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Moody's 穆迪评级：信用影响评分、SPO 与净零评估",
+  "metaDescription": "Moody's 2019 年收购 Vigeo Eiris 后整合可持续金融业务，聚焦信用影响评分 CIS、第二方意见 SPO 与净零评估 NZA 三类工具。",
+  "tldr": "穆迪评级（Moody's Ratings）成立于 1909 年，是全球主要信用评级机构之一。2019 年收购 Vigeo Eiris 后将其整合入可持续金融评估体系；2024–2025 年公开企业 ESG 评分并与 MSCI 合作，自身聚焦信用影响评分（CIS）、可持续债券第二方意见（SPO）与净零评估（NZA），服务发债企业、金融机构与主权发行人。",
+  "aboutZh": "全球主要信用评级机构穆迪旗下的可持续金融业务，以信用影响评分、第二方意见与净零评估服务债券发行人与投资者。",
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q4159021",
+    "https://ratings.moodys.com/sustainable-finance"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候转型风险对信用的影响",
+      "绿色债券与转型债券框架评估"
+    ],
+    "s": [
+      "社会债券与可持续发展债券效益评估",
+      "主权可持续金融中的社会指标"
+    ],
+    "g": [
+      "ESG 治理因素与信用评级整合",
+      "第二方意见中的发行人治理审查"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Second Party Opinion 第二方意见服务页",
+      "version": "现行 SPO 服务说明页",
+      "scope": "介绍穆迪第二方意见服务：对发行人的绿色、社会、可持续发展或可持续发展挂钩债券框架进行独立可持续性评估，判断其是否符合 ICMA 绿色债券原则等市场惯例，并出具公开意见，供发行人在发行前向投资者证明框架可信度。",
+      "mandatory": "自愿采用：发行人委托认证，供债券投资者参考",
+      "url": "https://www.moodys.com/web/en/us/solutions/ratings/spo.html"
+    },
+    {
+      "name": "Framework to Provide Second Party Opinions on Sustainable Debt 框架说明",
+      "version": "SPO 框架发布说明页",
+      "scope": "说明穆迪为可持续债务提供第二方意见的框架，包括评估范围、所对照的市场原则、意见类型以及与发行人的沟通流程，是理解穆迪 SPO 方法边界的公开说明材料，供发行人与投资者查阅。",
+      "mandatory": "自愿采用：方法框架说明，非法定要求",
+      "url": "https://www.moodys.com/research/Framework-to-Provide-Second-Party-Opinions-on-Sustainable-Debt--PBC_1345780"
+    },
+    {
+      "name": "穆迪关于遵循 ICMA 与英国 ESG 评级行为准则的声明",
+      "version": "2024 年 11 月版声明",
+      "scope": "穆迪评级就 ESG 评级业务发布的公开声明，说明其对 ICMA 与英国《ESG 评级机构行为准则》的遵循情况，涵盖评级方法透明度、利益冲突管理与发行人沟通安排，供受监管的金融机构评估 ESG 评级提供商的合规性。",
+      "mandatory": "行业自律声明：对 ESG 评级行为准则的遵循",
+      "url": "https://www.moodys.com/web/en/us/hosted-assets/sustainability/Moodys-Ratings-statement_ICMA-and-HK-Codes-of-Conduct-on-ESG-ratings_Nov-2024.pdf"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "穆迪是本库 Vigeo Eiris 条目的正式承接方。中资企业、地方政府与银行在境外发行美元或欧元绿色债券与转型债券时，常选聘穆迪出具第二方意见。",
+    "points": [
+      {
+        "title": "中资境外债 SPO 选聘",
+        "detail": "中资企业、地方政府与银行在境外发行美元或欧元绿色债券、转型债券或可持续发展挂钩债券时，常聘穆迪出具第二方意见，以回应国际投资者对框架可信度的要求。"
+      },
+      {
+        "title": "承接 Vigeo Eiris 评级",
+        "detail": "穆迪于 2019 年收购 Vigeo Eiris 并整合入可持续金融评估体系，原 Vigeo Eiris 企业 ESG 评级用户需转向穆迪现行产品获取企业 ESG 评估。"
+      },
+      {
+        "title": "境内外发行的对照参考",
+        "detail": "境内绿色债券发行遵循人民银行与交易商协会等国内规则，穆迪 SPO 并非境内发行的必备文件；发行人可将对照 ICMA 原则的评估结果用于境内外双市场沟通。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "发行人获取穆迪第二方意见的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确定发行类型与框架",
+        "detail": "明确拟发行绿色、社会、可持续发展或可持续发展挂钩债券，参照 ICMA 相关原则起草框架，界定募集资金用途、项目评估与筛选流程、资金管理与信息披露安排。"
+      },
+      {
+        "step": 2,
+        "name": "准备评估材料",
+        "detail": "整理拟投项目的环境或社会效益说明、排除标准及内部治理安排，向穆迪提交框架文件与支持材料，并就评估范围与时间表达成一致。"
+      },
+      {
+        "step": 3,
+        "name": "接受评估与沟通",
+        "detail": "穆迪依据 SPO 框架对债券框架进行独立评估，发行人就方法问题进行澄清，评估结果以第二方意见形式在发行前发布。"
+      },
+      {
+        "step": 4,
+        "name": "发行后持续披露",
+        "detail": "按框架承诺发布募集资金分配与效益报告，后续发行时更新 SPO；可持续发展挂钩债券还需按年披露关键绩效指标的达成情况。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Moody's 与相邻评级及第二方意见机构对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "Moody's（本条目）",
+        "信用评级机构，可持续金融业务聚焦 CIS、SPO 与 NZA",
+        "自愿采用：面向债券发行人、金融机构与主权发行人",
+        "将 ESG 因素映射至信用影响，SPO 对照 ICMA 原则评估框架"
+      ],
+      [
+        "S&P Global Ratings",
+        "信用评级机构，提供绿色评估与 ESG 信用分析",
+        "自愿采用：面向发行人与债券投资者",
+        "侧重绿色债券与绿色贷款的环境效益评估"
+      ],
+      [
+        "Vigeo Eiris（已并入穆迪）",
+        "原欧洲独立 ESG 评级机构，提供企业 ESG 评级与 SPO",
+        "历史机构：2019 年被穆迪收购，业务整合入穆迪可持续金融体系",
+        "以企业 ESG 表现评分与争议事件评估为特色"
+      ],
+      [
+        "DNV",
+        "独立鉴证机构，提供可持续金融第二方意见与气候债券核查",
+        "自愿采用：面向发行人与金融机构",
+        "以海事、能源与可再生能源项目技术评估见长"
+      ]
+    ],
+    "takeaway": "发行境外绿债或可持续发展挂钩债券需要第二方意见时，穆迪与 DNV 均为常见选项；若同时需要信用评级，选择穆迪可减少发行人多套沟通流程。"
+  },
+  "faqs": [
+    {
+      "q": "Moody's 在 ESG 领域提供哪些产品？",
+      "a": "穆迪评级的可持续金融业务聚焦三类工具：信用影响评分（CIS）衡量 ESG 因素对发行人信用的影响，第二方意见（SPO）评估绿色、社会或可持续发展挂钩债券框架，净零评估（NZA）审查发行人净零承诺的可信度。此外，穆迪于 2024–2025 年公开企业 ESG 评分并与 MSCI 开展合作。"
+    },
+    {
+      "q": "Moody's 第二方意见是发行绿色债券的强制要求吗？",
+      "a": "第二方意见是自愿委托的独立评估，法律上不强制。但国际市场上多数绿色、社会与可持续发展挂钩债券的投资者要求发行人提供 SPO，以验证募集资金用途与框架是否符合 ICMA 绿色债券原则等市场惯例，缺少 SPO 可能影响发行定价与投资者认购。"
+    },
+    {
+      "q": "Moody's 与 Vigeo Eiris 是什么关系？",
+      "a": "穆迪于 2019 年收购欧洲 ESG 评级机构 Vigeo Eiris，并将其整合入穆迪可持续金融评估体系。原 Vigeo Eiris 的企业 ESG 评级与第二方意见业务由穆迪承接，本库中的 Vigeo Eiris 条目以穆迪作为正式承接方。"
+    },
+    {
+      "q": "中国企业发行境外绿债时如何使用 Moody's 的服务？",
+      "a": "中资企业、地方政府与银行在境外发行美元或欧元绿色债券、转型债券或可持续发展挂钩债券时，可向穆迪申请第二方意见。流程通常包括参照 ICMA 原则起草框架、提交项目与治理材料、接受独立评估并在发行前发布意见，发行后需按框架持续披露募集资金使用与效益。"
+    },
+    {
+      "q": "穆迪是否遵循 ESG 评级行业行为准则？",
+      "a": "穆迪评级于 2024 年 11 月发布公开声明，说明其对 ICMA 与英国《ESG 评级机构行为准则》的遵循情况，包括评级方法透明度、利益冲突管理与发行人沟通安排。此类声明供受监管的金融机构在选择 ESG 评级与数据提供商时进行合规评估。"
+    }
+  ],
+  "relatedSlugs": [
+    "vigeo-eiris-20",
+    "s-p-24",
+    "msci-9",
+    "icma-slbp-2020",
+    "lseg-2007",
+    "factset-1978",
+    "cdp-21",
+    "arabesque-14"
+  ],
+  "sources": [
+    {
+      "title": "Moody's Second Party Opinion 第二方意见服务页",
+      "url": "https://www.moodys.com/web/en/us/solutions/ratings/spo.html",
+      "type": "official-portal"
+    },
+    {
+      "title": "Moody's Framework to Provide Second Party Opinions on Sustainable Debt 框架说明",
+      "url": "https://www.moodys.com/research/Framework-to-Provide-Second-Party-Opinions-on-Sustainable-Debt--PBC_1345780",
+      "type": "official-notice"
+    },
+    {
+      "title": "穆迪评级关于遵循 ICMA 与英国 ESG 评级行为准则的声明（2024 年 11 月）",
+      "url": "https://www.moodys.com/web/en/us/hosted-assets/sustainability/Moodys-Ratings-statement_ICMA-and-HK-Codes-of-Conduct-on-ESG-ratings_Nov-2024.pdf",
+      "type": "official-notice"
+    }
+  ]
+}

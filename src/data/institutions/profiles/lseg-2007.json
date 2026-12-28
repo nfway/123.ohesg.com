@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "slug": "lseg-2007",
+  "name": "LSEG",
+  "longName": "London Stock Exchange Group",
+  "longNameZh": "伦敦证券交易所集团",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "LSEG（伦敦证券交易所集团）ESG 评分体系与 2026 新版方法学",
+  "metaDescription": "LSEG（伦敦证券交易所集团）2026 年 3 月推出新一代 ESG Scores：从 900 余项底层数据点精选 222 项指标，聚合为 12 个主题、3 大支柱与综合评分，主题分采用 0–5 整数级并设关键指标封顶门槛。",
+  "tldr": "LSEG（伦敦证券交易所集团，承接原路孚特与汤森路透 ESG 数据）于 2026 年 3 月推出新一代 ESG Scores。新模型从 900 余项底层数据点精选 222 项指标，归入 12 个主题、3 个支柱与 1 个总分，采用 0–5 整数分制并设关键门槛封顶，正逐步替代旧版 630 余项指标模型。",
+  "aboutZh": "LSEG 旗下 ESG Scores 于 2026 年 3 月完成新一代模型升级：222 项指标映射 12 个主题与 3 大支柱，主题分采用 0–5 整数分并引入门槛指标封顶机制，面向上市公司及债券市场发行人输出可持续绩效与风险评分。",
+  "wikidataOrSameAs": [
+    "https://www.lseg.com/en/data-analytics/sustainable-finance/sustainability-ratings-and-data"
+  ],
+  "esgTopics": {
+    "e": [
+      "气候转型（Climate Transition：碳减排轨迹、TPI 管理质量阶梯与碳强度表现）",
+      "能源与资源利用、生物多样性（Energy & Resource Use、Biodiversity）",
+      "水资源利用、废弃物与污染（Water Use、Waste & Pollution）"
+    ],
+    "s": [
+      "劳工关系与健康安全（Labour Relations、Health & Safety，含零死亡等门槛指标）",
+      "人权与社区（Human Rights & Community：人权政策、尽职调查与供应链风险）"
+    ],
+    "g": [
+      "董事会与管理层（Board & Management：平等投票权等治理门槛指标）",
+      "股东权利、行为与反腐败、税务透明与会计（Shareholder Rights、Conduct & Anti-Corruption、Tax Transparency）"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "LSEG ESG Scores 新评分模型方法学（LSEG ESG Scores Methodology）",
+      "version": "Version 1.1（2026-07-01 生效，首发 v1.0 于 2026-03 实施）",
+      "scope": "规定从 900 余项底层 ESG 数据点筛选 222 项指标的三维计分规则（披露完备度、绝对绩效静态阈值、相对同行分位阈值），按业务分部双重重大性矩阵映射至 12 个主题，汇总为环境、社会、治理 3 个支柱分与综合 ESG 分，主题分采用 0–5 整数分并设关键门槛指标封顶上限。",
+      "mandatory": "自愿采用（面向受评企业与机构投资者的商业 ESG 评分方法）",
+      "url": "https://www.lseg.com/content/dam/data-analytics/en_us/documents/methodology/lseg-esg-scores-methodology-final.pdf"
+    },
+    {
+      "name": "LSEG 可持续评级与数据产品总览（Sustainability Ratings and Data）",
+      "version": "2026 年新一代 ESG Scores 官方产品与数据披露入口",
+      "scope": "介绍新一代 ESG Scores、Sustainability Insights 及可持续数据在 LSEG Workspace 与企业数据接口中的交付方式，提供受评主体查询自身数据、查看评分报告与更新公开披露数据的官方渠道。",
+      "mandatory": "自愿订阅与发行人核对（非强制披露法规）",
+      "url": "https://www.lseg.com/en/data-analytics/sustainable-finance/sustainability-ratings-and-data"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "LSEG 评分覆盖大量沪深港及中概股上市公司，是全球量化与主动基金常用的基础 ESG 数据库之一，也是本库原 Thomson Reuters 条目评级的正式承接方。",
+    "points": [
+      {
+        "title": "沪深港与中概股覆盖",
+        "detail": "LSEG 评分体系覆盖大量沪深港及中概股上市公司，境外机构投资者在构建 ESG 筛选或量化策略时常以其 A+ 至 D- 评级为输入，企业公开披露的指标数量直接影响细分得分。"
+      },
+      {
+        "title": "承接原路孚特评级记录",
+        "detail": "LSEG 是原汤森路透与路孚特 ESG 评分业务的承接方，历史评分与现行 LSEG 评分之间可能存在方法调整，引用历史数据时应标明来源版本以保证可比性。"
+      },
+      {
+        "title": "披露驱动的评分逻辑",
+        "detail": "评分基于 222 项精选公开披露指标，中资企业可对照指标清单检查年报、ESG 报告与官网披露是否覆盖资源使用、劳工实践与治理等维度，减少因披露缺失导致的低分。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "企业运用 LSEG ESG 评分改善披露的流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "核查评分覆盖状态",
+        "detail": "通过 LSEG ESG 评分页面或数据终端确认本企业是否已被纳入评分，记录当前综合等级、十类细分得分及争议事件标记。"
+      },
+      {
+        "step": 2,
+        "name": "对照指标清单梳理披露",
+        "detail": "依据事实表所列 222 项精选公开披露指标，逐项核对年报、ESG 报告与官网披露，识别未披露或口径不一致的指标并补齐数据。"
+      },
+      {
+        "step": 3,
+        "name": "评估争议事件影响",
+        "detail": "梳理可能被争议监测捕捉的负面事件，包括环境处罚、劳工纠纷与治理诉讼，准备解释材料并评估其对综合评分的影响幅度。"
+      },
+      {
+        "step": 4,
+        "name": "持续跟踪与投资者沟通",
+        "detail": "在更新披露后跟踪评分变化，将评分结果纳入与境外机构投资者的 ESG 沟通材料，说明评分逻辑与企业自身绩效指标的关系。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "LSEG 与主流国际 ESG 评级机构对比",
+    "columns": [
+      "对比对象",
+      "定位与核心产出",
+      "强制性与适用范围",
+      "方法/框架特点"
+    ],
+    "rows": [
+      [
+        "LSEG（本条目）",
+        "全球市场基础设施旗下的 ESG 评分与数据业务，承接路孚特评分体系",
+        "自愿采用：覆盖全球逾 1.55 万家上市公司，面向机构投资者与企业",
+        "基于 222 项精选公开披露指标的12 个主题评分，叠加争议事件形成 A+ 至 D- 综合分"
+      ],
+      [
+        "MSCI",
+        "国际主流 ESG 评级机构，输出 AAA 至 CCC 级评级与 ESG 指数",
+        "自愿采用：面向全球机构投资者，A 股与中概股均有覆盖",
+        "以行业实质性权重与争议事件扣分相结合，评级按年度更新"
+      ],
+      [
+        "Sustainalytics",
+        "晨星旗下 ESG 风险评级机构，输出 ESG 风险分数",
+        "自愿采用：面向资产管理人与机构投资者",
+        "以风险暴露与管理程度测算剩余风险，分数越低表示风险越小"
+      ],
+      [
+        "Moody's",
+        "信用评级机构，可持续金融业务聚焦信用影响评分、第二方意见与净零评估",
+        "自愿采用：面向债券投资者、发行人与金融机构",
+        "将 ESG 因素映射至信用影响，区别于综合 ESG 等级评分"
+      ]
+    ],
+    "takeaway": "LSEG 适合需要覆盖广泛、基于公开披露的量化 ESG 输入；若关注信用影响或债券发行，可结合 Moody's 等信用导向产品使用。"
+  },
+  "faqs": [
+    {
+      "q": "LSEG 新版 ESG 评分和过去的汤森路透/路孚特 ESG 评分有什么区别？",
+      "a": "旧版评分（承接自汤森路透与 Refinitiv）主要基于 630 余项公开披露指标、10 大主题及行业相对排名给出 A+ 至 D- 字母级综合结果。LSEG 于 2026 年 3 月发布的新一代 ESG Scores 改为从 900 余项底层数据点精选 222 项指标，按双重重大性映射到 12 个主题，主题分采用 0–5 整数分并设门槛封顶规则。检索历史研究文献时会遇到旧模型口径，引用当前分数应以新版方法学为准。"
+    },
+    {
+      "q": "新版 LSEG ESG Scores 的 0–5 分和门槛封顶机制怎么理解？",
+      "a": "12 个主题各自的得分均为 0 到 5 的整数（0 为未参与，5 为领先水平），再按权重汇总为环境、社会、治理三大支柱分与总体 ESG 分。若企业在某项设定的关键门槛指标（如平等投票权、零死亡或特定生物多样性承诺指标）上未达标，相关主题得分会被封顶在 3 分及以下，防止企业仅凭披露数量抵消重大治理或安全缺陷。"
+    },
+    {
+      "q": "LSEG 与路孚特、汤森路透的 ESG 评分是什么关系？",
+      "a": "LSEG 是本库原 Thomson Reuters 条目评级的正式承接方。原路孚特（Refinitiv）ESG 评分业务并入 LSEG 后，评分体系延续基于公开披露指标的方法框架，并以 LSEG ESG Scores 名义继续发布；用户引用历史数据时应注明来源版本，以免与现行评分混淆。"
+    },
+    {
+      "q": "LSEG ESG 评分是强制性的吗？中国企业需要参与吗？",
+      "a": "LSEG ESG 评分是自愿性质的商业评级产品，不存在法定强制要求。评分基于企业公开披露信息生成，沪深港及中概股上市公司即使不主动参与也可能被纳入评分，因此改善披露质量比申报参与更为关键。"
+    },
+    {
+      "q": "LSEG 还提供哪些可持续金融相关产品？",
+      "a": "除 ESG 评分外，LSEG 数据与分析部门还提供可持续金融数据、FTSE Russell 可持续投资指数，以及面向 ESG 评级与数据提供商监管要求的披露页面，供资产管理人、企业与金融市场基础设施用户组合使用。"
+    }
+  ],
+  "relatedSlugs": [
+    "thomson-reuters-10",
+    "ftserussell-11",
+    "msci-9",
+    "bloomberg-8",
+    "factset-1978",
+    "moodys-1909",
+    "cdp-21",
+    "arabesque-14"
+  ],
+  "sources": [
+    {
+      "title": "LSEG 官方方法学：LSEG ESG Scores Methodology（2026 版正式方法学 PDF）",
+      "url": "https://www.lseg.com/content/dam/data-analytics/en_us/documents/methodology/lseg-esg-scores-methodology-final.pdf",
+      "type": "official-standard"
+    },
+    {
+      "title": "LSEG 官方产品页：Sustainability Ratings and Data（可持续评级与数据服务）",
+      "url": "https://www.lseg.com/en/data-analytics/sustainable-finance/sustainability-ratings-and-data",
+      "type": "official-portal"
+    },
+    {
+      "title": "LSEG 官方新闻稿：LSEG launches new suite of ESG Scores（2026-03-09 发布）",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-launches-new-suite-esg-scores-sustainability-analytics",
+      "type": "official-notice"
+    }
+  ]
+}

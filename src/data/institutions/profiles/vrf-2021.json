@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "slug": "vrf-2021",
+  "name": "VRF",
+  "longName": "Value Reporting Foundation",
+  "longNameZh": "价值报告基金会",
+  "status": "merged-into",
+  "mergedInto": "IFRS Foundation",
+  "mergedYear": "2022",
+  "archetype": "merged-or-transferred",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "VRF 是什么？价值报告基金会合并与准则承接",
+  "metaDescription": "VRF于2021年由IIRC与SASB合并成立，2022年8月整体并入IFRS Foundation，梳理其历史脉络及整合报告、SASB准则承接方。",
+  "tldr": "VRF（价值报告基金会，Value Reporting Foundation）成立于2021年6月，由IIRC与SASB合并组建的过渡实体，曾负责维护整合报告框架与SASB行业准则，并于2022年8月正式整体并入IFRS Foundation（国际财务报告准则基金会），现已不再作为独立机构运营，相关准则与框架由IFRS Foundation及其下设机构承接。",
+  "aboutZh": "VRF成立于2021年6月，由IIRC与SASB合并组建，2022年8月整体并入IFRS Foundation，现不再作为独立主体存续。",
+  "wikidataOrSameAs": [
+    "https://www.ifrs.org/about-us/our-structure/",
+    "https://www.ifrs.org/about-us/who-we-are/"
+  ],
+  "esgTopics": {
+    "e": [
+      "历史整合报告框架中的环境资本披露衔接",
+      "SASB行业环境议题指标的承接查阅"
+    ],
+    "s": [
+      "历史SASB行业人力资本指标的承接查阅",
+      "整合报告价值创造社会维度框架演进"
+    ],
+    "g": [
+      "IFRS Foundation整合报告治理承接",
+      "SASB行业准则后续维护与ISSB协同"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "SASB 准则在IFRS Foundation的承接专页",
+      "version": "承接方现行官方说明页面（原VRF维护准则）",
+      "scope": "该链接为IFRS Foundation官网的SASB Standards专页（链接标题IFRS - About，URL指向issued-standards/sasb-standards），说明SASB行业可持续披露准则目前由IFRS Foundation负责维护与提供获取渠道。对于曾使用VRF时期SASB准则的企业和研究人员，该页面是确认现行版本、下载更新文本及了解后续修订的官方承接入口。",
+      "mandatory": "承接方官方准则入口：SASB准则作为行业披露参考被现行体系采用",
+      "url": "https://www.ifrs.org/issued-standards/sasb-standards/"
+    },
+    {
+      "name": "整合报告框架（Integrated Reporting）在IFRS Foundation的承接专页",
+      "version": "承接方现行官方说明页面（原VRF维护框架）",
+      "scope": "该链接为IFRS Foundation官网的整合报告专页（链接标题IFRS - About，URL指向issued-standards/integrated-reporting），介绍由IFRS Foundation承接管理的整合报告框架（Integrated Reporting Framework）及其应用定位。VRF已于2022年并入IFRS Foundation，该页面取代了原独立机构对整合报告框架的维护职能说明。",
+      "mandatory": "承接方官方框架专页：供企业和投资者查阅现行整合报告框架",
+      "url": "https://www.ifrs.org/issued-standards/integrated-reporting/"
+    },
+    {
+      "name": "IFRS Foundation组织架构说明页（Our Structure）",
+      "version": "承接方现行官方治理架构页面",
+      "scope": "该链接展示IFRS Foundation的官方组织架构说明（链接标题标注为VRF官网，指向about-us/our-structure路径），帮助查阅者理解IFRS Foundation、国际可持续准则理事会（ISSB）、国际会计准则理事会（IASB）与SASB、整合报告框架之间的归属与治理关系，是核实VRF合并去向的权威结构依据。",
+      "mandatory": "官方机构治理说明：用于确认组织归属与职责承接关系",
+      "url": "https://www.ifrs.org/about-us/our-structure/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "在关系图谱中VRF是历史整合节点：补齐后可使IIRC/SASB → VRF → IFRS Foundation/ISSB的合并脉络完整可查，帮助中国企业理解SASB、整合报告与ISSB准则的血缘关系。",
+    "points": [
+      {
+        "title": "理解ISSB准则前身来源",
+        "detail": "中国企业和投资者在阅读IFRS S1、S2或各交易所引用的可持续披露框架时，常遇到“源自SASB行业标准”或“吸收整合报告理念”的表述。厘清IIRC与SASB于2021年合并为VRF、VRF又于2022年并入IFRS Foundation的脉络，有助于理解当前准则的技术渊源。"
+      },
+      {
+        "title": "历史报告中的准则版本辨识",
+        "detail": "查阅2021至2022年间中国企业或港股公司发布的整合报告与ESG报告时，部分文件落款引用的是VRF维护的《国际整合报告框架》或SASB准则版本。引用这些历史披露时须注明当时机构状态，不应把VRF当作现行准则发布机构。"
+      },
+      {
+        "title": "现行准则获取渠道切换",
+        "detail": "企业若需要现行有效的SASB行业准则或整合报告框架文本，以及希望对标ISSB（IFRS Foundation下设机构）可持续披露准则，应直接访问ifrs.org对应承接页面，而不再寻找已不存在的VRF独立运营网站。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "历史文件识别与现行准则承接查阅流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "确认历史文件发布时间与落款机构",
+        "detail": "核对报告或框架文本封面及版权页，若标注发布日期在2021年6月至2022年8月之间且署名Value Reporting Foundation或VRF，即属于VRF过渡存续期间发布的历史版本文件。"
+      },
+      {
+        "step": 2,
+        "name": "对照IFRS Foundation确认承接关系",
+        "detail": "通过IFRS Foundation官方组织架构页和机构介绍页确认VRF已于2022年8月整体并入该基金会，核实具体框架或准则（SASB或整合报告）对应的现行承接部门与法律主体。"
+      },
+      {
+        "step": 3,
+        "name": "下载承接方现行版本文本",
+        "detail": "访问IFRS Foundation网站上的SASB Standards或Integrated Reporting专页获取当前维护的版本文本，注意比对历史版本与现行版本在行业指标或能力构建要求上的更新。"
+      },
+      {
+        "step": 4,
+        "name": "评估向ISSB披露准则的衔接",
+        "detail": "结合上市地可持续披露监管要求，评估如何将原有SASB行业议题或整合报告“六大资本”分析框架与IFRS S1、S2及本地采纳准则衔接，逐步更新内部披露工作手册。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "VRF历史定位与其前身及承接机构对比",
+    "columns": [
+      "对比对象",
+      "机构状态与存续期",
+      "核心职能/成果",
+      "与VRF的关系"
+    ],
+    "rows": [
+      [
+        "VRF（本条目）",
+        "已合并（2021年6月至2022年8月）",
+        "过渡维护整合报告框架与SASB行业准则",
+        "由IIRC与SASB合并成立，后整体并入IFRS Foundation"
+      ],
+      [
+        "IIRC（国际综合报告委员会）",
+        "前身机构（2021年6月并入VRF）",
+        "制定与推广《国际整合报告框架》",
+        "VRF两大合并前身之一"
+      ],
+      [
+        "SASB（可持续会计准则委员会）",
+        "前身机构（2021年6月并入VRF）",
+        "制定按行业划分的可持续会计准则（SASB Standards）",
+        "VRF另一合并前身，行业准则现由IFRS Foundation承接"
+      ],
+      [
+        "IFRS Foundation",
+        "现行存续的国际准则基金会",
+        "下辖IASB与ISSB，承接整合报告与SASB准则",
+        "VRF的正式合并承接方（2022年8月起）"
+      ]
+    ],
+    "takeaway": "VRF是存在仅约14个月的历史过渡节点；研究当前可持续披露规则应直接看IFRS Foundation、ISSB及承接维护的SASB与整合报告文本。"
+  },
+  "faqs": [
+    {
+      "q": "VRF现在还在独立运营吗？它何时并入IFRS Foundation？",
+      "a": "不再独立运营。VRF（Value Reporting Foundation，价值报告基金会）于2021年6月由IIRC与SASB合并成立，作为整合报告与SASB准则的过渡管理机构；2022年8月VRF正式整体并入IFRS Foundation（国际财务报告准则基金会）。自合并完成之日起，其相关框架和准则的维护职责统一由IFRS Foundation体系承接。"
+    },
+    {
+      "q": "VRF与IIRC、SASB之间是什么合并关系？",
+      "a": "VRF的成立本身就是一次合并的产物：2021年6月，原负责整合报告框架的IIRC（国际综合报告委员会）与原负责行业可持续会计准则的SASB（可持续会计准则委员会）合并组建VRF。随后在2022年8月，VRF又整体并入IFRS Foundation。因此完整的脉络是IIRC与SASB先合成VRF，再汇入IFRS Foundation（其下后来设立ISSB承接可持续披露准则工作）。"
+    },
+    {
+      "q": "企业现在引用SASB准则时，署名机构应该写VRF还是IFRS Foundation？",
+      "a": "编制当期或最新报告时，应将准则的维护和发布机构写为IFRS Foundation（国际财务报告准则基金会），SASB准则的官方获取页面目前托管在ifrs.org域名下的SASB Standards专页。只有在描述2021年6月至2022年8月这一特定历史窗口发布、且版权页明确署名VRF的旧版文件时，才使用VRF作为当时机构名称并注明其历史背景。"
+    },
+    {
+      "q": "VRF和ISSB是什么关系？两者一样吗？",
+      "a": "两者不一样，也不是同一层级的机构。VRF是2021至2022年间短暂存在的过渡实体，2022年并入IFRS Foundation；ISSB（国际可持续准则理事会）则是IFRS Foundation下设的国际可持续准则制定理事会，负责制定IFRS S1、S2等IFRS可持续披露准则。VRF合并进入IFRS Foundation后，其承接的SASB行业准则等资源为ISSB制定可持续披露准则提供了重要基础。"
+    }
+  ],
+  "relatedSlugs": [
+    "iirc-2",
+    "sasb-6",
+    "ifrs-foundation-2001",
+    "issb-2021",
+    "cdsb-4"
+  ],
+  "sources": [
+    {
+      "title": "IFRS Foundation 组织架构说明页（承接VRF治理脉络）",
+      "url": "https://www.ifrs.org/about-us/our-structure/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IFRS Foundation 下设 SASB Standards 官方专页",
+      "url": "https://www.ifrs.org/issued-standards/sasb-standards/",
+      "type": "official-portal"
+    },
+    {
+      "title": "IFRS Foundation 下设整合报告（Integrated Reporting）官方专页",
+      "url": "https://www.ifrs.org/issued-standards/integrated-reporting/",
+      "type": "official-portal"
+    }
+  ]
+}

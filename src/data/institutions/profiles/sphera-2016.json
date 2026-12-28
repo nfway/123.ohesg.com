@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "slug": "sphera-2016",
+  "name": "Sphera",
+  "longName": "Sphera Solutions",
+  "longNameZh": "Sphera",
+  "status": "active",
+  "archetype": "rating-data",
+  "lastVerified": "2026-12-28",
+  "seoTitle": "Sphera是什么？LCA生命周期软件与MLC背景数据解析",
+  "metaDescription": "Sphera（原 GaBi）LCA 软件与背景数据库档案：Managed LCA Content 数据集、汽车化工碳足迹建模、供应商 PCF 与 CBAM 应用。",
+  "tldr": "Sphera 是整合德国传统生命周期软件 GaBi 及其 Managed LCA Content（MLC）数据库形成的商业 LCA 平台，在汽车、金属、塑料与化工制造领域拥有深厚的实测行业数据集。其软件与数据库广泛用于产品碳足迹、生命周期评价与范围三核算，欧洲整车厂与化工巨头常指定供应商采用 Sphera 数据建模。",
+  "aboutZh": "Sphera 是商业化 LCA 软件与生命周期数据库供应商，其核心资产源自德国 GaBi 软件与数据库。它在汽车、金属和化工行业的实测背景数据积累深厚，常用于出口供应链碳足迹建模。",
+  "esgTopics": {
+    "e": [
+      "汽车零部件与化工材料产品碳足迹建模",
+      "工业原辅料与制造能耗生命周期清单数据",
+      "企业供应链范围三排放与 CBAM 隐含碳测算"
+    ],
+    "s": [],
+    "g": [
+      "工业生产工艺数据质量与不确定性追踪",
+      "供应商碳数据报送流程标准化与审计追踪"
+    ]
+  },
+  "coreStandards": [
+    {
+      "name": "Sphera 产品全生命周期评价（LCA）软件与数据方案",
+      "version": "Product Stewardship: LCA Software and Data 官方方案页",
+      "scope": "介绍 Sphera 生命周期评价软件平台与 Managed LCA Content 数据库的组合架构，支持产品碳足迹、全生命周期环境影响评估、生态设计与法规物质合规建模。",
+      "mandatory": "商业授权软件与数据库；非免费公开数据",
+      "url": "https://sphera.com/solutions/product-stewardship/life-cycle-assessment-software-and-data/"
+    },
+    {
+      "name": "Sphera 供应商产品碳足迹计算器（Supplier PCF Calculator）",
+      "version": "Supply Chain Risk Management 官方方案页",
+      "scope": "说明如何向一级供应商分发标准化碳足迹问卷与计算工具，收集上游实测排放数据并与背景库联动，实现多层级供应链范围三排放汇总和可追溯管理。",
+      "mandatory": "面向企业采购与供应链项目的商业工具",
+      "url": "https://sphera.com/solutions/supply-chain-risk-management/supplier-engagement-solution/supplier-pcf-calculator/"
+    },
+    {
+      "name": "Sphera 与巴斯夫（BASF）在产品碳足迹领域的合作新闻",
+      "version": "Sphera Partners with BASF on Product Carbon Footprint 官方新闻稿",
+      "scope": "报道 Sphera 与化工企业围绕产品碳足迹数据一致化和供应链 PCF 方法开展合作的情况，反映其在化工原料碳足迹标准化方面的行业应用地位。",
+      "mandatory": "官方合作新闻公告；非法规或标准正文",
+      "url": "https://sphera.com/company/news/sphera-partners-with-basf-on-product-carbon-footprint-calculations-for-chemical-manufacturing/"
+    }
+  ],
+  "chinaRelevance": {
+    "summary": "中国锂电正负极材料、金属压铸件、改性塑料与化工中间体出口欧洲时，经常收到整车厂或化工集团发来的 Sphera/GaBi 模板或指定背景库版本要求。由于欧盟《新电池法》电池碳足迹、CBAM 隐含排放核算与车企供应链减碳目标对“用实测一级数据替代默认背景值”的要求越来越细，熟悉 Sphera 的数据结构和授权边界有助于企业避免数据模型不兼容。",
+    "points": [
+      {
+        "title": "客户指定 Sphera 数据的合规应对",
+        "detail": "当客户合同中写明 PCF 须基于 Sphera/GaBi 特定版本数据库计算时，企业应直接使用对应授权软件导出结果，不要私自把 ecoinvent 因子混入同一模型后再冠名为纯 Sphera 结果。"
+      },
+      {
+        "title": "本土实测因子导入的优势场景",
+        "detail": "对于中国自备绿电比例高、单位产品能耗显著低于欧洲平均水平的生产线（如水电铝、绿电硅料），在 Sphera 模型中用企业经核查的实测电耗与绿电凭证替换默认因子，能客观体现产品碳竞争力。"
+      },
+      {
+        "title": "供应链多层级数据收集效率",
+        "detail": "借助 Sphera 供应商碳数据收集工具（Supplier PCF 方案），主机厂可以将标准化的边界、分配规则和电力因子口径统一下发给多级中国供应商，减少邮件表格来回核对的沟通成本。"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "制造企业基于 Sphera 体系完成客户 PCF 核算流程",
+    "steps": [
+      {
+        "step": 1,
+        "name": "锁定客户数据包版本与核算边界",
+        "detail": "确认客户指定的 Sphera/MLC 数据库年份版本、LCIA 方法（如 EF 3.1）以及“摇篮到大门”或“摇篮到坟墓”的系统边界。"
+      },
+      {
+        "step": 2,
+        "name": "采集车间级能源与原辅料实测台账",
+        "detail": "按生产批次或年度归集水、电、天然气、蒸汽及单位产品原料单耗数据，完成绿电交易凭证与自发自用光伏电量核对。"
+      },
+      {
+        "step": 3,
+        "name": "在授权软件中匹配 MLC 数据集",
+        "detail": "为外购钢材、铝锭、树脂单体等采购项匹配对应 MLC 数据集，处理副产物分配与包装运输环节假设并记录模型依据。"
+      },
+      {
+        "step": 4,
+        "name": "导出 PCF 报告并经客户与核查机构复核",
+        "detail": "按客户模板生成碳足迹结果分解表与数据质量说明，配合第三方核查员审阅原始凭证并在获批后更新供应商门户状态。"
+      }
+    ]
+  },
+  "comparison": {
+    "title": "Sphera（MLC）与 ecoinvent 等主流 LCA 数据方案对比",
+    "columns": [
+      "对比维度",
+      "Sphera（原 GaBi/MLC）",
+      "ecoinvent",
+      "企业实测初级数据"
+    ],
+    "rows": [
+      [
+        "Sphera（商业软件与 MLC 库）",
+        "工业深度导向的商业 LCA 软件与数据集",
+        "汽车、化工、金属与塑料行业数据集颗粒度细",
+        "按年度版本订阅授权，常与 OEM 客户要求对齐"
+      ],
+      [
+        "ecoinvent（非营利数据库）",
+        "开放学术背景的通用 LCI 背景数据库",
+        "跨行业通用性强，单元过程建模透明可溯",
+        "可在多款兼容 LCA 软件中授权调用"
+      ],
+      [
+        "企业实测初级数据",
+        "特定工厂与产线的真实运行投入产出",
+        "单位产品能耗、物耗与废料率第一手台账",
+        "代表企业自身工艺改进成果，不受通用均值限制"
+      ]
+    ],
+    "takeaway": "Sphera 的优势在于工业供应链（尤其德系车企与化工链）的互操作性和精细工艺数据，但授权成本较高。中国企业先确认客户指定工具，再决定是买软件自建模型还是委托咨询机构代算。"
+  },
+  "faqs": [
+    {
+      "q": "Sphera 和以前的 GaBi 数据库是一回事吗？",
+      "a": "渊源上是一脉相承的商业品牌整合。GaBi 原本是德国 PE International 公司开发的知名 LCA 软件及其背景数据库，后来被并入 Sphera 产品体系。现在 Sphera 将软件与背景数据库统一在其生命周期与产品管理方案下提供，背景数据部分称为 Managed LCA Content（MLC），行业里仍有很多老用户习惯称之为 GaBi 或 GaBi 数据库。"
+    },
+    {
+      "q": "使用 Sphera 软件计算的结果一定比用 ecoinvent 更准确吗？",
+      "a": "不能一概而论。准确度主要取决于两点：一是企业自身输入的初级数据是否真实代表具体工厂工艺；二是选用的背景数据集（无论在 Sphera 还是 ecoinvent 中）是否与实际供应商工艺、地理电力结构匹配。在某些精细化工合成路线或特定合金生产上 Sphera 数据集更细，而在某些通用基础材料上两者数值接近，最终仍需第三方核查验证边界一致性。"
+    },
+    {
+      "q": "中小企业没有预算买 Sphera 全套软件，如何应对指定它的客户？",
+      "a": "不必为了单次报价盲目采购高价企业版。常见合规路径有三条：一是询问客户是否接受其认可的第三方 PCF 计算工具或行业专用计算器（部分行业协会工具底层使用 MLC 数据）；二是委托持有 Sphera 合法授权的机构或咨询方代为建模并出具报告；三是与上游核心材料供应商协调获取经其认可的 PCF 声明值再汇总计算。"
+    },
+    {
+      "q": "Sphera 数据库里的排放因子可以直接公开放到官网上吗？",
+      "a": "不可以随意公开。Sphera 的 Managed LCA Content 是受版权与商业许可保护的付费数据库内容，企业购买授权后可以在自己的合规产品中内部计算和向客户交付模型计算结果（或汇总后的碳足迹数值），但把原始因子表批量下载上传到公开网站或嵌入未获许可的外部软件供第三方下载，会违反许可协议。"
+    }
+  ],
+  "relatedSlugs": [
+    "iso-86",
+    "drive-sustainability-2017",
+    "tfs-2011",
+    "arabesque-14",
+    "atmf-2003"
+  ],
+  "wikidataOrSameAs": [
+    "https://www.wikidata.org/wiki/Q131887082",
+    "https://sphera.com/"
+  ],
+  "sources": [
+    {
+      "title": "Sphera 官网生命周期评价（LCA）软件与数据方案页",
+      "url": "https://sphera.com/solutions/product-stewardship/life-cycle-assessment-software-and-data/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Sphera 供应商产品碳足迹计算工具官方介绍",
+      "url": "https://sphera.com/solutions/supply-chain-risk-management/supplier-engagement-solution/supplier-pcf-calculator/",
+      "type": "official-portal"
+    },
+    {
+      "title": "Sphera 官网公司介绍（Who We Are）",
+      "url": "https://sphera.com/company/who-we-are/",
+      "type": "official-report"
+    }
+  ]
+}
