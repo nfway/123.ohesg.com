@@ -291,8 +291,9 @@ const wikiJsonLd = {
       });
 
       document.addEventListener('keydown', function (e) {
+        if (e.isComposing || e.keyCode === 229) return;
         var tag = document.activeElement && document.activeElement.tagName;
-        if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') {
+        if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && tag !== 'INPUT' && tag !== 'TEXTAREA') {
           e.preventDefault();
           input.focus();
         } else if (e.key === 'Escape' && document.activeElement === input && input.value) {

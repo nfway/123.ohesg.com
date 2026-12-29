@@ -146,7 +146,9 @@
     "cdsb-4",
     "msci-9",
     "s-p-24",
-    "sustainalytics-12"
+    "sustainalytics-12",
+    "ecovadis-2007",
+    "tpi-2017"
   ],
   "sources": [
     {

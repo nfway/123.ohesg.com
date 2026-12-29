@@ -37,7 +37,7 @@
         if (p === '/cdn-cgi' || p.indexOf('/cdn-cgi/') === 0) return false;
         var r = document.querySelector('meta[name=robots]');
         if (r && /noindex/i.test(r.getAttribute('content') || '')) return false;
-        payload.url = p.replace(//index.html$/, '/').replace(/.html$/, '').replace(//$/, '') || '/';
+        payload.url = p.replace(/\/index\.html$/, '/').replace(/\.html$/, '').replace(/\/$/, '') || '/';
         return payload;
       };
       var s = document.createElement('script');
@@ -225,7 +225,7 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script defer src="dict.js?v=82e66662"></script>
-  <script defer src="engine.js?v=8194ab71"></script>
+  <script defer src="engine.js?v=6695eec8"></script>
   <script defer src="app.js?v=a3e07b44"></script>
 </body>
 </html>

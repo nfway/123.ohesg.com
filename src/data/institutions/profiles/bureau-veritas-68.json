@@ -134,7 +134,11 @@
     "iso-86",
     "csrd-2022",
     "ghg-protocol-93",
-    "asi-2012"
+    "asi-2012",
+    "dnv-1864",
+    "dekra-1925",
+    "intertek-1885",
+    "tuv-rheinland-1872"
   ],
   "sources": [
     {

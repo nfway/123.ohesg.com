@@ -148,7 +148,12 @@
     "iso-86",
     "ghg-protocol-93",
     "lrqa-69",
-    "bureau-veritas-68"
+    "bureau-veritas-68",
+    "ecovadis-2007",
+    "pact-2020",
+    "sphera-2016",
+    "zdhc-2011",
+    "gba-2017"
   ],
   "sources": [
     {

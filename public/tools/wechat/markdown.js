@@ -162,7 +162,7 @@
     var aligns = [];
     for (var i = 0; i < cells.length; i++) {
       var c = cells[i].trim();
-      if (!/^:?-{2,}:?$/.test(c)) return null;
+      if (!/^:?-+:?$/.test(c)) return null;
       if (c.charAt(0) === ':' && c.charAt(c.length - 1) === ':') aligns.push('center');
       else if (c.charAt(c.length - 1) === ':') aligns.push('right');
       else aligns.push('left');
@@ -565,7 +565,29 @@
         i++;
         while (i < lines.length) {
           var nextLine = lines[i];
-          if (nextLine.trim() === '') break;
+          if (nextLine.trim() === '') {
+            var look = i + 1;
+            while (look < lines.length && lines[look].trim() === '') look++;
+            if (look < lines.length) {
+              var lookList = isListLine(lines[look]);
+              if (lookList && (lookList.indent > listStart.indent || lookList.type === listStart.type)) {
+                i = look;
+                continue;
+              }
+              if (
+                /^(\s{2,}|\t+)\S/.test(lines[look]) &&
+                !isFenceOpen(lines[look]) &&
+                !isHeading(lines[look]) &&
+                !isHrLine(lines[look]) &&
+                !isBlockquote(lines[look])
+              ) {
+                listItems[listItems.length - 1].text += '\n' + lines[look].trim();
+                i = look + 1;
+                continue;
+              }
+            }
+            break;
+          }
           var nextList = isListLine(nextLine);
           if (nextList) {
             if (nextList.indent <= listStart.indent && nextList.type !== listStart.type) {

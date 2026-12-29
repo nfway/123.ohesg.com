@@ -148,7 +148,12 @@
     "asi-2012",
     "wbcsd-95",
     "iso-86",
-    "lrqa-69"
+    "lrqa-69",
+    "dekra-1925",
+    "ecovadis-2007",
+    "sphera-2016",
+    "gba-2017",
+    "tuv-rheinland-1872"
   ],
   "sources": [
     {

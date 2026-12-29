@@ -149,7 +149,10 @@
     "iso-86",
     "ghg-protocol-93",
     "kpmg-30",
-    "accountability-81"
+    "accountability-81",
+    "dnv-1864",
+    "bsi-1901",
+    "sgs-1878"
   ],
   "sources": [
     {

@@ -59,7 +59,7 @@ const aboutJsonLd = {
     <article class="prose-page">
       <h1>编制说明与纠错机制</h1>
       <p class="detail-summary">
-        {SITE_BRAND} 由 <strong>ohESG 团队</strong>编制与维护，包含中文 ESG 官方网址导航、{institutions.length} 个国际机构与标准法规档案，以及纯浏览器本地运行的排版工具。本页说明内容来源、核验流程、实体分类口径与纠错渠道。
+        {SITE_BRAND} 由 <strong>ohESG 团队</strong>编制与维护，包含中文 ESG 官方网址导航、{institutions.length} 个国内外机构与标准法规档案，以及纯浏览器本地运行的排版工具。本页说明内容来源、核验流程、实体分类口径与纠错渠道。
       </p>
       <p class="detail-byline">
         维护方：<a href="https://ohesg.com/about/" target="_blank" rel="noopener noreferrer">ohESG 团队</a> · 独立汇编参考库，与各被收录机构无隶属或官方代言关系
@@ -73,7 +73,7 @@ const aboutJsonLd = {
       <h2 id="methodology">档案如何编写与核验（How）</h2>
       <ul>
         <li><strong>一手信源优先：</strong>机构与标准档案的核心事实、版本号、生效日期与门槛数字，优先取自官方标准 PDF 原文、法规原文（如 EUR-Lex、IFRS 基金会官网）、监管机构公告、组织年报与官方新闻稿。第三方解读不标注为「官方原文」。</li>
-        <li><strong>AI 辅助与人工复核：</strong>资料检索整理与初稿结构化归纳使用大语言模型辅助完成；发布前由 ohESG 团队对照一手来源复核关键字段、链接指向与存续状态。页面上的「资料核验日期」对应该条目最近一次人工复核的日期，并在结构化数据中以 <code>dateModified</code> 同步标注。</li>
+        <li><strong>AI 辅助与来源核验：</strong>资料检索整理与初稿结构化归纳使用大语言模型辅助完成，并结合官网链接可达性校验、一手来源交叉核对及抽样人工复核。页面上的「资料核验日期」对应该条目最近一次来源核验与批量校验的日期，并在结构化数据中以 <code>dateModified</code> 同步标注。</li>
         <li><strong>版本与整合脉络跟踪：</strong>ESG 领域整合频繁（如 ISSB 承接 TCFD/CRD 职能、标普全球承接 CSA、Cascale 更名自 SAC、Veramark Assurance 升级自 The Copper Mark）。对已经并入其他组织、职能移交或停止独立联盟运作的条目，页面顶部会展示非「活跃运作中」的状态徽章与承接关系提示，并尽量链接到承接方档案。</li>
         <li><strong>纯本地工具原则：</strong>「一键排版」与「公众号排版」在浏览器本地运行，用户粘贴的文稿不会上传到本站服务器，适合处理未公开的内部报告草稿。</li>
       </ul>

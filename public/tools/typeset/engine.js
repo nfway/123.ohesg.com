@@ -872,7 +872,19 @@
     });
   }
 
-  const PAGE_NOISE_RE = /^(?:[-—–·•]\s*\d{1,4}\s*[-—–·•]|第\s*\d+\s*页(?:\s*[/／共]\s*\d+\s*页?)?|Page\s+\d+(?:\s*(?:of|\/)\s*\d+)?)$/i;
+  const DECORATED_NUM_RE = /^[-—–·•]\s*(\d{1,4})\s*[-—–·•]$/;
+  const PAGE_ZH_RE = /^第\s*\d+\s*页(?:\s*[/／]\s*(?:共\s*)?\d+\s*页?|\s*共\s*\d+\s*页?)?$/;
+  const PAGE_EN_RE = /^Page\s+\d+(?:\s*(?:of|\/)\s*\d+)?$/i;
+
+  function isPageNoiseLine(trimmed) {
+    const dec = DECORATED_NUM_RE.exec(trimmed);
+    if (dec) {
+      const num = Number(dec[1]);
+      if (num >= 1900 && num <= 2099) return false;
+      return true;
+    }
+    return PAGE_ZH_RE.test(trimmed) || PAGE_EN_RE.test(trimmed);
+  }
 
   function fixPdfLineBreaks(text, opts = {}) {
     const lines = splitLines(text);
@@ -892,10 +904,10 @@
         if (out.length && out[out.length - 1] !== '') out.push('');
         continue;
       }
-      if (stripPageNoise && PAGE_NOISE_RE.test(trimmed)) continue;
+      if (stripPageNoise && isPageNoiseLine(trimmed)) continue;
       if (out.length === 0 || out[out.length - 1] === '') { out.push(trimmed); continue; }
       const prev = out[out.length - 1];
-      const isNewBlock = endSentenceRe.test(prev) || listStartRe.test(raw) || /^\u3000{2}/.test(raw);
+      const isNewBlock = endSentenceRe.test(prev) || listStartRe.test(raw) || /^\u3000{2}/.test(raw) || DECORATED_NUM_RE.test(prev) || DECORATED_NUM_RE.test(trimmed);
       if (isNewBlock) {
         out.push(trimmed);
       } else if (/[A-Za-z]-$/.test(prev) && /^[a-z]/.test(trimmed)) {

@@ -53,6 +53,17 @@ const defaultPinSites: DirectorySite[] = DIRECTORY_CATEGORIES.flatMap((cat) =>
   cat.sites.filter((s) => s.pinnedDefault)
 );
 const defaultPinIds = new Set(defaultPinSites.map((s) => s.id));
+const sitesBoot = DIRECTORY_CATEGORIES.flatMap((cat) =>
+  cat.sites.map((s) => ({
+    id: s.id,
+    name: s.name,
+    shortName: s.shortName || '',
+    shortDesc: s.shortDesc,
+    url: s.url,
+    region: s.region,
+    pinnedDefault: Boolean(s.pinnedDefault),
+  }))
+);
 
 const instBySlug = new Map(institutions.map((i) => [i.slug, i]));
 const initialGroup = relationGroups[0] || null;
@@ -663,6 +674,7 @@ const homeJsonLd = {
     </div>
   </div>
 
+  <script id="ohesg-sites-boot" type="application/json" set:html={JSON.stringify(sitesBoot).replace(/</g, '\\u003c')} />
   <script is:inline>
     (function () {
       'use strict';
@@ -717,6 +729,47 @@ const homeJsonLd = {
         clearedHadCustomPins: false,
         recent: loadJson(RECENT_KEY, []),
       };
+
+      (function hydrateSitesBoot() {
+        var bootEl = document.getElementById('ohesg-sites-boot');
+        if (!bootEl) return;
+        try {
+          var list = JSON.parse(bootEl.textContent || '[]');
+          list.forEach(function (s) {
+            siteMap[s.id] = s;
+            if (s.pinnedDefault) defaultPins.push(s.id);
+          });
+          if (!state.hasCustomPins) state.pins = defaultPins.slice();
+        } catch (e) {}
+      })();
+
+      function showIndexError() {
+        var statusEl = document.getElementById('search-status');
+        if (statusEl) {
+          statusEl.textContent = '检索索引加载失败，请刷新页面或稍后重试。';
+          statusEl.hidden = false;
+        }
+      }
+
+      function showCmdIndexError() {
+        if (backdrop && !backdrop.hidden) {
+          cmdCountEl.textContent = '加载失败';
+          cmdResultsEl.innerHTML = '<li class="cmd-empty" role="status"><p class="cmd-empty-title">检索索引加载失败，请刷新重试。</p></li>';
+        }
+      }
+
+      function syncPinButtons() {
+        Array.prototype.forEach.call(document.querySelectorAll('#directory-sections [data-pin-id]'), function (btn) {
+          var id = btn.getAttribute('data-pin-id');
+          var pinned = state.pins.indexOf(id) !== -1;
+          var s = siteMap[id];
+          btn.classList.toggle('is-pinned', pinned);
+          btn.setAttribute('aria-pressed', pinned ? 'true' : 'false');
+          if (s) btn.setAttribute('aria-label', (pinned ? '取消置顶 ' : '置顶 ') + s.name);
+          var svg = btn.querySelector('svg');
+          if (svg) svg.setAttribute('fill', pinned ? 'currentColor' : 'none');
+        });
+      }
 
       function isExternalUrl(url) {
         return /^https?:\/\//i.test(url || '');
@@ -1310,7 +1363,7 @@ const homeJsonLd = {
       var searchInput = document.getElementById('global-search');
       searchInput.addEventListener('input', function () {
         state.query = searchInput.value;
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.getElementById('search-clear').addEventListener('click', function () {
@@ -1320,7 +1373,7 @@ const homeJsonLd = {
         ensureIndex().then(function () {
           renderAll();
           searchInput.focus();
-        }).catch(function () {});
+        }).catch(showIndexError);
       });
 
       document.getElementById('region-filter').addEventListener('click', function (e) {
@@ -1332,7 +1385,7 @@ const homeJsonLd = {
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.querySelector('.quick-chips').addEventListener('click', function (e) {
@@ -1340,7 +1393,7 @@ const homeJsonLd = {
         if (!btn) return;
         state.query = btn.getAttribute('data-q');
         searchInput.value = state.query;
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.getElementById('reset-all-filters').addEventListener('click', function () {
@@ -1357,36 +1410,34 @@ const homeJsonLd = {
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
         syncInstFilterPills();
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.getElementById('clear-pins').addEventListener('click', function () {
-        ensureIndex().then(function () {
-          var prevPins = state.pins.slice();
-          state.clearedPinsBackup = prevPins.length ? prevPins : defaultPins.slice();
-          state.clearedHadCustomPins = state.hasCustomPins;
-          state.pins = [];
-          state.hasCustomPins = true;
-          state.showRestorePins = true;
-          saveJson(PIN_KEY, []);
-          renderPins();
-          renderAll();
-        }).catch(function () {});
+        var prevPins = state.pins.slice();
+        state.clearedPinsBackup = prevPins.length ? prevPins : defaultPins.slice();
+        state.clearedHadCustomPins = state.hasCustomPins;
+        state.pins = [];
+        state.hasCustomPins = true;
+        state.showRestorePins = true;
+        saveJson(PIN_KEY, []);
+        renderPins();
+        syncPinButtons();
+        if (indexLoaded) renderAll();
       });
 
       document.getElementById('restore-pins').addEventListener('click', function () {
-        ensureIndex().then(function () {
-          state.pins = state.clearedPinsBackup.length ? state.clearedPinsBackup.slice() : defaultPins.slice();
-          state.hasCustomPins = state.clearedHadCustomPins;
-          state.showRestorePins = false;
-          if (state.hasCustomPins) {
-            saveJson(PIN_KEY, state.pins);
-          } else {
-            try { localStorage.removeItem(PIN_KEY); } catch (e) {}
-          }
-          renderPins();
-          renderAll();
-        }).catch(function () {});
+        state.pins = state.clearedPinsBackup.length ? state.clearedPinsBackup.slice() : defaultPins.slice();
+        state.hasCustomPins = state.clearedHadCustomPins;
+        state.showRestorePins = false;
+        if (state.hasCustomPins) {
+          saveJson(PIN_KEY, state.pins);
+        } else {
+          try { localStorage.removeItem(PIN_KEY); } catch (e) {}
+        }
+        renderPins();
+        syncPinButtons();
+        if (indexLoaded) renderAll();
       });
 
       document.getElementById('clear-recent').addEventListener('click', function () {
@@ -1399,16 +1450,15 @@ const homeJsonLd = {
         var pinBtn = e.target.closest('[data-pin-id]');
         if (pinBtn) {
           var id = pinBtn.getAttribute('data-pin-id');
-          ensureIndex().then(function () {
-            var idx = state.pins.indexOf(id);
-            if (idx !== -1) state.pins.splice(idx, 1);
-            else state.pins.unshift(id);
-            state.hasCustomPins = true;
-            state.showRestorePins = false;
-            saveJson(PIN_KEY, state.pins);
-            renderPins();
-            renderAll();
-          }).catch(function () {});
+          var idx = state.pins.indexOf(id);
+          if (idx !== -1) state.pins.splice(idx, 1);
+          else state.pins.unshift(id);
+          state.hasCustomPins = true;
+          state.showRestorePins = false;
+          saveJson(PIN_KEY, state.pins);
+          renderPins();
+          syncPinButtons();
+          if (indexLoaded) renderAll();
           return;
         }
         var link = e.target.closest('[data-track-site]');
@@ -1438,12 +1488,12 @@ const homeJsonLd = {
         var btn = e.target.closest('[data-atlas]');
         if (!btn) return;
         state.activeAtlas = btn.getAttribute('data-atlas');
-        ensureIndex().then(renderAtlas).catch(function () {});
+        ensureIndex().then(renderAtlas).catch(showIndexError);
       });
 
       document.getElementById('inst-filter-toggle').addEventListener('click', function () {
         state.instFiltersOpen = !state.instFiltersOpen;
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.getElementById('reset-inst-filters').addEventListener('click', function () {
@@ -1451,7 +1501,7 @@ const homeJsonLd = {
         state.instStatus = 'all';
         state.instExpanded = false;
         syncInstFilterPills();
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.getElementById('inst-cat-pills').addEventListener('click', function (e) {
@@ -1460,7 +1510,7 @@ const homeJsonLd = {
         state.instCat = btn.getAttribute('data-icat');
         state.instExpanded = false;
         syncInstFilterPills();
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       document.getElementById('inst-status-pills').addEventListener('click', function (e) {
@@ -1469,7 +1519,7 @@ const homeJsonLd = {
         state.instStatus = btn.getAttribute('data-status');
         state.instExpanded = false;
         syncInstFilterPills();
-        ensureIndex().then(renderAll).catch(function () {});
+        ensureIndex().then(renderAll).catch(showIndexError);
       });
 
       function exitSearchForAtlas(e) {
@@ -1482,7 +1532,7 @@ const homeJsonLd = {
           renderAll();
           var el = document.getElementById('relations-atlas');
           if (el) el.scrollIntoView();
-        }).catch(function () {});
+        }).catch(showIndexError);
       }
 
       document.addEventListener('click', function (e) {
@@ -1495,7 +1545,7 @@ const homeJsonLd = {
 
       document.getElementById('inst-show-more').addEventListener('click', function () {
         state.instExpanded = true;
-        ensureIndex().then(renderInstitutions).catch(function () {});
+        ensureIndex().then(renderInstitutions).catch(showIndexError);
       });
 
       document.getElementById('inst-grid').addEventListener('click', function (e) {
@@ -1636,7 +1686,7 @@ const homeJsonLd = {
       cmdInput.addEventListener('input', function () {
         cmdState.q = cmdInput.value;
         cmdState.activeIdx = 0;
-        ensureIndex().then(renderCmdResults).catch(function () {});
+        ensureIndex().then(renderCmdResults).catch(showCmdIndexError);
       });
       cmdCatsEl.addEventListener('click', function (e) {
         var btn = e.target.closest('[data-scope]');
@@ -1646,7 +1696,7 @@ const homeJsonLd = {
         Array.prototype.forEach.call(cmdCatsEl.querySelectorAll('[data-scope]'), function (b) {
           b.classList.toggle('is-active', b === btn);
         });
-        ensureIndex().then(renderCmdResults).catch(function () {});
+        ensureIndex().then(renderCmdResults).catch(showCmdIndexError);
       });
       cmdResultsEl.addEventListener('click', function (e) {
         if (e.target.closest('[data-cmd-reset]')) {
@@ -1665,6 +1715,7 @@ const homeJsonLd = {
       });
 
       document.addEventListener('keydown', function (e) {
+        if (e.isComposing || e.keyCode === 229) return;
         if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
           if (backdrop.hidden) openCmd(); else closeCmd();
@@ -1705,7 +1756,7 @@ const homeJsonLd = {
         }
 
         var tag = document.activeElement && document.activeElement.tagName;
-        if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') {
+        if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && tag !== 'INPUT' && tag !== 'TEXTAREA') {
           e.preventDefault();
           searchInput.focus();
           return;
@@ -1714,18 +1765,16 @@ const homeJsonLd = {
           state.query = '';
           state.instFiltersOpen = false;
           searchInput.value = '';
-          ensureIndex().then(renderAll).catch(function () {});
+          ensureIndex().then(renderAll).catch(showIndexError);
         }
       });
 
-      // Hydrate recent visits immediately & preload search index asynchronously
+      // Hydrate pins & recent visits synchronously, then preload search index asynchronously
       renderRecent();
+      renderPins();
+      if (state.hasCustomPins) syncPinButtons();
       ensureIndex()
         .then(function () {
-          if (state.hasCustomPins) {
-            renderPins();
-            if (!state.query && state.region === 'all') renderDirectory();
-          }
           if (state.query || state.region !== 'all' || state.instCat !== 'all' || state.instStatus !== 'all' || state.instExpanded) {
             renderAll();
           }

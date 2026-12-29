@@ -148,7 +148,9 @@
     "bloomberg-8",
     "ftserussell-11",
     "s-p-24",
-    "un-pri-36"
+    "un-pri-36",
+    "ipe-2006",
+    "factset-1978"
   ],
   "sources": [
     {

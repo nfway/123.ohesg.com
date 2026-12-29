@@ -145,7 +145,11 @@
     "eiti-2003",
     "csddd-2024",
     "iso-86",
-    "fsc-1993"
+    "fsc-1993",
+    "cccmc-1988",
+    "icmm-2001",
+    "responsiblesteel-2016",
+    "rmi-minerals-2008"
   ],
   "sources": [
     {

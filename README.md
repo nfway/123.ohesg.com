@@ -4,8 +4,8 @@
 
 ## 技术栈选型与理由
 
-- **Astro 7 纯静态 SSG（`base: '/123'`）**：与 `blog.ohesg.com` 完全一致，零运行时服务端成本、秒级构建（100+ 页面几秒完成）、首屏纯 HTML 极利于百度/Google 抓取。
-- **TypeScript + JSON 数据层**：网址词条集中在 `src/data/directory.ts`，104 家国际机构百科直接复用原 `tool.ohesg.com/nav/data/` 的 JSON 文件，维护门槛低、改 PR 直观。
+- **Astro 7 纯静态 SSG（`base: '/123'`）**：与 `blog.ohesg.com` 完全一致，零运行时服务端成本、秒级构建（270+ 页面几秒完成）、首屏纯 HTML 极利于百度/Google 抓取。
+- **TypeScript + JSON 数据层**：网址词条集中在 `src/data/directory.ts`，266 份国内外机构与标准法规档案存储在 `src/data/institutions/`（`institutions.json` 与 `profiles/*.json`），维护门槛低、改 PR 直观。
 - **零框架轻量原生 JS**：即搜即得（`/` 快捷键聚焦）、地区筛选、星标置顶与最近访问（纯 `localStorage`，无需登录后端）。
 - **双平台兼容部署**：已内置 `vercel.json` 与 `netlify.toml`，部署到任一平台即可配合主站 `ESG/netlify.toml` 反代上线。
 
@@ -13,12 +13,15 @@
 
 - `src/lib/site.ts`：站点标题、域名、`/123` 路径前缀、GA4 与自建 Umami 配置
 - `src/data/directory.ts`：中文 ESG 网址导航分类与词条（唯一数据源）
-- `src/data/institutions/`：从 `tool.ohesg.com/nav/data/` 迁移的 104 家国际机构 JSON（`institutions.json`、`categories.json`、`relations.json`、`timeline.json`）
+- `src/data/institutions/`：266 份机构与标准法规 JSON 数据（`institutions.json`、`categories.json`、`relations.json`、`profiles/*.json`）
 - `src/layouts/BaseLayout.astro`：统一页头、页脚、样式变量与生产环境统计脚本
 - `src/pages/index.astro`：高密度中文网址导航首页（搜索 + 筛选 + 我的常用 + 分类网格）
-- `src/pages/institutions/index.astro`：104 家国际 ESG 机构百科列表页
-- `src/pages/institutions/[slug].astro`：104 个国际机构独立详情页
+- `src/pages/institutions/index.astro`：266 份机构与准则百科列表页
+- `src/pages/institutions/[slug].astro`：266 个机构与标准法规独立详情页
+- `src/pages/about.astro`：编制说明、信源核验口径与纠错机制页
 - `src/pages/sitemap.xml.ts` / `src/pages/llms.txt.ts`：单文件 sitemap 与 GEO/LLM 摘要
+- `scripts/stamp-tools.mjs`：构建前自动更新 `public/tools/{wechat,typeset}/` 静态资源 `?v=` 版本戳
+- `scripts/test-tools.mjs`：工具页脚本一致性、内联语法、Markdown/排版引擎与 IME 保护回归测试
 - `scripts/check-links.mjs`：外链可用性巡检脚本（Node 20+ 原生 `fetch`）
 
 ## 常用命令
@@ -28,6 +31,8 @@ npm install
 npm run dev          # 本地开发预览
 npm run build        # 生产构建到 dist/
 npm run preview      # 预览构建产物
+npm run stamp        # 更新 wechat / typeset 静态资源 ?v= SHA-256 版本戳
+npm run test:tools   # 运行工具脚本与 IME 保护回归测试
 npm run check:links  # 巡检 directory.ts 中的外链可用性
 ```
 

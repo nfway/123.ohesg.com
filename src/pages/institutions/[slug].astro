@@ -764,7 +764,18 @@ const esgDimensions = [
             )}
 
             <ol class="timeline">
-              {group.nodes.map((node) => {
+              {[...group.nodes]
+                .sort((a, b) => {
+                  const ya = parseInt(a.year || '', 10);
+                  const yb = parseInt(b.year || '', 10);
+                  const aValid = !Number.isNaN(ya);
+                  const bValid = !Number.isNaN(yb);
+                  if (aValid && bValid) return ya - yb;
+                  if (aValid) return -1;
+                  if (bValid) return 1;
+                  return 0;
+                })
+                .map((node) => {
                 const nSlug = resolveRelationNodeSlug(node);
                 const isCur = nSlug === institution.slug;
                 const extra = [
@@ -1206,6 +1217,7 @@ const esgDimensions = [
       });
 
       document.addEventListener('keydown', function (e) {
+        if (e.isComposing || e.keyCode === 229) return;
         if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
           if (backdrop.hidden) openCmd(); else closeCmd();
@@ -1246,7 +1258,7 @@ const esgDimensions = [
           return;
         }
         var tag = document.activeElement && document.activeElement.tagName;
-        if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') {
+        if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && tag !== 'INPUT' && tag !== 'TEXTAREA') {
           e.preventDefault();
           openCmd();
         }

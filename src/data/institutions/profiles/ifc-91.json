@@ -148,7 +148,12 @@
     "eiti-2003",
     "asfi-64",
     "erm-cvs-33",
-    "imp-45"
+    "imp-45",
+    "imp-platform-2021",
+    "giin-2009",
+    "equator-principles-2003",
+    "lma-1996",
+    "nfra-2023"
   ],
   "sources": [
     {

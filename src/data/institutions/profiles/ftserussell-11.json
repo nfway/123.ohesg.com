@@ -131,7 +131,11 @@
     "s-p-24",
     "sustainalytics-12",
     "bloomberg-8",
-    "iss-13"
+    "iss-13",
+    "hsi-esg-1969",
+    "cnindex-2002",
+    "csindex-2005",
+    "lseg-2007"
   ],
   "sources": [
     {
