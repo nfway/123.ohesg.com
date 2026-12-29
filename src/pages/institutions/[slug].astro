@@ -297,11 +297,17 @@ const statusFieldLabel = isOrg ? '存续状态' : '当前状态';
 const estFieldLabel = isOrg ? '创立年份' : '发布年份';
 const foundersFieldLabel = isOrg ? '发起 / 创始方' : '制定 / 发布方';
 
-const facts: Array<{ label: string; value?: string; href?: string; extLabel?: string }> = [
+const facts: Array<{ label: string; value?: string; href?: string; extLabel?: string; internalHref?: string; openCatId?: string; metaBadge?: string }> = [
   { label: nameFieldLabel, value: institution.name },
   { label: '英文全称', value: resolvedLongName },
   { label: '中文全称', value: resolvedLongNameZh },
-  { label: '生态角色', value: `${category.name}${category.nameEn ? `（${category.nameEn}）` : ''}` },
+  {
+    label: '生态角色',
+    value: `${category.name}${category.nameEn ? `（${category.nameEn}）` : ''}`,
+    internalHref: u(`/institutions/?role=${category.slug}`),
+    openCatId: category.id,
+    metaBadge: `速查全部 ${sameCatAll.length} 个`,
+  },
   { label: statusFieldLabel, value: status.label },
   { label: estFieldLabel, value: institution.established || '' },
   { label: foundersFieldLabel, value: institution.founders || '' },
@@ -467,9 +473,15 @@ const esgDimensions = [
 
     <section class="detail-hero" aria-label="机构概览">
       <div class="detail-badges">
-        <span class="cat-pill" style={`background:${category.containerColor};color:${category.onContainerColor}`}>
+        <a
+          class="cat-pill cat-pill--link"
+          href={u(`/institutions/?role=${category.slug}`)}
+          data-open-cat={category.id}
+          title={`点击在当前页速查全部 ${sameCatAll.length} 个${category.name}（中键/⌘+点击打开分类全览）`}
+          style={`background:${category.containerColor};color:${category.onContainerColor}`}
+        >
           {category.name}
-        </span>
+        </a>
         <span class={`status-badge ${status.cls}`}>{status.label}</span>
         {!isOrg && <span class="kind-pill">{kindLabel}条目</span>}
         {institution.established && <span class="tag-pill">{estTagPrefix} {institution.established}</span>}
@@ -908,7 +920,17 @@ const esgDimensions = [
             <div class="fact-row">
               <dt>{row.label}</dt>
               <dd>
-                {row.href ? (
+                {row.internalHref ? (
+                  <a
+                    class="fact-internal-link"
+                    href={row.internalHref}
+                    data-open-cat={row.openCatId}
+                    title={`点击在当前页速查全部 ${sameCatAll.length} 个${category.name}（中键/⌘+点击打开分类全览）`}
+                  >
+                    <span class="fact-internal-label">{row.value}</span>
+                    {row.metaBadge && <span class="fact-role-count">{row.metaBadge}</span>}
+                  </a>
+                ) : row.href ? (
                   <a href={row.href} target="_blank" rel="noopener noreferrer">
                     {row.extLabel}
                   </a>
@@ -923,6 +945,14 @@ const esgDimensions = [
           <div class="fact-cat-note">
             <strong>{category.name}说明：</strong>
             {category.info}
+            <div class="fact-cat-actions">
+              <button type="button" class="fact-cat-action-btn" id="open-same-cat-cmd" data-open-cat={category.id}>
+                当前页速查同类别（{sameCatAll.length}）
+              </button>
+              <a class="fact-cat-action-link" href={u(`/institutions/?role=${category.slug}`)}>
+                分类全览 →
+              </a>
+            </div>
           </div>
         )}
         <p class="fact-meta-foot">
@@ -963,7 +993,10 @@ const esgDimensions = [
           <span><kbd class="kbd">Enter</kbd> 跳转</span>
           <span><kbd class="kbd">Esc</kbd> 关闭</span>
         </span>
-        <span id="cmd-count" aria-live="polite">{institutions.length} 家机构</span>
+        <span class="cmd-foot-right">
+          <span id="cmd-count" aria-live="polite">{institutions.length} 家机构</span>
+          <a class="cmd-foot-link" id="cmd-view-all" href={u('/institutions/')}>百科页全览 →</a>
+        </span>
       </div>
     </div>
   </div>
@@ -1082,7 +1115,10 @@ const esgDimensions = [
       var cmdCatsEl = document.getElementById('cmd-cats');
       var cmdResultsEl = document.getElementById('cmd-results');
       var cmdCountEl = document.getElementById('cmd-count');
+      var cmdViewAllEl = document.getElementById('cmd-view-all');
+      var defaultPlaceholder = cmdInput.getAttribute('placeholder') || '';
       var cmdState = { cat: 'all', q: '', activeIdx: 0, items: [] };
+      var lastTrigger = null;
       var featuredSlugs = ['cdsb-4', 'issb-2021', 'tcfd-3', 'sasb-6', 'iirc-2', 'gri-5', 'cdp-21', 'efrag-2001', 'msci-9', 'sbti-29'];
 
       function renderCmdCats() {
@@ -1112,10 +1148,30 @@ const esgDimensions = [
             if (bi !== -1) return 1;
             return a.inst.name.localeCompare(b.inst.name);
           });
+        } else {
+          scored.sort(function (a, b) {
+            return a.inst.name.localeCompare(b.inst.name, 'en');
+          });
         }
         var list = scored.map(function (x) { return x.inst; });
         cmdState.items = list;
         if (cmdState.activeIdx >= list.length) cmdState.activeIdx = 0;
+        var activeCatObj = cmdState.cat !== 'all' ? catMap[cmdState.cat] : null;
+        if (activeCatObj) {
+          cmdInput.placeholder = '在「' + activeCatObj.name + '」中速查：输入缩写、中文名或关键词...';
+          if (cmdViewAllEl) {
+            cmdViewAllEl.href = activeCatObj.slug
+              ? BASE + '/institutions/?role=' + encodeURIComponent(activeCatObj.slug)
+              : BASE + '/institutions/?cat=' + encodeURIComponent(activeCatObj.id);
+            cmdViewAllEl.textContent = '在百科页全览 ' + activeCatObj.name + ' →';
+          }
+        } else {
+          cmdInput.placeholder = defaultPlaceholder;
+          if (cmdViewAllEl) {
+            cmdViewAllEl.href = BASE + '/institutions/';
+            cmdViewAllEl.textContent = '百科页全览 →';
+          }
+        }
         cmdCountEl.textContent = list.length + ' 家机构';
 
         if (!list.length) {
@@ -1153,7 +1209,13 @@ const esgDimensions = [
       function goTo(slug) {
         window.location.href = BASE + '/institutions/' + encodeURIComponent(slug) + '/';
       }
-      function openCmd() {
+      function openCmd(initialCat, triggerEl) {
+        lastTrigger = triggerEl || document.activeElement || openBtn;
+        if (typeof initialCat === 'string' && initialCat) {
+          cmdState.cat = initialCat;
+          cmdState.q = '';
+          cmdInput.value = '';
+        }
         backdrop.hidden = false;
         cmdState.activeIdx = 0;
         cmdInput.focus();
@@ -1180,10 +1242,20 @@ const esgDimensions = [
       }
       function closeCmd() {
         backdrop.hidden = true;
-        if (openBtn) openBtn.focus();
+        if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+        else if (openBtn) openBtn.focus();
       }
 
-      if (openBtn) openBtn.addEventListener('click', openCmd);
+      if (openBtn) openBtn.addEventListener('click', function () { openCmd(null, openBtn); });
+      document.addEventListener('click', function (e) {
+        var trigger = e.target && e.target.closest ? e.target.closest('[data-open-cat]') : null;
+        if (!trigger) return;
+        if (trigger.tagName === 'A' && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0)) {
+          return;
+        }
+        e.preventDefault();
+        openCmd(trigger.getAttribute('data-open-cat'), trigger);
+      });
       closeBtn.addEventListener('click', closeCmd);
       backdrop.addEventListener('click', function (e) { if (e.target === backdrop) closeCmd(); });
       cmdInput.addEventListener('input', function () {

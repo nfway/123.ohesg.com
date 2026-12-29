@@ -16,6 +16,7 @@ export const GET: APIRoute = () => {
     },
     categories: institutionCategories.map((c) => ({
       id: c.id,
+      slug: c.slug,
       name: c.name,
       accent: c.accent,
       containerColor: c.containerColor,

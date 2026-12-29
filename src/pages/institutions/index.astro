@@ -104,7 +104,17 @@ const wikiJsonLd = {
             全部角色（{institutions.length}）
           </button>
           {institutionCategories.map((c) => (
-            <button type="button" class="filter-pill" data-icat={c.id} aria-pressed="false">
+            <button
+              type="button"
+              class="filter-pill"
+              data-icat={c.id}
+              data-slug={c.slug}
+              data-name={c.name}
+              data-info={c.info}
+              data-accent={c.accent}
+              data-count={String(institutions.filter((i) => i.categoryId === c.id).length)}
+              aria-pressed="false"
+            >
               <span class="pill-dot" style={`background:${c.accent}`} aria-hidden="true"></span>
               {c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）
             </button>
@@ -132,14 +142,22 @@ const wikiJsonLd = {
         </div>
       </div>
 
-      <section class="cat-overview-section" aria-labelledby="cat-overview-title">
+      <div class="active-cat-banner" id="active-cat-banner" hidden>
+        <div class="active-cat-banner-body">
+          <strong id="active-cat-title"></strong>
+          <p id="active-cat-desc"></p>
+        </div>
+        <button type="button" class="btn btn--quiet" id="clear-cat-banner">查看全部角色</button>
+      </div>
+
+      <section class="cat-overview-section" id="cat-overview-section" aria-labelledby="cat-overview-title">
         <h2 id="cat-overview-title" class="cat-overview-heading">五大生态角色概览</h2>
         <div class="cat-overview-grid">
           {institutionCategories.map((c) => (
-            <div class="cat-overview-card">
+            <button type="button" class="cat-overview-card" data-overview-cat={c.id}>
               <h3>{c.name}（{institutions.filter((i) => i.categoryId === c.id).length}）</h3>
               <p>{c.info}</p>
-            </div>
+            </button>
           ))}
         </div>
       </section>
@@ -243,17 +261,74 @@ const wikiJsonLd = {
         countEl.textContent = '当前显示 ' + vis + ' / ' + cards.length + ' 个条目';
       }
 
+      var overviewSection = document.getElementById('cat-overview-section');
+      var activeBanner = document.getElementById('active-cat-banner');
+      var activeTitle = document.getElementById('active-cat-title');
+      var activeDesc = document.getElementById('active-cat-desc');
+      var clearBannerBtn = document.getElementById('clear-cat-banner');
+      var overviewBtns = Array.prototype.slice.call(document.querySelectorAll('[data-overview-cat]'));
+
+      function setCategory(catId, syncUrl) {
+        var nextCat = catId || 'all';
+        var matchedBtn = catBtns.find(function (b) { return b.getAttribute('data-icat') === nextCat; }) || catBtns[0];
+        if (!matchedBtn) return;
+        state.cat = matchedBtn.getAttribute('data-icat') || 'all';
+
+        catBtns.forEach(function (b) {
+          var active = b === matchedBtn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          var dot = b.querySelector('.pill-dot');
+          if (dot) {
+            dot.style.background = active ? '#ffffff' : (b.getAttribute('data-accent') || '#115e3b');
+          }
+        });
+
+        var isAll = state.cat === 'all';
+        if (overviewSection) overviewSection.hidden = !isAll;
+        if (activeBanner) {
+          activeBanner.hidden = isAll;
+          if (!isAll) {
+            if (activeTitle) activeTitle.textContent = (matchedBtn.getAttribute('data-name') || '') + '（共 ' + (matchedBtn.getAttribute('data-count') || '') + ' 个）';
+            if (activeDesc) activeDesc.textContent = matchedBtn.getAttribute('data-info') || '';
+          }
+        }
+
+        if (syncUrl !== false && window.history && window.history.replaceState) {
+          try {
+            var nextUrl = new URL(window.location.href);
+            nextUrl.searchParams.delete('cat');
+            if (isAll) {
+              nextUrl.searchParams.delete('role');
+            } else {
+              var slug = matchedBtn.getAttribute('data-slug') || '';
+              if (slug) nextUrl.searchParams.set('role', slug);
+            }
+            window.history.replaceState(null, '', nextUrl.pathname + nextUrl.search + nextUrl.hash);
+          } catch (e) {}
+        }
+
+        apply();
+      }
+
       catBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          state.cat = btn.getAttribute('data-icat') || 'all';
-          catBtns.forEach(function (b) {
-            var active = b === btn;
-            b.classList.toggle('is-active', active);
-            b.setAttribute('aria-pressed', active ? 'true' : 'false');
-          });
-          apply();
+          setCategory(btn.getAttribute('data-icat') || 'all', true);
         });
       });
+
+      overviewBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setCategory(btn.getAttribute('data-overview-cat') || 'all', true);
+          if (activeBanner) activeBanner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      });
+
+      if (clearBannerBtn) {
+        clearBannerBtn.addEventListener('click', function () {
+          setCategory('all', true);
+        });
+      }
 
       stBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
@@ -275,20 +350,28 @@ const wikiJsonLd = {
       });
       resetBtn.addEventListener('click', function () {
         input.value = '';
-        state.cat = 'all';
         state.status = 'all';
-        catBtns.forEach(function (b) {
-          var active = b.getAttribute('data-icat') === 'all';
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-pressed', active ? 'true' : 'false');
-        });
         stBtns.forEach(function (b) {
           var active = b.getAttribute('data-status') === 'all';
           b.classList.toggle('is-active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
-        apply();
+        setCategory('all', true);
       });
+
+      // Hydrate initial role filter from URL (?role=<slug> or ?cat=<id>)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var roleSlug = params.get('role');
+        var catParam = params.get('cat');
+        if (roleSlug) {
+          var roleBtn = catBtns.find(function (b) { return b.getAttribute('data-slug') === roleSlug; });
+          if (roleBtn) setCategory(roleBtn.getAttribute('data-icat'), false);
+        } else if (catParam) {
+          var idBtn = catBtns.find(function (b) { return b.getAttribute('data-icat') === catParam; });
+          if (idBtn) setCategory(idBtn.getAttribute('data-icat'), false);
+        }
+      } catch (e) {}
 
       document.addEventListener('keydown', function (e) {
         if (e.isComposing || e.keyCode === 229) return;
