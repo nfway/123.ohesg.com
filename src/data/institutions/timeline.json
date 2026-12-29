@@ -126,6 +126,33 @@
     "linkChannel": "/icma/compare-frameworks.html"
   },
   {
+    "year": "2024",
+    "month": "11",
+    "tag": "release",
+    "actor": "财政部等九部委",
+    "event": "《企业可持续披露准则——基本准则（试行）》发布",
+    "summary": "确立中国国家统一可持续披露准则顶层框架与 2030 年分阶段实施路线图。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2024",
+    "month": "11",
+    "tag": "release",
+    "actor": "IAASB",
+    "event": "ISSA 5000 国际可持续鉴证准则正式批准",
+    "summary": "全球首个独立于特定报告框架的可持续信息鉴证国际准则获批，定于 2026 年 12 月 15 日生效。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2025",
+    "month": "03",
+    "tag": "release",
+    "actor": "日本 SSBJ",
+    "event": "日本可持续准则委员会发布 SSBJ 准则",
+    "summary": "日本正式发布对接 ISSB 的本土可持续披露准则，亚太主要资本市场加快落地节奏。",
+    "linkChannel": ""
+  },
+  {
     "year": "2025",
     "month": "08",
     "tag": "release",
@@ -133,6 +160,15 @@
     "event": "Climate Bonds Standard v4.3 + Resilience 模块",
     "summary": "CBI 同步发布 CBS v4.3 + Resilience Criteria — 从单一气候认证扩展为 \"气候 + 韧性 + 转型\" 三栈体系。",
     "linkChannel": "/climate-bonds/standard/"
+  },
+  {
+    "year": "2025",
+    "month": "10",
+    "tag": "policy",
+    "actor": "NZBA",
+    "event": "净零银行联盟（NZBA）停止会员制运作",
+    "summary": "成员投票决定停止会员制架构，既有银行业脱碳指南转为 UNEP FI 托管参考框架。",
+    "linkChannel": ""
   },
   {
     "year": "2025",
@@ -144,12 +180,75 @@
     "linkChannel": "/icma/principles/ctb-ctfh.html"
   },
   {
+    "year": "2025",
+    "month": "12",
+    "tag": "release",
+    "actor": "财政部等十部委",
+    "event": "《企业可持续披露准则第1号——气候（试行）》印发",
+    "summary": "发布中国国家统一气候披露准则，整体衔接 IFRS S2 并结合国内双碳与企业实践。",
+    "linkChannel": ""
+  },
+  {
     "year": "2026",
     "month": "01",
     "tag": "policy",
     "actor": "全球",
     "event": "多司法区可持续披露生效",
-    "summary": "香港 HKEX、新加坡 SGX、马来西亚 NSRF、巴西 CVM、澳大利亚 AASB S2、加拿大 CSDS 等司法区 ISSB 采纳全面生效。",
+    "summary": "香港 HKEX、新加坡 SGX、马来西亚 NSRF、澳大利亚 AASB S2 等亚太及国际司法区 ISSB 披露规则进入分阶段生效期。",
     "linkChannel": "/issb/adoption.html"
+  },
+  {
+    "year": "2026",
+    "month": "02",
+    "tag": "policy",
+    "actor": "UK DBT & NZAM",
+    "event": "英国颁布 UK SRS S1/S2；NZAM 重启运作",
+    "summary": "英国正式推出本土可持续报告准则 UK SRS S1/S2；净零资产管理人倡议（NZAM）携 250 余家机构重启。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2026",
+    "month": "05",
+    "tag": "policy",
+    "actor": "巴西 CVM",
+    "event": "巴西调整上市公司 ISSB 披露为自愿与“不披露即解释”",
+    "summary": "巴西证监会发布第 244 号决议，撤回强制披露义务，改为自愿采纳并于 2027 年起实行“不披露即解释”。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2026",
+    "month": "07",
+    "tag": "policy",
+    "actor": "欧盟 ESMA",
+    "event": "欧盟《ESG 评级活动监管条例》正式适用",
+    "summary": "ESMA 正式启动全欧盟 ESG 评级机构法定牌照、利益冲突隔离与方法学透明度监管。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2026",
+    "month": "09",
+    "tag": "release",
+    "actor": "财政部会计司",
+    "event": "气候准则应用指南及 9 大行业应用指南征求意见",
+    "summary": "覆盖电力、钢铁、煤炭等高排放与重点行业，为国内企业落实气候披露提供细化操作口径。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2026",
+    "month": "11",
+    "tag": "release",
+    "actor": "财政部会计司 & 美国第九巡回法院",
+    "event": "中国生物多样性准则征求意见；加州气候法案诉讼进展",
+    "summary": "财政部发布《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》；美国第九巡回法院维持加州 SB 253 范围 1/2 执法、暂缓范围 3 与 SB 261。",
+    "linkChannel": ""
+  },
+  {
+    "year": "2026",
+    "month": "12",
+    "tag": "policy",
+    "actor": "IAASB & 澳大利亚 ERA",
+    "event": "ISSA 5000 / IESSA 生效；澳大利亚成立统一法定机构 ERA / ASSB",
+    "summary": "全球可持续鉴证与伦理双准则于 12 月 15 日正式生效；澳大利亚于 12 月 1 日合并组建统一法定报告与可持续准则机构 ERA / ASSB。",
+    "linkChannel": ""
   }
 ]

@@ -5,74 +5,602 @@
       "title": "IFRS-ISSB 体系吸纳",
       "subtitle": "2021-2024",
       "kind": "merger",
-      "summary": "ISSB 设立后短短 3 年内，4 个独立标准制定机构（IIRC、CDSB、SASB→VRF）整体并入 IFRS Foundation；CDP 协作接入；TCFD 监管任务移交。多年并立的可持续披露标准集团完成「全球基线」统一。",
+      "summary": "ISSB 设立后三年内，IIRC、CDSB 与 SASB（经 VRF）整体并入 IFRS Foundation，FSB 将 TCFD 监管监督任务移交 ISSB，CDP 同步协作接入 IFRS S2，分散多年的可持续披露准则完成“全球基线”整合。",
       "nodes": [
-        { "id": "iirc",  "label": "IIRC",  "kind": "absorbed", "year": "2021", "via": "VRF" },
-        { "id": "sasb",  "label": "SASB",  "kind": "absorbed", "year": "2022", "via": "VRF" },
-        { "id": "cdsb",  "label": "CDSB",  "kind": "absorbed", "year": "2022" },
-        { "id": "vrf",   "label": "VRF",   "kind": "absorbed", "year": "2022", "note": "IIRC + SASB 合并体" },
-        { "id": "tcfd",  "label": "TCFD",  "kind": "transferred", "year": "2024", "note": "FSB → ISSB 监管移交" },
-        { "id": "cdp",   "label": "CDP",   "kind": "aligned", "year": "2022", "note": "协作接入 IFRS S2" },
-        { "id": "issb",  "label": "IFRS-ISSB", "kind": "hub", "year": "2021", "note": "吸纳方" }
+        {
+          "id": "iirc",
+          "label": "IIRC",
+          "kind": "absorbed",
+          "year": "2021",
+          "via": "VRF"
+        },
+        {
+          "id": "sasb",
+          "label": "SASB",
+          "kind": "absorbed",
+          "year": "2022",
+          "via": "VRF"
+        },
+        {
+          "id": "cdsb",
+          "label": "CDSB",
+          "kind": "absorbed",
+          "year": "2022"
+        },
+        {
+          "id": "vrf",
+          "label": "VRF",
+          "kind": "absorbed",
+          "year": "2022",
+          "note": "IIRC + SASB 合并体"
+        },
+        {
+          "id": "fsb",
+          "label": "FSB",
+          "kind": "transferred",
+          "year": "2024",
+          "note": "TCFD 发起与移交源头"
+        },
+        {
+          "id": "tcfd",
+          "label": "TCFD",
+          "kind": "transferred",
+          "year": "2024",
+          "note": "FSB → ISSB 监管移交"
+        },
+        {
+          "id": "cdp",
+          "label": "CDP",
+          "kind": "aligned",
+          "year": "2022",
+          "note": "协作接入 IFRS S2"
+        },
+        {
+          "id": "issb",
+          "label": "IFRS-ISSB",
+          "kind": "hub",
+          "year": "2021",
+          "note": "核心吸纳方"
+        }
       ]
     },
     {
       "id": "dual-system",
-      "title": "双体系并立 + 互操作",
+      "title": "全球三极准则与互操作",
       "subtitle": "2024-",
       "kind": "parallel",
-      "summary": "全球基线（IFRS-ISSB）与欧盟强制（EFRAG-ESRS）形成双轨。2024 年 5 月 IFRS-EFRAG 联合发布《互操作指南》，使企业能用一份报告同时满足两套要求。",
+      "summary": "全球基线（IFRS-ISSB）、欧盟双重实质性强制体系（EC / EFRAG-ESRS）与中国国家统一可持续披露准则（财政部）形成三极格局，并通过互操作指南降低跨国企业重复编制成本。",
       "nodes": [
-        { "id": "issb",   "label": "IFRS-ISSB", "kind": "system", "year": "2021", "scope": "全球基线 · 自愿采纳" },
-        { "id": "esrs",   "label": "EFRAG-ESRS", "kind": "system", "year": "2023", "scope": "欧盟 · 强制" }
+        {
+          "id": "issb",
+          "label": "IFRS-ISSB",
+          "kind": "system",
+          "year": "2021",
+          "scope": "全球基线 · 资本市场财务实质性"
+        },
+        {
+          "id": "esrs",
+          "label": "EFRAG-ESRS",
+          "kind": "system",
+          "year": "2023",
+          "scope": "欧盟强制 · 双重实质性"
+        },
+        {
+          "id": "ec",
+          "label": "欧盟委员会 (EC)",
+          "kind": "system",
+          "year": "1958",
+          "scope": "CSRD / Omnibus 立法母体"
+        },
+        {
+          "id": "mof",
+          "label": "财政部统一准则",
+          "kind": "system",
+          "year": "2024",
+          "scope": "中国国家统一可持续披露准则"
+        }
       ],
       "linkType": "interoperability"
     },
     {
       "id": "bond-ecosystem",
       "title": "ICMA 原则 ↔ CBI 认证 互补",
-      "subtitle": "2007-2025",
+      "subtitle": "2009-2025",
       "kind": "complement",
-      "summary": "ICMA 提供自愿性原则集（5 个），CBI 提供带活动级阈值的认证体系。多数发行人同时声明「对齐 ICMA GBP + CBI Certified」，互补而非替代。",
+      "summary": "ICMA 提供自愿性原则集（GBP/SBP/SBG/SLBP/CTB），CBI 提供带行业活动阈值的气候债券认证体系。主流发行人常同时声明对齐 ICMA 原则与 CBI 认证，两者互补而非替代。",
       "nodes": [
-        { "id": "icma",      "label": "ICMA",      "kind": "principles-maker", "year": "1969" },
-        { "id": "gbp",       "label": "GBP",       "kind": "principle", "parent": "icma", "year": "2014" },
-        { "id": "sbp",       "label": "SBP",       "kind": "principle", "parent": "icma", "year": "2017" },
-        { "id": "sbg",       "label": "SBG",       "kind": "principle", "parent": "icma", "year": "2018" },
-        { "id": "slbp",      "label": "SLBP",      "kind": "principle", "parent": "icma", "year": "2020" },
-        { "id": "ctb",       "label": "CTB",       "kind": "principle", "parent": "icma", "year": "2025" },
-        { "id": "cbi",       "label": "CBI",       "kind": "certifier", "year": "2010" },
-        { "id": "cbs",       "label": "CBS v4.3",  "kind": "standard", "parent": "cbi", "year": "2025" },
-        { "id": "cbi-res",   "label": "Resilience", "kind": "standard", "parent": "cbi", "year": "2025" }
+        {
+          "id": "icma",
+          "label": "ICMA",
+          "kind": "principles-maker",
+          "year": "1969",
+          "scope": "国际资本市场协会"
+        },
+        {
+          "id": "gbp",
+          "label": "GBP",
+          "kind": "principle",
+          "parent": "icma",
+          "year": "2014"
+        },
+        {
+          "id": "sbp",
+          "label": "SBP",
+          "kind": "principle",
+          "parent": "icma",
+          "year": "2017"
+        },
+        {
+          "id": "sbg",
+          "label": "SBG",
+          "kind": "principle",
+          "parent": "icma",
+          "year": "2018"
+        },
+        {
+          "id": "slbp",
+          "label": "SLBP",
+          "kind": "principle",
+          "parent": "icma",
+          "year": "2020"
+        },
+        {
+          "id": "ctb",
+          "label": "CTB",
+          "kind": "principle",
+          "parent": "icma",
+          "year": "2025"
+        },
+        {
+          "id": "cbi",
+          "label": "CBI",
+          "kind": "certifier",
+          "year": "2009",
+          "scope": "气候债券倡议组织"
+        },
+        {
+          "id": "cbs",
+          "label": "CBS v4.3",
+          "kind": "standard",
+          "parent": "cbi",
+          "year": "2025"
+        },
+        {
+          "id": "cbi-res",
+          "label": "Resilience",
+          "kind": "standard",
+          "parent": "cbi",
+          "year": "2025"
+        }
       ],
       "linkType": "complement"
     },
     {
       "id": "net-zero-umbrella",
-      "title": "净零金融联盟伞型",
-      "subtitle": "2021-",
+      "title": "净零金融联盟伞型演变",
+      "subtitle": "2021-2026",
       "kind": "umbrella",
-      "summary": "GFANZ 作为伞型组织，下设 6 个金融业子联盟（银行/资管/资产所有人/保险/财顾/服务方）。PCAF 提供共用的碳核算方法学。2023 年保险联盟 NZIA 因法律风险大规模退出，预示自愿联盟的脆弱性。",
+      "summary": "GFANZ 作为伞型平台协调各金融子联盟，PCAF 提供共用投融资碳核算方法学。近年来各分支分化明显：NZIA 由 FIT 承接，NZBA 于 2025 年 10 月停止会员制，NZAM 则于 2026 年 2 月携 250+ 资管机构重启。",
       "nodes": [
-        { "id": "gfanz",    "label": "GFANZ",    "kind": "umbrella", "year": "2021" },
-        { "id": "nzba",     "label": "NZBA",     "kind": "sub", "parent": "gfanz", "year": "2021", "scope": "银行" },
-        { "id": "nzaoa",    "label": "NZAOA",    "kind": "sub", "parent": "gfanz", "year": "2019", "scope": "资产所有人" },
-        { "id": "nzam",     "label": "NZAM",     "kind": "sub", "parent": "gfanz", "year": "2020", "scope": "资管" },
-        { "id": "nzia",     "label": "NZIA",     "kind": "sub-weak", "parent": "gfanz", "year": "2021", "scope": "保险 · 2023 名存实亡" },
-        { "id": "paii",     "label": "PAII",     "kind": "sub", "parent": "gfanz", "year": "2021", "scope": "财务顾问" },
-        { "id": "pcaf",     "label": "PCAF",     "kind": "method", "year": "2015", "scope": "碳核算方法学" }
+        {
+          "id": "gfanz",
+          "label": "GFANZ",
+          "kind": "umbrella",
+          "year": "2021",
+          "scope": "格拉斯哥净零金融联盟"
+        },
+        {
+          "id": "nzba",
+          "label": "NZBA",
+          "kind": "sub-weak",
+          "parent": "gfanz",
+          "year": "2021",
+          "scope": "银行 · 2025-10 停止会员制"
+        },
+        {
+          "id": "nzaoa",
+          "label": "NZAOA",
+          "kind": "sub",
+          "parent": "gfanz",
+          "year": "2019",
+          "scope": "资产所有人"
+        },
+        {
+          "id": "nzam",
+          "label": "NZAM",
+          "kind": "sub",
+          "parent": "gfanz",
+          "year": "2020",
+          "scope": "资管 · 2026-02 重启"
+        },
+        {
+          "id": "fit",
+          "label": "FIT (原 NZIA)",
+          "kind": "sub",
+          "parent": "gfanz",
+          "year": "2024",
+          "scope": "保险转型论坛 · 承接 NZIA"
+        },
+        {
+          "id": "paii",
+          "label": "PAII / IIGCC",
+          "kind": "sub",
+          "parent": "gfanz",
+          "year": "2021",
+          "scope": "净零投资框架发起方"
+        },
+        {
+          "id": "pcaf",
+          "label": "PCAF",
+          "kind": "method",
+          "year": "2015",
+          "scope": "投融资碳核算方法学"
+        }
       ]
     },
     {
       "id": "new-tracks",
-      "title": "自然 + 转型 双新轨",
-      "subtitle": "2021-",
+      "title": "自然 + 社会 + 转型 三新轨",
+      "subtitle": "2021-2026",
       "kind": "new-tracks",
-      "summary": "ESG 披露主线之外，自然（TNFD）与转型（TPT）形成 2 个新独立轨道。两者都沿用 TCFD 4 支柱模板，构成「TCFD-on-ramp」系列。",
+      "summary": "气候披露主线之外，自然（TNFD 披露 + SBTN 目标）、社会不平等（TISFD）与转型计划（TPT 移交 ISSB / ITPN 实施）构成三大独立新轨，均与 TCFD/ISSB 四支柱保持结构衔接。",
       "nodes": [
-        { "id": "tnfd",      "label": "TNFD",     "kind": "new-track", "year": "2021", "scope": "自然资本披露 · 沿用 TCFD 模板" },
-        { "id": "tpt",       "label": "TPT",      "kind": "new-track", "year": "2022", "scope": "转型计划披露 · 沿用 TCFD 模板" },
-        { "id": "sbti-flag", "label": "SBTi FLAG", "kind": "new-track", "year": "2022", "scope": "农林行业减排目标" }
+        {
+          "id": "tnfd",
+          "label": "TNFD",
+          "kind": "new-track",
+          "year": "2021",
+          "scope": "自然相关财务披露框架"
+        },
+        {
+          "id": "sbtn",
+          "label": "SBTN",
+          "kind": "new-track",
+          "year": "2019",
+          "scope": "科学自然目标网络"
+        },
+        {
+          "id": "tisfd",
+          "label": "TISFD",
+          "kind": "new-track",
+          "year": "2024",
+          "scope": "不平等与社会相关披露"
+        },
+        {
+          "id": "tpt",
+          "label": "TPT",
+          "kind": "transferred",
+          "year": "2022",
+          "scope": "转型计划框架 · 已移交"
+        },
+        {
+          "id": "itpn",
+          "label": "ITPN",
+          "kind": "new-track",
+          "year": "2024",
+          "scope": "国际转型计划网络（实施承接）"
+        },
+        {
+          "id": "sbti-flag",
+          "label": "SBTi FLAG",
+          "kind": "new-track",
+          "year": "2022",
+          "scope": "农林土地科学减排目标"
+        }
+      ]
+    },
+    {
+      "id": "china-esg-architecture",
+      "title": "中国可持续披露与双碳基础设施",
+      "subtitle": "2024-2030",
+      "kind": "architecture",
+      "summary": "中国已形成“财政部统筹国家统一披露准则、证监会与沪深北交易所落实上市公司指引、国资委推进央企 ESG、生态环境部统筹全国碳市场与 CCER 基础设施”的协同架构。",
+      "nodes": [
+        {
+          "id": "mof-cn-1949",
+          "label": "财政部 (MOF)",
+          "kind": "hub",
+          "year": "2024",
+          "scope": "国家统一可持续披露准则"
+        },
+        {
+          "id": "csrc-1992",
+          "label": "中国证监会",
+          "kind": "system",
+          "year": "2024",
+          "scope": "统筹资本市场披露规则"
+        },
+        {
+          "id": "sse-1990",
+          "label": "上交所 (SSE)",
+          "kind": "sub",
+          "year": "2024",
+          "scope": "上市公司可持续报告指引"
+        },
+        {
+          "id": "szse-1990",
+          "label": "深交所 (SZSE)",
+          "kind": "sub",
+          "year": "2024",
+          "scope": "上市公司可持续报告指引"
+        },
+        {
+          "id": "bse-2021",
+          "label": "北交所 (BSE)",
+          "kind": "sub",
+          "year": "2024",
+          "scope": "上市公司可持续报告指引"
+        },
+        {
+          "id": "sasac-2003",
+          "label": "国务院国资委",
+          "kind": "system",
+          "year": "2022",
+          "scope": "央企控股上市公司 ESG 治理"
+        },
+        {
+          "id": "mee-cn-2018",
+          "label": "生态环境部",
+          "kind": "hub",
+          "year": "2021",
+          "scope": "全国碳市场与 CCER 监管"
+        },
+        {
+          "id": "ccre-2021",
+          "label": "中碳登 (CCRE)",
+          "kind": "sub",
+          "year": "2021",
+          "scope": "全国强制碳市场登记结算"
+        },
+        {
+          "id": "seee-2008",
+          "label": "上海环交所",
+          "kind": "sub",
+          "year": "2021",
+          "scope": "全国强制碳市场交易平台"
+        },
+        {
+          "id": "ncsc-2012",
+          "label": "国家气候战略中心",
+          "kind": "sub",
+          "year": "2023",
+          "scope": "全国 CCER 注册登记机构"
+        },
+        {
+          "id": "cbgex-2008",
+          "label": "北京绿交所",
+          "kind": "sub",
+          "year": "2024",
+          "scope": "全国 CCER 统一交易平台"
+        }
+      ]
+    },
+    {
+      "id": "vcm-integrity-ecosystem",
+      "title": "全球自愿碳市场诚信双轨",
+      "subtitle": "2021-2026",
+      "kind": "ecosystem",
+      "summary": "自愿碳市场正沿“供给侧质量门槛（ICVCM CCPs）→ 登记标准（Verra / Gold Standard / Puro.earth）→ 独立信用评级（BeZero / Sylvera）→ 需求侧声明规范（VCMI）”与《巴黎协定》第 6.4 条收拢。",
+      "nodes": [
+        {
+          "id": "icvcm-2021",
+          "label": "ICVCM",
+          "kind": "hub",
+          "year": "2021",
+          "scope": "供给侧核心碳原则 (CCPs)"
+        },
+        {
+          "id": "vcmi-2021",
+          "label": "VCMI",
+          "kind": "hub",
+          "year": "2021",
+          "scope": "需求侧碳信用声明规范"
+        },
+        {
+          "id": "verra-2007",
+          "label": "Verra (VCS)",
+          "kind": "standard",
+          "year": "2007",
+          "scope": "全球最大自愿碳标准登记处"
+        },
+        {
+          "id": "gold-standard-2003",
+          "label": "Gold Standard",
+          "kind": "standard",
+          "year": "2003",
+          "scope": "高完整性碳信用与 SDG 核验"
+        },
+        {
+          "id": "puro-earth-2019",
+          "label": "Puro.earth",
+          "kind": "standard",
+          "year": "2019",
+          "scope": "工程碳移除 (CDR) 登记标准"
+        },
+        {
+          "id": "bezero-carbon-2020",
+          "label": "BeZero Carbon",
+          "kind": "certifier",
+          "year": "2020",
+          "scope": "碳信用独立风险评级"
+        },
+        {
+          "id": "sylvera-2020",
+          "label": "Sylvera",
+          "kind": "certifier",
+          "year": "2020",
+          "scope": "卫星遥感碳信用质量评级"
+        },
+        {
+          "id": "unfccc-1992",
+          "label": "UNFCCC",
+          "kind": "system",
+          "year": "1992",
+          "scope": "《巴黎协定》第 6.4 条机制"
+        }
+      ]
+    },
+    {
+      "id": "sustainability-assurance-stack",
+      "title": "全球可持续鉴证准则与执行阵营",
+      "subtitle": "2024-2026",
+      "kind": "stack",
+      "summary": "顶层由 IAASB（ISSA 5000）、IESBA（IESSA 独立伦理）、AccountAbility（AA1000）与 ISO（14064-3）构成鉴证准则栈，执行侧由国际会计网络与 TIC 检验认证机构双轨承接。",
+      "nodes": [
+        {
+          "id": "iaasb-1978",
+          "label": "IAASB (ISSA 5000)",
+          "kind": "hub",
+          "year": "2024",
+          "scope": "全球跨框架可持续鉴证准则"
+        },
+        {
+          "id": "iesba-1977",
+          "label": "IESBA (IESSA)",
+          "kind": "standard",
+          "year": "2025",
+          "scope": "可持续鉴证独立性与伦理准则"
+        },
+        {
+          "id": "accountability-81",
+          "label": "AccountAbility",
+          "kind": "standard",
+          "year": "1995",
+          "scope": "AA1000AS 鉴证标准"
+        },
+        {
+          "id": "iso-86",
+          "label": "ISO",
+          "kind": "standard",
+          "year": "1947",
+          "scope": "ISO 14064-3 温室气体核查"
+        },
+        {
+          "id": "deloitte-65",
+          "label": "Deloitte",
+          "kind": "certifier",
+          "scope": "国际会计师事务所鉴证"
+        },
+        {
+          "id": "pwc-31",
+          "label": "PwC",
+          "kind": "certifier",
+          "scope": "国际会计师事务所鉴证"
+        },
+        {
+          "id": "sgs-1878",
+          "label": "SGS",
+          "kind": "certifier",
+          "year": "1878",
+          "scope": "TIC 碳核查与 ESG 鉴证"
+        },
+        {
+          "id": "dnv-1864",
+          "label": "DNV",
+          "kind": "certifier",
+          "year": "1864",
+          "scope": "绿债 SPO 与能源碳鉴证"
+        },
+        {
+          "id": "bsi-1901",
+          "label": "BSI",
+          "kind": "certifier",
+          "year": "1901",
+          "scope": "碳中和与碳足迹核查"
+        },
+        {
+          "id": "hkqaa-1989",
+          "label": "HKQAA",
+          "kind": "certifier",
+          "year": "1989",
+          "scope": "香港绿色金融与 ESG 评审"
+        }
+      ]
+    },
+    {
+      "id": "supply-chain-compliance-matrix",
+      "title": "中国制造出海供应链合规矩阵",
+      "subtitle": "欧盟与跨国品牌",
+      "kind": "matrix",
+      "summary": "出口制造企业常同时面对跨国客户综合评级、劳工验厂、产品碳足迹数据交换与行业专项矿产/电池/纺织认证，本图谱梳理各环节高频必经机构。",
+      "nodes": [
+        {
+          "id": "ecovadis-2007",
+          "label": "EcoVadis",
+          "kind": "certifier",
+          "year": "2007",
+          "scope": "跨国采购供应链 ESG 综合评级"
+        },
+        {
+          "id": "amfori-1977",
+          "label": "amfori (BSCI)",
+          "kind": "certification",
+          "year": "1977",
+          "scope": "欧洲零售商社会责任验厂"
+        },
+        {
+          "id": "sedex-2004",
+          "label": "Sedex (SMETA)",
+          "kind": "certification",
+          "year": "2004",
+          "scope": "全球供应链道德贸易审核"
+        },
+        {
+          "id": "sai-1997",
+          "label": "SAI (SA8000)",
+          "kind": "standard",
+          "year": "1997",
+          "scope": "国际劳工社会责任管理认证"
+        },
+        {
+          "id": "ecoinvent-1998",
+          "label": "ecoinvent",
+          "kind": "method",
+          "year": "1998",
+          "scope": "产品碳足迹与 LCA 背景因子库"
+        },
+        {
+          "id": "pact-2020",
+          "label": "PACT (WBCSD)",
+          "kind": "method",
+          "year": "2020",
+          "scope": "跨企业产品碳足迹数据交换"
+        },
+        {
+          "id": "catena-x-2021",
+          "label": "Catena-X",
+          "kind": "system",
+          "year": "2021",
+          "scope": "欧洲汽车供应链数据空间"
+        },
+        {
+          "id": "gba-2017",
+          "label": "GBA 电池联盟",
+          "kind": "certification",
+          "year": "2017",
+          "scope": "全球电池护照与合规框架"
+        },
+        {
+          "id": "rmi-minerals-2008",
+          "label": "RMI 责任矿产",
+          "kind": "standard",
+          "year": "2008",
+          "scope": "冲突与关键矿产 CMRT/EMRT"
+        },
+        {
+          "id": "textile-exchange-2002",
+          "label": "Textile Exchange",
+          "kind": "certification",
+          "year": "2002",
+          "scope": "GRS / RCS 再生纺织材料认证"
+        },
+        {
+          "id": "ipe-2006",
+          "label": "IPE 蔚蓝地图",
+          "kind": "method",
+          "year": "2006",
+          "scope": "在华供应商环保监管记录核查"
+        }
       ]
     }
   ]

@@ -46,6 +46,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         tags: ['披露准则', '政策'],
         synonyms: '财政部 会计司 可持续披露准则 会计准则 kjs mof',
         pinnedDefault: true,
+        institutionSlug: 'mof-cn-1949',
       },
       {
         id: 'csrc-cn',
@@ -56,6 +57,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['监管', '上市公司'],
         synonyms: '证监会 csrc 监管规则 信息披露 可持续披露',
+        institutionSlug: 'csrc-1992',
       },
       {
         id: 'mee-cn',
@@ -67,6 +69,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         tags: ['碳市场', '排放因子'],
         synonyms: '生态环境部 气候司 mee 环保 碳排放 电力因子 双碳',
         pinnedDefault: true,
+        institutionSlug: 'mee-cn-2018',
       },
       {
         id: 'ndrc-cn',
@@ -77,6 +80,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['双碳', '宏观政策'],
         synonyms: '发改委 环资司 ndrc 双碳 绿电 能耗',
+        institutionSlug: 'ndrc-2003',
       },
       {
         id: 'sasac-cn',
@@ -87,6 +91,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['央企', '国企'],
         synonyms: '国资委 社会责任局 sasac 央企 esg',
+        institutionSlug: 'sasac-2003',
       },
       {
         id: 'pbc-cn',
@@ -97,6 +102,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['绿色金融', '央行'],
         synonyms: '央行 人民银行 pbc 绿金委 绿色金融 转型金融',
+        institutionSlug: 'gfc-cn-2015',
       },
     ],
   },
@@ -118,6 +124,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
           label: '指标对照',
           url: 'https://ohesg.com/report/',
         },
+        institutionSlug: 'sse-1990',
       },
       {
         id: 'szse',
@@ -128,6 +135,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['A股', '指引'],
         synonyms: '深交所 szse 深市 可持续金融 可持续发展报告',
+        institutionSlug: 'szse-1990',
       },
       {
         id: 'bse',
@@ -138,6 +146,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['A股', '北交所'],
         synonyms: '北交所 bse 专精特新 公告 可持续发展报告',
+        institutionSlug: 'bse-2021',
       },
       {
         id: 'hkexnews',
@@ -213,6 +222,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
           label: '评级指南',
           url: 'https://ohesg.com/apply/esg-rating/',
         },
+        institutionSlug: 'wind-esg-1994',
       },
       {
         id: 'csindex-esg',
@@ -223,6 +233,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['指数', '方法学'],
         synonyms: '中证 csindex esg评价 指数',
+        institutionSlug: 'csindex-2005',
       },
       {
         id: 'chindices-esg',
@@ -233,6 +244,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['本土评级', '方法学'],
         synonyms: '华证 chindices esg评级',
+        institutionSlug: 'chindices-2017',
       },
       {
         id: 'syntaogf',
@@ -243,6 +255,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['本土评级', '研究'],
         synonyms: '商道融绿 syntaogf leap esg评级 融绿',
+        institutionSlug: 'syntaogf-2015',
       },
       {
         id: 'msci-esg',
@@ -296,6 +309,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
           label: '提分指南',
           url: 'https://ohesg.com/apply/esg-rating/ecovadis.html',
         },
+        institutionSlug: 'ecovadis-2007',
       },
       {
         id: 'sustainalytics',
@@ -324,6 +338,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'cn',
         tags: ['全国碳市场', 'CCER'],
         synonyms: '全国碳市场 cets ccer 配额 碳交易',
+        institutionSlug: 'ccre-2021',
       },
       {
         id: 'green-cert',
@@ -380,6 +395,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'global',
         tags: ['因子库', '基准'],
         synonyms: 'ipcc efdb 排放因子 缺省值',
+        institutionSlug: 'ipcc-1988',
       },
     ],
   },
@@ -597,7 +613,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'global',
         tags: ['联盟', '供应链'],
         synonyms: 'wbcsd 工商理事会 pact 碳透明度',
-        institutionSlug: 'wbcsd-95',
+        institutionSlug: 'pact-2020',
       },
       {
         id: 'iso',
@@ -619,6 +635,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'global',
         tags: ['认证', '审验'],
         synonyms: 'bsi 英国标准协会 认证 碳核查 esg',
+        institutionSlug: 'bsi-1901',
       },
       {
         id: 'sgs',
@@ -629,6 +646,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'global',
         tags: ['鉴证', '审核'],
         synonyms: 'sgs 通标 鉴证 碳核查 验厂 impact now',
+        institutionSlug: 'sgs-1878',
       },
       {
         id: 'tuv-rheinland',
@@ -639,6 +657,7 @@ export const DIRECTORY_CATEGORIES: DirectoryCategory[] = [
         region: 'global',
         tags: ['鉴证', '碳足迹'],
         synonyms: 'tuv 莱茵 碳足迹 认证 cbam csrd',
+        institutionSlug: 'tuv-rheinland-1872',
       },
     ],
   },
