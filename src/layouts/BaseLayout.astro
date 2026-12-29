@@ -211,6 +211,18 @@ const isProd = import.meta.env.PROD;
       </div>
     </footer>
 
+    <button
+      type="button"
+      class="back-to-top"
+      id="back-to-top"
+      aria-label="返回顶部"
+      title="返回顶部"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6"></path>
+      </svg>
+    </button>
+
     <div class="hover-tip" id="hover-tip" role="tooltip" hidden></div>
 
     <script is:inline>
@@ -272,6 +284,26 @@ const isProd = import.meta.env.PROD;
         });
         document.addEventListener('focusout', hideTip);
         window.addEventListener('scroll', hideTip, { passive: true });
+      })();
+
+      (function () {
+        'use strict';
+        var topBtn = document.getElementById('back-to-top');
+        if (!topBtn) return;
+        var topVisible = false;
+        var updateTopBtn = function () {
+          var shouldShow = window.scrollY >= 320;
+          if (shouldShow !== topVisible) {
+            topVisible = shouldShow;
+            topBtn.classList.toggle('is-visible', shouldShow);
+          }
+        };
+        updateTopBtn();
+        window.addEventListener('scroll', updateTopBtn, { passive: true });
+        topBtn.addEventListener('click', function () {
+          var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        });
       })();
     </script>
   </body>

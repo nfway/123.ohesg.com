@@ -473,18 +473,11 @@ const esgDimensions = [
         <span class={`status-badge ${status.cls}`}>{status.label}</span>
         {!isOrg && <span class="kind-pill">{kindLabel}条目</span>}
         {institution.established && <span class="tag-pill">{estTagPrefix} {institution.established}</span>}
-        {profile?.lastVerified && <span class="tag-pill tag-pill--verified">核验于 {profile.lastVerified}</span>}
       </div>
       <h1>{institution.name}</h1>
       {distinctSub && <p class="detail-long-name">{distinctSub}</p>}
       <p class="detail-summary">
         {profile?.tldr || institution.aboutZh || `${institution.name}已收录于 ohESG/123 百科。`}
-      </p>
-      <p class="detail-byline">
-        编制与核验：<a href={u('/about/')}>ohESG 团队</a>
-        {profile?.lastVerified && <> · 最后核验于 <time datetime={profile.lastVerified}>{profile.lastVerified}</time></>}
-        {' · '}<a href={u('/about/#methodology')}>编制方法</a>
-        {' · '}<a href={u('/about/#corrections')}>纠错反馈</a>
       </p>
       <div class="detail-actions">
         {institution.website && (
@@ -932,6 +925,11 @@ const esgDimensions = [
             {category.info}
           </div>
         )}
+        <p class="fact-meta-foot">
+          核验：<a href={u('/about/#methodology')}>ohESG</a>
+          {profile?.lastVerified && <> · <time datetime={profile.lastVerified}>{profile.lastVerified}</time></>}
+          {' · '}<a href={u('/about/#corrections')}>纠错</a>
+        </p>
       </aside>
     </div>
   </main>

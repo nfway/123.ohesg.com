@@ -1858,6 +1858,26 @@ a.related-card:hover .related-card-name { color: var(--brand); }
   color: var(--ink-2);
   line-height: 1.6;
 }
+.fact-meta-foot {
+  margin: 14px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--surface-subtle);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.fact-meta-foot a {
+  color: inherit;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color var(--dur) var(--ease-out);
+}
+.fact-meta-foot a:hover {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 
 /* ---------------- Command Palette Modal (Unified) ---------------- */
 .cmd-backdrop {
@@ -2136,6 +2156,12 @@ a.related-card:hover .related-card-name { color: var(--brand); }
   .cmd-close-zh { display: inline; font-family: var(--font-sans); }
   .cmd-hints { display: none; }
   .inst-filter-toggle { min-height: 44px; }
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
 }
 
 @media (max-width: 420px) {
@@ -2152,6 +2178,49 @@ a.related-card:hover .related-card-name { color: var(--brand); }
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+/* ---------------- Minimal Back-to-Top Button ---------------- */
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  color: var(--ink-2);
+  box-shadow: var(--shadow-1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition:
+    opacity var(--dur) var(--ease-out),
+    transform var(--dur) var(--ease-out),
+    border-color var(--dur) var(--ease-out),
+    color var(--dur) var(--ease-out),
+    background var(--dur) var(--ease-out);
+}
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.back-to-top:hover {
+  border-color: var(--brand);
+  background: var(--surface-tint);
+  color: var(--brand);
+  transform: translateY(-2px);
+}
+.back-to-top:active {
+  transform: translateY(0);
 }
 
 /* ---------------- Floating Hover Tooltip ---------------- */
