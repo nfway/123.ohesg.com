@@ -32,17 +32,17 @@
 [[headers]]
   for = "/sitemap.xml"
   [headers.values]
-    # 边缘节点持久缓存 24h，过期后先返回旧副本并后台刷新，避免 Googlebot 抓取时双层反代每次回源
+    # 主站通过边缘函数直取 /sitemap.xml；避免双层 durable 缓存导致 304 回源丢失 Vary: Accept-Encoding
     Content-Type = "application/xml; charset=utf-8"
-    Cache-Control = "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800"
-    Netlify-CDN-Cache-Control = "public, durable, max-age=86400, stale-while-revalidate=604800"
+    Cache-Control = "public, max-age=3600"
+    Vary = "Accept-Encoding"
 
 [[headers]]
   for = "/123/sitemap.xml"
   [headers.values]
     Content-Type = "application/xml; charset=utf-8"
-    Cache-Control = "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800"
-    Netlify-CDN-Cache-Control = "public, durable, max-age=86400, stale-while-revalidate=604800"
+    Cache-Control = "public, max-age=3600"
+    Vary = "Accept-Encoding"
 
 [[headers]]
   for = "/llms.txt"
