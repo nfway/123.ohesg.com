@@ -83,7 +83,16 @@ assert.equal(liCount, 2, `loose ordered list should produce 2 <li>, got ${liCoun
 const xssOut = MD.renderMarkdown('[x](javascript:alert(1)) <img src=x onerror=alert(1)>', { themeId: Themes.DEFAULT_THEME_ID, footnotes: false });
 assert.ok(!/javascript:/i.test(xssOut.html), 'XSS javascript: URI leaked');
 assert.ok(!/<img\b/i.test(xssOut.html), 'XSS raw <img> tag leaked');
-console.log('PASS  wechat/markdown.js GFM table, loose list & XSS tests');
+
+assert.equal(Themes.THEMES.length, 5, `expected 5 WeChat themes, got ${Themes.THEMES.length}`);
+for (const theme of Themes.THEMES) {
+  const out = MD.renderMarkdown('正文段落', { themeId: theme.id, footnotes: false });
+  const m = out.html.match(/^<section style="([^"]+)">/);
+  assert.ok(m, `${theme.id}: output must start with <section style="...">`);
+  assert.ok(m[1].includes('padding:0 10px;'), `${theme.id}: wrapper missing padding:0 10px; (${m[1]})`);
+  assert.ok(m[1].includes('box-sizing:border-box;'), `${theme.id}: wrapper missing box-sizing:border-box; (${m[1]})`);
+}
+console.log('PASS  wechat/markdown.js GFM table, loose list, XSS & 5-theme padding tests');
 
 // 3. Test typeset/engine.js (P2-4 year heading preservation & page noise stripping)
 const typesetSandbox = { console };

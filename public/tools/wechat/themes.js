@@ -96,7 +96,7 @@
     var codeStyles = buildCodeStyles(fs, codeTheme);
     var pLine = fs === 16 ? '26px' : fs === 15 ? '25px' : '24px';
     return {
-      wrapper: 'font-family:' + fontFamily + ';font-size:' + fs + 'px;line-height:1.65;color:#000000;word-spacing:0px;letter-spacing:0px;word-wrap:break-word;word-break:break-word;text-align:left;',
+      wrapper: 'font-family:' + fontFamily + ';font-size:' + fs + 'px;line-height:1.65;color:#000000;word-spacing:0px;letter-spacing:0px;word-wrap:break-word;word-break:break-word;text-align:left;padding:0 10px;box-sizing:border-box;',
       p: 'margin:0;padding:8px 0;font-size:' + fs + 'px;line-height:' + pLine + ';color:#000000;text-align:left;',
       h1Prefix: '',
       h1Inner: '',
@@ -133,7 +133,7 @@
     if (themeId === 'qianlv') {
       // 浅绿（原「绿意」）：#35b378，加大字距，正文 #595959
       return Object.assign(s, {
-        wrapper: 'font-family:' + fontFamily + ';font-size:' + Math.max(14, fs - 1) + 'px;line-height:1.65;color:#595959;letter-spacing:0.05em;word-wrap:break-word;word-break:break-word;text-align:left;',
+        wrapper: 'font-family:' + fontFamily + ';font-size:' + Math.max(14, fs - 1) + 'px;line-height:1.65;color:#595959;letter-spacing:0.05em;word-wrap:break-word;word-break:break-word;text-align:left;padding:0 10px;box-sizing:border-box;',
         p: 'margin:0.9em 2px;padding:4px 0;font-size:' + fs + 'px;line-height:' + pLine + ';color:#595959;letter-spacing:0.05em;text-align:left;',
         h1: 'margin:1.2em 0 0.9em 0;padding:0;font-size:' + h1Size + 'px;font-weight:bold;line-height:1.4;color:#35b378;',
         h2: 'margin:1.2em 0 0.5em 0;padding:0.45em 0;font-size:' + (fs + 7) + 'px;font-weight:bold;line-height:32px;color:#35b378;',

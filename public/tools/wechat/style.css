@@ -600,7 +600,7 @@ html[data-mode="dark"] .preview-stage {
   background: #ffffff;
   border: 1px solid var(--line);
   border-radius: 10px;
-  padding: 24px 20px 28px;
+  padding: 24px 10px 28px;
   box-shadow: 0 4px 16px rgba(15, 26, 20, 0.06);
   transition: max-width 0.18s ease;
 }
@@ -703,7 +703,7 @@ html[data-mode="dark"] #previewContent pre[style*="background-color:#f6f8fa"] co
 
 .preview-frame.is-wide {
   max-width: 680px;
-  padding: 28px 30px 34px;
+  padding: 28px 20px 34px;
 }
 
 .preview-content {
@@ -828,10 +828,10 @@ html[data-mode="dark"] #previewContent pre[style*="background-color:#f6f8fa"] co
     padding: 14px 10px 24px;
   }
   .preview-frame {
-    padding: 18px 14px 22px;
+    padding: 18px 4px 22px;
   }
   .preview-frame.is-wide {
-    padding: 18px 14px 22px;
+    padding: 18px 4px 22px;
   }
 
   .workspace[data-mobile-pane="editor"] .preview-panel { display: none; }
