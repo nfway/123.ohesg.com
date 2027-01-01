@@ -617,6 +617,8 @@ html[data-mode="dark"] #previewContent li,
 html[data-mode="dark"] #previewContent ul,
 html[data-mode="dark"] #previewContent ol,
 html[data-mode="dark"] #previewContent h4,
+html[data-mode="dark"] #previewContent h5,
+html[data-mode="dark"] #previewContent h6,
 html[data-mode="dark"] #previewContent strong[style*="color:#000000"] {
   color: #d6dbd8 !important;
 }
@@ -624,14 +626,18 @@ html[data-mode="dark"] #previewContent h1[style*="color:#000000"],
 html[data-mode="dark"] #previewContent h2[style*="color:#000000"],
 html[data-mode="dark"] #previewContent h3[style*="color:#000000"],
 html[data-mode="dark"] #previewContent h1[style*="color:#515151"],
+html[data-mode="dark"] #previewContent h2[style*="color:#515151"],
 html[data-mode="dark"] #previewContent h3[style*="color:#515151"],
 html[data-mode="dark"] #previewContent h1[style*="color:#0b472c"],
 html[data-mode="dark"] #previewContent h3[style*="color:#0b472c"] {
   color: #eef2ef !important;
 }
-html[data-mode="dark"] #previewContent h2 > span[style*="color:#515151"] {
+html[data-mode="dark"] #previewContent h2 > span[style*="background-color:#ffb11b"] {
   color: #1f190d !important;
-  background-image: linear-gradient(transparent 56%, #f0a818 44%) !important;
+}
+html[data-mode="dark"] #previewContent h2 > span[style*="linear-gradient"] {
+  color: #f4efe4 !important;
+  background-image: linear-gradient(transparent 66%, rgba(240, 168, 24, 0.45) 66%) !important;
   border-radius: 2px;
 }
 html[data-mode="dark"] #previewContent h2 > span[style*="border-bottom"][style*="#dcebe2"] {
@@ -684,6 +690,13 @@ html[data-mode="dark"] #previewContent p code[style*="color:#115e3b"],
 html[data-mode="dark"] #previewContent li code[style*="color:#115e3b"],
 html[data-mode="dark"] #previewContent strong[style*="color:#115e3b"] {
   color: #54c48a !important;
+}
+html[data-mode="dark"] #previewContent p code[style*="color:#9b6e23"],
+html[data-mode="dark"] #previewContent li code[style*="color:#9b6e23"],
+html[data-mode="dark"] #previewContent a[style*="color:#9b6e23"],
+html[data-mode="dark"] #previewContent sup[style*="color:#9b6e23"],
+html[data-mode="dark"] #previewContent p[style*="color:#7d5616"] {
+  color: #f0b94b !important;
 }
 html[data-mode="dark"] #previewContent hr {
   border-top-color: #38403c !important;
